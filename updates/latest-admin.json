@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.65",
- "file": "assistant-admin-2.5.65-legacy.asb",
- "sha256": "1daff219be81725662eeec0e900dcaa188ea6f83862ed0d8f7ba9f2bc40bf02b",
- "size": 785027,
+ "version": "2.5.67",
+ "file": "assistant-admin-2.5.67-legacy.asb",
+ "sha256": "da0c0b1cd56b75fc1153e5f886bd48430ec66d926b1351697d1a593b5a6761b8",
+ "size": 785633,
  "minRuntime": "22.3.27",
- "notes": "Админ: открыть дополнительно сотрудника — отдельное окно Маяка под ним",
- "date": "2026-11-28T16:25:13.383Z",
- "sig": "SHSLmgw1ch+PDJ82LMCM50SDXvLTeQaxrMYe5dt+dEnv78Ow4qkXjz+zMdqjhOpE1aw/LA7rbI+pb+nznuYGDQ=="
+ "notes": "Воронка/задача: только выделенные сообщения из чата клиента, без открытия всей переписки",
+ "date": "2026-11-28T16:53:54.367Z",
+ "sig": "6mk6gUxYO4yKK5saZA2d6TlSt5x2U4JE88APh+z5fa9VfMW+ZAljrcZk3VePDXDJkJtH+eHdagiP3/u1+MwhDQ=="
 }

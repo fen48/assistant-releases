@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.65",
- "file": "assistant-client-2.5.65-legacy.asb",
- "sha256": "73c5c13788fb0cd5ab25a13b92dcb61a46a5129ccfc803b22487fed6cb087e52",
- "size": 1146933,
+ "version": "2.5.67",
+ "file": "assistant-client-2.5.67-legacy.asb",
+ "sha256": "712ed49241234e30e2d96a5dd0f21a97ed41269522b7525318e7b4dfd6a1d986",
+ "size": 1147368,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Админ: открыть дополнительно сотрудника — отдельное окно Маяка под ним",
- "date": "2026-11-28T16:25:06.416Z",
+ "notes": "Воронка/задача: только выделенные сообщения из чата клиента, без открытия всей переписки",
+ "date": "2026-11-28T16:53:47.303Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.64)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.65)"
  },
  "v": 2,
- "sig": "KhU6/j038IUqWwZJd42g+uqvG5ESZDeSOBZ1wbleAj+VPpJL+iu4vC3uQLD+Bytit3w+ifqoFbKIw2uwFKm/Cw=="
+ "sig": "PMY0P5tN00zOgGAhQyCb2fnOZxl/fvo5iI4DMHVSrqU79puPFth3GxRVRc5PDP7b9AH5BtXfU8WkVmdfRfbfCQ=="
 }

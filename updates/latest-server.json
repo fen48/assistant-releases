@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.65",
- "file": "assistant-server-2.5.65-legacy.asb",
- "sha256": "456ef0776c8c128f62ce7d053b44e24361ff2b5d8a5c1043026bc19041ae9dac",
- "size": 2292978,
+ "version": "2.5.67",
+ "file": "assistant-server-2.5.67-legacy.asb",
+ "sha256": "48c8d01e75f4114c397d14f86549ec9085de8a55476b4b07789547544a9bffaf",
+ "size": 2292969,
  "minRuntime": "22.3.27",
- "notes": "Админ: открыть дополнительно сотрудника — отдельное окно Маяка под ним",
- "date": "2026-11-28T16:25:19.239Z",
- "sig": "UmIffImvAalymZkqeXYYsapH+ncR0Yoz795uV2AOg84JFqtHLp2YwPl6OCWsQs2RGu3f/1yj5T1eU+Rx9dQyCA=="
+ "notes": "Воронка/задача: только выделенные сообщения из чата клиента, без открытия всей переписки",
+ "date": "2026-11-28T16:54:00.781Z",
+ "sig": "XrZAtD2Q5tq3limflBG7Sdn+z4+I99x5THeveBndT+ShSfJiv2JgIkWPxFf3GY5tXXKlnaYyQIbV8+3UD+9wBQ=="
 }
