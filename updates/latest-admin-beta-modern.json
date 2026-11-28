@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.66",
- "file": "assistant-admin-2.5.66-legacy.asb",
- "sha256": "7db6b8edfa0c1d00447bf20b057fc4b5b73030600e79452ebcb0f94e53cb07d8",
- "size": 785632,
+ "version": "2.5.67",
+ "file": "assistant-admin-2.5.67-legacy.asb",
+ "sha256": "da0c0b1cd56b75fc1153e5f886bd48430ec66d926b1351697d1a593b5a6761b8",
+ "size": 785633,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Доп. окно сотрудника: актуальная версия (не MSI 1.0.0)",
- "date": "2026-11-28T16:43:35.926Z",
+ "notes": "Воронка/задача: только выделенные сообщения из чата клиента, без открытия всей переписки",
+ "date": "2026-11-28T16:53:54.367Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "ClrsxVvBGiBZkPOPIQMhMig7x2wHPVKKN5Ump+ox4YP9OsRwxCVRxyOiUSw2RvLRFtAnB2nP+14EeYmq8cmiCA=="
+ "sig": "IIAE337ElFtKPFSSCsTBdIAUlK9BCrRWU7f3zfVuwnHWAAwTUdLhgQfTtYwR7ufVNzSvMgggRuGojbqfVFBRAw=="
 }
