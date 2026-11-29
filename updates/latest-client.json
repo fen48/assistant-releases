@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.73",
- "file": "assistant-client-2.5.73-legacy.asb",
- "sha256": "2a6501c95120e1d5e66878df0d0f78b567b7ddaa6c9c16de6da31f40ec82bcc3",
- "size": 1148619,
+ "version": "2.5.74",
+ "file": "assistant-client-2.5.74-legacy.asb",
+ "sha256": "033d537eed482d76966ad92e22d2d5c2ed40ff0c359acaee1d55f2730f5ff659",
+ "size": 1152378,
  "minRuntime": "22.3.27",
- "notes": "Handoff: открытие переданных сообщений из задачи",
- "date": "2026-11-29T14:38:06.521Z",
- "sig": "mYqDURs5NZFbTkBrH6oaKDn6LXWaDU0M+Vz1Z9mtASoD6+cSPsOrg4tEoejZASgI4+6hBBOrc4/5YSMwtj40CA=="
+ "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
+ "date": "2026-11-29T15:08:55.917Z",
+ "sig": "BfZl2M2xrNUj53BfZ61fov2DZQOg0LpdpNCe80q+meZVDkDUdB3M2YLQo0c3m9ZM4i98cbm5E3ZOV9LnsORzCw=="
 }

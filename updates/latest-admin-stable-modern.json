@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.73",
- "file": "assistant-admin-2.5.73-legacy.asb",
- "sha256": "788da31f147c32fd91c2a7f9f084280d8dfb29844128b05ba7c1819b58371f5a",
- "size": 786457,
+ "version": "2.5.74",
+ "file": "assistant-admin-2.5.74-legacy.asb",
+ "sha256": "abf3af4db6de9eaf3dba4c9d53b9556ac90a3dbe05c7c3c4d02bc0dbade2f288",
+ "size": 786456,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Handoff: открытие переданных сообщений из задачи",
- "date": "2026-11-29T14:38:13.416Z",
+ "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
+ "date": "2026-11-29T15:09:02.950Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.72)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.73)"
  },
  "v": 2,
- "sig": "RBRtXIi2ra9s+XK9P9DC8FyHWOMF7NY/fS1fZv3wflRoUFKp8EkB6YRHkSUo1VxpDT0/VNfR3W/kxC8CxdGUCA=="
+ "sig": "8jpcQe5XsZKj+eD3df64zcRnhEvs4nwhL0qUwV0b7cmfT6NMQ0Zf4inEs3rFf5A3ga8QcOHkf0xdzWTNnq9xDQ=="
 }

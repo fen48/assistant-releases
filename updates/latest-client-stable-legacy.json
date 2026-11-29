@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.73",
- "file": "assistant-client-2.5.73-legacy.asb",
- "sha256": "2a6501c95120e1d5e66878df0d0f78b567b7ddaa6c9c16de6da31f40ec82bcc3",
- "size": 1148619,
+ "version": "2.5.74",
+ "file": "assistant-client-2.5.74-legacy.asb",
+ "sha256": "033d537eed482d76966ad92e22d2d5c2ed40ff0c359acaee1d55f2730f5ff659",
+ "size": 1152378,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Handoff: открытие переданных сообщений из задачи",
- "date": "2026-11-29T14:38:06.521Z",
+ "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
+ "date": "2026-11-29T15:08:55.917Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.72)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.73)"
  },
  "v": 2,
- "sig": "fyV2fztlEhTFMqjZMC9Wa7ZCLHXsCom2ev47DOR9DbzzG5x5dcTWWUiQZGdw5evqHqTlNE69wjY/F3mw8PAABA=="
+ "sig": "7M1PzO3NBO9pAHGmdVgdV3zdA7thr1qnemQD2OPPmdkiwS0NtYXMaIYFdZ3O/ZQW8Plz8Si+tNQ1RkXzNcRMAw=="
 }
