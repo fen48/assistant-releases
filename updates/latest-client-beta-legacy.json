@@ -1,17 +1,17 @@
 {
  "product": "client",
- "version": "2.5.67",
- "file": "assistant-client-2.5.67-legacy.asb",
- "sha256": "712ed49241234e30e2d96a5dd0f21a97ed41269522b7525318e7b4dfd6a1d986",
+ "version": "2.5.68",
+ "file": "assistant-client-2.5.68-legacy.asb",
+ "sha256": "5957c6fa2e6c0c1df24ac2e9cb0b63c652fb55ca20d2890fcbf5d975b57c1d78",
  "size": 1147368,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронка/задача: только выделенные сообщения из чата клиента, без открытия всей переписки",
- "date": "2026-11-28T16:53:47.303Z",
+ "notes": "Админ: доп. окно сотрудника снова на актуальной версии (не залипает MSI 1.0.0)",
+ "date": "2026-11-29T00:05:07.231Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "AT8XjTz68WPobFXFwODDDKDjXu9N7htE+ECfWqtIMsm1UPiGf0+HWRQStfnbuw9SadVZYv4jpQ7dUhOZS/5eDw=="
+ "sig": "wWSzWJCDGEGwTdXvvK/pAqRzuuyLbO7UojxfMUjl2SkgWpCst6yNYsCzwvg/rRLhOCRWRrh2KmiO/CsVREVMCg=="
 }
