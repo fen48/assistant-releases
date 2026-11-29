@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.71",
- "file": "assistant-server-2.5.71-legacy.asb",
- "sha256": "732e79c102d0e9beb53d09ea031a9a87cab23511775cf342064565301962d442",
- "size": 2293749,
+ "version": "2.5.72",
+ "file": "assistant-server-2.5.72-legacy.asb",
+ "sha256": "999091a3c38ad75ae47b0723e630196b83ab2bf86d79b7a96efbf5e6f5a09041",
+ "size": 2293707,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Task handoff: только выделенные сообщения клиента",
- "date": "2026-11-29T14:04:10.284Z",
+ "notes": "Handoff: получатель видит только выделенные сообщения",
+ "date": "2026-11-29T14:30:41.120Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.70)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.71)"
  },
  "v": 2,
- "sig": "azoPNpLGBlKFObZzUKv4WRpzx544pi/MW1dWwpAOEUepBNeJDMWvy8Su4JL/WFGC0cO3g8Aeg9mvH2QWBhr7DQ=="
+ "sig": "PxbAOCPr1ZpE//sLj9/3koPuFtOUat8LI4rmY0O4Mu0QdWBBK587+fiJswouyTd70bviyHQsA5WBHcdfHAOwBQ=="
 }

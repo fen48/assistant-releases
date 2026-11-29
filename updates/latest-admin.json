@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.71",
- "file": "assistant-admin-2.5.71-legacy.asb",
- "sha256": "0257993f60db3d8009a7813bc2172791be6b8d1e274a8e840bb4238500425d2a",
- "size": 786458,
+ "version": "2.5.72",
+ "file": "assistant-admin-2.5.72-legacy.asb",
+ "sha256": "d2d83c201d26a3740c1b5c939ac132a6251058bcf07c52d0e8a977ed9e72c6a9",
+ "size": 786457,
  "minRuntime": "22.3.27",
- "notes": "Task handoff: только выделенные сообщения клиента",
- "date": "2026-11-29T14:04:03.831Z",
- "sig": "pPjerN5GqSDZFiGhCdnvXM7bl8GbJPAXpH1qoM4gjKx0CgAs2G34A0jHBemXTTnMXAjCuvOCVTc+B/HD7WWiCg=="
+ "notes": "Handoff: получатель видит только выделенные сообщения",
+ "date": "2026-11-29T14:30:35.185Z",
+ "sig": "BIkcaZjGQZZKePGqaLkjcbDOVr2Ie2lhSFMHYRv1+pcE8PxzeDLwAvzEG6Jhe39JGC01M6DgMHJszMTVCV1nCg=="
 }
