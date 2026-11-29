@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.76",
- "file": "assistant-server-2.5.76-legacy.asb",
- "sha256": "f31f486335a84d6cf5e63c6106b8f9983367c055aef4a32c046abc6e8d383fde",
+ "version": "2.5.77",
+ "file": "assistant-server-2.5.77-legacy.asb",
+ "sha256": "24241b995acee0f6c21ed762796da04f1c41e4f4f86cd1bf74291bd899c3db1d",
  "size": 2294123,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
- "date": "2026-11-29T15:40:26.872Z",
+ "notes": "Открытие чата как в TG: быстрый первый кадр, виртуализация снизу, historyLoad после paint",
+ "date": "2026-11-29T16:08:24.508Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.75)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.76)"
  },
  "v": 2,
- "sig": "Kx7L9CLaGeO6WG63BfkgplswdLOhn4O/0+GX9LNc+WYLVG81V0JsT2JkYNvkrjQN1dXkurtA+WlzkONnfK0yDQ=="
+ "sig": "RKJspeFp5dYSlXvyq0rjXv90ZGg2F6xqnU/86ePOAXre0dHyCZiMIQA1xyi1ELANpicXoN02moE3HYtZiqUmDQ=="
 }
