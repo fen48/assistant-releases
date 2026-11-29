@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.73",
- "file": "assistant-server-2.5.73-legacy.asb",
- "sha256": "1017803f9527f6866824b361fc838aa3bac2216825e77e2c8c62c9c074540abc",
+ "version": "2.5.74",
+ "file": "assistant-server-2.5.74-legacy.asb",
+ "sha256": "0755a3f35c38cabb11ff1860040459843f92b31d555fb20f0f35266f35d17925",
  "size": 2294052,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Handoff: открытие переданных сообщений из задачи",
- "date": "2026-11-29T14:38:19.712Z",
+ "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
+ "date": "2026-11-29T15:09:09.630Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "lKRLNeUxX6LkG4pwPZZPe8JWrn9+wR96OA4h6jrKNhsKq7BVRJ6uQ2tE90bCHRhSNLdoX3vco60I/DmFfYbtBw=="
+ "sig": "TqQsTG9QHENY5tnRKG+r5vpJk+FDdJK/0IqLHR6RJrpiKamATnaM0o3jfNr1WNd93qSQOz3C0uvtRQJzmtGtCg=="
 }

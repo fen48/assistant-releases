@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.73",
- "file": "assistant-admin-2.5.73-legacy.asb",
- "sha256": "788da31f147c32fd91c2a7f9f084280d8dfb29844128b05ba7c1819b58371f5a",
- "size": 786457,
+ "version": "2.5.74",
+ "file": "assistant-admin-2.5.74-legacy.asb",
+ "sha256": "abf3af4db6de9eaf3dba4c9d53b9556ac90a3dbe05c7c3c4d02bc0dbade2f288",
+ "size": 786456,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Handoff: открытие переданных сообщений из задачи",
- "date": "2026-11-29T14:38:13.416Z",
+ "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
+ "date": "2026-11-29T15:09:02.950Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "QGfK20e5CacJ8qhRMfRbTTPXWTnng3pSsLyY/sPHq/RkC2ExepPvtQwulNgh4qggziHGheeynJqWgvjvFDp4Dg=="
+ "sig": "sY62iW4MiodUpMajt+PH9t6Kwmuh5nHbIjS+31J5rMhjEI4TFqMCJ3iWnL02xaTsKMoW9L4gFfrd9NCKw0EBCw=="
 }
