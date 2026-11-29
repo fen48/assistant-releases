@@ -1,16 +1,19 @@
 {
  "product": "server",
- "version": "2.5.75",
- "file": "assistant-server-2.5.75-legacy.asb",
- "sha256": "97a7df128d052450bf4c592f3847a18c1ddbcd346e5d0065c9a80eb1eaff4801",
- "size": 2294052,
+ "version": "2.5.76",
+ "file": "assistant-server-2.5.76-legacy.asb",
+ "sha256": "f31f486335a84d6cf5e63c6106b8f9983367c055aef4a32c046abc6e8d383fde",
+ "size": 2294123,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправление ложного bad обновлений (staging race)",
- "date": "2026-11-29T15:23:51.106Z",
+ "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
+ "date": "2026-11-29T15:40:26.872Z",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "Electron 22 selftest на этой машине (как 2.5.75)"
+ },
  "v": 2,
- "sig": "W1wsx916lfGDaz1DAGQ7vo5TzFqQ/lScyu4TGE2hB8tQ2WauSRBmCpplLlqWvmJmbZ/4qGucSUuxxA12JtMuBw=="
+ "sig": "BiB9Icd4AGhoGaS474ZZqFSd7nJmePOPEsG01aToLVld29SCaaO8HG8LWG7Y5rDEpkdnhSurf47nhf7DeF0CCA=="
 }
