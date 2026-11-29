@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.70",
- "file": "assistant-server-2.5.70-legacy.asb",
- "sha256": "52b7e8028f47c99fc9b33a5ac38c60d5cb4bed081c25a15f2c6b84b41c4ff302",
- "size": 2293638,
+ "version": "2.5.71",
+ "file": "assistant-server-2.5.71-legacy.asb",
+ "sha256": "732e79c102d0e9beb53d09ea031a9a87cab23511775cf342064565301962d442",
+ "size": 2293749,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Права удаления внешних чатов",
- "date": "2026-11-29T13:43:03.992Z",
+ "notes": "Task handoff: только выделенные сообщения клиента",
+ "date": "2026-11-29T14:04:10.284Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "CNGwgx2e/lqsKv7Kmx5tiSTZ7SGBzotKstXVwMSmRo7qtESuchkdB46iG9RvgBYKwUmsmV/nAjfLko3pkTZtDA=="
+ "sig": "unbSW0SkmMMZOkbDZb3UBGd3ZpUdVLTI+oO3O+zWYT5qdLwVX0O1QCXLAFJ6vgxOoaom1h/nNwuwSF6s2KxKBA=="
 }

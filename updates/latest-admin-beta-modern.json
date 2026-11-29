@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.70",
- "file": "assistant-admin-2.5.70-legacy.asb",
- "sha256": "2aefd4584bc69968489bd199a078a2a4ac5e9a85caa6d8751be4c41d8ad7b570",
- "size": 786456,
+ "version": "2.5.71",
+ "file": "assistant-admin-2.5.71-legacy.asb",
+ "sha256": "0257993f60db3d8009a7813bc2172791be6b8d1e274a8e840bb4238500425d2a",
+ "size": 786458,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Права удаления внешних чатов",
- "date": "2026-11-29T13:42:55.736Z",
+ "notes": "Task handoff: только выделенные сообщения клиента",
+ "date": "2026-11-29T14:04:03.831Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "GUIAw/wfDKNrP+RMZiKNA3gzeK6G8Oz67WhETxScC6xvJLm/0oIa6M8HtItZN201bLaZmVVT81PyKpdWq6CfAw=="
+ "sig": "A0zeRXs3zU8cOLi23AwwPZQaVhLNVX1BSSnY5N8me0e2HXb6gBwEZzpi1eTAsLVDEv52y5g1sms+GOZ7vpq0DA=="
 }
