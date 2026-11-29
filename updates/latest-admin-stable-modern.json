@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.67",
- "file": "assistant-admin-2.5.67-legacy.asb",
- "sha256": "da0c0b1cd56b75fc1153e5f886bd48430ec66d926b1351697d1a593b5a6761b8",
- "size": 785633,
+ "version": "2.5.68",
+ "file": "assistant-admin-2.5.68-legacy.asb",
+ "sha256": "7a2999532d25a4f96412e88dc6f1e7e39f87474330fb3742d83735520f785970",
+ "size": 786458,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронка/задача: только выделенные сообщения из чата клиента, без открытия всей переписки",
- "date": "2026-11-28T16:53:54.367Z",
+ "notes": "Админ: доп. окно сотрудника снова на актуальной версии (не залипает MSI 1.0.0)",
+ "date": "2026-11-29T00:05:14.206Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.65)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.67)"
  },
  "v": 2,
- "sig": "j4eoNcbiZFOCehU1cSNlX9D2W9fCxLNGlcW2gPPOT481/yxsi/ctCqqFeOdITLjStBxnvXuiGdURTrnGFRlzCQ=="
+ "sig": "bqlRFtm8GCmshpS/vP5bq1p5HC6qQugdr0Oatn8FT4YwgzKExRrYylJ0NUixKdQ1bGRWubMAmJe12FWmsIbXBQ=="
 }
