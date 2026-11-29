@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.75",
- "file": "assistant-server-2.5.75-legacy.asb",
- "sha256": "97a7df128d052450bf4c592f3847a18c1ddbcd346e5d0065c9a80eb1eaff4801",
- "size": 2294052,
+ "version": "2.5.76",
+ "file": "assistant-server-2.5.76-legacy.asb",
+ "sha256": "f31f486335a84d6cf5e63c6106b8f9983367c055aef4a32c046abc6e8d383fde",
+ "size": 2294123,
  "minRuntime": "22.3.27",
- "notes": "Исправление ложного bad обновлений (staging race)",
- "date": "2026-11-29T15:23:51.106Z",
- "sig": "iZYbdqGw66GBSSOwdSTBT9km0hr1Le5cJDzzdJirV1d6Dthonu8fWSi4rkPIIhGvgXYCdLqketr1GlOpl/zrBw=="
+ "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
+ "date": "2026-11-29T15:40:26.872Z",
+ "sig": "UFVYzt9AF1u5rUcnliC5pP0bIzIRaKoag/fHS+53lkt305/jFIJoTnxaSEDDv9EHWnnIWXxDyoZoxa+5/Hh6Dw=="
 }

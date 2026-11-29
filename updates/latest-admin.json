@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.75",
- "file": "assistant-admin-2.5.75-legacy.asb",
- "sha256": "f2f938ec6f4171b8f4b0e8d6331a6c822bc3e300209e60bd15060bd2414be8a6",
+ "version": "2.5.76",
+ "file": "assistant-admin-2.5.76-legacy.asb",
+ "sha256": "b70bfe507e121fd6e188675196d9a5a088b9ca8d768a10f6c0aab115a836165b",
  "size": 786766,
  "minRuntime": "22.3.27",
- "notes": "Исправление ложного bad обновлений (staging race)",
- "date": "2026-11-29T15:23:44.546Z",
- "sig": "4SGr+hDf3/hrMZ5719t1glFjF4AT4xX68hBqUEykuivd7+6ZBfc4vjDneWX6uP5BOBBWPCwwpIujVBNRCTLXCg=="
+ "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
+ "date": "2026-11-29T15:40:18.451Z",
+ "sig": "Z18U2y7G4A484j7+MPj9rJ7l1YNcvoMsnsPD8v+eS0daz+HijgqNdKJ+lHDMnw9mRh23n/WoOLVuqWhgEEBQCg=="
 }

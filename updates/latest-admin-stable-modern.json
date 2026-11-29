@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.75",
- "file": "assistant-admin-2.5.75-legacy.asb",
- "sha256": "f2f938ec6f4171b8f4b0e8d6331a6c822bc3e300209e60bd15060bd2414be8a6",
+ "version": "2.5.76",
+ "file": "assistant-admin-2.5.76-legacy.asb",
+ "sha256": "b70bfe507e121fd6e188675196d9a5a088b9ca8d768a10f6c0aab115a836165b",
  "size": 786766,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправление ложного bad обновлений (staging race)",
- "date": "2026-11-29T15:23:44.546Z",
+ "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
+ "date": "2026-11-29T15:40:18.451Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.74)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.75)"
  },
  "v": 2,
- "sig": "JR6FyYz3/a3UV/llv+/A0c4lxDMLEoXf7KZ5+fa9wdPHvxpzLgwqESiozxqABCYDwdS/TStyfBSd5j2QAltfAg=="
+ "sig": "10J287Biy+w+ZCOionO7nEXz9xe/SkfupDMR+038uPxJeS5PCphVADqNjdgXJmgvCH6WEWj6xFgF+SRSsv/KBg=="
 }

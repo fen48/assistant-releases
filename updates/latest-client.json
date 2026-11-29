@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.75",
- "file": "assistant-client-2.5.75-legacy.asb",
- "sha256": "698a721967db68a77184ca9c3353ac8590f4623f700924204454ef6807aefaa6",
- "size": 1152481,
+ "version": "2.5.76",
+ "file": "assistant-client-2.5.76-legacy.asb",
+ "sha256": "1f671ad9f2eb062d1b2a978ec36ba650cbb0a62dd597d4f15de027345b2d46e5",
+ "size": 1153555,
  "minRuntime": "22.3.27",
- "notes": "Исправление ложного bad обновлений (staging race)",
- "date": "2026-11-29T15:23:37.185Z",
- "sig": "aYVJpDMF6OUUqCW1BIPCBoUxmdHf1eO5Xn6ZWAlK0ebFabMyn0q8izNfP8qNIDqg/dd7M1KLhD/bJ74y0tRTAA=="
+ "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
+ "date": "2026-11-29T15:40:11.021Z",
+ "sig": "TEiT/qkWrRFTCdGJpDIN1o2xyyUNURDwbT1+6xQunLOVvd5hIKbGwLOIfuJi+GYsoOrtdGUAIEXB+8pEkOF5Dw=="
 }

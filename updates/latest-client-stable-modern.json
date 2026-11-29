@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.75",
- "file": "assistant-client-2.5.75-legacy.asb",
- "sha256": "698a721967db68a77184ca9c3353ac8590f4623f700924204454ef6807aefaa6",
- "size": 1152481,
+ "version": "2.5.76",
+ "file": "assistant-client-2.5.76-legacy.asb",
+ "sha256": "1f671ad9f2eb062d1b2a978ec36ba650cbb0a62dd597d4f15de027345b2d46e5",
+ "size": 1153555,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправление ложного bad обновлений (staging race)",
- "date": "2026-11-29T15:23:37.185Z",
+ "notes": "Ленивая медиа и история как в TG: без скачивания на bootstrap/catchUp, клиент грузит файлы по viewport",
+ "date": "2026-11-29T15:40:11.021Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.74)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.75)"
  },
  "v": 2,
- "sig": "R3pRlObK3BnyWjdgNkZ2Bs+/vrPbVZaiKLqexuk/hbX54YeIvSd0++mbp3gIXLMy8AjECISvodI7JEljW9eWBA=="
+ "sig": "DYlvGpd1Ql1zuAgLo0aLRAiXq/B9XH46yMW68NsSCUNUz58Y1eMjbeTScGyJCSpIHNbae3gwf16Bbt+NplR+Dg=="
 }
