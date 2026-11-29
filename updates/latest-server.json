@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.74",
- "file": "assistant-server-2.5.74-legacy.asb",
- "sha256": "0755a3f35c38cabb11ff1860040459843f92b31d555fb20f0f35266f35d17925",
+ "version": "2.5.75",
+ "file": "assistant-server-2.5.75-legacy.asb",
+ "sha256": "97a7df128d052450bf4c592f3847a18c1ddbcd346e5d0065c9a80eb1eaff4801",
  "size": 2294052,
  "minRuntime": "22.3.27",
- "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
- "date": "2026-11-29T15:09:09.630Z",
- "sig": "Bz+HSBo/5M/z9JyVgmS2J7A7FUQXxPUzoJ+lKIQYQPGgCWu7xMD+24MOKoypNIHmDESsIoUu7rapeaZfOEvCAA=="
+ "notes": "Исправление ложного bad обновлений (staging race)",
+ "date": "2026-11-29T15:23:51.106Z",
+ "sig": "iZYbdqGw66GBSSOwdSTBT9km0hr1Le5cJDzzdJirV1d6Dthonu8fWSi4rkPIIhGvgXYCdLqketr1GlOpl/zrBw=="
 }

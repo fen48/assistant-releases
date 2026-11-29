@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.74",
- "file": "assistant-admin-2.5.74-legacy.asb",
- "sha256": "abf3af4db6de9eaf3dba4c9d53b9556ac90a3dbe05c7c3c4d02bc0dbade2f288",
- "size": 786456,
+ "version": "2.5.75",
+ "file": "assistant-admin-2.5.75-legacy.asb",
+ "sha256": "f2f938ec6f4171b8f4b0e8d6331a6c822bc3e300209e60bd15060bd2414be8a6",
+ "size": 786766,
  "minRuntime": "22.3.27",
- "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
- "date": "2026-11-29T15:09:02.950Z",
- "sig": "47VH1F0atfxp6qu2IltScqcmW78KU2vO8PpeXGViGdgDZG0V50osASb+Gul5Qt8s2M9Lr/ksQnWMupSr6X+dDQ=="
+ "notes": "Исправление ложного bad обновлений (staging race)",
+ "date": "2026-11-29T15:23:44.546Z",
+ "sig": "4SGr+hDf3/hrMZ5719t1glFjF4AT4xX68hBqUEykuivd7+6ZBfc4vjDneWX6uP5BOBBWPCwwpIujVBNRCTLXCg=="
 }

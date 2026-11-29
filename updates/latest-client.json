@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.74",
- "file": "assistant-client-2.5.74-legacy.asb",
- "sha256": "033d537eed482d76966ad92e22d2d5c2ed40ff0c359acaee1d55f2730f5ff659",
- "size": 1152378,
+ "version": "2.5.75",
+ "file": "assistant-client-2.5.75-legacy.asb",
+ "sha256": "698a721967db68a77184ca9c3353ac8590f4623f700924204454ef6807aefaa6",
+ "size": 1152481,
  "minRuntime": "22.3.27",
- "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
- "date": "2026-11-29T15:08:55.917Z",
- "sig": "BfZl2M2xrNUj53BfZ61fov2DZQOg0LpdpNCe80q+meZVDkDUdB3M2YLQo0c3m9ZM4i98cbm5E3ZOV9LnsORzCw=="
+ "notes": "Исправление ложного bad обновлений (staging race)",
+ "date": "2026-11-29T15:23:37.185Z",
+ "sig": "aYVJpDMF6OUUqCW1BIPCBoUxmdHf1eO5Xn6ZWAlK0ebFabMyn0q8izNfP8qNIDqg/dd7M1KLhD/bJ74y0tRTAA=="
 }

@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.74",
- "file": "assistant-client-2.5.74-legacy.asb",
- "sha256": "033d537eed482d76966ad92e22d2d5c2ed40ff0c359acaee1d55f2730f5ff659",
- "size": 1152378,
+ "version": "2.5.75",
+ "file": "assistant-client-2.5.75-legacy.asb",
+ "sha256": "698a721967db68a77184ca9c3353ac8590f4623f700924204454ef6807aefaa6",
+ "size": 1152481,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Плавнее UI: typing без глобального tick, виртуализация списков",
- "date": "2026-11-29T15:08:55.917Z",
+ "notes": "Исправление ложного bad обновлений (staging race)",
+ "date": "2026-11-29T15:23:37.185Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.73)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.74)"
  },
  "v": 2,
- "sig": "7M1PzO3NBO9pAHGmdVgdV3zdA7thr1qnemQD2OPPmdkiwS0NtYXMaIYFdZ3O/ZQW8Plz8Si+tNQ1RkXzNcRMAw=="
+ "sig": "IYkmiMeaDrYkgWROHrGS1iGLrJoPOJnorNXF6mP7L+zPcR5DRwbhoe+P+bN3VDByoupANYySINjvho+LqJnlBg=="
 }
