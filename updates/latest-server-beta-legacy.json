@@ -1,17 +1,17 @@
 {
  "product": "server",
- "version": "2.5.71",
- "file": "assistant-server-2.5.71-legacy.asb",
- "sha256": "732e79c102d0e9beb53d09ea031a9a87cab23511775cf342064565301962d442",
- "size": 2293749,
+ "version": "2.5.72",
+ "file": "assistant-server-2.5.72-legacy.asb",
+ "sha256": "999091a3c38ad75ae47b0723e630196b83ab2bf86d79b7a96efbf5e6f5a09041",
+ "size": 2293707,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Task handoff: только выделенные сообщения клиента",
- "date": "2026-11-29T14:04:10.284Z",
+ "notes": "Handoff: получатель видит только выделенные сообщения",
+ "date": "2026-11-29T14:30:41.120Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "BOdwBuxgoAX5rDIOLxKNlVnJnEkt9sHqYIJU+an8i1CYaC/icGmyooC0IpoXtOVCxtlwbbds2AFNv5eo6i67Bg=="
+ "sig": "OpzUs6kX490uWUS4JOCPuLX3s94LIr1eyYRcLKY/gdu1JFRy3euw78Z6gYaWRpouKPsps/kEw9rqUg+pPIgbDg=="
 }

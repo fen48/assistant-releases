@@ -1,16 +1,16 @@
 {
  "product": "client",
- "version": "2.5.71",
- "file": "assistant-client-2.5.71-legacy.asb",
- "sha256": "3294eabc98846c778b99e465084bfa937579548b622cb224c97085b9e1c06aa9",
- "size": 1147855,
+ "version": "2.5.72",
+ "file": "assistant-client-2.5.72-legacy.asb",
+ "sha256": "ad192da16339aacecb7a71cebef6fa6318100a1922bfc116af7a78b1e7c45f6f",
+ "size": 1147837,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Task handoff: только выделенные сообщения клиента",
- "date": "2026-11-29T14:03:57.107Z",
+ "notes": "Handoff: получатель видит только выделенные сообщения",
+ "date": "2026-11-29T14:30:28.141Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "qTX30w3kzokHFP5oR8vX9RVAbHWGGo3s5cFWRFX98VMXjMnTP5XO3kXETo8zDBV2mlPP3lJby6EkQ3dHWjHvAA=="
+ "sig": "Zuvus+BErWg20NvaE2BXsw+E22hGm5cd/rc2jzsc8RndV5s0XsoIo9HBLmDD9WQcPIT/kCUaQHEljcmOVoRHBA=="
 }
