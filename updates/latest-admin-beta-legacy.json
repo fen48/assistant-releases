@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.69",
- "file": "assistant-admin-2.5.69-legacy.asb",
- "sha256": "cf43f7ff39690e123106e7bed1310783213749df8c51c12bdf384d55db10754f",
- "size": 786457,
+ "version": "2.5.70",
+ "file": "assistant-admin-2.5.70-legacy.asb",
+ "sha256": "2aefd4584bc69968489bd199a078a2a4ac5e9a85caa6d8751be4c41d8ad7b570",
+ "size": 786456,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронка/задача: выделенные сообщения и доступ к чату клиента, чтобы ответить",
- "date": "2026-11-29T00:12:42.668Z",
+ "notes": "Права удаления внешних чатов",
+ "date": "2026-11-29T13:42:55.736Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "sZnjybTzWLngx1l0PvwUymKCo+t+ZTMRrCd6Xs3cV7aVZGG80+EtqSHIpvgKylAq0xApnJXyaOL27lIzVfvzDQ=="
+ "sig": "K5wVs/oIibYK4ile84ffo7V/CTaeIL7oiRcKdasrjG147YderpvFsNLPbIyzD3v3CN8Gs32fPU4D1TvZm0dwAw=="
 }

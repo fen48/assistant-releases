@@ -1,17 +1,17 @@
 {
  "product": "server",
- "version": "2.5.69",
- "file": "assistant-server-2.5.69-legacy.asb",
- "sha256": "2184544ba12f098a10f9c838448d27f2b9bf699729f6f6871565e50b85fb34ce",
- "size": 2292984,
+ "version": "2.5.70",
+ "file": "assistant-server-2.5.70-legacy.asb",
+ "sha256": "52b7e8028f47c99fc9b33a5ac38c60d5cb4bed081c25a15f2c6b84b41c4ff302",
+ "size": 2293638,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронка/задача: выделенные сообщения и доступ к чату клиента, чтобы ответить",
- "date": "2026-11-29T00:12:49.235Z",
+ "notes": "Права удаления внешних чатов",
+ "date": "2026-11-29T13:43:03.992Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "tzIpI+I9we+nsmGDxKbddWNBnSNoJtIoXVVfSxXW8tJZVaEnCbfeEQZ8wYOgwQ4j9bRw2gDSWAz8LpDDfNe3AQ=="
+ "sig": "PyB/P9pdkRU7qbcu2RvhYuxgdJl/ctowzq0n3DHbfIYqwRFLVBhpnAYxbx1wXISBe9yUTd+RuynkxZI70+leDQ=="
 }
