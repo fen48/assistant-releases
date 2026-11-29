@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.70",
- "file": "assistant-client-2.5.70-legacy.asb",
- "sha256": "3772244d42f79989b05a98d4b8dab0ab8bee3658dd67c8bb8611ff53e36c8742",
+ "version": "2.5.71",
+ "file": "assistant-client-2.5.71-legacy.asb",
+ "sha256": "3294eabc98846c778b99e465084bfa937579548b622cb224c97085b9e1c06aa9",
  "size": 1147855,
  "minRuntime": "22.3.27",
- "notes": "Права удаления внешних чатов",
- "date": "2026-11-29T13:42:48.848Z",
- "sig": "1oIoSVchDbyMIFjR7+ZcwBafEJh/woDuqIsk2SJtM+Z6qywt01FN+QEpGS1oQ0PcUc9C7Rkcr7ymX1rdC7AfDw=="
+ "notes": "Task handoff: только выделенные сообщения клиента",
+ "date": "2026-11-29T14:03:57.107Z",
+ "sig": "9XHSrh8LEc0N8RUevdozF+budjzeLlbo1xO1rHk3SwGafLjiQ93S11f5zoQVDAuBacHa145wxPiNI50LIyfBCA=="
 }

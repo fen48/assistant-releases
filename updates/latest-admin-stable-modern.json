@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.70",
- "file": "assistant-admin-2.5.70-legacy.asb",
- "sha256": "2aefd4584bc69968489bd199a078a2a4ac5e9a85caa6d8751be4c41d8ad7b570",
- "size": 786456,
+ "version": "2.5.71",
+ "file": "assistant-admin-2.5.71-legacy.asb",
+ "sha256": "0257993f60db3d8009a7813bc2172791be6b8d1e274a8e840bb4238500425d2a",
+ "size": 786458,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Права удаления внешних чатов",
- "date": "2026-11-29T13:42:55.736Z",
+ "notes": "Task handoff: только выделенные сообщения клиента",
+ "date": "2026-11-29T14:04:03.831Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.69)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.70)"
  },
  "v": 2,
- "sig": "Xo4f+aWlv61otBT8yswNMSflT8ldbY3uk7RVBhjjA/NIWzPzXB7aYjFGKEpag4fMCetffWU9w7SV6EvZu0guCQ=="
+ "sig": "FUa+m/aI2BzlLTMq6UIwVxt7j05VmPSTXI+vSI2+2He0R6OdWsjjelKlULjK45EHXO/8Cz0hraXSbwkEBtalBw=="
 }

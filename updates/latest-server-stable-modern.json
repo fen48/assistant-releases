@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.70",
- "file": "assistant-server-2.5.70-legacy.asb",
- "sha256": "52b7e8028f47c99fc9b33a5ac38c60d5cb4bed081c25a15f2c6b84b41c4ff302",
- "size": 2293638,
+ "version": "2.5.71",
+ "file": "assistant-server-2.5.71-legacy.asb",
+ "sha256": "732e79c102d0e9beb53d09ea031a9a87cab23511775cf342064565301962d442",
+ "size": 2293749,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Права удаления внешних чатов",
- "date": "2026-11-29T13:43:03.992Z",
+ "notes": "Task handoff: только выделенные сообщения клиента",
+ "date": "2026-11-29T14:04:10.284Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.69)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.70)"
  },
  "v": 2,
- "sig": "L5fy97iR6gtkLsOri4g0UKMIMjL7Pfjc+CyiFyim17lUf6wfwDUVDrrjv3mXxTfcokll2zlajE+U80wlMFe1Cw=="
+ "sig": "dDOtRTUo1xgg+6iWBHLIevqZ+GXhprOSs5+a4CJF5K3bHJW8Ufs3zeYSG4GBW3X9c65mQ/P7OnOm6Z9aU4ktAg=="
 }
