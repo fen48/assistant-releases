@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.72",
- "file": "assistant-server-2.5.72-legacy.asb",
- "sha256": "999091a3c38ad75ae47b0723e630196b83ab2bf86d79b7a96efbf5e6f5a09041",
- "size": 2293707,
+ "version": "2.5.73",
+ "file": "assistant-server-2.5.73-legacy.asb",
+ "sha256": "1017803f9527f6866824b361fc838aa3bac2216825e77e2c8c62c9c074540abc",
+ "size": 2294052,
  "minRuntime": "22.3.27",
- "notes": "Handoff: получатель видит только выделенные сообщения",
- "date": "2026-11-29T14:30:41.120Z",
- "sig": "kgREY4krpR7pTjILwUNonF0GWN5shEH2h78DPYKyMPQFS/87MR1VN1ylxW+hFa5SvWJqfRGKPEdsNylFtsKoAA=="
+ "notes": "Handoff: открытие переданных сообщений из задачи",
+ "date": "2026-11-29T14:38:19.712Z",
+ "sig": "gJkMYKMeRae3oXT+I6DqJBM9xNSwpkv5QS/MicU5WtsyXOVxcmfCePkvUqTkwr8tor3ypL2NRSWLS6xqABzDAw=="
 }

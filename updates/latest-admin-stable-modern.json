@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.72",
- "file": "assistant-admin-2.5.72-legacy.asb",
- "sha256": "d2d83c201d26a3740c1b5c939ac132a6251058bcf07c52d0e8a977ed9e72c6a9",
+ "version": "2.5.73",
+ "file": "assistant-admin-2.5.73-legacy.asb",
+ "sha256": "788da31f147c32fd91c2a7f9f084280d8dfb29844128b05ba7c1819b58371f5a",
  "size": 786457,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Handoff: получатель видит только выделенные сообщения",
- "date": "2026-11-29T14:30:35.185Z",
+ "notes": "Handoff: открытие переданных сообщений из задачи",
+ "date": "2026-11-29T14:38:13.416Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.71)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.72)"
  },
  "v": 2,
- "sig": "hPE9iCa7j7z5I6fipwqZ1ir7YgqZmOkjlQxVrRKpBmpA+shS/COKIcLEAo+7r4GzyzDnfxGEXkH4+3QW5WRYCw=="
+ "sig": "RBRtXIi2ra9s+XK9P9DC8FyHWOMF7NY/fS1fZv3wflRoUFKp8EkB6YRHkSUo1VxpDT0/VNfR3W/kxC8CxdGUCA=="
 }
