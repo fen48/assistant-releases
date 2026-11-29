@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.68",
- "file": "assistant-server-2.5.68-legacy.asb",
- "sha256": "033eb3eee91c6e460b343fee105abe49d34c6ffa3738bbddcf5648de8f9b5b08",
- "size": 2292969,
+ "version": "2.5.69",
+ "file": "assistant-server-2.5.69-legacy.asb",
+ "sha256": "2184544ba12f098a10f9c838448d27f2b9bf699729f6f6871565e50b85fb34ce",
+ "size": 2292984,
  "minRuntime": "22.3.27",
- "notes": "Админ: доп. окно сотрудника снова на актуальной версии (не залипает MSI 1.0.0)",
- "date": "2026-11-29T00:05:22.180Z",
- "sig": "zMR5LXSTS8HOL8o754Hk6aEs+g81sf6ZvYTm233uxdB+jer3bHkIGFrJlxSX0am0wPo06VCdG3Qp8iT4Oa5rAg=="
+ "notes": "Воронка/задача: выделенные сообщения и доступ к чату клиента, чтобы ответить",
+ "date": "2026-11-29T00:12:49.235Z",
+ "sig": "9tFF1qSSBCzl6jFGii1CzEl9zv3KXu809ORw1VHZJjbOGPvxlfOmpEMfQd9xjzaMn7CGFmzsFc5YpWuXXplMDw=="
 }

@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.68",
- "file": "assistant-server-2.5.68-legacy.asb",
- "sha256": "033eb3eee91c6e460b343fee105abe49d34c6ffa3738bbddcf5648de8f9b5b08",
- "size": 2292969,
+ "version": "2.5.69",
+ "file": "assistant-server-2.5.69-legacy.asb",
+ "sha256": "2184544ba12f098a10f9c838448d27f2b9bf699729f6f6871565e50b85fb34ce",
+ "size": 2292984,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Админ: доп. окно сотрудника снова на актуальной версии (не залипает MSI 1.0.0)",
- "date": "2026-11-29T00:05:22.180Z",
+ "notes": "Воронка/задача: выделенные сообщения и доступ к чату клиента, чтобы ответить",
+ "date": "2026-11-29T00:12:49.235Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.67)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.68)"
  },
  "v": 2,
- "sig": "0Zo7QfOq13Nhhf4vxuf2sV8vh8or09eiYfvCnAJEBvyFQdhVgsoD2zVC9dRt9C1JM7Ci7e2Q0ph5k748T270CQ=="
+ "sig": "7QJuV9/UKJ0lu+qRWbX9XRpJ+K/834puahfVHJKYmVSOtDeSM+q4TbNDa5qPRBZa0T1VOYoIvgDTQ71nBAl5BA=="
 }
