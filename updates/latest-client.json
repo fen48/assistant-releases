@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.69",
- "file": "assistant-client-2.5.69-legacy.asb",
- "sha256": "35b3ae3c15cb43d775365d34dd3c2f9fd48597fa3fe08f94c514fda7955b67bc",
- "size": 1147312,
+ "version": "2.5.70",
+ "file": "assistant-client-2.5.70-legacy.asb",
+ "sha256": "3772244d42f79989b05a98d4b8dab0ab8bee3658dd67c8bb8611ff53e36c8742",
+ "size": 1147855,
  "minRuntime": "22.3.27",
- "notes": "Воронка/задача: выделенные сообщения и доступ к чату клиента, чтобы ответить",
- "date": "2026-11-29T00:12:35.654Z",
- "sig": "PrtI7qV4a7ej5wqqQvI/spuAgmmD9rTNj1EWTM++49al1Y+/ZWWIhPnb01odqJ1wzKHsnPQS7wXF+LxcLwegDw=="
+ "notes": "Права удаления внешних чатов",
+ "date": "2026-11-29T13:42:48.848Z",
+ "sig": "1oIoSVchDbyMIFjR7+ZcwBafEJh/woDuqIsk2SJtM+Z6qywt01FN+QEpGS1oQ0PcUc9C7Rkcr7ymX1rdC7AfDw=="
 }

@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.69",
- "file": "assistant-client-2.5.69-legacy.asb",
- "sha256": "35b3ae3c15cb43d775365d34dd3c2f9fd48597fa3fe08f94c514fda7955b67bc",
- "size": 1147312,
+ "version": "2.5.70",
+ "file": "assistant-client-2.5.70-legacy.asb",
+ "sha256": "3772244d42f79989b05a98d4b8dab0ab8bee3658dd67c8bb8611ff53e36c8742",
+ "size": 1147855,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронка/задача: выделенные сообщения и доступ к чату клиента, чтобы ответить",
- "date": "2026-11-29T00:12:35.654Z",
+ "notes": "Права удаления внешних чатов",
+ "date": "2026-11-29T13:42:48.848Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 selftest на этой машине (как 2.5.68)"
+  "waived": "Electron 22 selftest на этой машине (как 2.5.69)"
  },
  "v": 2,
- "sig": "n3OcYm1lJRfCOSuc8WXA6s7dyh/3568+2gvaD1olwpyyjvUzVs3KVEN/ps7g02//JiM8tqaToB6GznQxQAnADA=="
+ "sig": "CD2t+6U3nRjQP4SLwkkDWnNt3PnKbReEN4j+grXJQzTveprmcySElhPTQdLr1OMSeMBukgEUzy7vEpjHqFZ7Cg=="
 }
