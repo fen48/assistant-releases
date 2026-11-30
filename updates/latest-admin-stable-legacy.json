@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.81",
- "file": "assistant-admin-2.5.81-legacy.asb",
- "sha256": "304a3d08e527af057eb5b8c1a008903fdf6c58773725bd38738e05bb36d23d7d",
- "size": 787312,
+ "version": "2.5.82",
+ "file": "assistant-admin-2.5.82-legacy.asb",
+ "sha256": "f3e88bffecf2af7657f42d5e1455c2a66698820fad7a8eefa78817da201f1ac6",
+ "size": 787427,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Компании: группы юрлиц с общими контактными лицами, в 1С — папка контрагентов; пометка «в 1С / нет в 1С» у клиентов и компаний на всех экранах",
- "date": "2026-11-30T12:39:17.156Z",
+ "notes": "Коммерческое предложение «Шины» в документах заказа (форма Маяка); частное лицо — в компанию контактным лицом; понятное сообщение, если сервер ещё не обновлён",
+ "date": "2026-11-30T12:57:12.712Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "H8N7AU0SAhaLT04R/Nbwm5n/ri3zm7pLFP30o4iTFSyCFGGH7nwG/wV3KikIar+20DuWzgMO601d75dGCCHOBA=="
+ "sig": "RpOu1vX7/YpxxWmNz7hDtB7DRfyiE86VM3pX/gCY7qMDNwqrJGlgj2i0Zmah/Rbql2Lw2S/31jGBTErgH7svDw=="
 }
