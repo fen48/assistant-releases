@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.18.0",
- "file": "assistant-onec-1.18.0.asb",
- "sha256": "c9f3a022b8d484708f7b39da68d53fe3b8552da1c77fb97fe1952f61414afc6b",
- "size": 85369,
+ "version": "1.19.0",
+ "file": "assistant-onec-1.19.0.asb",
+ "sha256": "fda2ec8e9c10fd7f3c64f2273c69ba966d6c84efb929936bd7dde12f8f3b5f87",
+ "size": 88297,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Контактные лица: перенос между компаниями",
- "date": "2026-11-24T21:10:26.290Z",
+ "notes": "Компании Маяка = папки контрагентов; контактные лица компании связываются со всеми её юрлицами (УНФ 3.0); новые контрагенты сразу в папке компании",
+ "date": "2026-11-30T12:42:03.402Z",
  "v": 2,
- "sig": "b5lOrztzk+DzBRAkRQLcbq+4ZtDTT9ghh6d1WMF9+YA3uccA/z+c/6AJC+7WUJpExO1vx+UXfJejCN7qUMqHCQ=="
+ "sig": "GFh4GbKP0SCFgylrQTC04Wz1ys3E/fHUeSxn9sa78bTKF2SybAbUIFJ6oH81qC3celZ2PHYarK39ZIjCjXNpCw=="
 }
