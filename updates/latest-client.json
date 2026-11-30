@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.78",
- "file": "assistant-client-2.5.78-legacy.asb",
- "sha256": "ebdfac2618775c614d82393f67573df60cfd93047b5dbdf2fabb5d65f4e74961",
- "size": 1155199,
+ "version": "2.5.79",
+ "file": "assistant-client-2.5.79-legacy.asb",
+ "sha256": "40f4ec0a6d1b6f39c6463948a4bb90f3d7673fbacc5b32236484e56438228e66",
+ "size": 1157816,
  "minRuntime": "22.3.27",
- "notes": "Фон с узором на задачах, воронках и остальных экранах (как в чатах)",
- "date": "2026-11-29T16:31:44.064Z",
- "sig": "iD4jovv/Yelgl4tMd02hDcwN43mvfxB7S3GPZKfiga1OyphRVDhxw9cflecN8W1xYY0k/ez6X35G1/3rql1tDQ=="
+ "notes": "Почта: HTML с картинками cid; окно почты; MAX — QR вместо вечного reconnect, snooze 5м/10м/завтра или удалить",
+ "date": "2026-11-30T05:52:46.204Z",
+ "sig": "w3XTXwqEsEsq1ntRrF8DFstv322iqHFN3yABVRZxZnsfiP2W0XK0OpaHaBfgkJAe9fKTgvg2GcUBU9qdXZRGBg=="
 }

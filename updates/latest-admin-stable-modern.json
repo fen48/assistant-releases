@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.78",
- "file": "assistant-admin-2.5.78-legacy.asb",
- "sha256": "ffe0fb8083da4e36395166129a2fed833d72fd5badca6d330d25c4583b972883",
- "size": 786695,
+ "version": "2.5.79",
+ "file": "assistant-admin-2.5.79-legacy.asb",
+ "sha256": "75e66e31f4d373c28d738b2d25aae3aafdfdc3c3f11ca3490b995d68a4f3887d",
+ "size": 786982,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Фон с узором на задачах, воронках и остальных экранах (как в чатах)",
- "date": "2026-11-29T16:31:51.253Z",
+ "notes": "Почта: HTML с картинками cid; окно почты; MAX — QR вместо вечного reconnect, snooze 5м/10м/завтра или удалить",
+ "date": "2026-11-30T05:52:53.385Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "OMefcgyePv90RfzV6g/iAX6ltM2IlT8xictDHxN3gJuccVirT4V9g/DEYWgPNSR6jcouQM6ujC7+YDqO+97xCA=="
+ "sig": "93Dg37DWDCz69rrHTWET+FHEJbogGDifqV3FuotBXejaXOTJKST9sr/24M7ymDz9//hfR+iEpDfgJ+Ct6BINBA=="
 }
