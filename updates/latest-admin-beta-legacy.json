@@ -1,20 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.79",
- "file": "assistant-admin-2.5.79-legacy.asb",
- "sha256": "75e66e31f4d373c28d738b2d25aae3aafdfdc3c3f11ca3490b995d68a4f3887d",
- "size": 786982,
+ "version": "2.5.81",
+ "file": "assistant-admin-2.5.81-legacy.asb",
+ "sha256": "304a3d08e527af057eb5b8c1a008903fdf6c58773725bd38738e05bb36d23d7d",
+ "size": 787312,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Почта: HTML с картинками cid; окно почты; MAX — QR вместо вечного reconnect, snooze 5м/10м/завтра или удалить",
- "date": "2026-11-30T05:52:53.385Z",
+ "notes": "Компании: группы юрлиц с общими контактными лицами, в 1С — папка контрагентов; пометка «в 1С / нет в 1С» у клиентов и компаний на всех экранах",
+ "date": "2026-11-30T12:39:17.156Z",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
- },
  "v": 2,
- "sig": "D74KDYJycH+dajXF26bMnGtWd5idJAloHnWbHib+pazkcvIVDGBGE8FjWIQ8t88Nw+6J1B7BO7HpbLyja/JZCQ=="
+ "sig": "WHJv1LxTrJDc4tud6s4wYyE3juSFEeKkgnV7PUCT6eA9PFgCv4LoaSNUqyLihG81WWGMXECLBnlzUxcIghvnDQ=="
 }
