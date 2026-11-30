@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.85",
- "file": "assistant-admin-2.5.85-legacy.asb",
- "sha256": "d2c576b15519e42bfaeb797acdf35197cd3c46ba0344dda183c9b0864bad7e5e",
+ "version": "2.5.86",
+ "file": "assistant-admin-2.5.86-legacy.asb",
+ "sha256": "78a4d4911086dea8597192f2afc3f1eb068464445a3f6455b316ee718dbcf080",
  "size": 789854,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Администратор может очистить переписку в Маяке (в мессенджерах и почте ничего не удаляется)",
- "date": "2026-11-30T15:59:16.031Z",
+ "notes": "Чаты без рывков: новое сообщение больше не подвешивает окно; сервер принимает входящие в 30 раз быстрее",
+ "date": "2026-11-30T16:30:50.297Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "fHfZVmTBI7nonmKQ4pP8z+03qweFs2Fh8PDxSYDxVy8+A/D6hBuWZUetO+Sp2DOfFixUsg4mN3XxDb2qmrO7Aw=="
+ "sig": "osrDzjB7Aw/cdq/ITWgh5NT3/64Fxiwi+RioDFwfExON4kx9e9Jy9wm6aQnQ2RWguue/ETXKneVFGEdb9q26DA=="
 }
