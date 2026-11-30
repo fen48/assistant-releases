@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.83",
- "file": "assistant-client-2.5.83-legacy.asb",
- "sha256": "b7ad191830b437a1e40d8dcd412eb36201ae2af942609f20b65da1e094f3214b",
- "size": 1177553,
+ "version": "2.5.84",
+ "file": "assistant-client-2.5.84-legacy.asb",
+ "sha256": "eb018a27690c17a9d799def79fa16a084fcdcebc4aa09635c41f7eeaa2f43d5f",
+ "size": 1178722,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Память сервера в 2–4 раза меньше, первое подключение в 3,5 раза легче, журнал больше 512 МБ читается, снимок состояния для быстрого старта",
- "date": "2026-11-30T14:29:42.676Z",
+ "notes": "Обновление устанавливается, даже если Windows ненадолго держит файлы (ошибка EPERM); вложения доступны только участникам чата; поиск по сообщениям не задерживает остальных; удалённые сообщения стираются насовсем; меньше записей о прочтении",
+ "date": "2026-11-30T14:51:38.536Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "GiFddab63JWE+ZKcDmVKY6NR4+tYp4U0WWe/cmlufknUTVv2G/dGnvJtGK9THxPTdbzdeCMxm2HbBWrNkVLoBQ=="
+ "sig": "8DanhBa/v4OnSgtK1GkKCzJcPzMN5Eku5m2PDJ2gYxjN/h/kc1CykQPxujJgVGNUQhqTLF7xK3rCtyrwsuJpAw=="
 }
