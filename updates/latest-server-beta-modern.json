@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.78",
- "file": "assistant-server-2.5.78-legacy.asb",
- "sha256": "16a1b8011498a087ad6f85ff9a86378e8f8c6d85cfd1304a5e891dfa9e0a7148",
- "size": 2294123,
+ "version": "2.5.79",
+ "file": "assistant-server-2.5.79-legacy.asb",
+ "sha256": "b63eae2654445ca047d0b87ca8a37216899a5810dd016da3990ee48b0e21b809",
+ "size": 2297999,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Фон с узором на задачах, воронках и остальных экранах (как в чатах)",
- "date": "2026-11-29T16:31:58.078Z",
+ "notes": "Почта: HTML с картинками cid; окно почты; MAX — QR вместо вечного reconnect, snooze 5м/10м/завтра или удалить",
+ "date": "2026-11-30T05:53:01.216Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "0P2iJZ4hH6czQJjgHMtqzHA7zWLu6/jIDT09QUGopdSvNtuxU7IJTEaOtA/p0GAKQOGNKg7FIprgCQB7V6tnCQ=="
+ "sig": "L1TBoRyrpR7g4nMQwcM/2kUkMBQ18ZvMUWivLTX/Wil7OqSifIFQsBfPsnPGGILWDJJt30QjVAFn68eWKVMxDQ=="
 }
