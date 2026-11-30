@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.79",
- "file": "assistant-client-2.5.79-legacy.asb",
- "sha256": "40f4ec0a6d1b6f39c6463948a4bb90f3d7673fbacc5b32236484e56438228e66",
- "size": 1157816,
+ "version": "2.5.81",
+ "file": "assistant-client-2.5.81-legacy.asb",
+ "sha256": "c4fe8f7c74a3dfc86ec739f65c11e89efabe8b1bb5283d1325c338114ea4fb69",
+ "size": 1170440,
  "minRuntime": "22.3.27",
- "notes": "Почта: HTML с картинками cid; окно почты; MAX — QR вместо вечного reconnect, snooze 5м/10м/завтра или удалить",
- "date": "2026-11-30T05:52:46.204Z",
- "sig": "w3XTXwqEsEsq1ntRrF8DFstv322iqHFN3yABVRZxZnsfiP2W0XK0OpaHaBfgkJAe9fKTgvg2GcUBU9qdXZRGBg=="
+ "notes": "Компании: группы юрлиц с общими контактными лицами, в 1С — папка контрагентов; пометка «в 1С / нет в 1С» у клиентов и компаний на всех экранах",
+ "date": "2026-11-30T12:39:13.153Z",
+ "sig": "X1UetwblooNBUtSxPwFnsEETBbaVsQoYMEL5QDMrYZw7Shzj1t58P2lJNG3VR/aypAkJQ5qnSaI6a0vmK+18Bg=="
 }
