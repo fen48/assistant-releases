@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.83",
- "file": "assistant-admin-2.5.83-legacy.asb",
- "sha256": "fd65dae3a8114231b3ffb90d3f6e1d349e6fbaaeb48a2565f42689e7b6b24c16",
- "size": 787427,
+ "version": "2.5.84",
+ "file": "assistant-admin-2.5.84-legacy.asb",
+ "sha256": "a8fbe0dee6ba9528af63b232c203f8abc5a436f8eb88b75df83fc6947cdc9087",
+ "size": 788255,
  "minRuntime": "22.3.27",
- "notes": "Память сервера в 2–4 раза меньше, первое подключение в 3,5 раза легче, журнал больше 512 МБ читается, снимок состояния для быстрого старта",
- "date": "2026-11-30T14:29:46.498Z",
- "sig": "8nKLTETs2urxdUGdULAMHp/Z0aXJdU5adH9g49GQfZAepJ/1BmZJNvpm1JHtGFPZe+aiSLxxtBECsnVL74W9Cw=="
+ "notes": "Обновление устанавливается, даже если Windows ненадолго держит файлы (ошибка EPERM); вложения доступны только участникам чата; поиск по сообщениям не задерживает остальных; удалённые сообщения стираются насовсем; меньше записей о прочтении",
+ "date": "2026-11-30T14:51:42.395Z",
+ "sig": "83vyNyBkKuVwdjHV0gJgSRLaRha99KlK7zHL3EqD3/VuAagNNTLIthOfoxDBp4W97RaxD7swKKwIHSBnTtzjBA=="
 }
