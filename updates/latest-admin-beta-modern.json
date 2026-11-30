@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.84",
- "file": "assistant-admin-2.5.84-legacy.asb",
- "sha256": "a8fbe0dee6ba9528af63b232c203f8abc5a436f8eb88b75df83fc6947cdc9087",
- "size": 788255,
+ "version": "2.5.85",
+ "file": "assistant-admin-2.5.85-legacy.asb",
+ "sha256": "d2c576b15519e42bfaeb797acdf35197cd3c46ba0344dda183c9b0864bad7e5e",
+ "size": 789854,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Обновление устанавливается, даже если Windows ненадолго держит файлы (ошибка EPERM); вложения доступны только участникам чата; поиск по сообщениям не задерживает остальных; удалённые сообщения стираются насовсем; меньше записей о прочтении",
- "date": "2026-11-30T14:51:42.395Z",
+ "notes": "Администратор может очистить переписку в Маяке (в мессенджерах и почте ничего не удаляется)",
+ "date": "2026-11-30T15:59:16.031Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "aU2dPzyxNZ5qKjlhYKpewFjBaS5vAIOunPQ1ghYx0eD8lipMJERn5Ctsmbt524b2EgEnf2MhhU7O1llnaD1KAg=="
+ "sig": "fHfZVmTBI7nonmKQ4pP8z+03qweFs2Fh8PDxSYDxVy8+A/D6hBuWZUetO+Sp2DOfFixUsg4mN3XxDb2qmrO7Aw=="
 }
