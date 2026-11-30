@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.84",
- "file": "assistant-client-2.5.84-legacy.asb",
- "sha256": "eb018a27690c17a9d799def79fa16a084fcdcebc4aa09635c41f7eeaa2f43d5f",
- "size": 1178722,
+ "version": "2.5.85",
+ "file": "assistant-client-2.5.85-legacy.asb",
+ "sha256": "64411327a8a6abc060af7e8964a5f12f4aacce5edb1bc80525990a3029071abd",
+ "size": 1178723,
  "minRuntime": "22.3.27",
- "notes": "Обновление устанавливается, даже если Windows ненадолго держит файлы (ошибка EPERM); вложения доступны только участникам чата; поиск по сообщениям не задерживает остальных; удалённые сообщения стираются насовсем; меньше записей о прочтении",
- "date": "2026-11-30T14:51:38.536Z",
- "sig": "yiNpDwpGkPXw4jjKlipBEz64DnbKXVygRh0uJgolVsgUg0KJnd+9669KNHO9rWJYsvwfulN20+zw2WFHSkZzAw=="
+ "notes": "Администратор может очистить переписку в Маяке (в мессенджерах и почте ничего не удаляется)",
+ "date": "2026-11-30T15:59:12.208Z",
+ "sig": "5bMsS5haVKSKP2x4UF52/jPKVCWqdfeATUCJzo2qGGeW6KuBUkkRZhS5s9pzPgPhbLB0yU1N12Gs6i9xB97KAw=="
 }
