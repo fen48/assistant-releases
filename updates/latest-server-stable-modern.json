@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.82",
- "file": "assistant-server-2.5.82-legacy.asb",
- "sha256": "fc6b3568e718bb2404943f376ba23564af63b79ff5bc91b51d2c44b1bef5f59b",
- "size": 2288436,
+ "version": "2.5.83",
+ "file": "assistant-server-2.5.83-legacy.asb",
+ "sha256": "284458111f99ccdc2c32df2811e221794c816d1a69d9e925f6c21cd9445e4be3",
+ "size": 2294926,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Коммерческое предложение «Шины» в документах заказа (форма Маяка); частное лицо — в компанию контактным лицом; понятное сообщение, если сервер ещё не обновлён",
- "date": "2026-11-30T12:57:13.772Z",
+ "notes": "Память сервера в 2–4 раза меньше, первое подключение в 3,5 раза легче, журнал больше 512 МБ читается, снимок состояния для быстрого старта",
+ "date": "2026-11-30T14:29:47.369Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "1+Zx72OBUA05Ivzi3VE8SjpQmd4Rr+PkMWabMznfeLgUhVqRScSqrPZ3bb/AOrgA9ZDpdOAQlXpQXKJDxEULCw=="
+ "sig": "mr102MefcX/geDgCvmCHOBKLhmZAIRl7V0EKp4qRF2637ReWtVDcerkw02nfwgWwqYyc/t3qPLY4qQ/vqfazDg=="
 }

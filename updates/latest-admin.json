@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.82",
- "file": "assistant-admin-2.5.82-legacy.asb",
- "sha256": "f3e88bffecf2af7657f42d5e1455c2a66698820fad7a8eefa78817da201f1ac6",
+ "version": "2.5.83",
+ "file": "assistant-admin-2.5.83-legacy.asb",
+ "sha256": "fd65dae3a8114231b3ffb90d3f6e1d349e6fbaaeb48a2565f42689e7b6b24c16",
  "size": 787427,
  "minRuntime": "22.3.27",
- "notes": "Коммерческое предложение «Шины» в документах заказа (форма Маяка); частное лицо — в компанию контактным лицом; понятное сообщение, если сервер ещё не обновлён",
- "date": "2026-11-30T12:57:12.712Z",
- "sig": "eRpn0jS7clsj6lRHwDP0kOXJAmppTUfbOB1fe+9OUTke0zjfMYRLjHzCxKlgyzQFSRAJfNpvfmwUAdcDoBRSDA=="
+ "notes": "Память сервера в 2–4 раза меньше, первое подключение в 3,5 раза легче, журнал больше 512 МБ читается, снимок состояния для быстрого старта",
+ "date": "2026-11-30T14:29:46.498Z",
+ "sig": "8nKLTETs2urxdUGdULAMHp/Z0aXJdU5adH9g49GQfZAepJ/1BmZJNvpm1JHtGFPZe+aiSLxxtBECsnVL74W9Cw=="
 }
