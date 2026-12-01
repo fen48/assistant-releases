@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.90",
- "file": "assistant-client-2.5.90-legacy.asb",
- "sha256": "9f04849dcdd75070594a5b29dae61e2447d9bb8dfc6e244545c35ae1b47d2916",
- "size": 1181867,
+ "version": "2.5.91",
+ "file": "assistant-client-2.5.91-legacy.asb",
+ "sha256": "2fa3cd20c39934c6738d08f13fb219e2189b2a08185875c7f8349b72c72c99cf",
+ "size": 1183702,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
- "date": "2026-12-01T08:42:23.437Z",
+ "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
+ "date": "2026-12-01T09:24:31.985Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "3sU8ZJRnl/vm4FQEgd9ub6m7aIEb2CIibdH9U3sIudaEVS59Bitx75lNlspVZ8GJoX2BZT9zPBRRApE/cKHNDg=="
+ "sig": "i/6mKrJuEXmk1iOFwsisvEjOdOF7d81bVvUkjsQ0uynmIRRMOfbG1qg8BRO3oojRV8RmPJt8j3UsFk49FN5IAw=="
 }
