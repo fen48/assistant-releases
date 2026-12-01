@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.97",
- "file": "assistant-admin-2.5.97-legacy.asb",
- "sha256": "eb3b67217b6372fd1d064d7c836fcc612919ea70bcb4d79d87ac97f149d9ba21",
+ "version": "2.5.98",
+ "file": "assistant-admin-2.5.98-legacy.asb",
+ "sha256": "fb2bde793d701361570f53eda806066bebeb36b73122248569e67e3d79b41d9e",
  "size": 805597,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Правила воронок: новый простой редактор в стиле настроек Telegram; согласование перехода в колонку — колонка, условия и кто согласует; заказ переходит только после «Согласовать» в карточке заказа.",
- "date": "2026-12-01T18:08:28.491Z",
+ "notes": "Правила воронок: клиент, ответственный, менеджер, причина неудачи и документы в условиях — выбор из списка с поиском. Заказ из 1С можно поставить в любую колонку воронки, в том числе без стадии 1С и в другую воронку (на доске и правилами).",
+ "date": "2026-12-01T18:26:19.177Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "RcYV39BOCvboS3Sv/E6C9P3eEhFu/w8mDnNuDDwL5BgIju9bB9XSY88l6ayWQcyRnROREyJxirgvWWmORUxbBg=="
+ "sig": "CQvy21995mjByBCNH99ALOhg+tXiA6TInGWL/oBRew2ayI2103zx+yti97o7wLcmY6ZPv4C913WOMJ9BbgS6CQ=="
 }
