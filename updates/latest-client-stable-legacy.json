@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.91",
- "file": "assistant-client-2.5.91-legacy.asb",
- "sha256": "2fa3cd20c39934c6738d08f13fb219e2189b2a08185875c7f8349b72c72c99cf",
- "size": 1183702,
+ "version": "2.5.92",
+ "file": "assistant-client-2.5.92-legacy.asb",
+ "sha256": "d0d4f652dfaa24e30be3e3af334ce2f59aac1f2875f02c5e6ddcc776cdd9f84e",
+ "size": 1185089,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
- "date": "2026-12-01T09:24:31.985Z",
+ "notes": "Карточка заказа поверх доски — матовое стекло: подписи и данные не сливаются с фоном; узор на досках сохранён",
+ "date": "2026-12-01T11:53:14.051Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "odWJiKQkwBsGKxNOqtV2ZZqCyPk054NGpUnDYjlVcbUVdxFXHBZf1l6xDyaqbuUUJD1uNHqG/2e9rLdYKhxaCw=="
+ "sig": "JvVwK0sgr6gV9UaLmhXG0VzKIK0Je4CqP37hDHvlr2HrZ/VBisNp4qtW5JKdZfL7d2wZq5txrn3YNxnjYo/PAw=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.91",
- "file": "assistant-server-2.5.91-legacy.asb",
- "sha256": "de02760c665130aeae324654bf8f0381154f76fe69343c2fdf7493b9aaa358ae",
+ "version": "2.5.92",
+ "file": "assistant-server-2.5.92-legacy.asb",
+ "sha256": "f1e44dd5796fa2e7fb429fb9f6abf20250c208a5b4c7bc387af3b9446619ed77",
  "size": 2327631,
  "minRuntime": "22.3.27",
- "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
- "date": "2026-12-01T09:24:36.831Z",
- "sig": "LY1xYDhICe0DEQ7/BVq5Z0wIOmg7WJfW6jGtUEjg2NY2b4Zz4c8Q9Px8bcVes+7dNfL7dtAKxKKklNYzUqdiAA=="
+ "notes": "Карточка заказа поверх доски — матовое стекло: подписи и данные не сливаются с фоном; узор на досках сохранён",
+ "date": "2026-12-01T11:53:18.882Z",
+ "sig": "yKvR5vyGhxZEVW7Ob/tpnVCIkPsvdlKp1+Ym72vWfqbGPCjqD1GXdjTVUIlnke4nJC4u9ImSnyNAGT6dsT5/BA=="
 }
