@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.92",
- "file": "assistant-admin-2.5.92-legacy.asb",
- "sha256": "d8baf72fdfe028a5a1a857c2bcb9d32c1022674bae8e70b4f43c5e41841edfbe",
- "size": 791279,
+ "version": "2.5.93",
+ "file": "assistant-admin-2.5.93-legacy.asb",
+ "sha256": "3746f48a62eab749aa1aa649e5c7717ca8835b7d6ff8ea0f563b9925b29c276b",
+ "size": 795108,
  "minRuntime": "22.3.27",
- "notes": "Карточка заказа поверх доски — матовое стекло: подписи и данные не сливаются с фоном; узор на досках сохранён",
- "date": "2026-12-01T11:53:18.034Z",
- "sig": "1jdx4oGlLzE3ixxjtkyR/tIZEDM1hO3rV35cq19Pd/UIlowstT7nErFOjn+jiiIpGko9kWq/xmcTjK8YfnGjDA=="
+ "notes": "Воронки: «Успех» и «Неудача» в каждой воронке; «Успех» сам при проведении расходной накладной в УНФ; причины неудачи и некачественных обращений задаёт администратор («Причины»); в Неразобранных — «Некачественное…» с причиной. Окна поверх карточки заказа больше не зажаты в её ширину.",
+ "date": "2026-12-01T12:40:07.935Z",
+ "sig": "iL51KRTpzJ6HZ7VzDR49OgyDPiY/MUrMPh4pHvzo5Pjpr1qOSIENzwTjNhoZeKog1tbT8G6/wR9l5cWvU2/rDg=="
 }
