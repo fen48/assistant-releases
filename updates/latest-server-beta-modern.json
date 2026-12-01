@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.92",
- "file": "assistant-server-2.5.92-legacy.asb",
- "sha256": "f1e44dd5796fa2e7fb429fb9f6abf20250c208a5b4c7bc387af3b9446619ed77",
- "size": 2327631,
+ "version": "2.5.93",
+ "file": "assistant-server-2.5.93-legacy.asb",
+ "sha256": "1d566fdc0a65d2e8d5b58f8353f7bf87e2c8dd16036d4658f2da4c256cfb3bf2",
+ "size": 2332393,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Карточка заказа поверх доски — матовое стекло: подписи и данные не сливаются с фоном; узор на досках сохранён",
- "date": "2026-12-01T11:53:18.882Z",
+ "notes": "Воронки: «Успех» и «Неудача» в каждой воронке; «Успех» сам при проведении расходной накладной в УНФ; причины неудачи и некачественных обращений задаёт администратор («Причины»); в Неразобранных — «Некачественное…» с причиной. Окна поверх карточки заказа больше не зажаты в её ширину.",
+ "date": "2026-12-01T12:40:08.796Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "vlnkXXixx49TRZq4gCE4b68V2zshoBOF71Xa4h3FL5uJZn6kv8v6d5+agoa66DDwXaG0HAvVLTYBNyxPW2SiBQ=="
+ "sig": "AkuVPtK/8f3tuwaOr+80XP6S9AVmuxZB7ZXeWNRTcRCDfUmon3Cw2vMZHqi9cckJrCUk3XDNfPB7QMXwA2RpDA=="
 }
