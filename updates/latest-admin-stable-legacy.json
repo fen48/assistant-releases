@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.90",
- "file": "assistant-admin-2.5.90-legacy.asb",
- "sha256": "202d372f8342eb49f3a98771e3f4f62d276215d4e8f8e1200af4eb26727ff325",
- "size": 789853,
+ "version": "2.5.91",
+ "file": "assistant-admin-2.5.91-legacy.asb",
+ "sha256": "1e7d2af9170e2cd18d3b527feb0835d67f104bf800f9c25611d85e110df4ce06",
+ "size": 789854,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
- "date": "2026-12-01T08:42:27.212Z",
+ "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
+ "date": "2026-12-01T09:24:35.908Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "vjPioaP3gk55fr/dLmtCdTMmDaJDgKdT/VXI1sOV01cJwXfXMp2AKmJKFl/0/MFuok7KJjUqDaoSwVImoxMJBA=="
+ "sig": "aT4uHuMB8b1gVEnvocEEszg/IpOEfgtBGKWT3Tp6BJG1Z0PGM+xZ9HfD4IKZgsDeva/4CHmneVGJu03w/EEJDg=="
 }

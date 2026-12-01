@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.90",
- "file": "assistant-admin-2.5.90-legacy.asb",
- "sha256": "202d372f8342eb49f3a98771e3f4f62d276215d4e8f8e1200af4eb26727ff325",
- "size": 789853,
+ "version": "2.5.91",
+ "file": "assistant-admin-2.5.91-legacy.asb",
+ "sha256": "1e7d2af9170e2cd18d3b527feb0835d67f104bf800f9c25611d85e110df4ce06",
+ "size": 789854,
  "minRuntime": "22.3.27",
- "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
- "date": "2026-12-01T08:42:27.212Z",
- "sig": "umCUjhC8G5KUAWKzPgi+v6tKQdgKyY4GnXY5dorVHrI9trWmDQhGQR69O0fjAdVtnUfZxcT1hFBHy6FDeBvOAg=="
+ "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
+ "date": "2026-12-01T09:24:35.908Z",
+ "sig": "KHWHP19sO9VUWx61AgAzcAuXoglqyJLQlDTsBcIU8kdbkdu8LYSxlJXbLFmrpdO2bT1YInvHc/bHK//zcxj3AA=="
 }

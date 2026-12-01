@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.90",
- "file": "assistant-client-2.5.90-legacy.asb",
- "sha256": "9f04849dcdd75070594a5b29dae61e2447d9bb8dfc6e244545c35ae1b47d2916",
- "size": 1181867,
+ "version": "2.5.91",
+ "file": "assistant-client-2.5.91-legacy.asb",
+ "sha256": "2fa3cd20c39934c6738d08f13fb219e2189b2a08185875c7f8349b72c72c99cf",
+ "size": 1183702,
  "minRuntime": "22.3.27",
- "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
- "date": "2026-12-01T08:42:23.437Z",
- "sig": "QkQjUDtMz5U8H3ZUYMAkwqhA3FkMAeEjgJMmIiYIMnbqdiFBlwTakz8eV1HZZMrUdTp3FyCfuWI4D2rPem3eAQ=="
+ "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
+ "date": "2026-12-01T09:24:31.985Z",
+ "sig": "xhZ9tUrtsxn2JmjdnyI2ln1M0BG45nlcDMZgqFf6Doo6KUvHCO9ZfPyPHNcknATNZZhfMdH4jQCW8FauM680BA=="
 }

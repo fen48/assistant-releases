@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.90",
- "file": "assistant-server-2.5.90-legacy.asb",
- "sha256": "41d86f8e099e6c27788009a5cdf0a911668f2e5e291dd974fd34bf9a855d9764",
- "size": 2327501,
+ "version": "2.5.91",
+ "file": "assistant-server-2.5.91-legacy.asb",
+ "sha256": "de02760c665130aeae324654bf8f0381154f76fe69343c2fdf7493b9aaa358ae",
+ "size": 2327631,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
- "date": "2026-12-01T08:42:28.164Z",
+ "notes": "Окно «MAX отключился» закрывается и больше не появляется само; «Не напоминать» работает; без бесконечной загрузки кода",
+ "date": "2026-12-01T09:24:36.831Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "oah5cha5ZwjCJqGDlJB0AijycE0eHamBOc5KxoKwxt88uq/1Py9gMMr7FCvV7T6miy8+31PqbL6Il9TgExBlAQ=="
+ "sig": "OOEQ2wGeJVmxP6rioCgqlZ2ZdjQ000l88IlaKSdAO2eQXV5IVFDc4d45Lc2aEPpt9LQhKR/vl1aeHj15j8c4Dw=="
 }
