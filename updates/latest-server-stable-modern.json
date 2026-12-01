@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.94",
- "file": "assistant-server-2.5.94-legacy.asb",
- "sha256": "aca6f3339d7ebd9e7d37b5ac904ace1572f65be293d2af04c63dace6469c5b47",
- "size": 2332393,
+ "version": "2.5.95",
+ "file": "assistant-server-2.5.95-legacy.asb",
+ "sha256": "b4b5b0aefd57b12eee32ce60836274a0b06597ec50ce532ef345e2f7e69cf556",
+ "size": 2351180,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: колонки «Успех» и «Неудача» выделены зелёным и красным; в пустой колонке — подсказка, как туда попасть; на карточке — «успех» / «отгружен» или причина неудачи.",
- "date": "2026-12-01T12:48:21.505Z",
+ "notes": "Правила воронок: «Когда → Если → Сделать», несколько действий в правиле (перенос в колонку или другую воронку, «Успех»/«Неудача», ответственный, наблюдатели, отправка документов из 1С, заполнить поле, задача, сообщения сотруднику, клиенту, в чат), условия «все»/«любое» и новые сравнения, журнал срабатываний. Поля заказа: свои (консоль → «Поля заказа») и дополнительные реквизиты заказа из 1С. Новый экран правил.",
+ "date": "2026-12-01T17:24:00.594Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "3QVT8x8l4llklHEhrInDGAug0Mr5fbA7EUJCnXEz9TiIsYvxZad0ZLPaCsQIF+bcrvDgaMs7ol/l55/fMg7BAQ=="
+ "sig": "FztfiQNeAaqTzEq9eTV7QuskkiCo/eRGJMaSpeFjxRpbafc9wmQa3Vz7Ql4IgeD+CTZRDt9wm4Kpxjbea3d3BQ=="
 }
