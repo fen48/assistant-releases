@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.86",
- "file": "assistant-admin-2.5.86-legacy.asb",
- "sha256": "78a4d4911086dea8597192f2afc3f1eb068464445a3f6455b316ee718dbcf080",
+ "version": "2.5.87",
+ "file": "assistant-admin-2.5.87-legacy.asb",
+ "sha256": "509045d488f0cfb03d9379fee5eb9f2e293a5568d88cc650ccd5d875c8b4ce01",
  "size": 789854,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Чаты без рывков: новое сообщение больше не подвешивает окно; сервер принимает входящие в 30 раз быстрее",
- "date": "2026-11-30T16:30:50.297Z",
+ "notes": "Быстрее вход и переподключение: данные приходят сжатыми, в 10–15 раз меньше",
+ "date": "2026-12-01T06:38:58.469Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "osrDzjB7Aw/cdq/ITWgh5NT3/64Fxiwi+RioDFwfExON4kx9e9Jy9wm6aQnQ2RWguue/ETXKneVFGEdb9q26DA=="
+ "sig": "PAUUwIEa8JSPk2qmX52ZQmyGylTnPLzLeKEIjBGXQlZrkc9eI1mvUugN/tLn4Ec8DclrSpnIkN8MFsJJW35qBA=="
 }

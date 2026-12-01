@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.86",
- "file": "assistant-server-2.5.86-legacy.asb",
- "sha256": "695870daf3b993a157e1559765b43f687b8bef496c2e4734b71c555bfebb0ba3",
- "size": 2306668,
+ "version": "2.5.87",
+ "file": "assistant-server-2.5.87-legacy.asb",
+ "sha256": "56613673cd29db49566f419db01c33dfc275f1ce1b5575ff3126a2a0c22d6f1b",
+ "size": 2308071,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Чаты без рывков: новое сообщение больше не подвешивает окно; сервер принимает входящие в 30 раз быстрее",
- "date": "2026-11-30T16:30:51.191Z",
+ "notes": "Быстрее вход и переподключение: данные приходят сжатыми, в 10–15 раз меньше",
+ "date": "2026-12-01T06:38:59.342Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "VuPEQD/QWntduu3cnjpbSZ771QRckI4c4bfEwX7D6G/rCN/nLTydbSpESQWmJ6QwfcK76qpfzfr+eq+TIRyfAw=="
+ "sig": "PzrXNK7uRKEpcIQ2xSt8+hOngYJg2gyromkXw+6l5qxjcLv+hFEqjd/ROq+e+rE2MtAlAIqXfZoRp9Hi7+JDDQ=="
 }
