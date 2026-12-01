@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.89",
- "file": "assistant-server-2.5.89-legacy.asb",
- "sha256": "88841d591e6c107ab30cafe7fe629a878bc92b6349d5b7209a710fe7e37f53ce",
- "size": 2318817,
+ "version": "2.5.90",
+ "file": "assistant-server-2.5.90-legacy.asb",
+ "sha256": "41d86f8e099e6c27788009a5cdf0a911668f2e5e291dd974fd34bf9a855d9764",
+ "size": 2327501,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Быстрее вход при большом числе непрочитанных и верный счётчик; ночная уборка ненужных файлов вложений",
- "date": "2026-12-01T08:02:02.963Z",
+ "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
+ "date": "2026-12-01T08:42:28.164Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "9WhKYoW1Zokg0noXsmY9nadKBU2YWqy50PYqrO8jlvESCoE5mTZjxEz8HMbMmmCXr1HvEqkdJeBlk73prhs1AQ=="
+ "sig": "38OrwjtXqsijyX6IONkjVYFnqIXgPk/hiAjG4FNVabr9U+jP3qHjhy2h8UQW9a6TXsutIVqAl2El4ct02sCOBw=="
 }

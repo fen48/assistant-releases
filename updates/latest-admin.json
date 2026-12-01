@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.89",
- "file": "assistant-admin-2.5.89-legacy.asb",
- "sha256": "534a068af3a410cb662ced694a96c48b5eed6d094f2a9da15f2a3b6e579ccea1",
- "size": 789854,
+ "version": "2.5.90",
+ "file": "assistant-admin-2.5.90-legacy.asb",
+ "sha256": "202d372f8342eb49f3a98771e3f4f62d276215d4e8f8e1200af4eb26727ff325",
+ "size": 789853,
  "minRuntime": "22.3.27",
- "notes": "Быстрее вход при большом числе непрочитанных и верный счётчик; ночная уборка ненужных файлов вложений",
- "date": "2026-12-01T08:02:02.119Z",
- "sig": "OyyxAf0VlhJn9k0Q3Utwq4pP+kHnNWXkOk4OKlh7QrS/mfhhUPRv5mEYP54Arb9lQczKXLGjTFV9NXjIdzIDDA=="
+ "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
+ "date": "2026-12-01T08:42:27.212Z",
+ "sig": "umCUjhC8G5KUAWKzPgi+v6tKQdgKyY4GnXY5dorVHrI9trWmDQhGQR69O0fjAdVtnUfZxcT1hFBHy6FDeBvOAg=="
 }
