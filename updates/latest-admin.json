@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.93",
- "file": "assistant-admin-2.5.93-legacy.asb",
- "sha256": "3746f48a62eab749aa1aa649e5c7717ca8835b7d6ff8ea0f563b9925b29c276b",
- "size": 795108,
+ "version": "2.5.94",
+ "file": "assistant-admin-2.5.94-legacy.asb",
+ "sha256": "2f16165981ed418131cdca6e7352f9df3e6eb79acdeba74aa32a61f50e2b2e05",
+ "size": 796042,
  "minRuntime": "22.3.27",
- "notes": "Воронки: «Успех» и «Неудача» в каждой воронке; «Успех» сам при проведении расходной накладной в УНФ; причины неудачи и некачественных обращений задаёт администратор («Причины»); в Неразобранных — «Некачественное…» с причиной. Окна поверх карточки заказа больше не зажаты в её ширину.",
- "date": "2026-12-01T12:40:07.935Z",
- "sig": "iL51KRTpzJ6HZ7VzDR49OgyDPiY/MUrMPh4pHvzo5Pjpr1qOSIENzwTjNhoZeKog1tbT8G6/wR9l5cWvU2/rDg=="
+ "notes": "Воронки: колонки «Успех» и «Неудача» выделены зелёным и красным; в пустой колонке — подсказка, как туда попасть; на карточке — «успех» / «отгружен» или причина неудачи.",
+ "date": "2026-12-01T12:48:20.583Z",
+ "sig": "fn5O8JcMed8kyPzbyxtmbqHFdzZYgiGki2e7Sd1WH36HpVwchUK9GyNPboNsv0lU6gzcLyp/UW2y42plOzsEAA=="
 }
