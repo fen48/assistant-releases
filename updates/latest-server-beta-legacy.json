@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.93",
- "file": "assistant-server-2.5.93-legacy.asb",
- "sha256": "1d566fdc0a65d2e8d5b58f8353f7bf87e2c8dd16036d4658f2da4c256cfb3bf2",
+ "version": "2.5.94",
+ "file": "assistant-server-2.5.94-legacy.asb",
+ "sha256": "aca6f3339d7ebd9e7d37b5ac904ace1572f65be293d2af04c63dace6469c5b47",
  "size": 2332393,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: «Успех» и «Неудача» в каждой воронке; «Успех» сам при проведении расходной накладной в УНФ; причины неудачи и некачественных обращений задаёт администратор («Причины»); в Неразобранных — «Некачественное…» с причиной. Окна поверх карточки заказа больше не зажаты в её ширину.",
- "date": "2026-12-01T12:40:08.796Z",
+ "notes": "Воронки: колонки «Успех» и «Неудача» выделены зелёным и красным; в пустой колонке — подсказка, как туда попасть; на карточке — «успех» / «отгружен» или причина неудачи.",
+ "date": "2026-12-01T12:48:21.505Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "RFg0NqeieHfSWtHZcthBSz24P3VNVHAaeKPW2jrh2YFn0m0iKa+JhFRe3pSqnwFO49VlmjGj1JpaPbfEaY5EBg=="
+ "sig": "tzRiUR+V4dI6VsVvQBNq/PSz75C19xfusWOHmV8VtzsMafEIEwT4/WXyrrABrd/61rEMMTj/mPbvYd8LSEOZCg=="
 }
