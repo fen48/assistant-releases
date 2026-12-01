@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.88",
- "file": "assistant-admin-2.5.88-legacy.asb",
- "sha256": "9f7c58c7b92981233d71375a16a847600955067ea1bc43043153bbbae115338b",
+ "version": "2.5.89",
+ "file": "assistant-admin-2.5.89-legacy.asb",
+ "sha256": "534a068af3a410cb662ced694a96c48b5eed6d094f2a9da15f2a3b6e579ccea1",
  "size": 789854,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Старые сообщения хранятся на диске: сервер использует в 2–3 раза меньше памяти и быстрее запускается; удаление стирает и файлы вложений",
- "date": "2026-12-01T07:35:00.515Z",
+ "notes": "Быстрее вход при большом числе непрочитанных и верный счётчик; ночная уборка ненужных файлов вложений",
+ "date": "2026-12-01T08:02:02.119Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "K1XZbX12J5I3r22Hcdwc8ESdNJoiRWlkhEi//+1fVhPZpR8dohhS2BAYZZFNEHQW0JX6pf0qL5i1MjamsH5FCw=="
+ "sig": "AESDeh59udZv7w2S+peS30IfuHxGS3Cn8bYltHh9G5wkutFwJX//JjOCB+LI3ft32Ae10RjdyL4ojlsstmzHAA=="
 }

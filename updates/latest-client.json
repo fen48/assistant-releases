@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.88",
- "file": "assistant-client-2.5.88-legacy.asb",
- "sha256": "5301d69eb333ae03a86d3a40621a62d257344b06bf716b214cc06f3ff033b914",
- "size": 1181920,
+ "version": "2.5.89",
+ "file": "assistant-client-2.5.89-legacy.asb",
+ "sha256": "1deefd538efcf8a65fd27e4e31d73f8548755e42ab18e115437890187393ddfb",
+ "size": 1181867,
  "minRuntime": "22.3.27",
- "notes": "Старые сообщения хранятся на диске: сервер использует в 2–3 раза меньше памяти и быстрее запускается; удаление стирает и файлы вложений",
- "date": "2026-12-01T07:34:56.692Z",
- "sig": "jXuGczPF0hGZAOHiwVRHGdTi69HlI446L9pT+mtnPAFCz1KsnoTB8iWmBU3+l7x4L6jNqK0RWxL6hUhW77Q6Cw=="
+ "notes": "Быстрее вход при большом числе непрочитанных и верный счётчик; ночная уборка ненужных файлов вложений",
+ "date": "2026-12-01T08:01:58.291Z",
+ "sig": "3tq8VAC21p2p69rG2iHsBKYm37goO0pE3+W658YFvY5zbCW6ajRGZKsLd9aXP6jnYiqQP+SB87hOhqRpth10DA=="
 }

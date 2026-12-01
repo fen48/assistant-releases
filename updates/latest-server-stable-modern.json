@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.88",
- "file": "assistant-server-2.5.88-legacy.asb",
- "sha256": "9178d20743065d1900758617e3281d9807500d08daed26f18bead53acd3b8dbc",
- "size": 2316921,
+ "version": "2.5.89",
+ "file": "assistant-server-2.5.89-legacy.asb",
+ "sha256": "88841d591e6c107ab30cafe7fe629a878bc92b6349d5b7209a710fe7e37f53ce",
+ "size": 2318817,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Старые сообщения хранятся на диске: сервер использует в 2–3 раза меньше памяти и быстрее запускается; удаление стирает и файлы вложений",
- "date": "2026-12-01T07:35:01.363Z",
+ "notes": "Быстрее вход при большом числе непрочитанных и верный счётчик; ночная уборка ненужных файлов вложений",
+ "date": "2026-12-01T08:02:02.963Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "VBsU/LdS8xsq8f5UycsXMPGMS73fwoeQ4q9olSxImd3jGY46UW7P3i3/mbzynmThb9V+0POy6CrdzIApnXe+AQ=="
+ "sig": "9WhKYoW1Zokg0noXsmY9nadKBU2YWqy50PYqrO8jlvESCoE5mTZjxEz8HMbMmmCXr1HvEqkdJeBlk73prhs1AQ=="
 }
