@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.87",
- "file": "assistant-client-2.5.87-legacy.asb",
- "sha256": "115654104015d51bd148bd7b9378b87ded4d347b6617f680da9c7dcf61827b1b",
+ "version": "2.5.88",
+ "file": "assistant-client-2.5.88-legacy.asb",
+ "sha256": "5301d69eb333ae03a86d3a40621a62d257344b06bf716b214cc06f3ff033b914",
  "size": 1181920,
  "minRuntime": "22.3.27",
- "notes": "Быстрее вход и переподключение: данные приходят сжатыми, в 10–15 раз меньше",
- "date": "2026-12-01T06:38:54.644Z",
- "sig": "Lrm/CnO87NmCdoSAVWsJfMe5dnTbzP7qz/htlIST3GNR9SO3uqIQw3v1zoGjiac5jO6kUQbyij1H2stGQD3nBA=="
+ "notes": "Старые сообщения хранятся на диске: сервер использует в 2–3 раза меньше памяти и быстрее запускается; удаление стирает и файлы вложений",
+ "date": "2026-12-01T07:34:56.692Z",
+ "sig": "jXuGczPF0hGZAOHiwVRHGdTi69HlI446L9pT+mtnPAFCz1KsnoTB8iWmBU3+l7x4L6jNqK0RWxL6hUhW77Q6Cw=="
 }
