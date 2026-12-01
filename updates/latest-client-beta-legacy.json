@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.95",
- "file": "assistant-client-2.5.95-legacy.asb",
- "sha256": "bb825e39836a27b00fd59e87171fa1bc98effcf9baf369b8f0d77027db4085c2",
- "size": 1213958,
+ "version": "2.5.96",
+ "file": "assistant-client-2.5.96-legacy.asb",
+ "sha256": "c84a0157bce6037676b04cdd3b3f95234aa7b73b4615ff01f76203e57d6f6784",
+ "size": 1214937,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Правила воронок: «Когда → Если → Сделать», несколько действий в правиле (перенос в колонку или другую воронку, «Успех»/«Неудача», ответственный, наблюдатели, отправка документов из 1С, заполнить поле, задача, сообщения сотруднику, клиенту, в чат), условия «все»/«любое» и новые сравнения, журнал срабатываний. Поля заказа: свои (консоль → «Поля заказа») и дополнительные реквизиты заказа из 1С. Новый экран правил.",
- "date": "2026-12-01T17:23:56.014Z",
+ "notes": "Карточка заказа: ответственного в 1С можно выбрать прямо в Маяке (из сотрудников, сопоставленных с ответственными 1С). Исправлено: галочки в списках выбора сотрудников съезжали.",
+ "date": "2026-12-01T17:42:47.154Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "YrnkAEZQFpqcFQtD9Fpe/XrONZjQk02NQTyZewRD7S1crLYVM/q+5B6QopsL0lxWcpl2dxPY1JwWr1FfkY4EAQ=="
+ "sig": "wdV+yYQmTZKLG1tlRGVBh5wlblfEeGBFGjbGop7dVnuoReh4JcAqNKE19K1yLv1UlFTI2DiGKCZHall7RdNCAw=="
 }
