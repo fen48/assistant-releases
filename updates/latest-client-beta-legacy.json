@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.96",
- "file": "assistant-client-2.5.96-legacy.asb",
- "sha256": "c84a0157bce6037676b04cdd3b3f95234aa7b73b4615ff01f76203e57d6f6784",
- "size": 1214937,
+ "version": "2.5.97",
+ "file": "assistant-client-2.5.97-legacy.asb",
+ "sha256": "56810d862e111716afc0ce5ed52d6ca6ce096547a4a5dc2d8119155d11370c47",
+ "size": 1218818,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карточка заказа: ответственного в 1С можно выбрать прямо в Маяке (из сотрудников, сопоставленных с ответственными 1С). Исправлено: галочки в списках выбора сотрудников съезжали.",
- "date": "2026-12-01T17:42:47.154Z",
+ "notes": "Правила воронок: новый простой редактор в стиле настроек Telegram; согласование перехода в колонку — колонка, условия и кто согласует; заказ переходит только после «Согласовать» в карточке заказа.",
+ "date": "2026-12-01T18:08:24.705Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "wdV+yYQmTZKLG1tlRGVBh5wlblfEeGBFGjbGop7dVnuoReh4JcAqNKE19K1yLv1UlFTI2DiGKCZHall7RdNCAw=="
+ "sig": "x9Ohiq+ShLpdWy+FPqPY913HWqH0FKSGhtGCk3tolZPxgtmCHqOGArz0SVvgJw8QbSQ75RB4OBAY1dHN9dRxDA=="
 }
