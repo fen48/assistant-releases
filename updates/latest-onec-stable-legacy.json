@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.19.0",
- "file": "assistant-onec-1.19.0.asb",
- "sha256": "fda2ec8e9c10fd7f3c64f2273c69ba966d6c84efb929936bd7dde12f8f3b5f87",
- "size": 88297,
+ "version": "1.20.0",
+ "file": "assistant-onec-1.20.0.asb",
+ "sha256": "7f276e66f571d659efd1f0d66eebb563b42561f13988bc2672a0949a1a2a2534",
+ "size": 93076,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Компании Маяка = папки контрагентов; контактные лица компании связываются со всеми её юрлицами (УНФ 3.0); новые контрагенты сразу в папке компании",
- "date": "2026-11-30T12:42:03.402Z",
+ "notes": "Дополнительные реквизиты заказа покупателя для Маяка: значения и список приходят при сверке, Маяк может записать значение и создать новый реквизит.",
+ "date": "2026-12-01T17:24:17.404Z",
  "v": 2,
- "sig": "GFh4GbKP0SCFgylrQTC04Wz1ys3E/fHUeSxn9sa78bTKF2SybAbUIFJ6oH81qC3celZ2PHYarK39ZIjCjXNpCw=="
+ "sig": "kLAxzLI86FOizUliI4rPCVAltgm6urunhz8nJM2A7DRXc7oQOwnXJ4DRG/nRhP0UXE9eJ9T1EX5c82cnil9mAQ=="
 }
