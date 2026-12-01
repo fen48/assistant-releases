@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.89",
- "file": "assistant-client-2.5.89-legacy.asb",
- "sha256": "1deefd538efcf8a65fd27e4e31d73f8548755e42ab18e115437890187393ddfb",
+ "version": "2.5.90",
+ "file": "assistant-client-2.5.90-legacy.asb",
+ "sha256": "9f04849dcdd75070594a5b29dae61e2447d9bb8dfc6e244545c35ae1b47d2916",
  "size": 1181867,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Быстрее вход при большом числе непрочитанных и верный счётчик; ночная уборка ненужных файлов вложений",
- "date": "2026-12-01T08:01:58.291Z",
+ "notes": "Внутренняя переработка сервера: код разнесён по модулям, работа не меняется",
+ "date": "2026-12-01T08:42:23.437Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "q9SjXFOk5O88ZMfPmGP8FaldWjIKTluys8xRmoQcLGI7NmDKXD9y2lg5M88odNKLdKeIZhBfBv0NG+6jlkZ1DQ=="
+ "sig": "FYElJ+X/pl7CZcRH90kl7vXdF1TM1Sa6LK4HU7KiLTqX/c2KFSVg7FZWHvimqwg4C81wWpYsrR8W9oW6Bli7Bg=="
 }
