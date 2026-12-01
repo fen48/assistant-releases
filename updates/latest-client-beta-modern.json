@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.87",
- "file": "assistant-client-2.5.87-legacy.asb",
- "sha256": "115654104015d51bd148bd7b9378b87ded4d347b6617f680da9c7dcf61827b1b",
+ "version": "2.5.88",
+ "file": "assistant-client-2.5.88-legacy.asb",
+ "sha256": "5301d69eb333ae03a86d3a40621a62d257344b06bf716b214cc06f3ff033b914",
  "size": 1181920,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Быстрее вход и переподключение: данные приходят сжатыми, в 10–15 раз меньше",
- "date": "2026-12-01T06:38:54.644Z",
+ "notes": "Старые сообщения хранятся на диске: сервер использует в 2–3 раза меньше памяти и быстрее запускается; удаление стирает и файлы вложений",
+ "date": "2026-12-01T07:34:56.692Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "KxSYvdxAEG6OaAr7vZAlTzznSG77I+01mAUPmExGRx66EbZmqDuv05sg8ucicsYwCpjhuJSsv/r2ptnQF87GBQ=="
+ "sig": "aiVWMrLKKUFsPMtSJq3KWyPpOyqVjgq2mhcC/VsCQZmGODcSMiIwzfcOiPV7KTDw2dXVrImfDkjZMkwN4Z5FCg=="
 }

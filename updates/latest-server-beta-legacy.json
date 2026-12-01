@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.87",
- "file": "assistant-server-2.5.87-legacy.asb",
- "sha256": "56613673cd29db49566f419db01c33dfc275f1ce1b5575ff3126a2a0c22d6f1b",
- "size": 2308071,
+ "version": "2.5.88",
+ "file": "assistant-server-2.5.88-legacy.asb",
+ "sha256": "9178d20743065d1900758617e3281d9807500d08daed26f18bead53acd3b8dbc",
+ "size": 2316921,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Быстрее вход и переподключение: данные приходят сжатыми, в 10–15 раз меньше",
- "date": "2026-12-01T06:38:59.342Z",
+ "notes": "Старые сообщения хранятся на диске: сервер использует в 2–3 раза меньше памяти и быстрее запускается; удаление стирает и файлы вложений",
+ "date": "2026-12-01T07:35:01.363Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "PzrXNK7uRKEpcIQ2xSt8+hOngYJg2gyromkXw+6l5qxjcLv+hFEqjd/ROq+e+rE2MtAlAIqXfZoRp9Hi7+JDDQ=="
+ "sig": "udXuwQFKLapEspHkfDfKsuLcxF9PD4Bgjj50ZR8TbWEh9HJbFdRDxCIKcAGtVo6CL6Qa6GbJ2KqGgW+uL/BPAw=="
 }
