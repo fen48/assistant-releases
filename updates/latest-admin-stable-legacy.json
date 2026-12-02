@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.98",
- "file": "assistant-admin-2.5.98-legacy.asb",
- "sha256": "fb2bde793d701361570f53eda806066bebeb36b73122248569e67e3d79b41d9e",
- "size": 805597,
+ "version": "2.5.99",
+ "file": "assistant-admin-2.5.99-legacy.asb",
+ "sha256": "0ef1e0244d0d1a15004040240ed8666937f6c753a0c9587d8177e68fc89609ef",
+ "size": 805618,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Правила воронок: клиент, ответственный, менеджер, причина неудачи и документы в условиях — выбор из списка с поиском. Заказ из 1С можно поставить в любую колонку воронки, в том числе без стадии 1С и в другую воронку (на доске и правилами).",
- "date": "2026-12-01T18:26:19.177Z",
+ "notes": "Правила воронок: четыре понятных вида — «Переносить заказ», «Действия при попадании в колонку», «Согласование перехода», «Действия по событию»; «Изменилось поле» — с выбором поля; согласование и для колонок без стадии 1С.",
+ "date": "2026-12-02T04:45:03.635Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "1DXTJfCiFAozOFROBPSwhcXlAw3OT+ynqU4H3IeuMZazGAtFuxOynzSlhM+wn+II7aIYFRymf7cXNn6M0JAEBg=="
+ "sig": "R+8tHK1wt/1NdzGO99UPFH52JvZocHGYll3xvtqGZ369Nmzlht+qcjrHkqE+mAjLTdyyBVjit3pqoAnLA86JCA=="
 }

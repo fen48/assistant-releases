@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.98",
- "file": "assistant-server-2.5.98-legacy.asb",
- "sha256": "fdb32a9f8438386043c02c7d4fcd07eeea2be72fcc18ffd0fce3bddc4a86253c",
- "size": 2355817,
+ "version": "2.5.99",
+ "file": "assistant-server-2.5.99-legacy.asb",
+ "sha256": "3cfc09cc4dbbcdb2b6af70de5da562318542361bc69c8a8fe3ddd7ad65394e34",
+ "size": 2356285,
  "minRuntime": "22.3.27",
- "notes": "Правила воронок: клиент, ответственный, менеджер, причина неудачи и документы в условиях — выбор из списка с поиском. Заказ из 1С можно поставить в любую колонку воронки, в том числе без стадии 1С и в другую воронку (на доске и правилами).",
- "date": "2026-12-01T18:26:19.952Z",
- "sig": "SJ0fB30V7tcYsf4E1IPlKlKGFNfXDvDa4YUfE1b3ddc9PKrU6JUnsl8vJ3HCosSoPiQ2WCxan/kcnozU2qFNBQ=="
+ "notes": "Правила воронок: четыре понятных вида — «Переносить заказ», «Действия при попадании в колонку», «Согласование перехода», «Действия по событию»; «Изменилось поле» — с выбором поля; согласование и для колонок без стадии 1С.",
+ "date": "2026-12-02T04:45:04.408Z",
+ "sig": "vDTw5KPueeUlgs89QG+K9EOhH4s6pWtnBuVv56m6X4EUN2jDeAE2VJ94mPSqMpfLNq+jSsBmTi8g055cXRg0Cw=="
 }
