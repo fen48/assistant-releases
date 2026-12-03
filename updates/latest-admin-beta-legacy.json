@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.112",
- "file": "assistant-admin-2.5.112-legacy.asb",
- "sha256": "fd210f3f7ae05bf2f81b3249166e41b3cd17e769bc1b1bad5153058be4600838",
- "size": 808369,
+ "version": "2.5.113",
+ "file": "assistant-admin-2.5.113-legacy.asb",
+ "sha256": "2d864928218be120b67b85f67b20c8cd26c47dc950143f1c3277ad905095c328",
+ "size": 808647,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Поля карточки каждой воронки и настройка передачи данных заказа в связанную заявку.",
- "date": "2026-12-03T18:47:27.360Z",
+ "notes": "Палитра цветов стадий воронки. Выбранный цвет применяется к колонке и метке связанной стадии.",
+ "date": "2026-12-03T18:54:43.686Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "bpqkAfWJEgmDXknq7i151e+vfudXrtqiTVZ+d/uFOZJKXpWqP/CTXhmjfdqS+ASXg+Zv0x061/SZlHzjdGzzCg=="
+ "sig": "bKwSqlhpSNKWYpr9sETfGVd74/Km3JXsewYnWzX02PG3vPcl/ULU45iSZZEJN2SzO1gorp4JtVa2qvT6xgrJAg=="
 }
