@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.113",
- "file": "assistant-client-2.5.113-legacy.asb",
- "sha256": "3b1993a084fb90fda6bbffaa6129accdf0dedc4c6572731b343acd65315347f1",
- "size": 1239857,
+ "version": "2.5.114",
+ "file": "assistant-client-2.5.114-legacy.asb",
+ "sha256": "0b7549a9c5e491061ed388d5b72ed17bb48140b401d9ae5c1121d7e54588ec07",
+ "size": 1240083,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Палитра цветов стадий воронки. Выбранный цвет применяется к колонке и метке связанной стадии.",
- "date": "2026-12-03T18:54:36.549Z",
+ "notes": "Яркие метки связанных стадий, нейтральные карточки и тонкий цветовой акцент на колонках.",
+ "date": "2026-12-03T19:11:02.273Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "pv0giF9rjGKx+R32iN+rpZUuG2c9uFsc0+M/+yJE6OGd6PSsASerPfblyBguYcFQ3QLDz2+QB3xmHtFu9p9ZBg=="
+ "sig": "AEp8V1JXFvlVbKMF2jAdYYXVfpxhD6qIieGSF9sYQl9yevD1OwxtTODE/H0NYzghJZxL2/BBGF/g86YE3ON1CQ=="
 }
