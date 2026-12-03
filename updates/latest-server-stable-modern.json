@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.110",
- "file": "assistant-server-2.5.110-legacy.asb",
- "sha256": "2b87221e9bbd213b4f45505a3d63869f74c8cb81f38475ddff148b3aed4e29eb",
- "size": 2382982,
+ "version": "2.5.111",
+ "file": "assistant-server-2.5.111-legacy.asb",
+ "sha256": "b8f6217aea3be680d2bc1c55ecf214543976ad7358c99d2278763bda44e59ba8",
+ "size": 2384484,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Ссылки на созданные задачи и заказы открывают карточки справа в чате.",
- "date": "2026-12-03T16:16:47.306Z",
+ "notes": "Связанные воронки: создание заявки при отсутствии совпадения и отображение связи на обеих досках.",
+ "date": "2026-12-03T18:32:50.213Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "aoTnBkBMzNAsnhZCNXnXnZ6KRcFYX53RfFtZndDGs0juV/bYURGqYi1Ofbr+UWDHMDmVCiZNGdkm5qFa1ZIgDg=="
+ "sig": "aXrfyMGwBtMXQkpkMFKpyT75mcgJ++9kPpMh+eF+pqgLFcsIsaH4XwfjihzIIBufAmjzVQER6bIN0vxIxi98DQ=="
 }

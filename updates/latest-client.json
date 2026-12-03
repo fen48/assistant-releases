@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.110",
- "file": "assistant-client-2.5.110-legacy.asb",
- "sha256": "6d9ed28d0b2d93fe78ce3ed4f879b233637500c4196688a61315dd4bfbb31597",
- "size": 1236162,
+ "version": "2.5.111",
+ "file": "assistant-client-2.5.111-legacy.asb",
+ "sha256": "86fcc63a2fd264a72630f56e4be4d59de07c45810307134301446800f0988984",
+ "size": 1236369,
  "minRuntime": "22.3.27",
- "notes": "Ссылки на созданные задачи и заказы открывают карточки справа в чате.",
- "date": "2026-12-03T16:16:33.130Z",
- "sig": "AJWpgrmUP0CrfCwHZZL0qkwEipR4O3phb9Wt47LbRHH9qKwPRMILm8OAcXh36KbEkDMYXObsRlKLNlWfxD5jDQ=="
+ "notes": "Связанные воронки: создание заявки при отсутствии совпадения и отображение связи на обеих досках.",
+ "date": "2026-12-03T18:32:33.146Z",
+ "sig": "AXzHZ93bHE/HmX5hRNZgdcWhTlKKcCBVNn78qGqa4RbaQSwBgRXXcWMuwXOKmegBqB7tSRH580701a+hY+5GCQ=="
 }

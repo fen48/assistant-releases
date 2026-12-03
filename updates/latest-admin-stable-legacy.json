@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.110",
- "file": "assistant-admin-2.5.110-legacy.asb",
- "sha256": "8b51498519b909e390acfd44344c96cc18e4dbda82450f44050519f4c2ceabab",
+ "version": "2.5.111",
+ "file": "assistant-admin-2.5.111-legacy.asb",
+ "sha256": "4ecb4320637be6dd608217463d8e067b8c20475575c9fd876768474e1cb10a42",
  "size": 808275,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Ссылки на созданные задачи и заказы открывают карточки справа в чате.",
- "date": "2026-12-03T16:16:40.493Z",
+ "notes": "Связанные воронки: создание заявки при отсутствии совпадения и отображение связи на обеих досках.",
+ "date": "2026-12-03T18:32:40.695Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "Vi5M7+9RGMngqsVa2wAdtJE9dVaptY+b3NTlJRRiEKJKFunYFcePbMy0fBqVH33rXL3XH9+U+3QasmGyZc1eDA=="
+ "sig": "K+BMFIHig9AVZ32P4Yf2GAMRXXMUcLT/ocSDqSaQEbtipH6COP2F8l7Sch8bESjRTZR/kHHsSnBsye5+znZzAA=="
 }
