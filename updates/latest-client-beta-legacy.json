@@ -1,17 +1,17 @@
 {
  "product": "client",
- "version": "2.5.118",
- "file": "assistant-client-2.5.118-legacy.asb",
- "sha256": "86cb5d1ad8eb1bad681de5e32ada9750909c5b597f8be1ae5077f713032f6f99",
- "size": 1244122,
+ "version": "2.5.119",
+ "file": "assistant-client-2.5.119-legacy.asb",
+ "sha256": "9cc7b00262fad5bd0899fc1af441cf96f1eec5e4fed7331c97101df6fb62bb73",
+ "size": 1244664,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Справочник номенклатуры 1С, статусы и отдельные права просмотра и редактирования.",
- "date": "2026-12-03T19:39:20.208Z",
+ "notes": "Перенос между воронками: отдельный выбор исходной стадии и стадии назначения.",
+ "date": "2026-12-03T20:04:24.218Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "lgxdbvVrmWswPjWvZHNQxlDcCTrKjAi9m3atPIEgoIomGt6tPyx+qWxq8Fa6jeY7tdc0gS4e6jQ3gNv9X6ioCg=="
+ "sig": "ts9XOF2w8rfdMZKy/fA1rpGvHWYOcAghQhawLLO7v76y1+/xDgdDXqYtAm1nm7+pZvZCJQtBGwfkG+MeaStaDw=="
 }
