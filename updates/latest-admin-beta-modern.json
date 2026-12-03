@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.103",
- "file": "assistant-admin-2.5.103-legacy.asb",
- "sha256": "08ddd0181d0bdaeac7bbd95399902a8bbffea0d8657225871fe0a8e40ebb6dac",
- "size": 808168,
+ "version": "2.5.104",
+ "file": "assistant-admin-2.5.104-legacy.asb",
+ "sha256": "22cde2a0a2920d4f86ee0bbccc2c7471d5b1935b4f212ec40859c7eb752cd5aa",
+ "size": 808275,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: связанные стадии, необязательная привязка к 1С и живой статус связанного заказа прямо на доске.",
- "date": "2026-12-03T13:20:07.973Z",
+ "notes": "Единый стиль выпадающих списков в приложении и консоли: выбор отправителя, типа стадии, привязки к 1С и позиции новой стадии.",
+ "date": "2026-12-03T13:40:05.228Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок."
+  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдена самопроверка в Electron 22 и проверка списков в светлой и тёмной темах."
  },
  "v": 2,
- "sig": "CY5YjmR2S7ayW5zjC0y9bCXJ6ry1EQ8jref48m4a0wjaWrAKn6Ge6Fwzqo8xVXo2zfga6aEHE4XzFYbb2jWvCw=="
+ "sig": "+Oq+vqKzzZ10OZgMsdFWhgD0ahd1/B8/35i5Zkl/Edj0QmR7/F42ZV4fzr2LXo3nrpnC2hCYl0nNrGZI+DY6AQ=="
 }
