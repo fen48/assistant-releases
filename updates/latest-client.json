@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.101",
- "file": "assistant-client-2.5.101-legacy.asb",
- "sha256": "169095fa3b9011d817e121c4175661d372b2dff2b71e582a1b90f3366df6cb25",
- "size": 1229369,
+ "version": "2.5.102",
+ "file": "assistant-client-2.5.102-legacy.asb",
+ "sha256": "74a464c07d92b1889fc73ab4e7b2ab543bf35f7b2a3aa8da18a8dda994c6b944",
+ "size": 1230662,
  "minRuntime": "22.3.27",
- "notes": "Воронки: готовые сценарии, первая отгрузка и подтверждённая оплата, напоминания о задержке и история автоматизаций в заказе.",
- "date": "2026-12-03T08:57:44.061Z",
- "sig": "voaiIY4ZyZxL6wRtDwPs0wgCm6N42uypck6+XpmHgBpYqa7fVO5gYnGaYmoiN+kBy3scM00VA3YmHkYiyTTZBQ=="
+ "notes": "Воронки: широкие колонки, горизонтальная прокрутка и матовое стекло под карточками заказов.",
+ "date": "2026-12-03T09:45:29.241Z",
+ "sig": "tDT3lY7uGv1NaHbyMRipNvB9uQoigmhWw25XnflFOwIZPUeb5HZ/MVi4XIKXNF2dzRdX3kpmG5sfqkwPZtPTDw=="
 }

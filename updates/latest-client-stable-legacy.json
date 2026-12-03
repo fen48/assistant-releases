@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.101",
- "file": "assistant-client-2.5.101-legacy.asb",
- "sha256": "169095fa3b9011d817e121c4175661d372b2dff2b71e582a1b90f3366df6cb25",
- "size": 1229369,
+ "version": "2.5.102",
+ "file": "assistant-client-2.5.102-legacy.asb",
+ "sha256": "74a464c07d92b1889fc73ab4e7b2ab543bf35f7b2a3aa8da18a8dda994c6b944",
+ "size": 1230662,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: готовые сценарии, первая отгрузка и подтверждённая оплата, напоминания о задержке и история автоматизаций в заказе.",
- "date": "2026-12-03T08:57:44.061Z",
+ "notes": "Воронки: широкие колонки, горизонтальная прокрутка и матовое стекло под карточками заказов.",
+ "date": "2026-12-03T09:45:29.241Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок."
+  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдена самопроверка в Electron 22."
  },
  "v": 2,
- "sig": "hfttXu2P3ehISu5XpjAgtEutJCWcn9A8xeJHo/O4wVa3anXIR+MZ2BUCX5p9DJEk4cYzwA6FriA3dQooK/P9Aw=="
+ "sig": "/e7k5i8P4a+cWois7MPjbHL/6Af0F8DyOes8OtzaJW/T/Gx0ft1KXa55u3ga9cB16pcunOSBeTg5q/Tcfzj4Cg=="
 }
