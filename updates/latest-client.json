@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.99",
- "file": "assistant-client-2.5.99-legacy.asb",
- "sha256": "e03596e0db8f979092fb680f807f3114a04d9a358aaa2300750314483ae139f2",
- "size": 1225566,
+ "version": "2.5.100",
+ "file": "assistant-client-2.5.100-legacy.asb",
+ "sha256": "8a8718b2c010b8a5f6f94634cee3fe1d9d609ddffce8822c78f0b0d14a5a53d4",
+ "size": 1227201,
  "minRuntime": "22.3.27",
- "notes": "Правила воронок: четыре понятных вида — «Переносить заказ», «Действия при попадании в колонку», «Согласование перехода», «Действия по событию»; «Изменилось поле» — с выбором поля; согласование и для колонок без стадии 1С.",
- "date": "2026-12-02T04:44:59.857Z",
- "sig": "LqfMNJVWU+77XCaqA1ulcZKcJb9IuOA1supwXhqbWANPLSv+4J3LyYyx6io1U1txFXOKPjjoJxp+MD00D8foCQ=="
+ "notes": "Воронки: надёжное согласование, подтверждение переходов из 1С и исправление отложенных правил",
+ "date": "2026-12-03T08:37:00.373Z",
+ "sig": "N0zYc/U/lmoCcXdLvqMF2znrAov9GxmeSwWTjelI2u5rtv9RqTAZS5/Sul2jy4Hy1+Yq1K1fB3z7u80n/AZlAg=="
 }
