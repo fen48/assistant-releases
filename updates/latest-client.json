@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.103",
- "file": "assistant-client-2.5.103-legacy.asb",
- "sha256": "ef3940089ce8bc7153208888c38cb64ddc1f042241f6ed901bbd7cac56a0f92a",
- "size": 1232433,
+ "version": "2.5.104",
+ "file": "assistant-client-2.5.104-legacy.asb",
+ "sha256": "7f9d07264227c792748d380335e7a95278278d90351f01bd75b8729cb4dbc500",
+ "size": 1232577,
  "minRuntime": "22.3.27",
- "notes": "Воронки: связанные стадии, необязательная привязка к 1С и живой статус связанного заказа прямо на доске.",
- "date": "2026-12-03T13:20:03.122Z",
- "sig": "igGm+HXYQHb3UH0gByRX36sdJFFcYuD+9BTbsj7NYTgcjGfBAuMigMr0tvN2RFoo1dQJQHXqddDQoOUYKA7QAA=="
+ "notes": "Единый стиль выпадающих списков в приложении и консоли: выбор отправителя, типа стадии, привязки к 1С и позиции новой стадии.",
+ "date": "2026-12-03T13:39:58.069Z",
+ "sig": "lea92RIkb3EEmhvFFcPcczfO0H9nNG+OYU7V6qr+/m506jKU8UhAU4MuEkuVO0jGk8+Dw5m20Z+Hc1HK+rmzDQ=="
 }
