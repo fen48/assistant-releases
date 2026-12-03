@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.113",
- "file": "assistant-admin-2.5.113-legacy.asb",
- "sha256": "2d864928218be120b67b85f67b20c8cd26c47dc950143f1c3277ad905095c328",
- "size": 808647,
+ "version": "2.5.114",
+ "file": "assistant-admin-2.5.114-legacy.asb",
+ "sha256": "ce0cd5a79e4a95208840645a13fa01ea27bd7e785d6d66010e5e1acda9cd246d",
+ "size": 808852,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Палитра цветов стадий воронки. Выбранный цвет применяется к колонке и метке связанной стадии.",
- "date": "2026-12-03T18:54:43.686Z",
+ "notes": "Яркие метки связанных стадий, нейтральные карточки и тонкий цветовой акцент на колонках.",
+ "date": "2026-12-03T19:11:09.400Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "bKwSqlhpSNKWYpr9sETfGVd74/Km3JXsewYnWzX02PG3vPcl/ULU45iSZZEJN2SzO1gorp4JtVa2qvT6xgrJAg=="
+ "sig": "KJmmYFbqcyNYQkN8m6tEE4BUiXsMXkxMhxlIBOcJj9m+GwjHVHaksNa7bjr+LjpMab+u86x+/cKG7AaVeBd5Cw=="
 }
