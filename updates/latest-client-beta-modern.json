@@ -1,19 +1,16 @@
 {
  "product": "client",
- "version": "2.5.106",
- "file": "assistant-client-2.5.106-legacy.asb",
- "sha256": "ed601cbb8d999f1a0fa1e7f1b0cec8bd615132dfd36c3083e1c30e12cf3fca72",
- "size": 1234190,
+ "version": "2.5.107",
+ "file": "assistant-client-2.5.107-legacy.asb",
+ "sha256": "a7b3644bb39757952747f5c3cc582bb2439cfc3156d0852df099f2ce4ad6fc70",
+ "size": 1235048,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: защита занятых стадий от смены типа, выбор воронки и колонки для переноса заказов при удалении.",
- "date": "2026-12-03T14:25:20.991Z",
+ "notes": "Правила воронок: условие по стадии связанной заявки.",
+ "date": "2026-12-03T15:02:31.136Z",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок и черновиков."
- },
  "v": 2,
- "sig": "6+6qCOxpVLEI1UVhg8SBdjaxehMLF741y2plwxL5yu5W3O8uOdmhRR3XX+//YweEIi+mGnTgQ+fJOQTmnjbVBQ=="
+ "sig": "d/W2QvEbf2Rv3qGineWc+OZDhr5Q0EDlJGlG2ZvlhNJ3lbvkp5M6sgQfY1uyKguKiQPxjS9/BBty7HhCuPkBCA=="
 }
