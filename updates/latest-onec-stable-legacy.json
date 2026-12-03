@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.21.0",
- "file": "assistant-onec-1.21.0.asb",
- "sha256": "9b8c52b7eb2bde2c9cbc83b7062fcd1b9b0817bdfb59121275c7e24962e15f20",
- "size": 95651,
+ "version": "1.21.1",
+ "file": "assistant-onec-1.21.1.asb",
+ "sha256": "31e2a65b2bc6e894ace285de4c3387fe2db84deb6161ac22a44af1965acb5123",
+ "size": 96533,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Двусторонний обмен справочником номенклатуры УНФ по локальному соединению.",
- "date": "2026-12-03T19:39:59.420Z",
+ "notes": "Кнопка проверки обновлений расширения. Ручная синхронизация использует адрес из формы.",
+ "date": "2026-12-03T20:14:11.543Z",
  "v": 2,
- "sig": "lgBgkmufqUwvUEiS0CmxYcZnTaOpBtdVdtk7QUud+D8NujM3HhCdJWo0hhRRVlfRVV7L95TyrZqtxoEHhBW1Bg=="
+ "sig": "Xhxtxr7oUed8C6ua2rqqszqKWorFLKGJ7aQ3WiaQgP1eKDW5LEjf9KsSyrUa8zDmb6JQ++XpmDfo98xJ1coTCA=="
 }
