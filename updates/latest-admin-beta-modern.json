@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.116",
- "file": "assistant-admin-2.5.116-legacy.asb",
- "sha256": "af468fd8775eaea8a6c96360932acaacb15b6b4b69f32d1f562fb540abd2d554",
- "size": 808905,
+ "version": "2.5.117",
+ "file": "assistant-admin-2.5.117-legacy.asb",
+ "sha256": "4871d430fe22c73896b7e9926d541a5e7fb2d5c47ef402ee4ffaa4a09e67b994",
+ "size": 808904,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Цвет метки связанной стадии соответствует настройке стадии. Без выбранного цвета метка нейтральная.",
- "date": "2026-12-03T19:17:29.047Z",
+ "notes": "Обратные связи видны в деталях заявки. На доске остаются метки исходящих связей.",
+ "date": "2026-12-03T19:23:21.608Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "8KqcxWfCai0qnvfeQKmKC7UV/u4eVjkbukFbY3HQkSEbqltj0+S+6YaELATN2/i0iCHsv7vOxyfw0oWkRGIMCw=="
+ "sig": "v2hX6BCp5wWwASiODs8x830O31Ij+QQ1lwMC3JJxhWlOU2c6JqcGcVYJkYr8+Mip/y5PgbXOTORMyLutUs5pDA=="
 }
