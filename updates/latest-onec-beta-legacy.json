@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.20.0",
- "file": "assistant-onec-1.20.0.asb",
- "sha256": "7f276e66f571d659efd1f0d66eebb563b42561f13988bc2672a0949a1a2a2534",
- "size": 93076,
+ "version": "1.21.0",
+ "file": "assistant-onec-1.21.0.asb",
+ "sha256": "9b8c52b7eb2bde2c9cbc83b7062fcd1b9b0817bdfb59121275c7e24962e15f20",
+ "size": 95651,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Дополнительные реквизиты заказа покупателя для Маяка: значения и список приходят при сверке, Маяк может записать значение и создать новый реквизит.",
- "date": "2026-12-01T17:24:17.405Z",
+ "notes": "Двусторонний обмен справочником номенклатуры УНФ по локальному соединению.",
+ "date": "2026-12-03T19:39:59.426Z",
  "v": 2,
- "sig": "CL2yRXr6d/CUZ2+ZIfIp8AlLIxQoGPf93QXiSvFPdjfwI9bW8Kjws12iEWEhhs9VOWlSWq6KUWHhp3KRI/3hBQ=="
+ "sig": "Y6v1VKaaXGn3GzIe8N5Ku8gD4VzZwJ1o/2lEC00oOpZyqXyH6dVgbK4pDhc77Htqaa0qZsvkg6DwFRKcvQMMDw=="
 }
