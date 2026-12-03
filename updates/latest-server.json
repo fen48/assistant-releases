@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.114",
- "file": "assistant-server-2.5.114-legacy.asb",
- "sha256": "29bf3f57c3f38ff012fa0459809cde500ae09de6f57deb76feca5da8c4a6254d",
+ "version": "2.5.115",
+ "file": "assistant-server-2.5.115-legacy.asb",
+ "sha256": "049cd5f93f6ac0dd51f1d361de22696ec37fd2ff763aecf287c7163dd23e320b",
  "size": 2385669,
  "minRuntime": "22.3.27",
- "notes": "Яркие метки связанных стадий, нейтральные карточки и тонкий цветовой акцент на колонках.",
- "date": "2026-12-03T19:11:16.329Z",
- "sig": "+ScYL/L7Cv1cwkTcqZglNrBAdPdCXRNp8TY4O2smGKtD0R41DhpAQRwNwf94g/3zMLIgZy12PgEKP2icuK5BBw=="
+ "notes": "Название связанной воронки скрыто на карточке, когда оно повторяет название колонки.",
+ "date": "2026-12-03T19:15:18.785Z",
+ "sig": "ifzIxa7YlclxBc59F5nKrX98fc8R0fQd10raUcPUrcT5h9m6ZKvGQ3xt5mGz50Q9Vakg1ASdfPXHOTbP8uXrCg=="
 }

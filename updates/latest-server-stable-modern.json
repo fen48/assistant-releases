@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.114",
- "file": "assistant-server-2.5.114-legacy.asb",
- "sha256": "29bf3f57c3f38ff012fa0459809cde500ae09de6f57deb76feca5da8c4a6254d",
+ "version": "2.5.115",
+ "file": "assistant-server-2.5.115-legacy.asb",
+ "sha256": "049cd5f93f6ac0dd51f1d361de22696ec37fd2ff763aecf287c7163dd23e320b",
  "size": 2385669,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Яркие метки связанных стадий, нейтральные карточки и тонкий цветовой акцент на колонках.",
- "date": "2026-12-03T19:11:16.329Z",
+ "notes": "Название связанной воронки скрыто на карточке, когда оно повторяет название колонки.",
+ "date": "2026-12-03T19:15:18.785Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "IqAxInI99qMlXYEoBeFpPhvgbDlyUJ2EI3rFqRO/g8USvin8zHrzJmZxX1LYxjyROWsq249z87qwUOnJxwXrAQ=="
+ "sig": "W6kfRqmSfWFYjPAa0cMwJWuR7W7i7sG68l2xRwJH2nFN7WXU6XXgWPjBrZONZH8887H3gkjKwnV1KlCAKSr3Bg=="
 }

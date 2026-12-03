@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.114",
- "file": "assistant-admin-2.5.114-legacy.asb",
- "sha256": "ce0cd5a79e4a95208840645a13fa01ea27bd7e785d6d66010e5e1acda9cd246d",
- "size": 808852,
+ "version": "2.5.115",
+ "file": "assistant-admin-2.5.115-legacy.asb",
+ "sha256": "babb8e2adbd498987c4968786b5e398a1a65f5f874c71d80c0e35001c2b8bb1b",
+ "size": 808853,
  "minRuntime": "22.3.27",
- "notes": "Яркие метки связанных стадий, нейтральные карточки и тонкий цветовой акцент на колонках.",
- "date": "2026-12-03T19:11:09.400Z",
- "sig": "oOSYyCBqZ9TcYfIMLjvyuLioUKyoSMtKE1V9sih4FvsrSZcSfLCvn/KTU8JmBkZx7UGY5Eatccxgii7b2ZwDDg=="
+ "notes": "Название связанной воронки скрыто на карточке, когда оно повторяет название колонки.",
+ "date": "2026-12-03T19:15:15.101Z",
+ "sig": "whsFn2xygWYYJxknqVqCaxNN5xsLPsbOvwcywnQmewfO4P59O/Wx0TjiT4Sh0tsLJLiCxC8+jGWXp0TOo6RlAw=="
 }
