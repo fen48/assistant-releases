@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.102",
- "file": "assistant-client-2.5.102-legacy.asb",
- "sha256": "74a464c07d92b1889fc73ab4e7b2ab543bf35f7b2a3aa8da18a8dda994c6b944",
- "size": 1230662,
+ "version": "2.5.103",
+ "file": "assistant-client-2.5.103-legacy.asb",
+ "sha256": "ef3940089ce8bc7153208888c38cb64ddc1f042241f6ed901bbd7cac56a0f92a",
+ "size": 1232433,
  "minRuntime": "22.3.27",
- "notes": "Воронки: широкие колонки, горизонтальная прокрутка и матовое стекло под карточками заказов.",
- "date": "2026-12-03T09:45:29.241Z",
- "sig": "tDT3lY7uGv1NaHbyMRipNvB9uQoigmhWw25XnflFOwIZPUeb5HZ/MVi4XIKXNF2dzRdX3kpmG5sfqkwPZtPTDw=="
+ "notes": "Воронки: связанные стадии, необязательная привязка к 1С и живой статус связанного заказа прямо на доске.",
+ "date": "2026-12-03T13:20:03.122Z",
+ "sig": "igGm+HXYQHb3UH0gByRX36sdJFFcYuD+9BTbsj7NYTgcjGfBAuMigMr0tvN2RFoo1dQJQHXqddDQoOUYKA7QAA=="
 }
