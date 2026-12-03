@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.100",
- "file": "assistant-admin-2.5.100-legacy.asb",
- "sha256": "79c7333b964cb588497a10b3dd7294b589a12ff5ef0de599603b62b2fdd1465b",
- "size": 806366,
+ "version": "2.5.101",
+ "file": "assistant-admin-2.5.101-legacy.asb",
+ "sha256": "c107f7469e7c748ed1c574c17d8cd5ee67580c278d9672e7cba610fe3b02536f",
+ "size": 806367,
  "minRuntime": "22.3.27",
- "notes": "Воронки: надёжное согласование, подтверждение переходов из 1С и исправление отложенных правил",
- "date": "2026-12-03T08:37:07.449Z",
- "sig": "9RioVOwvlr8bTrfqW6xBuz9xCuF5FBrUd0v71RYUIBvkHYpcPSNNvDR8vuRBMNn69E6bV4J5sLLgbPglgHeGDg=="
+ "notes": "Воронки: готовые сценарии, первая отгрузка и подтверждённая оплата, напоминания о задержке и история автоматизаций в заказе.",
+ "date": "2026-12-03T08:57:49.052Z",
+ "sig": "SNZefWFMR0G0FUdJPdu8gB1bnz3QxhaNO7S7OHQgMrpe61QSW3iIwn/+IZJWS2Yo6QLgyPKlrweu2nkVcq2JAg=="
 }
