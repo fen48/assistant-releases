@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.105",
- "file": "assistant-client-2.5.105-legacy.asb",
- "sha256": "f1656cb4e15cfd8d514294714190dc657f304053594301aa80988f135c7da99d",
- "size": 1232691,
+ "version": "2.5.106",
+ "file": "assistant-client-2.5.106-legacy.asb",
+ "sha256": "ed601cbb8d999f1a0fa1e7f1b0cec8bd615132dfd36c3083e1c30e12cf3fca72",
+ "size": 1234190,
  "minRuntime": "22.3.27",
- "notes": "Воронки: черновики закреплены за одной воронкой и больше не появляются в новых пустых воронках.",
- "date": "2026-12-03T14:02:20.319Z",
- "sig": "Pz+MHa0tS6YK21XrhKVRkStIh6+47AppLHZOVS+0CEnLP9TlHYf1cGX8a9PYwqoI/lGNMrWxGUAfk/bF3NJbAA=="
+ "notes": "Воронки: защита занятых стадий от смены типа, выбор воронки и колонки для переноса заказов при удалении.",
+ "date": "2026-12-03T14:25:20.991Z",
+ "sig": "lgx1Vq2BEHtIyPeGODtkLauskmsR+3GWp0uNmp9VaA7vipDRynrjTxtMjLRhvktVws4F64s2rw7kM8MVuAiwBA=="
 }

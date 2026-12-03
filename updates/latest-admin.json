@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.105",
- "file": "assistant-admin-2.5.105-legacy.asb",
- "sha256": "6f21cd0da7bc889a826bdd87bc15db02c700d44f4f113ff8004ad0b729a5aef9",
- "size": 808275,
+ "version": "2.5.106",
+ "file": "assistant-admin-2.5.106-legacy.asb",
+ "sha256": "fa91f33d581ed131487cfad88185841f87766e3316fb1ca3e72187fafe2f572c",
+ "size": 808274,
  "minRuntime": "22.3.27",
- "notes": "Воронки: черновики закреплены за одной воронкой и больше не появляются в новых пустых воронках.",
- "date": "2026-12-03T14:02:28.800Z",
- "sig": "RL4EbrGM/VyihZMgWakIu/9Wa3N5Wm3gm5OQ2CBJGrVBsvTl0v7GU97vuvjx1iYqPmVly3Lxwvzu4D7QqBj1CQ=="
+ "notes": "Воронки: защита занятых стадий от смены типа, выбор воронки и колонки для переноса заказов при удалении.",
+ "date": "2026-12-03T14:25:28.339Z",
+ "sig": "seo2fFBcfVbNhlp5+MzFV5blHbzM79Q4ljdqoGA+lgLMtTo9SHuCdnP8V6FlchTqP6/rt67hdmiWc/OidegjBw=="
 }
