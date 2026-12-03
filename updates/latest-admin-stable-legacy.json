@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.108",
- "file": "assistant-admin-2.5.108-legacy.asb",
- "sha256": "89248d78bfe858199ad5ebfe996ef5f25f22bd02070172043dc9fb9dbb3eb6bf",
- "size": 808274,
+ "version": "2.5.109",
+ "file": "assistant-admin-2.5.109-legacy.asb",
+ "sha256": "ffefdbd0ece5ce6b8653f1dd5014ea9d00faaa0e81327de3b7483fea1b2c4bdd",
+ "size": 808275,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
- "date": "2026-12-03T16:05:01.803Z",
+ "notes": "Исправлено создание задач и заказов из сообщений.",
+ "date": "2026-12-03T16:12:07.337Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "wkR4qJWPmgzmO7vJW22Rl8qQv7KWBrDX9iPUDKG2dGUWrGQaAUlqQ06OGwErQBVnaR4fstXdag/YJGiwWk4hBg=="
+ "sig": "n+WSuBxqNHtgznm4jPdvvJKCLJPfPx0hYavXukRu2j72i4dqv7Oak8L3GVzs22sq5UTHJRbl/SsgLOkInqgnBg=="
 }

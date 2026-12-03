@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.108",
- "file": "assistant-server-2.5.108-legacy.asb",
- "sha256": "a925128a67d91d7df3292f1d5619b06428b062b5fb5d118573b2b01fa1756c42",
- "size": 2382743,
+ "version": "2.5.109",
+ "file": "assistant-server-2.5.109-legacy.asb",
+ "sha256": "5257848cbe62d3300fd9d705e6b221f471ec055660cadd1032e16ab704c65465",
+ "size": 2382965,
  "minRuntime": "22.3.27",
- "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
- "date": "2026-12-03T16:05:08.968Z",
- "sig": "r3jPGQhvhj6osOvuYZC84B2UsXrzIwyHELXg3sNPG6+6qZMtLjGbKlYegJSGCL0yri7qgunZi/UFYNJNvxkpBQ=="
+ "notes": "Исправлено создание задач и заказов из сообщений.",
+ "date": "2026-12-03T16:12:14.127Z",
+ "sig": "VVwbdvHV368v25ZoMuU2Q8zBWGrXsgSM0JsqZhDU4LMD+kzHHdNO3o8mzihJ32a6C6PWPyi9wgApgBgb/TkcDg=="
 }

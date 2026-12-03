@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.108",
- "file": "assistant-server-2.5.108-legacy.asb",
- "sha256": "a925128a67d91d7df3292f1d5619b06428b062b5fb5d118573b2b01fa1756c42",
- "size": 2382743,
+ "version": "2.5.109",
+ "file": "assistant-server-2.5.109-legacy.asb",
+ "sha256": "5257848cbe62d3300fd9d705e6b221f471ec055660cadd1032e16ab704c65465",
+ "size": 2382965,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
- "date": "2026-12-03T16:05:08.968Z",
+ "notes": "Исправлено создание задач и заказов из сообщений.",
+ "date": "2026-12-03T16:12:14.127Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "PpIiNCD6+29BqFBjBGdoLuhRPbncmdZFYf2X9V91roJ8GVLG/CMIBY/WXZh4AJl2QJcnGELjS7BV7Us6h3XaBw=="
+ "sig": "tVx4igqftPZYRC+16rXXk3dpa3NYHC3g9RAK99fm/6dpAgoLixX7jWLexUp/m7n9bl9RFLQSxCH03TgkLUcdCQ=="
 }
