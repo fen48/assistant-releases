@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.99",
- "file": "assistant-server-2.5.99-legacy.asb",
- "sha256": "3cfc09cc4dbbcdb2b6af70de5da562318542361bc69c8a8fe3ddd7ad65394e34",
- "size": 2356285,
+ "version": "2.5.100",
+ "file": "assistant-server-2.5.100-legacy.asb",
+ "sha256": "454c69fde0d450b53d7905794f98e3d3b66b9a18a749e237051c2405b594a2ea",
+ "size": 2373023,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Правила воронок: четыре понятных вида — «Переносить заказ», «Действия при попадании в колонку», «Согласование перехода», «Действия по событию»; «Изменилось поле» — с выбором поля; согласование и для колонок без стадии 1С.",
- "date": "2026-12-02T04:45:04.408Z",
+ "notes": "Воронки: надёжное согласование, подтверждение переходов из 1С и исправление отложенных правил",
+ "date": "2026-12-03T08:37:13.946Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
+  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок."
  },
  "v": 2,
- "sig": "rNRjQR0jxqQRbjFC5KyCMEa8AX9ZnaQuJguPnyXYngAaX87RQUH12yW6pZby+6DcjNs5IrwHDAjKN2H6bY40BQ=="
+ "sig": "Bra+aMuGjU66wdM5RbUboouhyxnganTAo8PJJnHuaEbMMpNqWELMl1QXGbcGcEKy0vQqrN85Vu03yky554mhCA=="
 }
