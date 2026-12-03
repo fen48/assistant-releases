@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.116",
- "file": "assistant-server-2.5.116-legacy.asb",
- "sha256": "b818f593a6765dbba76bcddd3ab82c8a27fb8a79ef917cf3a8b23a02b7033f19",
+ "version": "2.5.117",
+ "file": "assistant-server-2.5.117-legacy.asb",
+ "sha256": "212bc3a7698cb7ffeec8cf0e821cfb6f93ada1515d8665d607a97d218a2c9313",
  "size": 2385669,
  "minRuntime": "22.3.27",
- "notes": "Цвет метки связанной стадии соответствует настройке стадии. Без выбранного цвета метка нейтральная.",
- "date": "2026-12-03T19:17:36.002Z",
- "sig": "o/aWTqje/QZgKUVabvXRgztMIi4CHnmYkSmEPu+bG1zcB7x9VQ8e4bc/OM3mqSxtebhrLP9fZqwn49DTiKpTDg=="
+ "notes": "Обратные связи видны в деталях заявки. На доске остаются метки исходящих связей.",
+ "date": "2026-12-03T19:23:28.057Z",
+ "sig": "gGkUug5NSCBDc4Y5TS8aBRvm8K9vYHE6k8Fbs/oKgZ9i1vLNen+qlc6KoKAsD16WTCsmKv9s8cRt431ZROX5Bg=="
 }

@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.116",
- "file": "assistant-server-2.5.116-legacy.asb",
- "sha256": "b818f593a6765dbba76bcddd3ab82c8a27fb8a79ef917cf3a8b23a02b7033f19",
+ "version": "2.5.117",
+ "file": "assistant-server-2.5.117-legacy.asb",
+ "sha256": "212bc3a7698cb7ffeec8cf0e821cfb6f93ada1515d8665d607a97d218a2c9313",
  "size": 2385669,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Цвет метки связанной стадии соответствует настройке стадии. Без выбранного цвета метка нейтральная.",
- "date": "2026-12-03T19:17:36.002Z",
+ "notes": "Обратные связи видны в деталях заявки. На доске остаются метки исходящих связей.",
+ "date": "2026-12-03T19:23:28.057Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "i1Qnp3AweUAD/AjdIF+u3gg6iMKc7W2zAz0gXE8a0GfegUjlOjemuT1yEzHpfnQ461CqHh8rOV33PRS3gQ9qCw=="
+ "sig": "PNip65igfowlw9SBq6nUaQDROuY9sIPsYF4vxchJuoknA15G2MZO+8Ess5/UWPyia915O5a/TqmLqNEwRk2VAQ=="
 }
