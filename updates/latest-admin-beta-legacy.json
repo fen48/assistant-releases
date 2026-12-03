@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.110",
- "file": "assistant-admin-2.5.110-legacy.asb",
- "sha256": "8b51498519b909e390acfd44344c96cc18e4dbda82450f44050519f4c2ceabab",
+ "version": "2.5.111",
+ "file": "assistant-admin-2.5.111-legacy.asb",
+ "sha256": "4ecb4320637be6dd608217463d8e067b8c20475575c9fd876768474e1cb10a42",
  "size": 808275,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Ссылки на созданные задачи и заказы открывают карточки справа в чате.",
- "date": "2026-12-03T16:16:40.493Z",
+ "notes": "Связанные воронки: создание заявки при отсутствии совпадения и отображение связи на обеих досках.",
+ "date": "2026-12-03T18:32:40.695Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "172kigN5HWbJXe22w6/+/nwvQjLCxIeh01Wv11W6xXMf6phSU3VM3rUcWIVcxwt76kKWTF/zRS/SqEBHF9T2CA=="
+ "sig": "uAhQ+W3JdnMTStvsMINEp1wMpiKsg+pKQzk5PJyD68GnE/6WggU6kOm/pARPvkaig7agmbyWn5gr354MdKSTDg=="
 }
