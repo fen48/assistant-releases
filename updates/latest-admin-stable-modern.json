@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.111",
- "file": "assistant-admin-2.5.111-legacy.asb",
- "sha256": "4ecb4320637be6dd608217463d8e067b8c20475575c9fd876768474e1cb10a42",
- "size": 808275,
+ "version": "2.5.112",
+ "file": "assistant-admin-2.5.112-legacy.asb",
+ "sha256": "fd210f3f7ae05bf2f81b3249166e41b3cd17e769bc1b1bad5153058be4600838",
+ "size": 808369,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Связанные воронки: создание заявки при отсутствии совпадения и отображение связи на обеих досках.",
- "date": "2026-12-03T18:32:40.695Z",
+ "notes": "Поля карточки каждой воронки и настройка передачи данных заказа в связанную заявку.",
+ "date": "2026-12-03T18:47:27.360Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "nuQCoIWbncyogyI0pWqGnTbzwHPLNwkyhvaBDgdY04wxPefZD//kXOpdF2jAMtIkmD2FPbI+VgxlgZC/aNMtCg=="
+ "sig": "HrkFYjbemZQ360m4e7aE53pZ6VMu+dTD/mRf3BRlw/Yo93vlnFn2rGggMdS3326yr3Mp0wQ+3V34S7ytWiclDg=="
 }
