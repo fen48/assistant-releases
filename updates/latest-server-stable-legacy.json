@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.107",
- "file": "assistant-server-2.5.107-legacy.asb",
- "sha256": "7ff55d8db4d3eb397dc030c32662117bf2b6e8a368a54321275cef3c50f584f9",
- "size": 2380822,
+ "version": "2.5.108",
+ "file": "assistant-server-2.5.108-legacy.asb",
+ "sha256": "a925128a67d91d7df3292f1d5619b06428b062b5fb5d118573b2b01fa1756c42",
+ "size": 2382743,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Правила воронок: условие по стадии связанной заявки.",
- "date": "2026-12-03T15:02:43.435Z",
+ "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
+ "date": "2026-12-03T16:05:08.968Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Стенд старых Windows недоступен. Все пакеты прошли проверку в Electron 22.3.27, интерфейсы клиента и консоли загрузились."
+  "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "d/C9R0XJSGhvJkVr8JtebOnPsqHpsUD0AH7TGdkCb57bASDxPu7USGVPSU4e2nZ8JUKtYkhtHzQGZACh85ttCQ=="
+ "sig": "T7ENCfIoUUvhCJCJxPfs8RQO4bs9VPOa2Sz9nZWHL1TMdsYLU+Uyy1ERIV/7yx7FNUgdU94/PRuj6cZxsNfpDg=="
 }
