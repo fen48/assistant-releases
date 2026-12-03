@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.21.1",
- "file": "assistant-onec-1.21.1.asb",
- "sha256": "31e2a65b2bc6e894ace285de4c3387fe2db84deb6161ac22a44af1965acb5123",
- "size": 96533,
+ "version": "1.21.2",
+ "file": "assistant-onec-1.21.2.asb",
+ "sha256": "ae92ac1b3713d3cab2f354fa6f1e5c6909864cb452c697936827cc35c469898e",
+ "size": 96536,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Кнопка проверки обновлений расширения. Ручная синхронизация использует адрес из формы.",
- "date": "2026-12-03T20:14:11.543Z",
+ "notes": "Исправлено открытие формы настроек обмена и ручной проверки обновлений.",
+ "date": "2026-12-03T20:19:51.762Z",
  "v": 2,
- "sig": "Xhxtxr7oUed8C6ua2rqqszqKWorFLKGJ7aQ3WiaQgP1eKDW5LEjf9KsSyrUa8zDmb6JQ++XpmDfo98xJ1coTCA=="
+ "sig": "fu9BXEN+AcMw4R6CJsFo4N7LKVu4/En/MgfoT6YnM8QxOIqP9EoA4wAFSkeAliys/vYTreSkBMlDyXvG868EAw=="
 }
