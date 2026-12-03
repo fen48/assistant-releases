@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.109",
- "file": "assistant-admin-2.5.109-legacy.asb",
- "sha256": "ffefdbd0ece5ce6b8653f1dd5014ea9d00faaa0e81327de3b7483fea1b2c4bdd",
+ "version": "2.5.110",
+ "file": "assistant-admin-2.5.110-legacy.asb",
+ "sha256": "8b51498519b909e390acfd44344c96cc18e4dbda82450f44050519f4c2ceabab",
  "size": 808275,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлено создание задач и заказов из сообщений.",
- "date": "2026-12-03T16:12:07.337Z",
+ "notes": "Ссылки на созданные задачи и заказы открывают карточки справа в чате.",
+ "date": "2026-12-03T16:16:40.493Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "n+WSuBxqNHtgznm4jPdvvJKCLJPfPx0hYavXukRu2j72i4dqv7Oak8L3GVzs22sq5UTHJRbl/SsgLOkInqgnBg=="
+ "sig": "Vi5M7+9RGMngqsVa2wAdtJE9dVaptY+b3NTlJRRiEKJKFunYFcePbMy0fBqVH33rXL3XH9+U+3QasmGyZc1eDA=="
 }

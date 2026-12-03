@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.109",
- "file": "assistant-server-2.5.109-legacy.asb",
- "sha256": "5257848cbe62d3300fd9d705e6b221f471ec055660cadd1032e16ab704c65465",
- "size": 2382965,
+ "version": "2.5.110",
+ "file": "assistant-server-2.5.110-legacy.asb",
+ "sha256": "2b87221e9bbd213b4f45505a3d63869f74c8cb81f38475ddff148b3aed4e29eb",
+ "size": 2382982,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлено создание задач и заказов из сообщений.",
- "date": "2026-12-03T16:12:14.127Z",
+ "notes": "Ссылки на созданные задачи и заказы открывают карточки справа в чате.",
+ "date": "2026-12-03T16:16:47.306Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "aWI+B000ljd925lq/3BQK2ApEApw0X+wthwK4obfa2mdwdk5h5Gdh9c+mP3W+2MFc1MbOawUh1Z1/jHWKacCAg=="
+ "sig": "XbDCVnEy1JP7MQFACRv17UAQw4Galm/vF5XiuWv0XGDtOv0gHRXv2c35hezPBJLwNuC2KrDjtJzZOz7pU7ARAw=="
 }
