@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.111",
- "file": "assistant-server-2.5.111-legacy.asb",
- "sha256": "b8f6217aea3be680d2bc1c55ecf214543976ad7358c99d2278763bda44e59ba8",
- "size": 2384484,
+ "version": "2.5.112",
+ "file": "assistant-server-2.5.112-legacy.asb",
+ "sha256": "677d472e4c473eed3205d3596fb63903a84b75932f5ce4eb44ba2f9468a8bc13",
+ "size": 2385605,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Связанные воронки: создание заявки при отсутствии совпадения и отображение связи на обеих досках.",
- "date": "2026-12-03T18:32:50.213Z",
+ "notes": "Поля карточки каждой воронки и настройка передачи данных заказа в связанную заявку.",
+ "date": "2026-12-03T18:47:34.120Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "ka0WRJTDrZfPSbslqGwnHPLlitgBbbzjFpjQUDtNVyKiE7OLdON3OVZ8p7zWlOL55DCWOOizcfPXMacBEwRwAQ=="
+ "sig": "eqk/LoJ8Xhuvrw9Xmbum32DkDmcNdotrFktxswUJNKMK27NVBVD9yMzcHXrFwMPEtDjdv64e11c0psmmzlrfBQ=="
 }
