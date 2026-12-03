@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.105",
- "file": "assistant-admin-2.5.105-legacy.asb",
- "sha256": "6f21cd0da7bc889a826bdd87bc15db02c700d44f4f113ff8004ad0b729a5aef9",
- "size": 808275,
+ "version": "2.5.106",
+ "file": "assistant-admin-2.5.106-legacy.asb",
+ "sha256": "fa91f33d581ed131487cfad88185841f87766e3316fb1ca3e72187fafe2f572c",
+ "size": 808274,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: черновики закреплены за одной воронкой и больше не появляются в новых пустых воронках.",
- "date": "2026-12-03T14:02:28.800Z",
+ "notes": "Воронки: защита занятых стадий от смены типа, выбор воронки и колонки для переноса заказов при удалении.",
+ "date": "2026-12-03T14:25:28.339Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты черновиков и воронок."
+  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок и черновиков."
  },
  "v": 2,
- "sig": "EgzWxiMjyMhkeAIjR9RQA3xnKkFGtDn9BavLNXqdjWFL3CS5NgWackAFT3TWTwT4OgI8eqiLhNgrLcsi+as2Bg=="
+ "sig": "OjLicaAFHbc5KEXLVaw35jsul7KzawV0sXnT2izoYhq+sePAjZJF3itxVJ9phoGQUgebYvAkuiolG609CYZzAw=="
 }
