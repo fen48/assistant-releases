@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.115",
- "file": "assistant-admin-2.5.115-legacy.asb",
- "sha256": "babb8e2adbd498987c4968786b5e398a1a65f5f874c71d80c0e35001c2b8bb1b",
- "size": 808853,
+ "version": "2.5.116",
+ "file": "assistant-admin-2.5.116-legacy.asb",
+ "sha256": "af468fd8775eaea8a6c96360932acaacb15b6b4b69f32d1f562fb540abd2d554",
+ "size": 808905,
  "minRuntime": "22.3.27",
- "notes": "Название связанной воронки скрыто на карточке, когда оно повторяет название колонки.",
- "date": "2026-12-03T19:15:15.101Z",
- "sig": "whsFn2xygWYYJxknqVqCaxNN5xsLPsbOvwcywnQmewfO4P59O/Wx0TjiT4Sh0tsLJLiCxC8+jGWXp0TOo6RlAw=="
+ "notes": "Цвет метки связанной стадии соответствует настройке стадии. Без выбранного цвета метка нейтральная.",
+ "date": "2026-12-03T19:17:29.047Z",
+ "sig": "vGZLdTeAeiDAE3/7L6qI1TN3HaDiLdREOlY4GlPWuTfy6yRQQcQoY9CgcICMj79L7pp/5DjN8PMNY+MAAQH/DQ=="
 }

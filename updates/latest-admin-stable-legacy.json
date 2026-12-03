@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.115",
- "file": "assistant-admin-2.5.115-legacy.asb",
- "sha256": "babb8e2adbd498987c4968786b5e398a1a65f5f874c71d80c0e35001c2b8bb1b",
- "size": 808853,
+ "version": "2.5.116",
+ "file": "assistant-admin-2.5.116-legacy.asb",
+ "sha256": "af468fd8775eaea8a6c96360932acaacb15b6b4b69f32d1f562fb540abd2d554",
+ "size": 808905,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Название связанной воронки скрыто на карточке, когда оно повторяет название колонки.",
- "date": "2026-12-03T19:15:15.101Z",
+ "notes": "Цвет метки связанной стадии соответствует настройке стадии. Без выбранного цвета метка нейтральная.",
+ "date": "2026-12-03T19:17:29.047Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "ck4axE5ZKs1Xk2QR1mha/iPHvtfgCOU2h88uHZyl8thj7o95Tjmg85RaZVVNKMlyRquWP4+9X6Kp8y0F/0NtDw=="
+ "sig": "MZmuQeZ00ObF1mtBVGkb1i+5CBhY4XsoO1zAN9QgHvsZUk+dagFrlxkffNRWk2Vmur7I49phVMZJkyGCbLUtAA=="
 }
