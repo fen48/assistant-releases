@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.108",
- "file": "assistant-admin-2.5.108-legacy.asb",
- "sha256": "89248d78bfe858199ad5ebfe996ef5f25f22bd02070172043dc9fb9dbb3eb6bf",
- "size": 808274,
+ "version": "2.5.109",
+ "file": "assistant-admin-2.5.109-legacy.asb",
+ "sha256": "ffefdbd0ece5ce6b8653f1dd5014ea9d00faaa0e81327de3b7483fea1b2c4bdd",
+ "size": 808275,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
- "date": "2026-12-03T16:05:01.803Z",
+ "notes": "Исправлено создание задач и заказов из сообщений.",
+ "date": "2026-12-03T16:12:07.337Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "+StpXD4AJb7me93e0hTDT5lGI1ZvhZK8m8+bpNPZOZjFbMT/KUaK8UJ0Mhswzw9imnMYQgZr9vm2/titZMfTAQ=="
+ "sig": "S48WXgLSB3bcT9i/fQNhBem1xhKJHwBP0p3kqxVquAdAlPn/KCpGuRT+IrtgcXD2fPEFRrUHjFJYXpKiInrCBQ=="
 }

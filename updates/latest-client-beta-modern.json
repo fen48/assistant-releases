@@ -1,16 +1,16 @@
 {
  "product": "client",
- "version": "2.5.108",
- "file": "assistant-client-2.5.108-legacy.asb",
- "sha256": "2faf529a796586b4715434c71bc98517e7d1f357a60472969a7bc8b05ee7fd6e",
- "size": 1236809,
+ "version": "2.5.109",
+ "file": "assistant-client-2.5.109-legacy.asb",
+ "sha256": "fac59257f6fb156460e698f1afedbcc10b20f707f22612b8c988a9b60c602e1c",
+ "size": 1237392,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
- "date": "2026-12-03T16:04:54.650Z",
+ "notes": "Исправлено создание задач и заказов из сообщений.",
+ "date": "2026-12-03T16:12:00.215Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "hNqvtDYiRItjDEg1O9spDpxcswHMdr0o9lw9I0sGPwwF6bTToeqyUf/1dH/JRF0CJm46n8MpsHJv5PdtW+L8Cw=="
+ "sig": "736/8c5cLfqz/RAoBq3y3coqNdMxiAUqVkHlzWruNIOhbfnIbs4ki5EjztZbJnplJaNthjrCbyJGv5UFjGANAg=="
 }
