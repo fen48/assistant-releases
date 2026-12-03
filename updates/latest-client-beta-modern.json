@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.102",
- "file": "assistant-client-2.5.102-legacy.asb",
- "sha256": "74a464c07d92b1889fc73ab4e7b2ab543bf35f7b2a3aa8da18a8dda994c6b944",
- "size": 1230662,
+ "version": "2.5.103",
+ "file": "assistant-client-2.5.103-legacy.asb",
+ "sha256": "ef3940089ce8bc7153208888c38cb64ddc1f042241f6ed901bbd7cac56a0f92a",
+ "size": 1232433,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: широкие колонки, горизонтальная прокрутка и матовое стекло под карточками заказов.",
- "date": "2026-12-03T09:45:29.241Z",
+ "notes": "Воронки: связанные стадии, необязательная привязка к 1С и живой статус связанного заказа прямо на доске.",
+ "date": "2026-12-03T13:20:03.122Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдена самопроверка в Electron 22."
+  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок."
  },
  "v": 2,
- "sig": "62n2jaZ7tcD2iqaakFfhOE5R6tHaIeXfeXXzelcsXxAaKrYkgNJbEdl/2Dtm21TU/W7/Flpvkfbiq5M2AaYHAw=="
+ "sig": "lAesMOX2lxdVY8F8JJjU2jB2C77ctqe0DI0pbpy5+rvPimmuGGWuTSlZ6PJa8inEFN0YAd/ujwdEJcadPc/cAw=="
 }
