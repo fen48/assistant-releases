@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.118",
- "file": "assistant-server-2.5.118-legacy.asb",
- "sha256": "5afd25259b371e21fd9978412c97041edd51cfeb4d8f1062db905c48bfce698c",
- "size": 2390020,
+ "version": "2.5.119",
+ "file": "assistant-server-2.5.119-legacy.asb",
+ "sha256": "a6d91a8551441a5716b72db4025810210b5375bdb1721392b63be6cdff41a06c",
+ "size": 2389879,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Справочник номенклатуры 1С, статусы и отдельные права просмотра и редактирования.",
- "date": "2026-12-03T19:39:34.793Z",
+ "notes": "Перенос между воронками: отдельный выбор исходной стадии и стадии назначения.",
+ "date": "2026-12-03T20:04:35.325Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "U5rDN3v8Nd6KD9i60KWsjdKR9xPWF36MvGTdje9iof++iOZ3mY+iwPtlY6HkxXXHGWr57uRuj6EhsRqyvjzwBg=="
+ "sig": "xu2R80sDGf+ksD0ESa6i17gA5v8+2m1G9OAbxGka7rAkpuezItuvRPH7aKHXxEmBxpFOsxfhG1Tem+nMSccrAQ=="
 }

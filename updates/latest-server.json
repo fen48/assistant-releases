@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.118",
- "file": "assistant-server-2.5.118-legacy.asb",
- "sha256": "5afd25259b371e21fd9978412c97041edd51cfeb4d8f1062db905c48bfce698c",
- "size": 2390020,
+ "version": "2.5.119",
+ "file": "assistant-server-2.5.119-legacy.asb",
+ "sha256": "a6d91a8551441a5716b72db4025810210b5375bdb1721392b63be6cdff41a06c",
+ "size": 2389879,
  "minRuntime": "22.3.27",
- "notes": "Справочник номенклатуры 1С, статусы и отдельные права просмотра и редактирования.",
- "date": "2026-12-03T19:39:34.793Z",
- "sig": "loq3dd77KIgOx7BKWdstXqpYiObKQ1EGmzS9q3Rkf3eUGRA87ERuT1daUQwNGjEKa+uBLsphhUE1UnGYbpVZDQ=="
+ "notes": "Перенос между воронками: отдельный выбор исходной стадии и стадии назначения.",
+ "date": "2026-12-03T20:04:35.325Z",
+ "sig": "sIZiAEzN3XGnNaYRec3mDKa+BuThoitoO6alB/P6UrQqyQLQdj6XhCpRc7d0gHYCnlB7sSzgT2AV2ETvOdrBCQ=="
 }
