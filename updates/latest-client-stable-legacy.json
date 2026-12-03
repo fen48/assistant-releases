@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.104",
- "file": "assistant-client-2.5.104-legacy.asb",
- "sha256": "7f9d07264227c792748d380335e7a95278278d90351f01bd75b8729cb4dbc500",
- "size": 1232577,
+ "version": "2.5.105",
+ "file": "assistant-client-2.5.105-legacy.asb",
+ "sha256": "f1656cb4e15cfd8d514294714190dc657f304053594301aa80988f135c7da99d",
+ "size": 1232691,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Единый стиль выпадающих списков в приложении и консоли: выбор отправителя, типа стадии, привязки к 1С и позиции новой стадии.",
- "date": "2026-12-03T13:39:58.069Z",
+ "notes": "Воронки: черновики закреплены за одной воронкой и больше не появляются в новых пустых воронках.",
+ "date": "2026-12-03T14:02:20.319Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдена самопроверка в Electron 22 и проверка списков в светлой и тёмной темах."
+  "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты черновиков и воронок."
  },
  "v": 2,
- "sig": "1kezsaKmUUriyrTEGvu4t6GboLVcbm9v6ehY8CoJPwnTry+UZk2/9Gw3oSRRYLdz+JjXLQNDA4wo33oer3iVDw=="
+ "sig": "QWECzDoxRYbja4ij2MH3ph/o0eE3kDqnnNdkNjm76TccyhcsNHP4twppL3Nnz/1DbodPgCGlEuSQ1TvqdnueDg=="
 }

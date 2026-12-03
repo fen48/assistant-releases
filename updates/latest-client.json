@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.104",
- "file": "assistant-client-2.5.104-legacy.asb",
- "sha256": "7f9d07264227c792748d380335e7a95278278d90351f01bd75b8729cb4dbc500",
- "size": 1232577,
+ "version": "2.5.105",
+ "file": "assistant-client-2.5.105-legacy.asb",
+ "sha256": "f1656cb4e15cfd8d514294714190dc657f304053594301aa80988f135c7da99d",
+ "size": 1232691,
  "minRuntime": "22.3.27",
- "notes": "Единый стиль выпадающих списков в приложении и консоли: выбор отправителя, типа стадии, привязки к 1С и позиции новой стадии.",
- "date": "2026-12-03T13:39:58.069Z",
- "sig": "lea92RIkb3EEmhvFFcPcczfO0H9nNG+OYU7V6qr+/m506jKU8UhAU4MuEkuVO0jGk8+Dw5m20Z+Hc1HK+rmzDQ=="
+ "notes": "Воронки: черновики закреплены за одной воронкой и больше не появляются в новых пустых воронках.",
+ "date": "2026-12-03T14:02:20.319Z",
+ "sig": "Pz+MHa0tS6YK21XrhKVRkStIh6+47AppLHZOVS+0CEnLP9TlHYf1cGX8a9PYwqoI/lGNMrWxGUAfk/bF3NJbAA=="
 }
