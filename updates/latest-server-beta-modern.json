@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.100",
- "file": "assistant-server-2.5.100-legacy.asb",
- "sha256": "454c69fde0d450b53d7905794f98e3d3b66b9a18a749e237051c2405b594a2ea",
- "size": 2373023,
+ "version": "2.5.101",
+ "file": "assistant-server-2.5.101-legacy.asb",
+ "sha256": "a9c971f2bcbe64264a420ebf225e7e0ed9bee116849d5c0bb52bbb4e0384f18e",
+ "size": 2375452,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: надёжное согласование, подтверждение переходов из 1С и исправление отложенных правил",
- "date": "2026-12-03T08:37:13.946Z",
+ "notes": "Воронки: готовые сценарии, первая отгрузка и подтверждённая оплата, напоминания о задержке и история автоматизаций в заказе.",
+ "date": "2026-12-03T08:58:02.118Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows 7 / Server 2012 R2 недоступен. Пройдены самопроверка в Electron 22 и тесты воронок."
  },
  "v": 2,
- "sig": "Bra+aMuGjU66wdM5RbUboouhyxnganTAo8PJJnHuaEbMMpNqWELMl1QXGbcGcEKy0vQqrN85Vu03yky554mhCA=="
+ "sig": "lNsWRt4G3SY9UCG/2JEadRAdZLNhpqsmiPVUlregwSlMICyB8NvxgHJxNmOYcwfAKNcB3PSDmHRZR3pEoed+Bw=="
 }
