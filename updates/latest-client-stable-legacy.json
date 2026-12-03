@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.117",
- "file": "assistant-client-2.5.117-legacy.asb",
- "sha256": "f5ae3a7d2054fe8c181c8c5c5d48321b74f701cc11a1a028c73e3330bf418a2b",
- "size": 1240378,
+ "version": "2.5.118",
+ "file": "assistant-client-2.5.118-legacy.asb",
+ "sha256": "86cb5d1ad8eb1bad681de5e32ada9750909c5b597f8be1ae5077f713032f6f99",
+ "size": 1244122,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Обратные связи видны в деталях заявки. На доске остаются метки исходящих связей.",
- "date": "2026-12-03T19:23:14.443Z",
+ "notes": "Справочник номенклатуры 1С, статусы и отдельные права просмотра и редактирования.",
+ "date": "2026-12-03T19:39:20.208Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "JITgD/psHL+skYzcQB0Rxc6Whhy29cseokoynCKtIWRtlPMV3Be4uiGBnuukq8gkEMSksMt8/DV9zyj2X6E1CQ=="
+ "sig": "V0KeN2Wsci0Iog6jphcq2U9CMm3uqvGdTcaLXWrUwbV7Qwt1rnYMMpn7XSnRLLRyfbUfe64QWQXLSelK8il2AQ=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.117",
- "file": "assistant-client-2.5.117-legacy.asb",
- "sha256": "f5ae3a7d2054fe8c181c8c5c5d48321b74f701cc11a1a028c73e3330bf418a2b",
- "size": 1240378,
+ "version": "2.5.118",
+ "file": "assistant-client-2.5.118-legacy.asb",
+ "sha256": "86cb5d1ad8eb1bad681de5e32ada9750909c5b597f8be1ae5077f713032f6f99",
+ "size": 1244122,
  "minRuntime": "22.3.27",
- "notes": "Обратные связи видны в деталях заявки. На доске остаются метки исходящих связей.",
- "date": "2026-12-03T19:23:14.443Z",
- "sig": "x59KOZjkRVfkxIrDQKrkAaFkpgdFNx+TIvsikThHGgrcmqQcq3uj8J2VUDBzoTcC7iLweqsqITHoUSI1AUaKDw=="
+ "notes": "Справочник номенклатуры 1С, статусы и отдельные права просмотра и редактирования.",
+ "date": "2026-12-03T19:39:20.208Z",
+ "sig": "gwsngB22vSKIXzdslb9TcRpYbHB2ysS92Ao4WU2q5/ClmY6pArS2xkNvRhO2z7BOtsNIOnWrZeFx7EtPOvQDDQ=="
 }
