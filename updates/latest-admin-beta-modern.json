@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.107",
- "file": "assistant-admin-2.5.107-legacy.asb",
- "sha256": "dcce51c91f56f8deec7e4cca8d359fc6bcdcfd0d97fbe1c90550389fb96c48b7",
- "size": 808275,
+ "version": "2.5.108",
+ "file": "assistant-admin-2.5.108-legacy.asb",
+ "sha256": "89248d78bfe858199ad5ebfe996ef5f25f22bd02070172043dc9fb9dbb3eb6bf",
+ "size": 808274,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Правила воронок: условие по стадии связанной заявки.",
- "date": "2026-12-03T15:02:36.083Z",
+ "notes": "Связанные воронки: сопоставление заявок по клиенту Маяка или номеру заказа.",
+ "date": "2026-12-03T16:05:01.803Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "4hr1QbuGHLy72x4AX/KNKGzO3JgttUrLtKIstNf8qN4lE/ZMhbO1nlfBu6gwN2sIdUw5tLzDUFGvoZJDL4J6Cw=="
+ "sig": "EX1T4PLm6w0AY5W95oj3NckkUYtInFQbZp/iZqXGo70Zhtad9O7zebCU3Y7j3YaJQ3AATDnbNVJtGDUXQAT9AQ=="
 }
