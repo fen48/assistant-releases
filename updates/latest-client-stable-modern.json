@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.112",
- "file": "assistant-client-2.5.112-legacy.asb",
- "sha256": "cf9c657e3771eed003a665dbc87e566e16f97360740aa77da8845180231b9d43",
- "size": 1238770,
+ "version": "2.5.113",
+ "file": "assistant-client-2.5.113-legacy.asb",
+ "sha256": "3b1993a084fb90fda6bbffaa6129accdf0dedc4c6572731b343acd65315347f1",
+ "size": 1239857,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Поля карточки каждой воронки и настройка передачи данных заказа в связанную заявку.",
- "date": "2026-12-03T18:47:20.104Z",
+ "notes": "Палитра цветов стадий воронки. Выбранный цвет применяется к колонке и метке связанной стадии.",
+ "date": "2026-12-03T18:54:36.549Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "poxMiOufu/zqW/nMmHXmJMrYZekxldzVyx4ImfeV+WhJohXb+yWFMXJ0U9pbhWD9FOux6kqZUT8TXml8/hR1Aw=="
+ "sig": "w2cKi+gklIqmniojHwC2n0ZcppgCahZnUYyWVfIv26ZzQHM1UrqGClGDeSLMqr2i6ffYh2kilj/L0g7Gm7FAAA=="
 }
