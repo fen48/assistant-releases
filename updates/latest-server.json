@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.106",
- "file": "assistant-server-2.5.106-legacy.asb",
- "sha256": "d8f2cb9935dbf5b421890e6ee125f962133d295f7cbf32aba9120d9952f683e5",
- "size": 2379614,
+ "version": "2.5.107",
+ "file": "assistant-server-2.5.107-legacy.asb",
+ "sha256": "7ff55d8db4d3eb397dc030c32662117bf2b6e8a368a54321275cef3c50f584f9",
+ "size": 2380822,
  "minRuntime": "22.3.27",
- "notes": "Воронки: защита занятых стадий от смены типа, выбор воронки и колонки для переноса заказов при удалении.",
- "date": "2026-12-03T14:25:35.126Z",
- "sig": "yXP1YRRrpXSkyGyuIrhCFW0bxPd7qASS7TJO8eyKpiGdSukvGPRm57wrnwKGFAOJ4L2Z5z+Uv2nstqdN9M87Bg=="
+ "notes": "Правила воронок: условие по стадии связанной заявки.",
+ "date": "2026-12-03T15:02:43.435Z",
+ "sig": "/seQzix6nGtcvX6GG0nlMdggC2uRme6iwIWA0PggjD7kDG/sXk8AHBLwyxn0gqL4+y7q1cNYOyGkNLtINQeIDA=="
 }
