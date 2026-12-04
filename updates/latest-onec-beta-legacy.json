@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.21.2",
- "file": "assistant-onec-1.21.2.asb",
- "sha256": "ae92ac1b3713d3cab2f354fa6f1e5c6909864cb452c697936827cc35c469898e",
- "size": 96536,
+ "version": "1.21.3",
+ "file": "assistant-onec-1.21.3.asb",
+ "sha256": "d8c943e3a59f5130f83ea6785c7d9f9918804fdd33ad3449b80c9907f9b6e7a4",
+ "size": 96514,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Исправлено открытие формы настроек обмена и ручной проверки обновлений.",
- "date": "2026-12-03T20:19:51.768Z",
+ "notes": "Исправлена ошибка инициализации модуля обмена, из-за которой не открывались настройки 1С.",
+ "date": "2026-12-04T05:42:02.231Z",
  "v": 2,
- "sig": "0845KeqkxkAdpuAR7O1WGXdPc+X4sbQNVoe4TGsnhsdvRx0F40O9RI4plNgI/JGw+HP6NJF2Vl2dl9goruHECQ=="
+ "sig": "cZIMLkyBEf7/v4tQIksoghqzyEnwdTENZdejpawuFgL6C7BGviXMRFekgAW87i49mQ0wvkq2OYd7RxSub8rhDg=="
 }
