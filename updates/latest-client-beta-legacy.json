@@ -1,17 +1,17 @@
 {
  "product": "client",
- "version": "2.5.119",
- "file": "assistant-client-2.5.119-legacy.asb",
- "sha256": "9cc7b00262fad5bd0899fc1af441cf96f1eec5e4fed7331c97101df6fb62bb73",
- "size": 1244664,
+ "version": "2.5.120",
+ "file": "assistant-client-2.5.120-legacy.asb",
+ "sha256": "7c8bb53aa9384609d9b1ac8b66c19911c8b9ffb02766421160b279c91b1fdab4",
+ "size": 1244780,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Перенос между воронками: отдельный выбор исходной стадии и стадии назначения.",
- "date": "2026-12-03T20:04:24.218Z",
+ "notes": "Боковые карточки открываются рядом с рабочей областью. Меню и диалоги используют единый стиль без тени.",
+ "date": "2026-12-04T05:53:05.090Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "ts9XOF2w8rfdMZKy/fA1rpGvHWYOcAghQhawLLO7v76y1+/xDgdDXqYtAm1nm7+pZvZCJQtBGwfkG+MeaStaDw=="
+ "sig": "/UYPnoKZTp6vRIwqVSye89UHm41rbkml36EIjfueiFIKH/GB+Z65V797nuRbPiDwr4MXcM1/eTiecgPo5GlhBw=="
 }

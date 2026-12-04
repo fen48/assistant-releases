@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.119",
- "file": "assistant-admin-2.5.119-legacy.asb",
- "sha256": "0b589d734341324668d8f19bf5074da36684e7ce9912b3758605fa2f5e5dd65b",
- "size": 809088,
+ "version": "2.5.120",
+ "file": "assistant-admin-2.5.120-legacy.asb",
+ "sha256": "a1a54aa05f44aaa4da9b773f022ccd4d874105b0d90be714f32a35e5a0234d5e",
+ "size": 808961,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Перенос между воронками: отдельный выбор исходной стадии и стадии назначения.",
- "date": "2026-12-03T20:04:31.256Z",
+ "notes": "Боковые карточки открываются рядом с рабочей областью. Меню и диалоги используют единый стиль без тени.",
+ "date": "2026-12-04T05:53:12.692Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "OXQMuauFgoy6A8ezwbVZJXNqcShe5an2DREumSwive5jUfKOPBgC21q2TULnCfHZl8lz4g8pGIjrw1XdQhBwDA=="
+ "sig": "MpPEg2zLTEy/jvIQcVKtgSOV+0CkUbvHurQHS+Y8sn6Dv+BqysmuL8CMUMOpIKbWi3ZhPy1Wxhe2bspzwxDTBw=="
 }
