@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.119",
- "file": "assistant-client-2.5.119-legacy.asb",
- "sha256": "9cc7b00262fad5bd0899fc1af441cf96f1eec5e4fed7331c97101df6fb62bb73",
- "size": 1244664,
+ "version": "2.5.120",
+ "file": "assistant-client-2.5.120-legacy.asb",
+ "sha256": "7c8bb53aa9384609d9b1ac8b66c19911c8b9ffb02766421160b279c91b1fdab4",
+ "size": 1244780,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Перенос между воронками: отдельный выбор исходной стадии и стадии назначения.",
- "date": "2026-12-03T20:04:24.218Z",
+ "notes": "Боковые карточки открываются рядом с рабочей областью. Меню и диалоги используют единый стиль без тени.",
+ "date": "2026-12-04T05:53:05.090Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
  },
  "v": 2,
- "sig": "M0sdxoZ84OE/ssUXHBkLyulDDyBAau21Xm8Xu3JgkRfvB/mM1K2I9YFyWmatwF6E+6m9byY5+PZx8LQe8rAWAw=="
+ "sig": "gILpd2jXxdtzrwWQ3Pwgq+l6tEXs9V/8u44Qa4AKEGyJKd5JNwBLHX6hO4ux54d6ccMVBTu9Xe9ZGNC4+hpVAA=="
 }
