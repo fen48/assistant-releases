@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.150",
- "file": "assistant-admin-2.5.150-legacy.asb",
- "sha256": "12faaaaebf12de1f7644649f903d417926e00da2d91a058683a3342a0fc2de7c",
- "size": 819884,
+ "version": "2.5.151",
+ "file": "assistant-admin-2.5.151-legacy.asb",
+ "sha256": "0f66304b20fe7e5f1d9da1aafa210c795596fc8289f56c2ebb427b82a165372e",
+ "size": 819885,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Подбор товара: количество меняется только в заказе; в подборе у добавленного товара — галочка, по ней видна позиция заказа",
- "date": "2026-12-07T20:03:37.985Z",
+ "notes": "Чат: компания и юрлицо открываются в той же панели справа — юрлица, контактные лица, заказы и задачи, условия работы, «сделать текущим»; кнопка «назад» возвращает к контакту",
+ "date": "2026-12-07T20:16:39.964Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "SBqfuzNl7dD4mktv+r+68mlCEgqgelCHG8XC/cFPtGEKWIzEGGR5+EBkAgxwr8X3c45rdBpyIizNDoV4oDadBQ=="
+ "sig": "vfiivoUiP12+th8GGi9lc/GT4JCrVw4eF+saUfqSO5DtB61w9JC2jl43x+M2Bo1NM5oB2hGQVMpoQQjQrjwWDQ=="
 }

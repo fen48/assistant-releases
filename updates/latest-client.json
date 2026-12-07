@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.150",
- "file": "assistant-client-2.5.150-legacy.asb",
- "sha256": "1b3e51f60f2550f7b3c63549bf985032cbbce926a681009758c8f4d21a4f40a8",
- "size": 1336039,
+ "version": "2.5.151",
+ "file": "assistant-client-2.5.151-legacy.asb",
+ "sha256": "1e7243e9a0bdb02560559e3676ab9c2962cd4395a6e0d531b30e57f69a6b2f0d",
+ "size": 1340091,
  "minRuntime": "22.3.27",
- "notes": "Подбор товара: количество меняется только в заказе; в подборе у добавленного товара — галочка, по ней видна позиция заказа",
- "date": "2026-12-07T20:03:34.148Z",
- "sig": "G8UCRHZfJVhFhsp7YLDHDRI36MkmRz50jke4cjGJ3OOtinvwlEy/UpgD2ObHVm9xM0oEpGgi61uGouFXFsQDDw=="
+ "notes": "Чат: компания и юрлицо открываются в той же панели справа — юрлица, контактные лица, заказы и задачи, условия работы, «сделать текущим»; кнопка «назад» возвращает к контакту",
+ "date": "2026-12-07T20:16:36.093Z",
+ "sig": "zEHqNXLvvLeSMNU/z4EqR8eFqCRpzo5tKkKyTHi0nCezg3WhIJed2kIto/1hyVY1axaWM3tvqWNVEbMmisLXBQ=="
 }
