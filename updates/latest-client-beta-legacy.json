@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.134",
- "file": "assistant-client-2.5.134-legacy.asb",
- "sha256": "82a9ab00d1dd6eb4499a498a0e644338b59ea54ae0f012d2f99ab3d118eb73e7",
- "size": 1296332,
+ "version": "2.5.135",
+ "file": "assistant-client-2.5.135-legacy.asb",
+ "sha256": "82ab5fac034e472441b6775edefa0a8a949a138b4122334bdb98b1ae0084c08f",
+ "size": 1296599,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новый заказ: подбор ищет товары в номенклатуре 1С по названию, коду и артикулу; Enter добавляет точное совпадение",
- "date": "2026-12-07T12:49:05.711Z",
+ "notes": "Правила воронок: «Заказ укомплектован», «Оплата подтверждена», «Отгружен полностью», «Проведён» срабатывают и для заказа, пришедшего в исходную колонку уже в этом состоянии; при сохранении правила можно сразу перенести такие заказы",
+ "date": "2026-12-07T12:57:33.637Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "IvW4E8ot59l6/FiMv/Ma6nUfknWmfgMNhUF9EEc4HsJ5PCjeblfY+Grv55UNCqzuRAxrPn+U42cFY5XIDmG/Ag=="
+ "sig": "QBBjbRgHGuXit3mf6L6aciOqDAgtGRNrz/jfW0yOmeJoTPwzd+dGv0vdNw9+pWIFuDo4z9aFIzC6IGWhUlXPBg=="
 }
