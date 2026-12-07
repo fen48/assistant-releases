@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.124",
- "file": "assistant-client-2.5.124-legacy.asb",
- "sha256": "07e66e6f4f430eac512490ba8508abaa6c9e5850dd69f7ca956d39272d641800",
- "size": 1258099,
+ "version": "2.5.125",
+ "file": "assistant-client-2.5.125-legacy.asb",
+ "sha256": "eb080996ffcce06a9ae4cadab5796d83da58365c8f06c1491a328705c98f340b",
+ "size": 1260943,
  "minRuntime": "22.3.27",
- "notes": "Исправлен белый экран после отправки сообщения клиенту, у которого несколько мессенджеров. Если экран всё же не отрисуется — вместо белого окна сообщение и кнопка «Повторить».",
- "date": "2026-12-07T09:47:11.563Z",
- "sig": "dLJEU8moSeL9DP0MVC7tXbXoFDCCusROPTmv1MwDDRe/ZJuJ+/zuRiQJiytsdxZbzfvoCyJthY1oTcdT6P6ACQ=="
+ "notes": "Правая колонка как в Telegram: если задачу или заказ открыли из списка, в шапке есть «назад» (и Esc) — возвращает к списку. Связанные заявки в карточке заказа открываются по нажатию.",
+ "date": "2026-12-07T10:36:26.001Z",
+ "sig": "cAUP8yzcXD4vg7mdsZD6oc7Nj29SISCf/y0ZqbTVHlHiV26bT1wl9U1mhxXhhNPHTlhD+1cCCslHIMhV0+0OBA=="
 }
