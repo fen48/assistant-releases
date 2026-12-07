@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.147",
- "file": "assistant-server-2.5.147-legacy.asb",
- "sha256": "00d8308d408f74948cb22c07422c760a7eb7b9bc85fe49d2175cabfb04a4223e",
+ "version": "2.5.148",
+ "file": "assistant-server-2.5.148-legacy.asb",
+ "sha256": "e20b6519cc1fc54a892290f57f632450952c109ac713974531b99024606b9345",
  "size": 2424639,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Подбор товара: позиции прошлых заказов находятся в номенклатуре 1С по коду, артикулу или названию — с остатками и ценами; после обновления расширения до 1.26 номенклатура один раз перезагружается вместе с ценами; понятнее, почему нет цен",
- "date": "2026-12-07T19:32:42.677Z",
+ "notes": "Подбор товара в заказе переделан: только номенклатура 1С; строки как в Telegram — цена и остаток сразу, нажатие добавляет товар; склады выбранного товара — карточкой внизу; позиции заказа, скидка и итог — компактнее",
+ "date": "2026-12-07T19:49:26.716Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "j48mNfBXP+6CxePXVBvtDVDqlvC4fzBJ6tlKyG25L9pI0vG8VgmJKHSfQ2KJ99R2L1od4hchjIRDBfZP7OgaBw=="
+ "sig": "LCcrZFjb0LIJjokR/3+RwxCwJMvAiZRldKK5Tb8RHhCDZt7/1kH5hhVzOpw72cG3u/D7fQan9ZCn4ikqQ3VlAA=="
 }
