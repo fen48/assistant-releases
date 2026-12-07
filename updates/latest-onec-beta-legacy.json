@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.23.0",
- "file": "assistant-onec-1.23.0.asb",
- "sha256": "a700db29ecf30778f70ccfbf6956d854f858761991c592ea53951aa44fd77d8f",
- "size": 99735,
+ "version": "1.24.0",
+ "file": "assistant-onec-1.24.0.asb",
+ "sha256": "b3ea49e34407505cc5bd69fa872cb186b2efa6111b196889c4d68ab373641bf4",
+ "size": 105981,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Отгрузочные документы по заказу (расходные накладные, акты, счета-фактуры — УПД) для Маяка",
- "date": "2026-12-07T11:53:38.154Z",
+ "notes": "Договоры контрагентов из Маяка: номер, даты, отсрочка, лимит, основной договор; файлы договора и реквизитов прикладываются к договору и контрагенту; договоры и файлы — в Маяк по запросу",
+ "date": "2026-12-07T16:56:03.620Z",
  "v": 2,
- "sig": "bzE73K6kJlA3CK+o24KEEwFeE0clWr/v6gMX5Ve93Ah7rBix8gdQnqYlpsU2DMQFJQn758OCpauwTO4JhB/hBg=="
+ "sig": "3BoyXEProNFn6x5QUumkexNRWPiGN9k7pfUWDYoX4kuksWKJG9gF1f9uuqxEt/6tFXJ+7eMQVjpoh7AzaNkWAw=="
 }
