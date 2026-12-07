@@ -13,8 +13,8 @@
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron"
+  "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "yeNpmm9JLxqdh7K81h21uU6n//ljDpCxtMFcZd8dEsh7nyTKUaJt8aINF591GRfw4qC+tgYdxSBy+pacF8BwCQ=="
+ "sig": "2z6yOlwxdor+vt4kmHa6uyc7yX76mS6IGrFWD3vihYeuyLaZSkDCJw7zOtFCE2N+yYo6t9LzvaIZxRRgh56KBQ=="
 }
