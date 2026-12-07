@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.149",
- "file": "assistant-server-2.5.149-legacy.asb",
- "sha256": "c6bd99486cfd202df7ec9c33769ecf9b5334488e3111513b14bdc4a6e6d6d903",
+ "version": "2.5.150",
+ "file": "assistant-server-2.5.150-legacy.asb",
+ "sha256": "ab6c1e0ee3d14f95db7791effcbea4f344191e42797235864318ced4dd29c1d2",
  "size": 2424639,
  "minRuntime": "22.3.27",
- "notes": "Подбор товара: нажатие на товар показывает остатки по складам в закреплённой карточке внизу, в заказ — кнопкой «+» справа, количество — там же",
- "date": "2026-12-07T19:56:08.563Z",
- "sig": "yDWaoq1x9KD+wL/d6+WPfF44jtHgoxbSpRy9/QbPG2PstOjUUhLPzDqdayTKtPa6It45vV10E4v2Rq1jSyfSAw=="
+ "notes": "Подбор товара: количество меняется только в заказе; в подборе у добавленного товара — галочка, по ней видна позиция заказа",
+ "date": "2026-12-07T20:03:38.965Z",
+ "sig": "+fxPzP3iMvzfsJY59MfYeNC2XWd5mMN/VMcCd/6rVirlfHFzTkUmCy3kfxW+mgW7SFuNRU3A3s2M8BbKUWJ3Bg=="
 }
