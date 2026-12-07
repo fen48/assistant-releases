@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.135",
- "file": "assistant-client-2.5.135-legacy.asb",
- "sha256": "82ab5fac034e472441b6775edefa0a8a949a138b4122334bdb98b1ae0084c08f",
- "size": 1296599,
+ "version": "2.5.136",
+ "file": "assistant-client-2.5.136-legacy.asb",
+ "sha256": "1f14d6f60a856dc7caf0044bf0b0fad6699023179e9a4304b721c64b64cdc7e3",
+ "size": 1297656,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Правила воронок: «Заказ укомплектован», «Оплата подтверждена», «Отгружен полностью», «Проведён» срабатывают и для заказа, пришедшего в исходную колонку уже в этом состоянии; при сохранении правила можно сразу перенести такие заказы",
- "date": "2026-12-07T12:57:33.637Z",
+ "notes": "Правила воронок работают и для заказов, ещё не выгруженных в 1С. Перенос, который не получился (требования колонки, ждёт 1С), повторяется сам. Если автоматизация не сработала — причина на карточке заказа и уведомление ответственному. В карточке заказа: «Автоматизации заказа» — что с каждым правилом и почему не сработало",
+ "date": "2026-12-07T13:10:48.400Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "v5XsvAI6Jco2cbSjY8LgSrtdMayXpvUVZr8syZQVpyHr2RaGkn+ByspvLi9mQQhBjNX5B9lrWzU1HOucJ30aAQ=="
+ "sig": "QLfOzFzv0rete+oY9OqGY4zDO2Umdymc/pYFA+ZWqE5GZRzDzJz5Rg3LGQ6fRLZvSY3S849xUzbZGEn7p7aTDg=="
 }
