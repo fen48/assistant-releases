@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.152",
- "file": "assistant-server-2.5.152-legacy.asb",
- "sha256": "88dc820a2979cd47d8586f98758c65de38270af429321052efde3fa6c78f16e6",
+ "version": "2.5.153",
+ "file": "assistant-server-2.5.153-legacy.asb",
+ "sha256": "afe204d6f3d74772a5f54c5f1016ab23782f6dd8ef43ec9f31b950024c3e3de5",
  "size": 2424639,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Чат: новое юрлицо компании создаётся окном прямо из переписки — реквизиты, ответственный, «сделать текущим для чата»; после создания открывается в панели",
- "date": "2026-12-07T20:27:16.216Z",
+ "notes": "Чаты: один контакт — одна переписка, юрлицо выбирается при создании заказа из юрлиц компаний контакта; переписки можно сгруппировать по компаниям — компания открывается как группа с темами в Telegram; открытая папка не сбрасывается при переходе в чат",
+ "date": "2026-12-07T20:39:47.917Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "YkzL/qRwCSOA7f9YnPj3ysGuoGUd+ykEduvLJ5y+0K7+ThiAoZbgWmgNj3ODyeF/Jty/S6eRRVPQyf5p5n8oBw=="
+ "sig": "uxKjrCWKocjctQX85uOp8c7xwcgZd2sUCCD11X16SEm0fSMKr24PXbk+gFT1MCEv/HHBN/C4c5jzKLSQbpTQDw=="
 }
