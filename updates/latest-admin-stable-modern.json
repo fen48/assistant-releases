@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.154",
- "file": "assistant-admin-2.5.154-legacy.asb",
- "sha256": "011c1ef80c07604af489e7bd72bff777a43295cb6a96f350b0fbf0f768fe9e33",
- "size": 821305,
+ "version": "2.5.155",
+ "file": "assistant-admin-2.5.155-legacy.asb",
+ "sha256": "59c8186790f2235bd26ff96584d5b46b5512e5b6cf2ea7fcc855f630e0c77954",
+ "size": 821560,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Вкладка Компании в списке чатов",
- "date": "2026-12-07T21:25:48.093Z",
+ "notes": "Полоса компаний сразу и вкладки Ещё",
+ "date": "2026-12-07T21:36:35.153Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "zTsOfda6YB1fCvp7finOYuoT64BSaNqoDEP5JosZjEXtNIk7iV2UvY//XjeskEbtZZYkwKckXdraKIMlBs3QCA=="
+ "sig": "Kut2cQNhSKS5RSYlH1cDD/WE/pnyAL4E9XdlJ3N1QHIhwQqP784i+GwSbRsc3i1CSjR3TD0q5CYJ6yUFLhLcAA=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.154",
- "file": "assistant-admin-2.5.154-legacy.asb",
- "sha256": "011c1ef80c07604af489e7bd72bff777a43295cb6a96f350b0fbf0f768fe9e33",
- "size": 821305,
+ "version": "2.5.155",
+ "file": "assistant-admin-2.5.155-legacy.asb",
+ "sha256": "59c8186790f2235bd26ff96584d5b46b5512e5b6cf2ea7fcc855f630e0c77954",
+ "size": 821560,
  "minRuntime": "22.3.27",
- "notes": "Вкладка Компании в списке чатов",
- "date": "2026-12-07T21:25:48.093Z",
- "sig": "nvxjG391NAvQxbwbmujeBQgNTqIdfmeX4Zr8rFECM3bvFai7CZ5VSGS+HSyVxRVHQDf0M0c0IvrmvqBCEdqLDA=="
+ "notes": "Полоса компаний сразу и вкладки Ещё",
+ "date": "2026-12-07T21:36:35.153Z",
+ "sig": "pT37wz7TcD4gVFvmb3JPlG+GOFKywjNBRNto8QQ/4Ozf4OP+2lNfHZqiUPSAT7sehQv0tzpUE4F3gxWvMoSXCw=="
 }
