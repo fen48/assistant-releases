@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.122",
- "file": "assistant-server-2.5.122-legacy.asb",
- "sha256": "c9cf120d1bb6ea214c098f89453e50f18837c71a161bbf3788df4c20c6a97801",
- "size": 2374231,
+ "version": "2.5.123",
+ "file": "assistant-server-2.5.123-legacy.asb",
+ "sha256": "d800be80de88ca55df5e78ff33e0b3bb433c3bce2ff740d27478b1fdaa8917c4",
+ "size": 2377023,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Ответственный в заказе Маяка: можно сменить, новому ответственному приходит сообщение, после выгрузки он же становится ответственным в 1С. В задаче «Исполнитель» теперь «Ответственный», автор показан как «Поставил».",
- "date": "2026-12-07T08:45:19.175Z",
+ "notes": "Уведомления в чате: назначили ответственным, наблюдателем или согласующим задачи или заказа — карточка в личке, открывает задачу или заказ справа. Панель справа в чате: у клиента — долг, открытые заказы и задачи, звонки, файлы; у сотрудника — общие задачи, заказы и группы.",
+ "date": "2026-12-07T09:30:20.925Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "jRHCr+85NNS+PcVnFofHf0Bsj3dqWxARTmXwFj0xnXHzWSOKB3k/lTDtnna4iaZ2SjmJYiDETr3l0fQWj8TEBQ=="
+ "sig": "1ij9kO4FzVYVhLe6vHKDc7xUY40++2+PdpjdcozFhtaYCm3XoUM+FnZt2J758ekmXXJEhqi8EUtWQ9t66h1lCw=="
 }
