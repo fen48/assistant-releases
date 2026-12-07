@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.158",
- "file": "assistant-client-2.5.158-legacy.asb",
- "sha256": "af1ace1b90def17e7ebcfa5feba25442e62ce6e13b777e2d66c62f69118dc0b3",
- "size": 1347193,
+ "version": "2.5.159",
+ "file": "assistant-client-2.5.159-legacy.asb",
+ "sha256": "01bf471a1ed0d941ec527cce5bea4c9a1ce2d4485f5b20d4f9f6faadad66946e",
+ "size": 1347139,
  "minRuntime": "22.3.27",
- "notes": "Обводка стадии по linkFid, без карточных рамок",
- "date": "2026-12-07T22:16:50.252Z",
- "sig": "TTJ+jp6vRcV2HyXpJVdwH5i7W+YaWLXGuKfF/o+7YcJyZJq/OEZxC/ZZ9vvaWriV+l9AlfUnrSw4RlKg1q12Ag=="
+ "notes": "Незаведённый чат без чужой компании и заказов",
+ "date": "2026-12-07T22:24:38.930Z",
+ "sig": "lRrlRD7g0bDGs7ObR3MQVbwv6rLdv0k9CZspAFj8m4Uo8aKwjUOeWDO/8e4gnRNs7pdcqSlxnymeuDt+wvOTAw=="
 }
