@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.24.0",
- "file": "assistant-onec-1.24.0.asb",
- "sha256": "b3ea49e34407505cc5bd69fa872cb186b2efa6111b196889c4d68ab373641bf4",
- "size": 105981,
+ "version": "1.25.0",
+ "file": "assistant-onec-1.25.0.asb",
+ "sha256": "121816ce2c32142f038a02eaf4555ee841fd812f813a23191cfbcc4eca1a515e",
+ "size": 109432,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Договоры контрагентов из Маяка: номер, даты, отсрочка, лимит, основной договор; файлы договора и реквизитов прикладываются к договору и контрагенту; договоры и файлы — в Маяк по запросу",
- "date": "2026-12-07T16:56:03.618Z",
+ "notes": "Остатки по складам для Маяка: свободно, всего и резервы под заказы покупателей (номер, клиент, ответственный); периодически и по запросу; товар из Маяка — по ссылке номенклатуры, склад — в строку заказа",
+ "date": "2026-12-07T17:15:55.383Z",
  "v": 2,
- "sig": "36IQwMP59TIPSXf205IsQn5Jz3LUxtHPdKlusCEMBz9YCPad+gUgO1f0oaSOovzoq1yHdRV0KVnJlWQwT/OMCQ=="
+ "sig": "NxWbSkpCOnFvL36e0izpGZ8j0d2yY4UGkywvhKCyKkpD+m0L1MHMBG3oA/8g1oMAcnx+YdC4zZ41xEiiUVZvCw=="
 }
