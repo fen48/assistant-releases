@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.149",
- "file": "assistant-admin-2.5.149-legacy.asb",
- "sha256": "2de3b51017ec39f571e4c1d02c47b2c329e6e5b0465075636b6ed627c4966bd2",
- "size": 819803,
+ "version": "2.5.150",
+ "file": "assistant-admin-2.5.150-legacy.asb",
+ "sha256": "12faaaaebf12de1f7644649f903d417926e00da2d91a058683a3342a0fc2de7c",
+ "size": 819884,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Подбор товара: нажатие на товар показывает остатки по складам в закреплённой карточке внизу, в заказ — кнопкой «+» справа, количество — там же",
- "date": "2026-12-07T19:56:07.697Z",
+ "notes": "Подбор товара: количество меняется только в заказе; в подборе у добавленного товара — галочка, по ней видна позиция заказа",
+ "date": "2026-12-07T20:03:37.985Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "0CrYyw6BIHCqqyIz2UyVbDyx4+Z6gmuDOFRroNim8Kfg14agJL5ts8kWVpvy0II47tZnW8TkCHiaz9ly2wDNDQ=="
+ "sig": "KgibS/9PUEvZMN8KFT7dSIB9P1Efjn8TdCkHg5X2jjEGazOp+/JSbnp8i75GQzPawRwzVCNIHHsrQfAzJOB3AA=="
 }
