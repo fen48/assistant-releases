@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.21.3",
- "file": "assistant-onec-1.21.3.asb",
- "sha256": "d8c943e3a59f5130f83ea6785c7d9f9918804fdd33ad3449b80c9907f9b6e7a4",
- "size": 96514,
+ "version": "1.22.0",
+ "file": "assistant-onec-1.22.0.asb",
+ "sha256": "c63dd5be2bdd602356bb5b2c77485d53f09cc5643bd6b8194fb2176e25ba5619",
+ "size": 98201,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Исправлена ошибка инициализации модуля обмена, из-за которой не открывались настройки 1С.",
- "date": "2026-12-04T05:42:02.231Z",
+ "notes": "Позиции заказа с кодом 1С и ссылками номенклатуры (для отметок наличия в Маяке); команда «убрать позицию из заказа» (отметка «Убрать» в Маяке)",
+ "date": "2026-12-07T11:32:24.579Z",
  "v": 2,
- "sig": "cZIMLkyBEf7/v4tQIksoghqzyEnwdTENZdejpawuFgL6C7BGviXMRFekgAW87i49mQ0wvkq2OYd7RxSub8rhDg=="
+ "sig": "RRwSCV3n1LdkWXJjrY9w8dWgbEmOYaPPeVSF4k1YMPfOVq2GHkTDAi0UyPhriBDwNSZt1VkTel0n+7GUuFV2BQ=="
 }
