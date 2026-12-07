@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.134",
- "file": "assistant-client-2.5.134-legacy.asb",
- "sha256": "82a9ab00d1dd6eb4499a498a0e644338b59ea54ae0f012d2f99ab3d118eb73e7",
- "size": 1296332,
+ "version": "2.5.135",
+ "file": "assistant-client-2.5.135-legacy.asb",
+ "sha256": "82ab5fac034e472441b6775edefa0a8a949a138b4122334bdb98b1ae0084c08f",
+ "size": 1296599,
  "minRuntime": "22.3.27",
- "notes": "Новый заказ: подбор ищет товары в номенклатуре 1С по названию, коду и артикулу; Enter добавляет точное совпадение",
- "date": "2026-12-07T12:49:05.711Z",
- "sig": "9uWKhTFpK/gc06OVuEBRrhizCoyL1Oz/ErNxF4ljoEoe4Lwqa7wR+sduxuI9H9CPo6bMk8NR/jhfmcFCxWyHDg=="
+ "notes": "Правила воронок: «Заказ укомплектован», «Оплата подтверждена», «Отгружен полностью», «Проведён» срабатывают и для заказа, пришедшего в исходную колонку уже в этом состоянии; при сохранении правила можно сразу перенести такие заказы",
+ "date": "2026-12-07T12:57:33.637Z",
+ "sig": "X01PBQuR7NOFbV1h3QQBtUGa8nkXB8YT0bDBWh5g5SmovW/riGZO9/R1RF/+PkHsKXOFiV1H42XujAiosqB6Cg=="
 }
