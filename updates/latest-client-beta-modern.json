@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.137",
- "file": "assistant-client-2.5.137-legacy.asb",
- "sha256": "12d9ff3c2820e79d7cb978483a1a5d0b757f8d64f6a536989ddb56e5b2a56c6e",
- "size": 1298382,
+ "version": "2.5.138",
+ "file": "assistant-client-2.5.138-legacy.asb",
+ "sha256": "925854e6c290b198fec32f279a17f33144c3b75de1bfbb665b225569b6d9ed1a",
+ "size": 1298488,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Панель собеседника в чате: ровные плитки действий (Звонок, Задача, Заказ, Привязать, Поиск) и матовое стекло поверх узора чата",
- "date": "2026-12-07T15:47:20.175Z",
+ "notes": "Правила воронок: правило срабатывает при каждом новом заходе заказа в колонку (вернули назад — сработает снова, в том числе «один раз за заход»); защита от «пинг-понга» не мешает после ручного возврата; перенос назад без разрешения в правиле — явная ошибка на заказе",
+ "date": "2026-12-07T16:05:32.981Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "9bm8E7Xc1Rwzk6AIYDBNZOmdKpdyDHSTce5YnR7heOqdy3L75fBl/FsxqnXbU1RX8jAZihoaupuMRMM+4TCHAQ=="
+ "sig": "2fOUsk4/tCvJVUMvFvQP8EVrKwJc+J0CMLSguGXcp7KdlBRU2hC6CI1vVNQU4S+3BueRiRN9YUFM/+T8+B1uDQ=="
 }
