@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.125",
- "file": "assistant-admin-2.5.125-legacy.asb",
- "sha256": "7b45b6225ddfce543561b9a4c5bb2090a1a227322f164d92133599c3036b7ea0",
- "size": 809272,
+ "version": "2.5.126",
+ "file": "assistant-admin-2.5.126-legacy.asb",
+ "sha256": "dbf0c8b3d9bef49734f0eb73d6a3f613be00c761ff73cb5912aa20c36e5d5000",
+ "size": 811320,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Правая колонка как в Telegram: если задачу или заказ открыли из списка, в шапке есть «назад» (и Esc) — возвращает к списку. Связанные заявки в карточке заказа открываются по нажатию.",
- "date": "2026-12-07T10:36:29.912Z",
+ "notes": "Пока тянете карточку — внизу доски лоток действий (как в Битрикс24). Заказы: «Успех», «Неудача», «В другую воронку». Задачи: «Передать», «Сделано», «Провалено». Заявки: «Успех» и «Отказ». Не нужно тащить карточку в конец доски.",
+ "date": "2026-12-07T10:51:24.300Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "vKdyN90Le1oTWHWXCGPDOzjhQye4M9/mTNj8kn4AyHoXDFn5vW+Qk2ieTVO8DPRlbYssVNZstfEGWEzHrGkHDw=="
+ "sig": "bGKjd9f7UY9u8hrKlMq4T3+ZSGY4GLMRHZUrRd40D6bHwaPxo3OkMAsZNSrg0tARveOCcNLfJMu+uH8m2lHAAQ=="
 }
