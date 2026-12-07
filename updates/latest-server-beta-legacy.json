@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.130",
- "file": "assistant-server-2.5.130-legacy.asb",
- "sha256": "203f559e8b6f268f5b739644a87cb4c4888f8a81fe638fd5036ede6be41d819b",
- "size": 2392117,
+ "version": "2.5.131",
+ "file": "assistant-server-2.5.131-legacy.asb",
+ "sha256": "62ca67a5631eda9548f2b6f2dcbc99da004803a571eaf737e5568ce51bc1dced",
+ "size": 2393407,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Отгрузочные документы из 1С: расходная накладная или акт по заказу и счёт-фактура к ним (УПД) — в карточке заказа и на доске. В правилах — событие «Проведён отгрузочный документ» и условие «Отгрузочный документ», в требованиях колонки — «создан / проведён / УПД». Нужно расширение 1С 1.23.0.",
- "date": "2026-12-07T11:53:31.276Z",
+ "notes": "Цепочка правил воронки: заказ, перенесённый одним правилом, сразу переносит следующее (раньше блокировалось на 10 минут). Перенос, который не получился (требования колонки, ждёт 1С), правило повторяет само; застрявшие заказы сервер перепроверит при запуске.",
+ "date": "2026-12-07T12:02:21.235Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "PV5O/6SGWk28LAMxpVHBQC3GSOaI1ysJ3rPJGaLjG7zilzefUYS6MgDbuLHu37ZdI4p8MyW8M4zJ02xMPLg5DA=="
+ "sig": "Q578yay/07O5sXM/W8YiM9jIUuzQBM8KLcGTwSJHCnwJdpKcbvPkhBf+t6jqTTrK3Hlwhoy7EGQEZWW0NHYaDg=="
 }
