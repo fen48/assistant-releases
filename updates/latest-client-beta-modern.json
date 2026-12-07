@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.125",
- "file": "assistant-client-2.5.125-legacy.asb",
- "sha256": "eb080996ffcce06a9ae4cadab5796d83da58365c8f06c1491a328705c98f340b",
- "size": 1260943,
+ "version": "2.5.126",
+ "file": "assistant-client-2.5.126-legacy.asb",
+ "sha256": "213238d8fb496b473c25392be840dd6f366ed2b77170f9ce8874e1bb8ed37c27",
+ "size": 1265241,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Правая колонка как в Telegram: если задачу или заказ открыли из списка, в шапке есть «назад» (и Esc) — возвращает к списку. Связанные заявки в карточке заказа открываются по нажатию.",
- "date": "2026-12-07T10:36:26.001Z",
+ "notes": "Пока тянете карточку — внизу доски лоток действий (как в Битрикс24). Заказы: «Успех», «Неудача», «В другую воронку». Задачи: «Передать», «Сделано», «Провалено». Заявки: «Успех» и «Отказ». Не нужно тащить карточку в конец доски.",
+ "date": "2026-12-07T10:51:20.364Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "5mvJLOhqO0WDSe0QxdOXPVNFSMRDD3WZxiIaZPUSB/W/j2EzRm2vm0iuEBr/5RSTAEcW9Ca9XroNHvX8X+pXCg=="
+ "sig": "3IibC/cpfDk5d012RxPO66TJXDIcErDz5D5CAgj18zGT0hkc+URJiXAxVILvC7amcx3iSo+eNYD5VVDsdEDkDw=="
 }
