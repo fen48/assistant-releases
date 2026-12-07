@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.131",
- "file": "assistant-client-2.5.131-legacy.asb",
- "sha256": "4f1c0eec60a1fc5ead619d3cfa0fe4fe911e911cbf21e6019563923ee986aebc",
- "size": 1294482,
+ "version": "2.5.132",
+ "file": "assistant-client-2.5.132-legacy.asb",
+ "sha256": "f03dc8c0ded445c848c4fa59dab4edd186f2655c28e17aca0640c568ac997294",
+ "size": 1295077,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Цепочка правил воронки: заказ, перенесённый одним правилом, сразу переносит следующее (раньше блокировалось на 10 минут). Перенос, который не получился (требования колонки, ждёт 1С), правило повторяет само; застрявшие заказы сервер перепроверит при запуске.",
- "date": "2026-12-07T12:02:16.545Z",
+ "notes": "Позиции заказа видны сразу: если из 1С строки ещё не пришли или в документе пусто — показываются позиции заказа из Маяка, и по ним можно ставить отметки наличия. Когда 1С пришлёт свои строки, отметки перейдут на них сами.",
+ "date": "2026-12-07T12:26:18.770Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "GDGMDMhoHv5x8Rdln4+kXXftKbY8QMi+AT5c3LLVyW77H1nDqs5qNHCdQrD6VsppcE93NblHm74dHuYDRwCUDg=="
+ "sig": "gXSTvTPvBUdvsLBF7692eVgFYqnAPckM6aXdTqHmluSUSSpEkNqXjMZuk6fk35Wn1Ve98WErm5Y6E0qRlpF5AQ=="
 }
