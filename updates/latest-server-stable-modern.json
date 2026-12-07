@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.144",
- "file": "assistant-server-2.5.144-legacy.asb",
- "sha256": "0c27d40062d46afb5d2e282741a7c62c80aa25f2dc07b0d108d36d4d01176d14",
- "size": 2422658,
+ "version": "2.5.145",
+ "file": "assistant-server-2.5.145-legacy.asb",
+ "sha256": "f7139a2d9287fa7ca6532b6ac6bd256af0b66408dc259c6f5bd7633d28e5f0cf",
+ "size": 2422877,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "При открытии заказа, клиента, КП и окна требований Маяк больше ничего не запрашивает у 1С: позиции заказа и договоры клиента — кнопкой «Обновить из 1С», остальное — периодическим обменом",
- "date": "2026-12-07T18:44:31.189Z",
+ "notes": "Контакт в чате: рядом с именем — его компании, нажатие открывает карточку компании. В панели — «контакт → компании → юрлица»: выберите юрлицо, на которое пойдут заказы и задачи из чата; юрлицо в компанию добавляется прямо отсюда. Компанию можно создать просто по названию. Исправлена ошибка «Компания не найдена»",
+ "date": "2026-12-07T19:11:40.365Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "bY7fjImU02hkQjPHJxbog+iRYypAKq8KkpugzDxvHYMNfqthf9uNMGmOusfNJu+V4rkgx6KEgd+PhRpH6of6Ag=="
+ "sig": "IW+2K2WlLXeE+XFS62g90+gezhTdb829nMGHGpnrP40uvlAb8mLY2+mzXSV/LPimC+76MVaGW+buN8Ru5TGmAQ=="
 }
