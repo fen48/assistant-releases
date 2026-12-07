@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.148",
- "file": "assistant-admin-2.5.148-legacy.asb",
- "sha256": "00749ba6d82cfddde88ece9d43219db1fa1aaaf4fc04d29d68fedc1ff81aa0cd",
- "size": 819744,
+ "version": "2.5.149",
+ "file": "assistant-admin-2.5.149-legacy.asb",
+ "sha256": "2de3b51017ec39f571e4c1d02c47b2c329e6e5b0465075636b6ed627c4966bd2",
+ "size": 819803,
  "minRuntime": "22.3.27",
- "notes": "Подбор товара в заказе переделан: только номенклатура 1С; строки как в Telegram — цена и остаток сразу, нажатие добавляет товар; склады выбранного товара — карточкой внизу; позиции заказа, скидка и итог — компактнее",
- "date": "2026-12-07T19:49:25.816Z",
- "sig": "DPfFQ1MfHTzha3FXXhkMs0xLPmehPURtool+lBWCxKMCP0eK4lYn/oF7NmuAWHcWB0jx+gzCtZlnEA2QuOAoAA=="
+ "notes": "Подбор товара: нажатие на товар показывает остатки по складам в закреплённой карточке внизу, в заказ — кнопкой «+» справа, количество — там же",
+ "date": "2026-12-07T19:56:07.697Z",
+ "sig": "xgiuV5Ar9KtIUaA8HGNvR53ZAnsC8q20kLIWYF9FRkfsl2QaSHjvtN/tbR8Kq6aQlYxeMnFg54yFGsavtAyyCA=="
 }
