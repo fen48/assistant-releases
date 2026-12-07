@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.155",
- "file": "assistant-client-2.5.155-legacy.asb",
- "sha256": "55a590717669d960b52f610b376e62863dcd6e8c30dc57aba6a0f0ef6e67c20a",
- "size": 1347151,
+ "version": "2.5.156",
+ "file": "assistant-client-2.5.156-legacy.asb",
+ "sha256": "c39a3ae5ae5e528c5e2c1a42155f9fd8fe921436efe2c1863261151601397bc2",
+ "size": 1347323,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Полоса компаний сразу и вкладки Ещё",
- "date": "2026-12-07T21:36:27.792Z",
+ "notes": "Общий контур карточек в стадии воронки",
+ "date": "2026-12-07T21:56:12.061Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "BfRahNuRXHJNz1wJLPxUTiHKYTMp8aoeoDDKwsL3S7fdE1DMvJH5LGfXfkuW7khgf9EhrFSalM5J1HDJh8p9Cw=="
+ "sig": "XB6uF8kncp0G80qYJgwkXMl4ZkB2OfMgD9Z2CWsB51WLSwVfFGnAe6v2tLhghVQOT17NABcsVB7VIZt13LFmBA=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.155",
- "file": "assistant-admin-2.5.155-legacy.asb",
- "sha256": "59c8186790f2235bd26ff96584d5b46b5512e5b6cf2ea7fcc855f630e0c77954",
- "size": 821560,
+ "version": "2.5.156",
+ "file": "assistant-admin-2.5.156-legacy.asb",
+ "sha256": "dd0eb32b1124dc90ae0116079736940f5c5c7d11b18e241e87860e736d0b2a31",
+ "size": 821842,
  "minRuntime": "22.3.27",
- "notes": "Полоса компаний сразу и вкладки Ещё",
- "date": "2026-12-07T21:36:35.153Z",
- "sig": "pT37wz7TcD4gVFvmb3JPlG+GOFKywjNBRNto8QQ/4Ozf4OP+2lNfHZqiUPSAT7sehQv0tzpUE4F3gxWvMoSXCw=="
+ "notes": "Общий контур карточек в стадии воронки",
+ "date": "2026-12-07T21:56:19.319Z",
+ "sig": "5s5uXWdrY5aPiubUghx1o1AbP63TMu90ELyGKHDmFt74Hy/KdzI3i6Y324KcpXp4iz9gElFntwuAiOUjscthDA=="
 }
