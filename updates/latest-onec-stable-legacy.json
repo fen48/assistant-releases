@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.25.0",
- "file": "assistant-onec-1.25.0.asb",
- "sha256": "121816ce2c32142f038a02eaf4555ee841fd812f813a23191cfbcc4eca1a515e",
- "size": 109432,
+ "version": "1.26.0",
+ "file": "assistant-onec-1.26.0.asb",
+ "sha256": "f21ee75e390cd96306ebcfe925026449ecf8216ccb56ed022a9c100da6386f7b",
+ "size": 110716,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Остатки по складам для Маяка: свободно, всего и резервы под заказы покупателей (номер, клиент, ответственный); периодически и по запросу; товар из Маяка — по ссылке номенклатуры, склад — в строку заказа",
- "date": "2026-12-07T17:15:55.383Z",
+ "notes": "Цены и виды цен — в Маяк с выгрузкой номенклатуры; из Маяка — вид цен заказа, ручные цены и общая скидка в строках",
+ "date": "2026-12-07T17:27:04.387Z",
  "v": 2,
- "sig": "NxWbSkpCOnFvL36e0izpGZ8j0d2yY4UGkywvhKCyKkpD+m0L1MHMBG3oA/8g1oMAcnx+YdC4zZ41xEiiUVZvCw=="
+ "sig": "h9uesfV+sXfehB+8fKr6n8pEXP4mpEUIPWfilrl4M1gJHjRKs/jpUqbUZPeA0vo48r+jh9l8dVwjkwubHZCZAg=="
 }
