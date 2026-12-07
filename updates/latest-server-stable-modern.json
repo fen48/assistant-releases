@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.121",
- "file": "assistant-server-2.5.121-legacy.asb",
- "sha256": "382a4c9479024ff946b718055110f20ffe1ce39c48b2fede2fe15c9037f189e3",
- "size": 2373690,
+ "version": "2.5.122",
+ "file": "assistant-server-2.5.122-legacy.asb",
+ "sha256": "c9cf120d1bb6ea214c098f89453e50f18837c71a161bbf3788df4c20c6a97801",
+ "size": 2374231,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Матовое стекло в карточке заказа на общей подложке воронки.",
- "date": "2026-12-07T06:50:38.350Z",
+ "notes": "Ответственный в заказе Маяка: можно сменить, новому ответственному приходит сообщение, после выгрузки он же становится ответственным в 1С. В задаче «Исполнитель» теперь «Ответственный», автор показан как «Поставил».",
+ "date": "2026-12-07T08:45:19.175Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "I3reJvbfmh6C7GHPjZKTj+4mqJDkXYRGn5PdbSEMT7w0eSXt7XoOeA1ReCfgGuEuLrQlVogc2rAd+pkQSSr1Dw=="
+ "sig": "jRHCr+85NNS+PcVnFofHf0Bsj3dqWxARTmXwFj0xnXHzWSOKB3k/lTDtnna4iaZ2SjmJYiDETr3l0fQWj8TEBQ=="
 }
