@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.132",
- "file": "assistant-server-2.5.132-legacy.asb",
- "sha256": "2f3ab69fb15ebbe64e378d22c29effce5ff206f5a7c6ab0b37c1ce8ac25bfbb4",
- "size": 2394255,
+ "version": "2.5.133",
+ "file": "assistant-server-2.5.133-legacy.asb",
+ "sha256": "05c802ab87871b3ef5ba1243a28e6266ce00686d86535828ea984978be14eaf9",
+ "size": 2395185,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Позиции заказа видны сразу: если из 1С строки ещё не пришли или в документе пусто — показываются позиции заказа из Маяка, и по ним можно ставить отметки наличия. Когда 1С пришлёт свои строки, отметки перейдут на них сами.",
- "date": "2026-12-07T12:26:23.538Z",
+ "notes": "Отметки наличия ставятся всегда, без ошибки «Позиция изменилась»: позиция приходит вместе с отметкой и сопоставляется по названию и количеству — и в заказах Маяка, и в заказах 1С.",
+ "date": "2026-12-07T12:40:44.153Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "ecivkwRa8ef8GpyF8vDg86ypoxCCImZ4ckUI1N6lSqzBCD1O9Ld+bIfzy7aahQr7NhtEpIaFqF+KS50Qsg2RAw=="
+ "sig": "DTIfp8MrxMS3qq8WMOhIxId5FhU3Vja/YNmBGBOvWgsN21rXPo4Gr5uIqIm4QR07ZmNUlaah1pULXnX5Y5m1BA=="
 }
