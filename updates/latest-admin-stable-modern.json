@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.157",
- "file": "assistant-admin-2.5.157-legacy.asb",
- "sha256": "0c762e6c4ec7ad095a3df26c19f43f80f08b35eb86ed98d735d3ea15fb99358a",
- "size": 821621,
+ "version": "2.5.158",
+ "file": "assistant-admin-2.5.158-legacy.asb",
+ "sha256": "5da83beb3a5cbe9daa9eb62eb2355cd0ff4178d14f7a3f0ad22fd65560965074",
+ "size": 821682,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Обводка только у связанных заказов, статусы внизу",
- "date": "2026-12-07T22:07:20.683Z",
+ "notes": "Обводка стадии по linkFid, без карточных рамок",
+ "date": "2026-12-07T22:16:57.783Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "qJYKoIhxgQyRv1qX49uALs53dvPp9RaX3SW2sHi0KE2nl9n7Z7W+sPBM2amLzF+k7jC6249Tu+ObtCb5Zb+PBQ=="
+ "sig": "D8trA4L/gKZzEo1i36ZIEy99ReqNHTNnGk/cLmUVkWwpkSfBI2F/wPf5VCgZijfB/XZEpqIWvh0ZJlbLjY+ICA=="
 }
