@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.153",
- "file": "assistant-admin-2.5.153-legacy.asb",
- "sha256": "558af9e85e272f391ee4db3ffa26828c49f9dfcc638a7e84c0b36644c34e70b4",
- "size": 820332,
+ "version": "2.5.154",
+ "file": "assistant-admin-2.5.154-legacy.asb",
+ "sha256": "011c1ef80c07604af489e7bd72bff777a43295cb6a96f350b0fbf0f768fe9e33",
+ "size": 821305,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Чаты: один контакт — одна переписка, юрлицо выбирается при создании заказа из юрлиц компаний контакта; переписки можно сгруппировать по компаниям — компания открывается как группа с темами в Telegram; открытая папка не сбрасывается при переходе в чат",
- "date": "2026-12-07T20:39:46.949Z",
+ "notes": "Вкладка Компании в списке чатов",
+ "date": "2026-12-07T21:25:48.093Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
+  "waived": "Electron"
  },
  "v": 2,
- "sig": "BXcWWZjmjt17Gs7hW73VeGyO7i8ft+H3dRMCHrsBny8/3dfQTYJafImJXyWAIg89C3rilAyXTwGZT9/eA7PtDQ=="
+ "sig": "se9NNRO9Puwu1YnU0c9fnEktSBst6ugD7WS2uYxBd2u2DQe2eO99rM5WPF7RZHvyS41RICsNhfm6KS7aY3rdBw=="
 }

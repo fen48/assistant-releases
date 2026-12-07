@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.153",
- "file": "assistant-client-2.5.153-legacy.asb",
- "sha256": "35921ed0b0677d6eeb7815b6bbfdba6d68fd74602b36bfaedf3a72c6bf27e266",
- "size": 1345416,
+ "version": "2.5.154",
+ "file": "assistant-client-2.5.154-legacy.asb",
+ "sha256": "54209d392e86621a69fc00fa43cc0bbfbc7d52bcddd33d16940cd75c3474692f",
+ "size": 1346444,
  "minRuntime": "22.3.27",
- "notes": "Чаты: один контакт — одна переписка, юрлицо выбирается при создании заказа из юрлиц компаний контакта; переписки можно сгруппировать по компаниям — компания открывается как группа с темами в Telegram; открытая папка не сбрасывается при переходе в чат",
- "date": "2026-12-07T20:39:42.914Z",
- "sig": "KqzyDUN5+cRBXPiKfuXUFF+/DalMvsd7cR1y/fGK3AKPFmL+TaMMpfggdeV+gaXZx8xEvIySryptdgnE+zbuAA=="
+ "notes": "Вкладка Компании в списке чатов",
+ "date": "2026-12-07T21:25:40.633Z",
+ "sig": "n903zTymP7wJwN7TcSewPaFYtvFEbWQNM15ylgBt2vy7UZngM6je4KN285hH+dEMjJ41Vfdn1qOVV5/8/lbkDA=="
 }
