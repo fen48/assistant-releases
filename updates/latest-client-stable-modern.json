@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.145",
- "file": "assistant-client-2.5.145-legacy.asb",
- "sha256": "55144b3566f586935fc88c0696e3c56836b7beaf43b8d96f34716c86e74cdc3d",
- "size": 1329850,
+ "version": "2.5.146",
+ "file": "assistant-client-2.5.146-legacy.asb",
+ "sha256": "fc57bc3ede41a491cbbe2d220aff26dea4bf6937acf516f48151723f903b756a",
+ "size": 1331230,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Контакт в чате: рядом с именем — его компании, нажатие открывает карточку компании. В панели — «контакт → компании → юрлица»: выберите юрлицо, на которое пойдут заказы и задачи из чата; юрлицо в компанию добавляется прямо отсюда. Компанию можно создать просто по названию. Исправлена ошибка «Компания не найдена»",
- "date": "2026-12-07T19:11:35.320Z",
+ "notes": "Подбор товара в заказе: сразу видно, загружена ли номенклатура 1С, есть ли цены и остатки (и что сделать, если нет); у «Часто заказывают» — остатки по складам и цена по выбранному типу; без дублей с результатами поиска",
+ "date": "2026-12-07T19:20:49.591Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "LpAX3bUqCmopmUwWCaAh+mlsBsZMEAFT7uMaQXVzcaewGF6QGGtIBditW5WDNvMMgIkxdVk2e2K7LXbKeuWoCw=="
+ "sig": "w89MER3dh3dNpfx5wCbULBmggJkfAZ1yf6MM7Ts7b3M1ZqHCfN5hP3eh8Oc69CJ3wdMuph7b4kJ1IGvtaRBkBw=="
 }
