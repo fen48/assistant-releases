@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.156",
- "file": "assistant-admin-2.5.156-legacy.asb",
- "sha256": "dd0eb32b1124dc90ae0116079736940f5c5c7d11b18e241e87860e736d0b2a31",
- "size": 821842,
+ "version": "2.5.157",
+ "file": "assistant-admin-2.5.157-legacy.asb",
+ "sha256": "0c762e6c4ec7ad095a3df26c19f43f80f08b35eb86ed98d735d3ea15fb99358a",
+ "size": 821621,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Общий контур карточек в стадии воронки",
- "date": "2026-12-07T21:56:19.319Z",
+ "notes": "Обводка только у связанных заказов, статусы внизу",
+ "date": "2026-12-07T22:07:20.683Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "2/YNrfNUsJ0F2Z4Ihik2ndCJYHZpd9zEjdkZeiWnTBTC62OH3lSKmguhe8VONmGjiATZRWeph09bTjolqBd8DA=="
+ "sig": "qJYKoIhxgQyRv1qX49uALs53dvPp9RaX3SW2sHi0KE2nl9n7Z7W+sPBM2amLzF+k7jC6249Tu+ObtCb5Zb+PBQ=="
 }
