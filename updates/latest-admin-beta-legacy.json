@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.158",
- "file": "assistant-admin-2.5.158-legacy.asb",
- "sha256": "5da83beb3a5cbe9daa9eb62eb2355cd0ff4178d14f7a3f0ad22fd65560965074",
- "size": 821682,
+ "version": "2.5.159",
+ "file": "assistant-admin-2.5.159-legacy.asb",
+ "sha256": "4989ca4cbc521fa2daf4a8e568076846aeeeda85bf6af4d3a94ade3c50d8dca1",
+ "size": 821683,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Обводка стадии по linkFid, без карточных рамок",
- "date": "2026-12-07T22:16:57.783Z",
+ "notes": "Незаведённый чат без чужой компании и заказов",
+ "date": "2026-12-07T22:24:46.486Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "gIt7BC//prEikLHZ9v+rxmwY1w5zdfl/DOp5Z7WazezyZKcqlX94lOvamXIlImWwSm8cEyFZomwsqydcrc9XBg=="
+ "sig": "XdzWEc0SO6nSYZXfF80cFI1ZAsByG0tnYCdH4at3zeoYQFC6sXQFY6a8yPFrbwQDY4llDokjmuaqbdZdqSfkDg=="
 }
