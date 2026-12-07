@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.148",
- "file": "assistant-client-2.5.148-legacy.asb",
- "sha256": "d696048b1fe2cbc25bd5f7a951cc260bde05b145c26c08e51dc376673dfbd5c6",
- "size": 1335400,
+ "version": "2.5.149",
+ "file": "assistant-client-2.5.149-legacy.asb",
+ "sha256": "00abd6b98891f171b9017b7f908fae439424cab49f208a32a865ddd93809b6b5",
+ "size": 1335637,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Подбор товара в заказе переделан: только номенклатура 1С; строки как в Telegram — цена и остаток сразу, нажатие добавляет товар; склады выбранного товара — карточкой внизу; позиции заказа, скидка и итог — компактнее",
- "date": "2026-12-07T19:49:22.012Z",
+ "notes": "Подбор товара: нажатие на товар показывает остатки по складам в закреплённой карточке внизу, в заказ — кнопкой «+» справа, количество — там же",
+ "date": "2026-12-07T19:56:03.886Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "zFv/KGpAwI1gTMTI0ZVZWo6CeqaC01sek+hhagCr/kDjBZ0TXPDYPlB97QxAXaWoE2IQStuJxno7OVraGDmWCw=="
+ "sig": "knl3FakKdqD0KZmgxKaXQ1/0XKFt1S+fOyszuCHPQalYKlWj+c8pyffisaosEta8iffYhbsE/zCDaf1Hj+t8Cg=="
 }
