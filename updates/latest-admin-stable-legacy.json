@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.151",
- "file": "assistant-admin-2.5.151-legacy.asb",
- "sha256": "0f66304b20fe7e5f1d9da1aafa210c795596fc8289f56c2ebb427b82a165372e",
- "size": 819885,
+ "version": "2.5.152",
+ "file": "assistant-admin-2.5.152-legacy.asb",
+ "sha256": "58dfc2b6d741877aa1dc3726b525ae1693bbf9705b6acc6386f6b4d934d888e9",
+ "size": 819997,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Чат: компания и юрлицо открываются в той же панели справа — юрлица, контактные лица, заказы и задачи, условия работы, «сделать текущим»; кнопка «назад» возвращает к контакту",
- "date": "2026-12-07T20:16:39.964Z",
+ "notes": "Чат: новое юрлицо компании создаётся окном прямо из переписки — реквизиты, ответственный, «сделать текущим для чата»; после создания открывается в панели",
+ "date": "2026-12-07T20:27:15.289Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "mr3XffIq+PfesJnPQNAffuFfQe4py7on+ZlC31N7412f4c4h8/TY963LNiTvD6LixdGlqm1vBU6oQ/kOnmAqAA=="
+ "sig": "ObkKj+NIavsSqPHo4Um6TLwJjE/kSEZA3x8iYRPRM0DnPCEEt9BJRsZBaFq+ecnfX2ebDgFY+A5tJ8WU9ufBCQ=="
 }
