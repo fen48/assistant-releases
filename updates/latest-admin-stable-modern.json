@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.146",
- "file": "assistant-admin-2.5.146-legacy.asb",
- "sha256": "3b912696efdd98de255efc6056afb1c7cf3440cbb65bc7a3cbebd45ebd478636",
+ "version": "2.5.147",
+ "file": "assistant-admin-2.5.147-legacy.asb",
+ "sha256": "efeba5d9e4cbf6c60633b23bd8c9fba020e8ed15d3a2374f5950eb71c2b00a9c",
  "size": 817630,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Подбор товара в заказе: сразу видно, загружена ли номенклатура 1С, есть ли цены и остатки (и что сделать, если нет); у «Часто заказывают» — остатки по складам и цена по выбранному типу; без дублей с результатами поиска",
- "date": "2026-12-07T19:20:53.669Z",
+ "notes": "Подбор товара: позиции прошлых заказов находятся в номенклатуре 1С по коду, артикулу или названию — с остатками и ценами; после обновления расширения до 1.26 номенклатура один раз перезагружается вместе с ценами; понятнее, почему нет цен",
+ "date": "2026-12-07T19:32:41.718Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "n0vf60mAWLokl5CF5tAbwLsBWjQwWpQFGw1te1+LP/OnHQVIpcdm5YOtmQKdrcdTlMoUNCmhfdPD12DsamKJBA=="
+ "sig": "CIXJ7ZuKxo1VzjgbwFQ3ESLcq0BNwS+ZATtLuS0qZ60Fmox0knf8zAcxNoyYKH67jft1ltCaXu64v0RMkkY8DQ=="
 }

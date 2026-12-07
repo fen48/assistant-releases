@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.146",
- "file": "assistant-server-2.5.146-legacy.asb",
- "sha256": "aaa3433075e0e6b12869fff4f3222f2fac4f6ece10879f2ac4c0ab8b0d204ac0",
- "size": 2423657,
+ "version": "2.5.147",
+ "file": "assistant-server-2.5.147-legacy.asb",
+ "sha256": "00d8308d408f74948cb22c07422c760a7eb7b9bc85fe49d2175cabfb04a4223e",
+ "size": 2424639,
  "minRuntime": "22.3.27",
- "notes": "Подбор товара в заказе: сразу видно, загружена ли номенклатура 1С, есть ли цены и остатки (и что сделать, если нет); у «Часто заказывают» — остатки по складам и цена по выбранному типу; без дублей с результатами поиска",
- "date": "2026-12-07T19:20:54.730Z",
- "sig": "99Pmqk1y+jCbQMY4OFem0SjUpBdGgfMAh70BYv1eO4hFXR8iMHYII+dOjwEc2/4IDZFl1cyM368Ynas/igIKDw=="
+ "notes": "Подбор товара: позиции прошлых заказов находятся в номенклатуре 1С по коду, артикулу или названию — с остатками и ценами; после обновления расширения до 1.26 номенклатура один раз перезагружается вместе с ценами; понятнее, почему нет цен",
+ "date": "2026-12-07T19:32:42.677Z",
+ "sig": "XWjb9/GySY1anO1QrlK8x4oSc9HgeKAh0vWIWJgglPg32B7zC1liV4CuJGP8PCMspeVsHEmqVQnH6WIqX1fRBQ=="
 }
