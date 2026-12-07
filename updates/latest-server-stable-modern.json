@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.126",
- "file": "assistant-server-2.5.126-legacy.asb",
- "sha256": "3d95a995d740ea0a26f0019a4c771395ceae935cb5b6bf5db8edf7832bed869a",
- "size": 2377022,
+ "version": "2.5.127",
+ "file": "assistant-server-2.5.127-legacy.asb",
+ "sha256": "dab0117ed6c7e1293f80a49ea0738450b59dea3ef0ca4a05f458f9612ec361a4",
+ "size": 2377023,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Пока тянете карточку — внизу доски лоток действий (как в Битрикс24). Заказы: «Успех», «Неудача», «В другую воронку». Задачи: «Передать», «Сделано», «Провалено». Заявки: «Успех» и «Отказ». Не нужно тащить карточку в конец доски.",
- "date": "2026-12-07T10:51:25.216Z",
+ "notes": "Правила «как только выполнятся условия»: при сохранении программа сама считает, сколько заказов уже подходят, и спрашивает — перенести их сейчас или ждать только новых изменений.",
+ "date": "2026-12-07T11:00:37.083Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "G+bQSGRj3cd9bD4/j1mQ3Tvsa0SHaFBmT2IajzHjxuz6IYb61VtK+bZnNtW0yaiTOG23Slmbh/iTLLaA/BuHDw=="
+ "sig": "0yEerTaYuH7plBkXqjlfXa5MtVvZZqipDChLz/AbhzzDBk8CvIIzFbq4TZwrEiGSPDa8UxnAyuCe7zBYVbHNDg=="
 }

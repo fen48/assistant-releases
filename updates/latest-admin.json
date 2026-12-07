@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.126",
- "file": "assistant-admin-2.5.126-legacy.asb",
- "sha256": "dbf0c8b3d9bef49734f0eb73d6a3f613be00c761ff73cb5912aa20c36e5d5000",
- "size": 811320,
+ "version": "2.5.127",
+ "file": "assistant-admin-2.5.127-legacy.asb",
+ "sha256": "fe82d1af8beeaf7ebf5fff2317aaa557dbc36e59a7849fce019905053d2a20bb",
+ "size": 811470,
  "minRuntime": "22.3.27",
- "notes": "Пока тянете карточку — внизу доски лоток действий (как в Битрикс24). Заказы: «Успех», «Неудача», «В другую воронку». Задачи: «Передать», «Сделано», «Провалено». Заявки: «Успех» и «Отказ». Не нужно тащить карточку в конец доски.",
- "date": "2026-12-07T10:51:24.300Z",
- "sig": "8bTpuzjiPAh9vyNOYo5/oe5ffRxRZm8m0u1Wzkgau3dsILx0lW0+rDAGfStQnwoyKN9WdgEZoA8zvPTVoNt6Bg=="
+ "notes": "Правила «как только выполнятся условия»: при сохранении программа сама считает, сколько заказов уже подходят, и спрашивает — перенести их сейчас или ждать только новых изменений.",
+ "date": "2026-12-07T11:00:36.065Z",
+ "sig": "YY8m+4wPybb8wkqKn2FoQF/zgaELeaJ8UzzDBBvXgX9Sn1IOLiWwT99p/n3Wqoa4UXoWL+DYNuUoVvWMsBFeAg=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.126",
- "file": "assistant-client-2.5.126-legacy.asb",
- "sha256": "213238d8fb496b473c25392be840dd6f366ed2b77170f9ce8874e1bb8ed37c27",
- "size": 1265241,
+ "version": "2.5.127",
+ "file": "assistant-client-2.5.127-legacy.asb",
+ "sha256": "5c3470eb4ef5fa11dc150b6c86f2d4e7e43862a1da08e5ff753f8af0905f2626",
+ "size": 1266101,
  "minRuntime": "22.3.27",
- "notes": "Пока тянете карточку — внизу доски лоток действий (как в Битрикс24). Заказы: «Успех», «Неудача», «В другую воронку». Задачи: «Передать», «Сделано», «Провалено». Заявки: «Успех» и «Отказ». Не нужно тащить карточку в конец доски.",
- "date": "2026-12-07T10:51:20.364Z",
- "sig": "Yrm1892PIvCQMsMYqkrRiyjJiyUDnVGZ6eJ4scEFvwZM9fHBEP8qmPrA6S1YVcDbdh09b4mOZ/nqUJp3V979Aw=="
+ "notes": "Правила «как только выполнятся условия»: при сохранении программа сама считает, сколько заказов уже подходят, и спрашивает — перенести их сейчас или ждать только новых изменений.",
+ "date": "2026-12-07T11:00:32.040Z",
+ "sig": "77X8xubIxBWgPY5BzOVsI5cj1MtP/Rx/W1cYmJXfax78azGZ3rdeVrhHoirwuu0vo29NpT6KXlaBdClOrYxeBA=="
 }
