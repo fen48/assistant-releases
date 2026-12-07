@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.143",
- "file": "assistant-client-2.5.143-legacy.asb",
- "sha256": "77e9a88ab38dfe6ae362eaf9bb0e9c748ac14eb713598bae6ad5b2b55eba7275",
- "size": 1329499,
+ "version": "2.5.144",
+ "file": "assistant-client-2.5.144-legacy.asb",
+ "sha256": "ec85f66823c41b0ca49ca5effe309bac21feb61fce038b5c455fbd3d2faa7a52",
+ "size": 1329672,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Цены в заказе: тип цен из 1С (Розничная, Оптовая…), цена по типу подставляется сама, её можно поправить вручную — при смене типа ручная цена остаётся (рядом видно цену по прайсу, вернуть одним нажатием). Общая скидка на заказ в %, итог со скидкой. В 1С уходят вид цен, ручные цены и скидка в строках. Цены и виды цен приходят из 1С с выгрузкой номенклатуры. Нужно расширение 1С 1.26.0",
- "date": "2026-12-07T17:27:16.825Z",
+ "notes": "При открытии заказа, клиента, КП и окна требований Маяк больше ничего не запрашивает у 1С: позиции заказа и договоры клиента — кнопкой «Обновить из 1С», остальное — периодическим обменом",
+ "date": "2026-12-07T18:44:26.344Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "Xhir8TMFvV9gN9ZYrSWNuWw9URWHStm8wI2D5u1GaxQKXh+7SDccG/Ln5NDSA8XLRSXBIbj7JMhYPdkO4o3zDQ=="
+ "sig": "NpF0OFeZLPRvUu9HkMW9G3EJ0aVK6KNwqKEiU87Fo25D1rEPjfIKKt4bN9hUeKacsMlp9U9Md8grAk6JVfS1CA=="
 }
