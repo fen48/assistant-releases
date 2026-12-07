@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.136",
- "file": "assistant-admin-2.5.136-legacy.asb",
- "sha256": "f3c1be3c65b4f41b4c0f6304260286016cf9545de255352af5b0b87bbc47fd24",
- "size": 812821,
+ "version": "2.5.137",
+ "file": "assistant-admin-2.5.137-legacy.asb",
+ "sha256": "8f7e62c155562aa94e56b91e9b62228aee7840819fe6741db14c8b38665fb9f6",
+ "size": 813418,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Правила воронок работают и для заказов, ещё не выгруженных в 1С. Перенос, который не получился (требования колонки, ждёт 1С), повторяется сам. Если автоматизация не сработала — причина на карточке заказа и уведомление ответственному. В карточке заказа: «Автоматизации заказа» — что с каждым правилом и почему не сработало",
- "date": "2026-12-07T13:10:52.358Z",
+ "notes": "Панель собеседника в чате: ровные плитки действий (Звонок, Задача, Заказ, Привязать, Поиск) и матовое стекло поверх узора чата",
+ "date": "2026-12-07T15:47:23.995Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "kLiGBC1Kc6n37ERXwo9yJ6XDLBUYWfN3IebTKPCr+3NX+3guljxpiJtRX/Exm24N1v7kWc3bsMpeWrMBQdr8AA=="
+ "sig": "xfjgDl2yqvIYiNNMrf0Bsp1iUFU3YpHeBqnN8Uttbt6EKOZtAXrBfmffqH8rFIIDzm3dHAQ8L+lrk+j8Ctm2Bw=="
 }
