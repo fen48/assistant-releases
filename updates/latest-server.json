@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.123",
- "file": "assistant-server-2.5.123-legacy.asb",
- "sha256": "d800be80de88ca55df5e78ff33e0b3bb433c3bce2ff740d27478b1fdaa8917c4",
+ "version": "2.5.124",
+ "file": "assistant-server-2.5.124-legacy.asb",
+ "sha256": "8b744570d83eea98841a5f9171d1bbcf8e51fcddf4a9d09876296a95fc89e1da",
  "size": 2377023,
  "minRuntime": "22.3.27",
- "notes": "Уведомления в чате: назначили ответственным, наблюдателем или согласующим задачи или заказа — карточка в личке, открывает задачу или заказ справа. Панель справа в чате: у клиента — долг, открытые заказы и задачи, звонки, файлы; у сотрудника — общие задачи, заказы и группы.",
- "date": "2026-12-07T09:30:20.925Z",
- "sig": "Rxm6ee0ELDAqVgIPYLfqV8h5/sq8CnC2OyPnHV5GSBiFmP0KxnrY8UU5Ku9wRjJjLaqRqziS0yhaHs3eiJA7Bg=="
+ "notes": "Исправлен белый экран после отправки сообщения клиенту, у которого несколько мессенджеров. Если экран всё же не отрисуется — вместо белого окна сообщение и кнопка «Повторить».",
+ "date": "2026-12-07T09:47:16.837Z",
+ "sig": "gecC/n654jPUIDBW8spAK5g9WAE2Q+xY/Xt23kHXBTYgebVJGK+uoR3nV7U6brgAqdOEMMhensMJIlIVMoXRAQ=="
 }
