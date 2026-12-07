@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.127",
- "file": "assistant-admin-2.5.127-legacy.asb",
- "sha256": "fe82d1af8beeaf7ebf5fff2317aaa557dbc36e59a7849fce019905053d2a20bb",
- "size": 811470,
+ "version": "2.5.128",
+ "file": "assistant-admin-2.5.128-legacy.asb",
+ "sha256": "576dc013698967cc0a2a3685a136e42ed67afda6c2ed3409da9ea928f3fecb68",
+ "size": 812506,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Правила «как только выполнятся условия»: при сохранении программа сама считает, сколько заказов уже подходят, и спрашивает — перенести их сейчас или ждать только новых изменений.",
- "date": "2026-12-07T11:00:36.065Z",
+ "notes": "Наличие товара: в позициях заказа — «есть», «есть частично», «под заказ», «убрать» (с причиной). Колонкам воронки можно задать требования: оплата, наличие, поля заказа, связанная заявка — при переносе Маяк спросит недостающее. Доска «Товар под заказ»: статусы закупки, закупщик, «Поступило» → «Заказ укомплектован» в правилах.",
+ "date": "2026-12-07T11:32:11.224Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "l6eP+/8HkzgGpeTfEceDhd4u4fXuW/qf4Ws6s1zdmu2DGLY7hzI9iSLcMAN7grEGsh8sVAm7rnR6iSzcAnoTAA=="
+ "sig": "HX9OULkJavG3sDAfO+4cxqbaOZ05wZCRbcAzVGnblipi+1prAr4tdz3MBemDYJifaQ3I7FITs+FOTY6K948rCQ=="
 }
