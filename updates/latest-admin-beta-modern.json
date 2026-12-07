@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.156",
- "file": "assistant-admin-2.5.156-legacy.asb",
- "sha256": "dd0eb32b1124dc90ae0116079736940f5c5c7d11b18e241e87860e736d0b2a31",
- "size": 821842,
+ "version": "2.5.157",
+ "file": "assistant-admin-2.5.157-legacy.asb",
+ "sha256": "0c762e6c4ec7ad095a3df26c19f43f80f08b35eb86ed98d735d3ea15fb99358a",
+ "size": 821621,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Общий контур карточек в стадии воронки",
- "date": "2026-12-07T21:56:19.319Z",
+ "notes": "Обводка только у связанных заказов, статусы внизу",
+ "date": "2026-12-07T22:07:20.683Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "K22YusqR27KtmPUfrTE905V4849OsbXwKEorJf3CCUHBi7ghvpKE7qxXHUwChJUe7YxwGvfnv7WIOdAOIL2RAQ=="
+ "sig": "xGkY8efltOywE7vhpTy2LyijLwVdIV9JXJdmVe2DGdyef+S0UI9za+W7fgVU+K0CGMA+QliZ2GNv+zlSB2uoDQ=="
 }

@@ -1,17 +1,17 @@
 {
  "product": "server",
- "version": "2.5.156",
- "file": "assistant-server-2.5.156-legacy.asb",
- "sha256": "bc58537eef12fd2f3291a85ac4665c4e3d3323482b81625ff9613eb8083cb506",
+ "version": "2.5.157",
+ "file": "assistant-server-2.5.157-legacy.asb",
+ "sha256": "17bc9ec0c12786e72b0eefad1e4d7698cbb448d707d9693d6f09264478913f93",
  "size": 2441200,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Общий контур карточек в стадии воронки",
- "date": "2026-12-07T21:56:26.163Z",
+ "notes": "Обводка только у связанных заказов, статусы внизу",
+ "date": "2026-12-07T22:07:27.665Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "Hz2Cy5sMapNlleFpzpVimQ4DLNKaf+qPCV0DDqsHW/bhDteIajz8tVgKECYFEzojF1fqQzV0xDNhXebG/fhaCw=="
+ "sig": "kvHB25e66g/8NIrW1ibG+ypfRUB8jbMqMAoPsk0EvUq/QxlXuIkBNEaJaRuU3oVA2AHQLcrCdwd7H8m2rOIAAw=="
 }
