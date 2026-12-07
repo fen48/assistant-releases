@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.124",
- "file": "assistant-server-2.5.124-legacy.asb",
- "sha256": "8b744570d83eea98841a5f9171d1bbcf8e51fcddf4a9d09876296a95fc89e1da",
+ "version": "2.5.125",
+ "file": "assistant-server-2.5.125-legacy.asb",
+ "sha256": "eb38a86001b36a6826c39115520c0b1991c754c9722f475d2bdd4ec6d605137c",
  "size": 2377023,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлен белый экран после отправки сообщения клиенту, у которого несколько мессенджеров. Если экран всё же не отрисуется — вместо белого окна сообщение и кнопка «Повторить».",
- "date": "2026-12-07T09:47:16.837Z",
+ "notes": "Правая колонка как в Telegram: если задачу или заказ открыли из списка, в шапке есть «назад» (и Esc) — возвращает к списку. Связанные заявки в карточке заказа открываются по нажатию.",
+ "date": "2026-12-07T10:36:30.847Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "MVpiqlH21zjGVDU/S8W9cAUVDFFcWHwkHmgAGBoktSAqGpKw/ai1NL1jKPbI8X2ElAopA/azvBKsommgtSUdCg=="
+ "sig": "VQoUy9n34WUhnCdEXbLyVm2YYVl22hcO0K0n/RGV5/A4WkFx9z0opGiwHGUFUTrvoOEiWSEAHVXXjuSQvLXoAg=="
 }
