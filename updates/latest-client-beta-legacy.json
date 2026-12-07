@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.123",
- "file": "assistant-client-2.5.123-legacy.asb",
- "sha256": "559b853aaa3a737d4ff83eb81cf94c36038c07a3f23fa1aa54de7a453d2bf69e",
- "size": 1257346,
+ "version": "2.5.124",
+ "file": "assistant-client-2.5.124-legacy.asb",
+ "sha256": "07e66e6f4f430eac512490ba8508abaa6c9e5850dd69f7ca956d39272d641800",
+ "size": 1258099,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Уведомления в чате: назначили ответственным, наблюдателем или согласующим задачи или заказа — карточка в личке, открывает задачу или заказ справа. Панель справа в чате: у клиента — долг, открытые заказы и задачи, звонки, файлы; у сотрудника — общие задачи, заказы и группы.",
- "date": "2026-12-07T09:30:15.997Z",
+ "notes": "Исправлен белый экран после отправки сообщения клиенту, у которого несколько мессенджеров. Если экран всё же не отрисуется — вместо белого окна сообщение и кнопка «Повторить».",
+ "date": "2026-12-07T09:47:11.563Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "6VCGU2V/l0OrkcQ9PB7V2i3Zc8taW7ZZQOb0bgZeM6YgcgHtZqy/MOdYNWcRHxhD3V7mvsAaXr1AhajPGBTDAg=="
+ "sig": "EGU/QgrXY11dcG08CMVLBdSDH4lhsyct/l8bMl/vQ082BsgwN3QsTJcMIM9JHkytooNF0+jds/wdGMqp514cAw=="
 }
