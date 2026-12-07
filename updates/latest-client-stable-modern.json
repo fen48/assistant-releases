@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.120",
- "file": "assistant-client-2.5.120-legacy.asb",
- "sha256": "7c8bb53aa9384609d9b1ac8b66c19911c8b9ffb02766421160b279c91b1fdab4",
- "size": 1244780,
+ "version": "2.5.121",
+ "file": "assistant-client-2.5.121-legacy.asb",
+ "sha256": "20743616dfab0289f12b59e3f8a0e45e9a3ccd4257dc5339071563ffc5f08eef",
+ "size": 1244127,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Боковые карточки открываются рядом с рабочей областью. Меню и диалоги используют единый стиль без тени.",
- "date": "2026-12-04T05:53:05.090Z",
+ "notes": "Матовое стекло в карточке заказа на общей подложке воронки.",
+ "date": "2026-12-07T06:50:33.970Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Отдельный стенд старых Windows недоступен. Все пакеты проверены в Electron 22.3.27."
+  "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "gILpd2jXxdtzrwWQ3Pwgq+l6tEXs9V/8u44Qa4AKEGyJKd5JNwBLHX6hO4ux54d6ccMVBTu9Xe9ZGNC4+hpVAA=="
+ "sig": "cW1GtjVHOEXcHq6wDzCkVBJY0Up/oE/rCP0ItGaqQyBiJUEoBn6IN5ghOrRmq7JyOJuBAMbStE41UZeofX0SBA=="
 }

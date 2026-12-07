@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.120",
- "file": "assistant-server-2.5.120-legacy.asb",
- "sha256": "20a67d542bd2db4a349807a9f1e0b256ba26a5835fc0c11f1a3e4b24238fc799",
- "size": 2389879,
+ "version": "2.5.121",
+ "file": "assistant-server-2.5.121-legacy.asb",
+ "sha256": "382a4c9479024ff946b718055110f20ffe1ce39c48b2fede2fe15c9037f189e3",
+ "size": 2373690,
  "minRuntime": "22.3.27",
- "notes": "Боковые карточки открываются рядом с рабочей областью. Меню и диалоги используют единый стиль без тени.",
- "date": "2026-12-04T05:53:21.304Z",
- "sig": "WDOeoQ5FUt3DXhlrjN4pkJ20MAGbndv6+67x5VrNP/aPQj1w2G60chM3jjmKnPA4fgFp76bHY80xwDeSqSt7Bg=="
+ "notes": "Матовое стекло в карточке заказа на общей подложке воронки.",
+ "date": "2026-12-07T06:50:38.350Z",
+ "sig": "2TTXsMPTmo78LpvZddo7dteCtXhKtknOjc8jZtRDUPmF7TK26gOSmP+3j2A8xV3gTthczkUU2adc5oyBHrGNBw=="
 }
