@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.22.0",
- "file": "assistant-onec-1.22.0.asb",
- "sha256": "c63dd5be2bdd602356bb5b2c77485d53f09cc5643bd6b8194fb2176e25ba5619",
- "size": 98201,
+ "version": "1.23.0",
+ "file": "assistant-onec-1.23.0.asb",
+ "sha256": "a700db29ecf30778f70ccfbf6956d854f858761991c592ea53951aa44fd77d8f",
+ "size": 99735,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Позиции заказа с кодом 1С и ссылками номенклатуры (для отметок наличия в Маяке); команда «убрать позицию из заказа» (отметка «Убрать» в Маяке)",
- "date": "2026-12-07T11:32:24.577Z",
+ "notes": "Отгрузочные документы по заказу (расходные накладные, акты, счета-фактуры — УПД) для Маяка",
+ "date": "2026-12-07T11:53:38.152Z",
  "v": 2,
- "sig": "euOK+qvof8wvZkcwkbhVKIVdYX/SXUqeqoO/Qqo5eRs/EzByPyvpym5xu++kFvrisuJiuBaiAnmJ5tMDR/cBAw=="
+ "sig": "IFL5/ZvD7Jz7bIGZvrH7XXCTBj2GxyGpDj1mJRxIwfIF5rB4aiWKqJHFGn/+mjfsH/tUUTjUqoFWNWKlKnsKDQ=="
 }
