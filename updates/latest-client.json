@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.137",
- "file": "assistant-client-2.5.137-legacy.asb",
- "sha256": "12d9ff3c2820e79d7cb978483a1a5d0b757f8d64f6a536989ddb56e5b2a56c6e",
- "size": 1298382,
+ "version": "2.5.138",
+ "file": "assistant-client-2.5.138-legacy.asb",
+ "sha256": "925854e6c290b198fec32f279a17f33144c3b75de1bfbb665b225569b6d9ed1a",
+ "size": 1298488,
  "minRuntime": "22.3.27",
- "notes": "Панель собеседника в чате: ровные плитки действий (Звонок, Задача, Заказ, Привязать, Поиск) и матовое стекло поверх узора чата",
- "date": "2026-12-07T15:47:20.175Z",
- "sig": "bduNYHqyLRzqcqx9Zmg5GOWTUevgcsrbd0ChUH3QEzWQ/g04i4K10KMIreyre0n7PfiBVsrDY4Fb7cRKPCoCAw=="
+ "notes": "Правила воронок: правило срабатывает при каждом новом заходе заказа в колонку (вернули назад — сработает снова, в том числе «один раз за заход»); защита от «пинг-понга» не мешает после ручного возврата; перенос назад без разрешения в правиле — явная ошибка на заказе",
+ "date": "2026-12-07T16:05:32.981Z",
+ "sig": "bbniDAAAndH+ELdDbVyDFhQiL2VZDR66rGhO/vl6oDYmXQEn4i1qFKYdlMNZNbZWt10ZR0yNfr26F69a/mG5Ag=="
 }
