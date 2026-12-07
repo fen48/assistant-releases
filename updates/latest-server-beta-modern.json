@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.157",
- "file": "assistant-server-2.5.157-legacy.asb",
- "sha256": "17bc9ec0c12786e72b0eefad1e4d7698cbb448d707d9693d6f09264478913f93",
+ "version": "2.5.158",
+ "file": "assistant-server-2.5.158-legacy.asb",
+ "sha256": "5ff3bbbfecb2bb877aff241fb83ebbc8fece7c2c0b2c7053f5777180a8b55b88",
  "size": 2441200,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Обводка только у связанных заказов, статусы внизу",
- "date": "2026-12-07T22:07:27.665Z",
+ "notes": "Обводка стадии по linkFid, без карточных рамок",
+ "date": "2026-12-07T22:17:04.686Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "1rvT7JuOndF/gjAyXaLx3pp8pdCB/+IrTFk/+KMiHQwI9KFBw3d91+Gh3BBn154uRx/AiKpLUH5VVboNfMErDw=="
+ "sig": "okV49cp2ismjqJAm+UE8liCybV8b9w6XH6TAg2IC6se/0qEsFaf9RqXqZinTa/ghyU5+D7lSiobpH5M5Xj7SDQ=="
 }

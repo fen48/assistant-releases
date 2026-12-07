@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.157",
- "file": "assistant-admin-2.5.157-legacy.asb",
- "sha256": "0c762e6c4ec7ad095a3df26c19f43f80f08b35eb86ed98d735d3ea15fb99358a",
- "size": 821621,
+ "version": "2.5.158",
+ "file": "assistant-admin-2.5.158-legacy.asb",
+ "sha256": "5da83beb3a5cbe9daa9eb62eb2355cd0ff4178d14f7a3f0ad22fd65560965074",
+ "size": 821682,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Обводка только у связанных заказов, статусы внизу",
- "date": "2026-12-07T22:07:20.683Z",
+ "notes": "Обводка стадии по linkFid, без карточных рамок",
+ "date": "2026-12-07T22:16:57.783Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "xGkY8efltOywE7vhpTy2LyijLwVdIV9JXJdmVe2DGdyef+S0UI9za+W7fgVU+K0CGMA+QliZ2GNv+zlSB2uoDQ=="
+ "sig": "5uYH0uXf2aYoxgB3DC6U0CFZMU5NcTUQx6RbQLS4h2XRS6UM/l5izcLFxasNGS7rhJ5eezPvDyypeimUWZkPDA=="
 }
