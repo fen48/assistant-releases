@@ -1,16 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.120",
- "file": "assistant-admin-2.5.120-legacy.asb",
- "sha256": "a1a54aa05f44aaa4da9b773f022ccd4d874105b0d90be714f32a35e5a0234d5e",
- "size": 808961,
+ "version": "2.5.121",
+ "file": "assistant-admin-2.5.121-legacy.asb",
+ "sha256": "5e204e1c65785b5c3f96df0831ab5a32c9a6bd7b51eee5053d4477ecf3303a90",
+ "size": 808443,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Боковые карточки открываются рядом с рабочей областью. Меню и диалоги используют единый стиль без тени.",
- "date": "2026-12-04T05:53:12.692Z",
+ "notes": "Матовое стекло в карточке заказа на общей подложке воронки.",
+ "date": "2026-12-07T06:50:37.686Z",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
+ },
  "v": 2,
- "sig": "K1iq9NhbBP58qdBfkZcwWPrVe8NsJxzmI+C5JiDEjNH1dl9aa0+kMOsiErrf2ec73Oul+95owRdf8jqqCb9jAg=="
+ "sig": "Ll5JpQK+fP4isGc9DDiDVQBMZkSUR8GlsUjDIKMiY03XnlyiF06BYa7kNb07xR3Q0oiLJxKvzy/2jV5KlMSJDA=="
 }
