@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.133",
- "file": "assistant-server-2.5.133-legacy.asb",
- "sha256": "05c802ab87871b3ef5ba1243a28e6266ce00686d86535828ea984978be14eaf9",
- "size": 2395185,
+ "version": "2.5.134",
+ "file": "assistant-server-2.5.134-legacy.asb",
+ "sha256": "3015d06833e568f8dbad2dcfaebe6b8ba1f190fb3aec4aabe1e7191ef92ba0ad",
+ "size": 2395790,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Отметки наличия ставятся всегда, без ошибки «Позиция изменилась»: позиция приходит вместе с отметкой и сопоставляется по названию и количеству — и в заказах Маяка, и в заказах 1С.",
- "date": "2026-12-07T12:40:44.153Z",
+ "notes": "Новый заказ: подбор ищет товары в номенклатуре 1С по названию, коду и артикулу; Enter добавляет точное совпадение",
+ "date": "2026-12-07T12:49:10.627Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
  },
  "v": 2,
- "sig": "Hl+R1v0/Ln18B46ll9H4dGrDXXRCWOb4t+ffVIyilW85hdakXXBUBLI18AzS9ASkLR/hxxoHXPu0nNbLEf/pBA=="
+ "sig": "Bpnum2Fpu9+OZaAmsqo5br2OYVDmKIBVxOmVM+KEerw5aKIXLC88ogTapjxW5CX8JvopSiP/Y/jMo5a7aXOlBQ=="
 }
