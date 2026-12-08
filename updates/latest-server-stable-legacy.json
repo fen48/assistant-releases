@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.171",
- "file": "assistant-server-2.5.171-legacy.asb",
- "sha256": "d2ce20652b177b67bf7604fdaf5cc018ee7942ebb8f6223546c294b3d8ff8614",
+ "version": "2.5.172",
+ "file": "assistant-server-2.5.172-legacy.asb",
+ "sha256": "5fd02c912f3b2db5942328407c1864df5e457bc20a3d2cf692846ccac5eb613a",
  "size": 2441610,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: таблица с артикулами, остатками по складам и резервом.",
- "date": "2026-12-08T11:29:27.343Z",
+ "notes": "Товары: тот же матовый фон и стекло, что в заказах и чатах.",
+ "date": "2026-12-08T11:34:27.521Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "IFsamh4OysBMeYHfwDE0tJUmSWA9yFBFd84xpZok5d+XUGu3T9AdJYq6bfDC25T4WoY140YVMmZDr872IKcZAg=="
+ "sig": "6gpmIjFb3vI7E171JIu7tpUNL3mDA1/hKw8QwR3iKuZQOdVl05liGfpcu+C/Dv0Dbb4lMBd62Fler4SkuTkFBQ=="
 }
