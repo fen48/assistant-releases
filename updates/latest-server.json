@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.178",
- "file": "assistant-server-2.5.178-legacy.asb",
- "sha256": "1d200d78644923ab248bd44f3c20ad64603d14822cc5afdc4cd60c8c6c652f53",
- "size": 2443945,
+ "version": "2.5.179",
+ "file": "assistant-server-2.5.179-legacy.asb",
+ "sha256": "baf7fe6399e22af53daaadc359df18a948304aefe356b39482e1007b30c6aaed",
+ "size": 2445965,
  "minRuntime": "22.3.27",
- "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
- "date": "2026-12-08T22:33:28.620Z",
- "sig": "lPClbdGDBSBjoSipQarxscvhHazMI4QFdrRAToCzxS2UTUmkjdUgdNElSMgaoUMWQ0xE/LCoR/nbunCM75ucCA=="
+ "notes": "Согласование: тип цены по договору из 1С, сравнение с заявкой",
+ "date": "2026-12-08T22:45:15.060Z",
+ "sig": "7u+I56nRRNLwuG5TdY3hfIVCIva9THWJteO0ZJ/cKiUsKxAp8TMIk3sysIsMREqXqd2Ln05QJHgSB6rJw7DzDQ=="
 }

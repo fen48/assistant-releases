@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.178",
- "file": "assistant-client-2.5.178-legacy.asb",
- "sha256": "edc186af514f94446e564c0f86a047a3afd6c3659637077371168445ff93f93f",
- "size": 1370243,
+ "version": "2.5.179",
+ "file": "assistant-client-2.5.179-legacy.asb",
+ "sha256": "1c328fbecdec1af4f9bead9d87f9e1ea49fc2daccd46b4c4e21ec652ec84bdc3",
+ "size": 1372787,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
- "date": "2026-12-08T22:33:15.091Z",
+ "notes": "Согласование: тип цены по договору из 1С, сравнение с заявкой",
+ "date": "2026-12-08T22:45:01.168Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "DDfjZr97hWAwG9KQ1IIzUo0Tk1VRk8a4R+tHTaFRi9TjTb8OwoGWEFP7vYQ4NGkj3YCcV22g5DA3zJvRn6uLBw=="
+ "sig": "0iyHM00wCmZuQAVUKtntX64k1zSk4SIdu5gJhk+JrC/5x1C+XPlNPemsVNu6Sj+J0XN9ngxKdTvzj+XkgZ0rBg=="
 }
