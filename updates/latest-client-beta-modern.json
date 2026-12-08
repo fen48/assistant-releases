@@ -1,16 +1,19 @@
 {
  "product": "client",
- "version": "2.5.162",
- "file": "assistant-client-2.5.162-legacy.asb",
- "sha256": "2a0eb6e498252dfd8ea248c4f466793784726020df8d21fe0f74a6cc83c30e61",
- "size": 1345926,
+ "version": "2.5.163",
+ "file": "assistant-client-2.5.163-legacy.asb",
+ "sha256": "18399d536d0bfffbd38dbc75f4a2797953e80c6a4541213f97c041c8224a7967",
+ "size": 1346763,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Новая компания: название и ответственный, не юрлицо",
- "date": "2026-12-08T07:07:04.717Z",
+ "notes": "В окне компании — добавить юрлицо (создание и правка)",
+ "date": "2026-12-08T07:26:21.496Z",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
+ },
  "v": 2,
- "sig": "rEUYwpaKbmBK5SpErA6vlT1onVzZY0St7EcJrIVP7c1XWXfheCFhKseN9tFArOZQf6f2enDqLDs5WOVM6dF7Aw=="
+ "sig": "qxVpvo15NHJwQ9iJuVvz6CaV4j1vQcwfZqh2ekEzQscz173Kzp4E2bIqwgiUYYDZq1qT6GTSBs6W6D+RIOyrBg=="
 }

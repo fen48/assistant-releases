@@ -1,17 +1,20 @@
 {
  "product": "server",
- "version": "2.5.162",
- "file": "assistant-server-2.5.162-legacy.asb",
- "sha256": "2a29db8f095b547d882d48f4850a9f3276cebf978a3f2c937bbde9d0f2407c4e",
+ "version": "2.5.163",
+ "file": "assistant-server-2.5.163-legacy.asb",
+ "sha256": "f24bf2fb1a0688a6fa8db77bc0f7054d6524c7a81d65c351528cc2462218d5b1",
  "size": 2441464,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новая компания: название и ответственный, не юрлицо",
- "date": "2026-12-08T07:07:19.061Z",
+ "notes": "В окне компании — добавить юрлицо (создание и правка)",
+ "date": "2026-12-08T07:26:35.970Z",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
+ },
  "v": 2,
- "sig": "ScAA8JKRMTVvm/6MWQzK8n2OWXfAnUm79QXjUb3emS/n5PBv8oinfxdF2wNT/whJBZ/aqgq6VUhjHfaD2X3lBQ=="
+ "sig": "3U/YBqj64JTiIWIaGDGd4Hj3ZnjC8MH+fmphdhRksBCyzsZg5IV43ulGbmTFiLB6UtvTBsKcYwhLOWKzxZHLDQ=="
 }
