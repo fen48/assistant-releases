@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.177",
- "file": "assistant-server-2.5.177-legacy.asb",
- "sha256": "c3900c9ec983eef0d438614c9bbcc3f06eceb17abb4ea2180075e8a1d3d02b47",
- "size": 2443880,
+ "version": "2.5.178",
+ "file": "assistant-server-2.5.178-legacy.asb",
+ "sha256": "1d200d78644923ab248bd44f3c20ad64603d14822cc5afdc4cd60c8c6c652f53",
+ "size": 2443945,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Согласование: реальная очередь и типы отклонений в правилах стадии",
- "date": "2026-12-08T22:25:11.009Z",
+ "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
+ "date": "2026-12-08T22:32:22.858Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 на этой машине"
+  "waived": "��� �⥭�� Server 2012 �� �⮩ ��設�"
  },
  "v": 2,
- "sig": "oLo0t5K2bnem65XOnnCkOCvKstOJ2APgD4R5VAd6Zh+cbLcd8CO2vccnHfnDjoEPTfILQDJ//OmqSlDVJc15Cw=="
+ "sig": "Ox/lqr/yq8oD8/14c4dcs0OnPCtx70kFo6ncaECZ05ADgkkUOLl/FUYqASl3F9WcHC0nRi9BMmt2d45SMMF1Cg=="
 }

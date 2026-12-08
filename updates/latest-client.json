@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.162",
- "file": "assistant-client-2.5.162-legacy.asb",
- "sha256": "2a0eb6e498252dfd8ea248c4f466793784726020df8d21fe0f74a6cc83c30e61",
- "size": 1345926,
+ "version": "2.5.178",
+ "file": "assistant-client-2.5.178-legacy.asb",
+ "sha256": "edc186af514f94446e564c0f86a047a3afd6c3659637077371168445ff93f93f",
+ "size": 1370243,
  "minRuntime": "22.3.27",
- "notes": "Новая компания: название и ответственный, не юрлицо",
- "date": "2026-12-08T07:07:04.717Z",
- "sig": "ONFWhRB2bHebcsUHmfrJpHms03TVfqU6B0uT8ceiHyXVuc18vJgw282Qv8/hAkNyDBQ1ABkwYnpmSXUqYZE1Dg=="
+ "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
+ "date": "2026-12-08T22:32:09.437Z",
+ "sig": "LWXaFDHilTEXM9xUVU731OvTAE/PZzc5nr7KmrSl7jEZEQwKK+QxB0V0Wq59LS9jn5w3dFW5IV6D+1cYw2iNAg=="
 }

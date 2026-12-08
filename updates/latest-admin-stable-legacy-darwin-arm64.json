@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.177",
- "file": "assistant-admin-2.5.177-legacy.asb",
- "sha256": "f7c77455ec3d23e26b9e93ab705fd1560f130f4373e3536dd10488f50ca28a39",
- "size": 823323,
+ "version": "2.5.178",
+ "file": "assistant-admin-2.5.178-legacy.asb",
+ "sha256": "ead5715d0c0e991c671adcd3f1f15138d9f54465df111e367913b6af273d71d2",
+ "size": 823553,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Согласование: реальная очередь и типы отклонений в правилах стадии",
- "date": "2026-12-08T22:25:04.096Z",
+ "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
+ "date": "2026-12-08T22:32:16.386Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 на этой машине"
+  "waived": "��� �⥭�� Server 2012 �� �⮩ ��設�"
  },
  "v": 2,
- "sig": "Y0gSjEo76DxgMCIyY+KPxw5FkcHMXSqmG5ryP7lNWhSrF+qMUE21QqS7QR4AU5B/30+NrMyr8VpMDuvjf4JlBw=="
+ "sig": "9HxIcbHfgU4viCkpUKXc8tsTzagxGCXmdjL2epEq/kMkbuoThIYCXKcju585u+pq1yV5k+YtU2abDBSnCfqnDw=="
 }
