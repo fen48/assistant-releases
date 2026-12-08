@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.174",
- "file": "assistant-admin-2.5.174-legacy.asb",
- "sha256": "be9581f2ba61a1a1a4c13d91e5aace1371c9e6fba763d3e97549f7f548b11a0d",
- "size": 823325,
+ "version": "2.5.175",
+ "file": "assistant-admin-2.5.175-legacy.asb",
+ "sha256": "edb0e70ab39cd2b3becb2607f839ae6a8f47e0b6c4e8ccd59e3f4a90212a79ed",
+ "size": 823323,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Клиент: экран Согласование в меню, поиск и мозаика карточек",
- "date": "2026-12-08T21:52:35.896Z",
+ "notes": "Согласование: кириллица UTF-8 (исправлена порча OEM/У+FFFD)",
+ "date": "2026-12-08T22:13:37.861Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "/25/IeExZjh69idKcJF8HNDKN2saq4TSVbl7ZJWyI1KocijIAFk3D4KTpliWR7uIsqA3oKeaJA1s15MyF21SAA=="
+ "sig": "dYE1Vco2U9D1e8PQ3MwB0MfGULKtcXYX7uQOipUqgpOATXWNOj+WjpKKY8B83wsg6oVkiqdCVfjqMQq8m3HTAA=="
 }
