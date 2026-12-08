@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.173",
- "file": "assistant-admin-2.5.173-legacy.asb",
- "sha256": "00efe8a6a235f8ba2d0d1f424bfee28cf186006a209401b47fe8af2dcd0b45e3",
- "size": 823326,
+ "version": "2.5.174",
+ "file": "assistant-admin-2.5.174-legacy.asb",
+ "sha256": "be9581f2ba61a1a1a4c13d91e5aace1371c9e6fba763d3e97549f7f548b11a0d",
+ "size": 823325,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
- "date": "2026-12-08T20:15:36.923Z",
+ "notes": "Клиент: экран Согласование в меню, поиск и мозаика карточек",
+ "date": "2026-12-08T21:52:35.896Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "wjQ+jVOmwF18ScBXU4Kjmb7ENLkKtHWL/VyTyAnXVj27ohETxSNIVMczZbEG63rooMZ5r/nhFVPmiK5GU+58Bw=="
+ "sig": "fqXveG6Elc5xALpMoZD6PqIR8N9VJikeiSgEmCkF4UY3h0Oz7AtP+HAOkBTORC3zuGmUtDEtyafGGffl7R8JBg=="
 }
