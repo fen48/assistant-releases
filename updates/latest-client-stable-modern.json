@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.169",
- "file": "assistant-client-2.5.169-legacy.asb",
- "sha256": "a4ea8aafd37678475a78c028db8514b5fe687a334d1f6f41dd06cd7547a1c3cb",
- "size": 1357610,
+ "version": "2.5.170",
+ "file": "assistant-client-2.5.170-legacy.asb",
+ "sha256": "03a991db1406347eccadc28125bd402e5a91b6a696d67db46285cd15d63cd32b",
+ "size": 1357498,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Клиенты: вкладки Контакты, Компании, Юрлица — поиск и «+» по вкладке, без смешанного списка.",
- "date": "2026-12-08T09:02:15.315Z",
+ "notes": "Раздел «Номенклатура» переименован в «Товары» — меню, права, настройки и подбор в заказе.",
+ "date": "2026-12-08T09:26:38.863Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "yGT0KjGnG3CW0SvFocEO48Ms+Cc/Kw8flaOKg0nWjyrRKhAVf2Ecn6/YrxGJnn4rf4Teg9tRWP2l7DCq0EI+Dw=="
+ "sig": "Ou0ktF8tWi4Tw26Wh442zGBpmFZ4is4KAsjN1mE/n8r/9Re1p9rQ9g8s5cWAMfLy6WU59CHfcLU52pVEnepsAw=="
 }
