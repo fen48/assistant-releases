@@ -8,13 +8,13 @@
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
- "date": "2026-12-08T22:32:22.858Z",
+ "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
+ "date": "2026-12-08T22:33:28.620Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 �� �⮩ ��設�"
+  "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "QCFCtdze2HBznLMEn7KRLJ3fqmriuEAJDbAiZwrvxHyx/9zrKnowi56NdlpjXgqPpTqbvs1Ndtitxz5V9B/kCA=="
+ "sig": "33HZIvOGkWnrOx1yugapERzO0bWs8N1TIOK9ZIuGOTIzTdZqISMF1Z4iQiQMqc3WPwqg1AvPbRyAEsPRWGHWDA=="
 }

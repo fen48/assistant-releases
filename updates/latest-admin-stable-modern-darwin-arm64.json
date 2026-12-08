@@ -6,14 +6,14 @@
  "size": 823553,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
- "date": "2026-12-08T22:32:16.386Z",
+ "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
+ "date": "2026-12-08T22:33:22.105Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 �� �⮩ ��設�"
+  "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "nFqualLttLa+2J4olht1TvG6o36M27q1BaGGvolFW/90El0P38F5JVUjqpmcIVLWhbBpBqfVW5uLBNfplNYyBg=="
+ "sig": "z3ZwLWGFgiNrqEqVLgHdiEmBPc9jyYPiJO3mp2vwKUY6tj8l2n34MROBdHS6q/L5f69F3x7Mw7tGmWZEVC0fDQ=="
 }
