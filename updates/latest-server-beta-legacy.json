@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.164",
- "file": "assistant-server-2.5.164-legacy.asb",
- "sha256": "9e9c4a12a63c1a5dbd2f0069fef56e574e3ec21f5f183fbda03a650a0819fa33",
+ "version": "2.5.165",
+ "file": "assistant-server-2.5.165-legacy.asb",
+ "sha256": "72b6527bc6ab20ba999b8547c9407ba6eca056de28d68aeda798a37f3c1cf790",
  "size": 2441464,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Провал в компанию из контакта — правка и юрлица",
- "date": "2026-12-08T07:35:37.925Z",
+ "notes": "Карандаш «Изменить» в окне контакта",
+ "date": "2026-12-08T07:51:31.341Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
  },
  "v": 2,
- "sig": "qFOqZtgIsCcFDVPMuEC56MnPhBSyG4oejB8Ve/uyq+DwovpL2LXrywyFEnxdWDfUInV6zeTreZiv0m63IM3PBQ=="
+ "sig": "NTzXp5YJO0L+EFHoPk/XJjJMEFfcHrYt0sRN3dMAybgmCEDosbMWA+II/v7s4xf91qcT0AZvDD2EhTQxgSSvCw=="
 }
