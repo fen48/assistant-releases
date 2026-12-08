@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.167",
- "file": "assistant-server-2.5.167-legacy.asb",
- "sha256": "8340abee54c1cdf18dbba8b53c39f12ccd0d28b354772048c9adf3271e4c4d2b",
- "size": 2441694,
+ "version": "2.5.168",
+ "file": "assistant-server-2.5.168-legacy.asb",
+ "sha256": "53e39a058e3a756903a1e3eb18868a00529ddce8cca47218a186f05c66c894a9",
+ "size": 2441695,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новый контакт из задачи и чата: имя, ник, телефон, фото",
- "date": "2026-12-08T08:26:42.775Z",
+ "notes": "Доска задач как у заказов: колонки и карточки",
+ "date": "2026-12-08T08:36:14.222Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012"
  },
  "v": 2,
- "sig": "grXSZXBYZ1GVZQ7J14Nv/WWxRBoj/F2trmbCvEwf9/3ZhAKHcehRuFYptIwRhc0AQVdQ7kmoclQH2cDKKQjLAA=="
+ "sig": "1UXyb0hOK86RDSufeuMV/9aqFVYvw2cRQBHqnn/Qh1QNu3p9ST6WlI8D3b6H85TUktGRXhkJy894w3qibNHTAQ=="
 }
