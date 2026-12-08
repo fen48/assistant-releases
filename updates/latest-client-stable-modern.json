@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.159",
- "file": "assistant-client-2.5.159-legacy.asb",
- "sha256": "01bf471a1ed0d941ec527cce5bea4c9a1ce2d4485f5b20d4f9f6faadad66946e",
- "size": 1347139,
+ "version": "2.5.160",
+ "file": "assistant-client-2.5.160-legacy.asb",
+ "sha256": "a7b2bd29b1308da6b74275971430b3c1bb9c12cbd297dcd7aac6f9175c9eb912",
+ "size": 1346189,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Незаведённый чат без чужой компании и заказов",
- "date": "2026-12-07T22:24:38.930Z",
+ "notes": "Без подстроки канала и ответственного в шапке чата",
+ "date": "2026-12-08T06:20:26.255Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "Uo3H4sspoCuMPXeb+SqUQYPoq6s0TgudWkso5WVuoGjX13YNW8SHvDxHMkYFoUAe0pPfYNoS88g8XmaWqCKnBg=="
+ "sig": "0DL3kIYOf/Y6UCEGFBT9iakM+/57wc0LRB88lHGRG2qV2dCBdDm6Xdw9mj7aZrjVBkCBGcIV5XeAqQT/4ivDCw=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.159",
- "file": "assistant-server-2.5.159-legacy.asb",
- "sha256": "08fdde3a4c350e8f2d4ca288ff5801c45a11fd8be775fd47f730d640d9086349",
+ "version": "2.5.160",
+ "file": "assistant-server-2.5.160-legacy.asb",
+ "sha256": "cf298c583d4dcb8f283c6de48195a33f8d2d46a79c287d4da14d0e38eca9273c",
  "size": 2441597,
  "minRuntime": "22.3.27",
- "notes": "Незаведённый чат без чужой компании и заказов",
- "date": "2026-12-07T22:24:53.254Z",
- "sig": "3JCmxVktQFEzq9ROEbWieLc1RwDReieWSF6SEFexa0P7kwEnqv2Nby8PqTkF4BAWzvAvyVgzJOu51MKM8ijQCw=="
+ "notes": "Без подстроки канала и ответственного в шапке чата",
+ "date": "2026-12-08T06:20:42.462Z",
+ "sig": "WBVASC+Cx2HEOHixRqszpfjaSQOE8yRGkN5GVuNd/+pBQVVECE9teR/I1HpbqPvi7J2QIMfYoLA6WSqQNuBqBQ=="
 }
