@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.165",
- "file": "assistant-server-2.5.165-legacy.asb",
- "sha256": "72b6527bc6ab20ba999b8547c9407ba6eca056de28d68aeda798a37f3c1cf790",
- "size": 2441464,
+ "version": "2.5.166",
+ "file": "assistant-server-2.5.166-legacy.asb",
+ "sha256": "6f2615d15d3a2512cf0bf9632e87596bd8034985ada441c318dc15e3bc973455",
+ "size": 2441695,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карандаш «Изменить» в окне контакта",
- "date": "2026-12-08T07:51:31.341Z",
+ "notes": "Постановка задачи: сохранение, контакт, компания, юрлицо",
+ "date": "2026-12-08T08:12:35.531Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
+  "waived": "нет стенда Server 2012"
  },
  "v": 2,
- "sig": "NTzXp5YJO0L+EFHoPk/XJjJMEFfcHrYt0sRN3dMAybgmCEDosbMWA+II/v7s4xf91qcT0AZvDD2EhTQxgSSvCw=="
+ "sig": "SpZr+xSGLLrcv5yYZczOKcC1zHK3wErx5JNRTK9dWg4/jVYq+Vi99NZ27rm6RM7RHBC6mL+2GW4YrePebziwCw=="
 }

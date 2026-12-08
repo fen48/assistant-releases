@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.165",
- "file": "assistant-admin-2.5.165-legacy.asb",
- "sha256": "330fc60be3a058cae15e6f4088e6143994338ee9d68efcb726dd9b2fa2c967ef",
+ "version": "2.5.166",
+ "file": "assistant-admin-2.5.166-legacy.asb",
+ "sha256": "1ad1a893232f71915fd96c5d24139fd6e5a2e1105dbab3f1093777e2941bd13d",
  "size": 821855,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карандаш «Изменить» в окне контакта",
- "date": "2026-12-08T07:51:24.412Z",
+ "notes": "Постановка задачи: сохранение, контакт, компания, юрлицо",
+ "date": "2026-12-08T08:12:27.835Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
+  "waived": "нет стенда Server 2012"
  },
  "v": 2,
- "sig": "2bqd5gLDOMWIV+K5dQJAcl+gVjqU9/lMdyzNH/pimGYLmChWNqwoCQKDFLfWpU+vF9Pu+jXPbR8G7l01T7CmCg=="
+ "sig": "Kn1CankJtr1v325qCt5Syt8Kfbsydt/w4kHSquyu9siWozmiZ3qiCrTsc46JTnUTCYwa6rBJnpNLEMvP1aRVCw=="
 }
