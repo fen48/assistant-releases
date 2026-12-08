@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.167",
- "file": "assistant-client-2.5.167-legacy.asb",
- "sha256": "eaf87c5c2f62dc76452743049156ca27ac509eeea0996cffc73ec484b2cbcf9d",
- "size": 1356004,
+ "version": "2.5.168",
+ "file": "assistant-client-2.5.168-legacy.asb",
+ "sha256": "37b3a504bc4a95b35ba73f647389be18397cdc05ee61cc5113588c0be6ee1352",
+ "size": 1356099,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Новый контакт из задачи и чата: имя, ник, телефон, фото",
- "date": "2026-12-08T08:26:27.025Z",
+ "notes": "Доска задач как у заказов: колонки и карточки",
+ "date": "2026-12-08T08:36:00.143Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012"
  },
  "v": 2,
- "sig": "DlPLT4rKHHf6/19Rin9ZPB2W0w758JgvMNY4ROJ5clvnRffSXvr+VtDZTK97WiIUC0sdsXLRgV4TnPJP/t4FCg=="
+ "sig": "MichVMdiBsTgbQ751SMXT6vPgWypJv01St4MlIc1GXcAlFQiUZyRLJCBj52xYpshKTs5Bk5SvX+EsKYYraIPCw=="
 }
