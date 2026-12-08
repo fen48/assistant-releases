@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.163",
- "file": "assistant-client-2.5.163-legacy.asb",
- "sha256": "18399d536d0bfffbd38dbc75f4a2797953e80c6a4541213f97c041c8224a7967",
- "size": 1346763,
+ "version": "2.5.164",
+ "file": "assistant-client-2.5.164-legacy.asb",
+ "sha256": "9c5232c748f6ea45bae8bf11bf61c6b098530be57880a1628ffde6dbf3259dc0",
+ "size": 1347984,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "В окне компании — добавить юрлицо (создание и правка)",
- "date": "2026-12-08T07:26:21.496Z",
+ "notes": "Провал в компанию из контакта — правка и юрлица",
+ "date": "2026-12-08T07:35:24.163Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
  },
  "v": 2,
- "sig": "qxVpvo15NHJwQ9iJuVvz6CaV4j1vQcwfZqh2ekEzQscz173Kzp4E2bIqwgiUYYDZq1qT6GTSBs6W6D+RIOyrBg=="
+ "sig": "udpwe5E8ptdfgAzZkRuQqPeKQ0UUVLFaKr3oxUNVqCRjuAiUjxrdAsF8yIQn9yCuxMJF/NvSsR0A8IxfB3dKDw=="
 }
