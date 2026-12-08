@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.159",
- "file": "assistant-admin-2.5.159-legacy.asb",
- "sha256": "4989ca4cbc521fa2daf4a8e568076846aeeeda85bf6af4d3a94ade3c50d8dca1",
- "size": 821683,
+ "version": "2.5.160",
+ "file": "assistant-admin-2.5.160-legacy.asb",
+ "sha256": "ab1c499b9fa1927e4a1ae3373be508858e39230e18bd7b15e74379c171850311",
+ "size": 821681,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Незаведённый чат без чужой компании и заказов",
- "date": "2026-12-07T22:24:46.486Z",
+ "notes": "Без подстроки канала и ответственного в шапке чата",
+ "date": "2026-12-08T06:20:33.410Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "cEsz5yYepzYEa+vjhau0QQA4txppIAkgDIQndQ6lXikpQJIqBCgGNarkzZo/DalVltgdSvDkCXz/HKGegsIuBg=="
+ "sig": "hH4ybF2yPa9iHR4YpYppe3pj0HEamFHVdGQkj4Hba2EIY12767c5CdcSpiIlhcV+Jqi/z6/wDcyCiD4jGtN8CQ=="
 }
