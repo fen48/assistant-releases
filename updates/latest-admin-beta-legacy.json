@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.170",
- "file": "assistant-admin-2.5.170-legacy.asb",
- "sha256": "36f27144f8abcf82b3fb8c7559f18677d210b3cef14d3657a8a54463b55e1e3c",
- "size": 821853,
+ "version": "2.5.171",
+ "file": "assistant-admin-2.5.171-legacy.asb",
+ "sha256": "814731d7176493b3860735bea4df5aa7ae58126c322853525fbbf68615ba1313",
+ "size": 821855,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Раздел «Номенклатура» переименован в «Товары» — меню, права, настройки и подбор в заказе.",
- "date": "2026-12-08T09:26:46.350Z",
+ "notes": "Товары: таблица с артикулами, остатками по складам и резервом.",
+ "date": "2026-12-08T11:29:18.502Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "3qJSmJtoXMP7skzUi+1G2vIQd3OQrZFJ4uxzLJtQrzRjQnEF2lNNtLkELTXiTiduiA5MdlRMNuUtyxFSGFARDA=="
+ "sig": "0LUaePEQion5sHGdW8PxiH2F3GDfNjvQ/LJaPjJtxtfV3ATZUumx8CaAYKwpAmgh7SR94nPQ5Ax0/NRtyyE3BQ=="
 }
