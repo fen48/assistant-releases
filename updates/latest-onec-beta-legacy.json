@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.26.0",
- "file": "assistant-onec-1.26.0.asb",
- "sha256": "f21ee75e390cd96306ebcfe925026449ecf8216ccb56ed022a9c100da6386f7b",
- "size": 110716,
+ "version": "1.27.0",
+ "file": "assistant-onec-1.27.0.asb",
+ "sha256": "6b7d9f79908668ce8208aeaa56e559ddc177bbeb563e9129033b9d003c95a60d",
+ "size": 111061,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Цены и виды цен — в Маяк с выгрузкой номенклатуры; из Маяка — вид цен заказа, ручные цены и общая скидка в строках",
- "date": "2026-12-07T17:27:04.389Z",
+ "notes": "Вид цены договора и заказа в обмене с Маяком",
+ "date": "2026-12-08T22:45:26.087Z",
  "v": 2,
- "sig": "hILf2jBVjWgo7fSJcmutxCKuUAIrb3p9pDoyc79OgbEGikkVxpXBNleVf48jqNv0vC5phxq8EiWUPa12h8bSCw=="
+ "sig": "+6pgsgbCMx8vuj3pU9tuJegJEwL+sjdk4jT94HnOqwY9Ut/dYKt6xP7rO8c7idmQUCwewKdALMKlu2lIbIvJCg=="
 }
