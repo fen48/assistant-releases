@@ -1,0 +1,21 @@
+{
+ "product": "client",
+ "version": "2.5.173",
+ "file": "assistant-client-2.5.173-legacy.asb",
+ "sha256": "948e0186b076d68637506dc2fbf65deadb5a3d21431f8cb30efa0f1cb3dcc806",
+ "size": 1360674,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
+ "date": "2026-12-08T20:15:29.790Z",
+ "platform": "darwin-arm64",
+ "channel": "beta",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 на этой машине"
+ },
+ "v": 2,
+ "sig": "G/hH1C1b5F24D6c5ddYFP58tinQWE52TQKSWP6Q6AmJP39dWeSDllGjQtq2C3gpuHm2cjcLxzYi4sJM9bndBAQ=="
+}

@@ -1,0 +1,19 @@
+{
+ "product": "server",
+ "version": "2.5.173",
+ "file": "assistant-server-2.5.173-legacy.asb",
+ "sha256": "cae51b975e6446996c11f3c7fe970bb676facd6fc3e84b9094c8328ebd8cc583",
+ "size": 2442430,
+ "line": "modern",
+ "minRuntime": "22.3.27",
+ "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
+ "date": "2026-12-08T20:15:45.139Z",
+ "platform": "darwin-x64",
+ "channel": "beta",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 на этой машине"
+ },
+ "v": 2,
+ "sig": "KWpW7q6uGPPdj/sMyE9MIOR0n3ergZ+EYFy4jyQHB6BXSwkmXlWNgK7yPAQ+gtOJnqCEhFtHyhth2JZMk/0EAw=="
+}
