@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.160",
- "file": "assistant-admin-2.5.160-legacy.asb",
- "sha256": "ab1c499b9fa1927e4a1ae3373be508858e39230e18bd7b15e74379c171850311",
- "size": 821681,
+ "version": "2.5.161",
+ "file": "assistant-admin-2.5.161-legacy.asb",
+ "sha256": "a90f15d9f88168b09a46cd764e932e7b69f08d4000ca11b5a4e922a61c138d6a",
+ "size": 821682,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Без подстроки канала и ответственного в шапке чата",
- "date": "2026-12-08T06:20:33.410Z",
+ "notes": "Новая компания из выбора у контакта",
+ "date": "2026-12-08T06:56:03.480Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "hH4ybF2yPa9iHR4YpYppe3pj0HEamFHVdGQkj4Hba2EIY12767c5CdcSpiIlhcV+Jqi/z6/wDcyCiD4jGtN8CQ=="
+ "sig": "gdqztvfP8aal3QdHLgwzbo0NU1DsDahTvvNbBd2K/tg6yFfI1DNWEmryWkRlUF5VZBfD2+r3uxD2oyIWrGMaCA=="
 }
