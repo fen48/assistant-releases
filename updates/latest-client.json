@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.160",
- "file": "assistant-client-2.5.160-legacy.asb",
- "sha256": "a7b2bd29b1308da6b74275971430b3c1bb9c12cbd297dcd7aac6f9175c9eb912",
- "size": 1346189,
+ "version": "2.5.161",
+ "file": "assistant-client-2.5.161-legacy.asb",
+ "sha256": "bc66b8b4610a4c1e23207272ea6ba960b6c7f1416fd016825cd6df3545b35df5",
+ "size": 1346718,
  "minRuntime": "22.3.27",
- "notes": "Без подстроки канала и ответственного в шапке чата",
- "date": "2026-12-08T06:20:26.255Z",
- "sig": "9o+J9Lv0Y5zWzFVgn7UYMmlvo/iRJOZP4K6ObPZnljit8yQk0OerIW8BBfRu4ZzoynIAqO9CeV5Nod9ZyHr4AQ=="
+ "notes": "Новая компания из выбора у контакта",
+ "date": "2026-12-08T06:55:56.171Z",
+ "sig": "GVeVHDJ91NsRiZjWIa2gHPMWFcGj4seqf0BYMfSsTW6W3yYntDCURwWJfNJbo2bPfLbcXmu7DzPIZisuIoElDg=="
 }

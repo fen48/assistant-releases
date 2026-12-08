@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.160",
- "file": "assistant-server-2.5.160-legacy.asb",
- "sha256": "cf298c583d4dcb8f283c6de48195a33f8d2d46a79c287d4da14d0e38eca9273c",
+ "version": "2.5.161",
+ "file": "assistant-server-2.5.161-legacy.asb",
+ "sha256": "3d9fbb10e8e129a9c2434d2735a5c7d4791ec095a5b2268ef1fd0d2525e64e55",
  "size": 2441597,
  "minRuntime": "22.3.27",
- "notes": "Без подстроки канала и ответственного в шапке чата",
- "date": "2026-12-08T06:20:42.462Z",
- "sig": "WBVASC+Cx2HEOHixRqszpfjaSQOE8yRGkN5GVuNd/+pBQVVECE9teR/I1HpbqPvi7J2QIMfYoLA6WSqQNuBqBQ=="
+ "notes": "Новая компания из выбора у контакта",
+ "date": "2026-12-08T06:56:10.248Z",
+ "sig": "8Mqao36JCskgdyKxxVr/2Dwp1gQGUTuHZk4Sb2lL9OQIpwfJ38XNgntz+uhg1s/2t/ag8huBTYLwAX5s9K2HBw=="
 }
