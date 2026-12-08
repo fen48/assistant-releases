@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.168",
- "file": "assistant-admin-2.5.168-legacy.asb",
- "sha256": "0c15123b1d09b47813ffb05a47da43003a22ce6ca9463469e6544a68bc5d91f7",
- "size": 821855,
+ "version": "2.5.169",
+ "file": "assistant-admin-2.5.169-legacy.asb",
+ "sha256": "35bf0b3e584b0350e285b2173c790f70f998cffdfe6ca98604855ef25b959e29",
+ "size": 821854,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Доска задач как у заказов: колонки и карточки",
- "date": "2026-12-08T08:36:07.380Z",
+ "notes": "Клиенты: вкладки Контакты, Компании, Юрлица — поиск и «+» по вкладке, без смешанного списка.",
+ "date": "2026-12-08T09:02:22.608Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012"
+  "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "5KKGvjgm/WCYreWMDzkS8zfWBYypz8SOeBGan/SojthJeiJgFRRoB3IZG1I+A4GXsGyBow/zF+2VidEjmYBcCg=="
+ "sig": "zuCjopEyGAXd8bXMBVoRfamkv6omAWMuJck6eCNq2ZDGM08tUioXF0ZY/iqLtrr3K+pAkba9VZCznxIKQKEIBg=="
 }
