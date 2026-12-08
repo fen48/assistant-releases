@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.163",
- "file": "assistant-admin-2.5.163-legacy.asb",
- "sha256": "a0a72f98af509854b6966a76302d75eb4200558d5aee127befdb0138c521d683",
- "size": 821682,
+ "version": "2.5.164",
+ "file": "assistant-admin-2.5.164-legacy.asb",
+ "sha256": "df9f4c23d23b2900b99f73502b99b60e51283c8f2ce2f54e40279f9b198ca095",
+ "size": 821776,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В окне компании — добавить юрлицо (создание и правка)",
- "date": "2026-12-08T07:26:28.829Z",
+ "notes": "Провал в компанию из контакта — правка и юрлица",
+ "date": "2026-12-08T07:35:31.309Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
  },
  "v": 2,
- "sig": "JPdQX79le1t05N+PQydp1xft94h+NNTRayQkg32Jcf7UVKsl/dnm3wCq1uUukIgyuz20DRNXAdf8onBsuv9oAA=="
+ "sig": "EKODUV/elMLtMZCQdxsX93A2t2xMCx0tR5DKgMuG4zzsXF4+GrT1ai8tYQJ4kJggCOaw6/QY8hxrb7M3aBEQAA=="
 }
