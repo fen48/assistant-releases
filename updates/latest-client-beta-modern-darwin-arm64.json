@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.173",
- "file": "assistant-client-2.5.173-legacy.asb",
- "sha256": "948e0186b076d68637506dc2fbf65deadb5a3d21431f8cb30efa0f1cb3dcc806",
- "size": 1360674,
+ "version": "2.5.174",
+ "file": "assistant-client-2.5.174-legacy.asb",
+ "sha256": "1b27146bd6eee2584a7c1c322e320d9ffa6cf581736d63384a9f63c90f328e32",
+ "size": 1367349,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
- "date": "2026-12-08T20:15:29.790Z",
+ "notes": "Клиент: экран Согласование в меню, поиск и мозаика карточек",
+ "date": "2026-12-08T21:52:28.902Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "qoY1HM7YPdVtg/SpkMvLaRuu/GFA231DEajm2EKoNS3eRtJo/U3/R7HuAD9+a02/xrgHEInhO34ylxdCZQL+DA=="
+ "sig": "FLbUFJDcFOjTKm+6qdYD+dr+4HC99IvGzmmfxJD2w2l0jGC2s5E9+5nUH/RKfRzw3289r4hAgqV/nGbZzoPLAg=="
 }

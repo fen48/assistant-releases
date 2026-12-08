@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.173",
- "file": "assistant-server-2.5.173-legacy.asb",
- "sha256": "cae51b975e6446996c11f3c7fe970bb676facd6fc3e84b9094c8328ebd8cc583",
+ "version": "2.5.174",
+ "file": "assistant-server-2.5.174-legacy.asb",
+ "sha256": "53f241651a590dc87c4101adb6ebedfcc714634663a7e19931ddfc8be159350d",
  "size": 2442430,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
- "date": "2026-12-08T20:15:45.139Z",
+ "notes": "Клиент: экран Согласование в меню, поиск и мозаика карточек",
+ "date": "2026-12-08T21:52:43.616Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "OpkX5R0oEtfkFk4IsJZiGl97wjahoAsn2xP7xlW8rqzTBSDPz+SriNe2DQt9MeAfTVPCOqxbz+gEN8Or6o4CCw=="
+ "sig": "vqCsNTNbBndr0TDUv+QOXoZqZ4pcEz3jwlCkApyElvVkV75ovRFSjf/xIFONB5suVw51qgfYTOri0rK3qYLpDg=="
 }
