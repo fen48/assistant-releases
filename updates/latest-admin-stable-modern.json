@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.161",
- "file": "assistant-admin-2.5.161-legacy.asb",
- "sha256": "a90f15d9f88168b09a46cd764e932e7b69f08d4000ca11b5a4e922a61c138d6a",
+ "version": "2.5.162",
+ "file": "assistant-admin-2.5.162-legacy.asb",
+ "sha256": "ec1b0c1d7f8a09efdb550fe343f3f0173bd6c239aba06ea17b0cc26ec7b9e9bf",
  "size": 821682,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Новая компания из выбора у контакта",
- "date": "2026-12-08T06:56:03.480Z",
+ "notes": "Новая компания: название и ответственный, не юрлицо",
+ "date": "2026-12-08T07:07:12.053Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "5J72qg9ZHefuqOYNFduOPrh76au9aj8zTjAL6jeX5LwFnFTJTHsMgEAwRmL3ajQRLamC3rg4LPNsNc4jlL4gCg=="
+ "sig": "+6o9GocpD2paKiVtkxUFJdZYsNAvN+pDQ4CjDnCZmYIdyN9C3JwmZGEBIi9j/pNvSpGVugAdm25lf4yr1cG/Cw=="
 }

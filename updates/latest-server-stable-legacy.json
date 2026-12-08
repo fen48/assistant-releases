@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.161",
- "file": "assistant-server-2.5.161-legacy.asb",
- "sha256": "3d9fbb10e8e129a9c2434d2735a5c7d4791ec095a5b2268ef1fd0d2525e64e55",
- "size": 2441597,
+ "version": "2.5.162",
+ "file": "assistant-server-2.5.162-legacy.asb",
+ "sha256": "2a29db8f095b547d882d48f4850a9f3276cebf978a3f2c937bbde9d0f2407c4e",
+ "size": 2441464,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новая компания из выбора у контакта",
- "date": "2026-12-08T06:56:10.248Z",
+ "notes": "Новая компания: название и ответственный, не юрлицо",
+ "date": "2026-12-08T07:07:19.061Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 без изменений, проверено на стенде"
  },
  "v": 2,
- "sig": "h3QWMcbqAJE6Z4AJSyoCsswiEYpzBhWBTH9zO5pHfioMu8nh4feB5GusANXSPu9XNpkrCjHyAOEFWVkwLIX3AQ=="
+ "sig": "SmIu2IGoWnFHuredhIaiYGiQWjiiJgVj9nH7/RRrTC/kw+M3GsWVTVNxNMkm76YlHwyAgo+aRGr2rMje61RpCw=="
 }
