@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.176",
- "file": "assistant-client-2.5.176-legacy.asb",
- "sha256": "2551888212e6841f94e14b10e2edc1442ec898bba055ac85709dee42bf5dc152",
- "size": 1367625,
+ "version": "2.5.177",
+ "file": "assistant-client-2.5.177-legacy.asb",
+ "sha256": "7dee57494d16e16d8baf1b7ea31564fbeaad89eeda24b75e705ffa20cf100279",
+ "size": 1369061,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Согласование: без плашки «Ждёт решения» на карточках",
- "date": "2026-12-08T22:19:47.884Z",
+ "notes": "Согласование: реальная очередь и типы отклонений в правилах стадии",
+ "date": "2026-12-08T22:24:56.819Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "QTG7eHfurwCVLYegBMyChv7iZijJJUeSk5DppZIHspgPb2Ta1mEzfMHgrBQ8U5z7KjXoXcEGwXkLZ39gE1eCCA=="
+ "sig": "0bk1YWVYrtyi+vjMd5sHjkW6OGnKLxGSuKJMN0dGVNQHvNuZRlnQhd0kP/JquF6CcKIU08Sh2jvYF2rapMhECg=="
 }
