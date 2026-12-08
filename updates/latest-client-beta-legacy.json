@@ -1,17 +1,17 @@
 {
  "product": "client",
- "version": "2.5.161",
- "file": "assistant-client-2.5.161-legacy.asb",
- "sha256": "bc66b8b4610a4c1e23207272ea6ba960b6c7f1416fd016825cd6df3545b35df5",
- "size": 1346718,
+ "version": "2.5.162",
+ "file": "assistant-client-2.5.162-legacy.asb",
+ "sha256": "2a0eb6e498252dfd8ea248c4f466793784726020df8d21fe0f74a6cc83c30e61",
+ "size": 1345926,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новая компания из выбора у контакта",
- "date": "2026-12-08T06:55:56.171Z",
+ "notes": "Новая компания: название и ответственный, не юрлицо",
+ "date": "2026-12-08T07:07:04.717Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "r0YEntGjH2hknxA8Q8u5kB09lujnPHO5AlkB3o5SLE9Tf7X7rfeEQ8w+NVh2Lu7/aRl7bpr7ESGK31SXibGoCA=="
+ "sig": "jZEbz/CR1vwgzuADyCiG6MT5jOUrSZdS10invsZ6PEp9Gkl48aherhDsmrwT+I7b90nNVtutP4LnHIAj7EiYAg=="
 }
