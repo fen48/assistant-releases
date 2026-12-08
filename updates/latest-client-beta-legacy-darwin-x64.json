@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.175",
- "file": "assistant-client-2.5.175-legacy.asb",
- "sha256": "04c0a2c59f191a328f11befad99f5efcab2f0921f39f63175035d5b075ea0dd0",
- "size": 1367552,
+ "version": "2.5.176",
+ "file": "assistant-client-2.5.176-legacy.asb",
+ "sha256": "2551888212e6841f94e14b10e2edc1442ec898bba055ac85709dee42bf5dc152",
+ "size": 1367625,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Согласование: кириллица UTF-8 (исправлена порча OEM/У+FFFD)",
- "date": "2026-12-08T22:13:30.820Z",
+ "notes": "Согласование: без плашки «Ждёт решения» на карточках",
+ "date": "2026-12-08T22:19:47.884Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "1bOvCLAFYsGe9pM91FhCZDoqupcVdEUzP1xRyamay6wq69869Us0pCrJ/2Pk3N8ahHJbOr0MKSB1AJEQJxNaCw=="
+ "sig": "E/z8jUf66IErOW1DFDt/YDlsD3D0h0zMVObUW9X6xlxjCPqPXbQikedswFt7VQqSZj1g8t582Tiok9iI9NmqDA=="
 }

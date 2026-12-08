@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.175",
- "file": "assistant-admin-2.5.175-legacy.asb",
- "sha256": "edb0e70ab39cd2b3becb2607f839ae6a8f47e0b6c4e8ccd59e3f4a90212a79ed",
- "size": 823323,
+ "version": "2.5.176",
+ "file": "assistant-admin-2.5.176-legacy.asb",
+ "sha256": "b45fb3220bb7a7a71c283db310443b560ef61fbbcf001dc83b8bc5a9583a5ada",
+ "size": 823324,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Согласование: кириллица UTF-8 (исправлена порча OEM/У+FFFD)",
- "date": "2026-12-08T22:13:37.861Z",
+ "notes": "Согласование: без плашки «Ждёт решения» на карточках",
+ "date": "2026-12-08T22:19:54.802Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "W0kgP0hdx+BxAYP5E8c/LYegkE76xuSBSOtFXGe2UnNa/vaGYyAhlGVSXa2JINtxxkIuWmLyIOM07LFC78JNBQ=="
+ "sig": "IPrATDofqQv91/9XZ94o2UXHsT+Y8ZYherhhDO5J2cixCNKjC3Jfjhl369iITDbDuBNoOC5UhypZzekhHzrNAg=="
 }
