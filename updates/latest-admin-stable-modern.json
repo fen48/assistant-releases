@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.172",
- "file": "assistant-admin-2.5.172-legacy.asb",
- "sha256": "dedbde8d37e78f91efac60d0a6396d95ceb558def1c2dfea614118264b1676f5",
- "size": 822015,
+ "version": "2.5.173",
+ "file": "assistant-admin-2.5.173-legacy.asb",
+ "sha256": "00efe8a6a235f8ba2d0d1f424bfee28cf186006a209401b47fe8af2dcd0b45e3",
+ "size": 823326,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Товары: тот же матовый фон и стекло, что в заказах и чатах.",
- "date": "2026-12-08T11:34:20.916Z",
+ "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
+ "date": "2026-12-08T20:15:36.923Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "+UWdfgDO6Rx5Bg7Q2Oawpzf31Wev1nydfSo4NtwMnZMZRkUBmrMtqGAfzg6t8zyJujj1UMLIrMGj4LqQ2KYfBA=="
+ "sig": "GNmZfNJZXM8VG+w7cmRk6r2wHNbwY9v8bPG+EiB4eh1+Vmhz5rnvxa+ZvzrLGJ2CG64qrwSIMyv/Xp6XWIDEDg=="
 }

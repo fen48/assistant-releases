@@ -1,0 +1,19 @@
+{
+ "product": "admin",
+ "version": "2.5.173",
+ "file": "assistant-admin-2.5.173-legacy.asb",
+ "sha256": "00efe8a6a235f8ba2d0d1f424bfee28cf186006a209401b47fe8af2dcd0b45e3",
+ "size": 823326,
+ "line": "modern",
+ "minRuntime": "22.3.27",
+ "notes": "Mac-dev: единая версия, darwin-манифесты, скрипты сборки macOS",
+ "date": "2026-12-08T20:15:36.923Z",
+ "platform": "darwin-arm64",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 на этой машине"
+ },
+ "v": 2,
+ "sig": "+3LD6SnXQGHTXeBMwRi175v6IOTo+a6CgPInvXxVGw+vywEW/PeswPydb0kavBtnosGtKKso8Qu6q4FXM6KYBA=="
+}
