@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.166",
- "file": "assistant-admin-2.5.166-legacy.asb",
- "sha256": "1ad1a893232f71915fd96c5d24139fd6e5a2e1105dbab3f1093777e2941bd13d",
+ "version": "2.5.167",
+ "file": "assistant-admin-2.5.167-legacy.asb",
+ "sha256": "5c89c9ab21f946587de03ca31f3bcfb9f84c3c4a9e468a7832e76c04bf2d6ff8",
  "size": 821855,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Постановка задачи: сохранение, контакт, компания, юрлицо",
- "date": "2026-12-08T08:12:27.835Z",
+ "notes": "Новый контакт из задачи и чата: имя, ник, телефон, фото",
+ "date": "2026-12-08T08:26:34.654Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012"
  },
  "v": 2,
- "sig": "qErhKVT4yVqUzdlS045s79hW+a46bCD/8xRSnNFA1yS6sN5hJbX5wSCjGlLGv/WIrsBYvM0xTjvFzD9WYj1YAw=="
+ "sig": "Px0+fchNb9EwKe2/biewa7v7B4gemKlJe9/rD0WAJ7NApyrOHqjehqrb2jOhlZmru0HCHDpxw/OhlU6D2aNUDg=="
 }
