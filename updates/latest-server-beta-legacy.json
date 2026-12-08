@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.178",
- "file": "assistant-server-2.5.178-legacy.asb",
- "sha256": "1d200d78644923ab248bd44f3c20ad64603d14822cc5afdc4cd60c8c6c652f53",
- "size": 2443945,
+ "version": "2.5.179",
+ "file": "assistant-server-2.5.179-legacy.asb",
+ "sha256": "baf7fe6399e22af53daaadc359df18a948304aefe356b39482e1007b30c6aaed",
+ "size": 2445965,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
- "date": "2026-12-08T22:33:28.620Z",
+ "notes": "Согласование: тип цены по договору из 1С, сравнение с заявкой",
+ "date": "2026-12-08T22:45:15.060Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "Q++j8MqTHxNzFhoEd3wzytZqo3y1WY4Hpd3zL7/YSSCukAVLp/wewD+yEPn32lEFScxYWKhXJtNEQMurPu31Cg=="
+ "sig": "HqB6XX1W0WM2DmodwIZhVyAZoJlPkXVRflNe4/PHP/lPtiFH93ib2Vj8uG/XuJlKteRojn+rCWL3I+lB5TYFCA=="
 }

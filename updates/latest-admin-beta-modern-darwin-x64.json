@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.178",
- "file": "assistant-admin-2.5.178-legacy.asb",
- "sha256": "ead5715d0c0e991c671adcd3f1f15138d9f54465df111e367913b6af273d71d2",
- "size": 823553,
+ "version": "2.5.179",
+ "file": "assistant-admin-2.5.179-legacy.asb",
+ "sha256": "de89c84f5628a658eac196bfafc9ffa24badb19e7f4b82dcabe7731168b0dd52",
+ "size": 823552,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
- "date": "2026-12-08T22:33:22.105Z",
+ "notes": "Согласование: тип цены по договору из 1С, сравнение с заявкой",
+ "date": "2026-12-08T22:45:08.166Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "UY5VXkavHpnoih0espbESrNNX2txXbRGnj069lplJZNTsTwq2fQQK9uACO2y9zlxDu1IVmA1Yo3Yb6iZVAgXDA=="
+ "sig": "b6m/D/JTs/Uqlv3ehB9qP8c1Ap7s/S25s/Ua445S6lIvz/0ZbKu4u78e8znYg3yhmopeOIremrE8hatcAIIjCw=="
 }
