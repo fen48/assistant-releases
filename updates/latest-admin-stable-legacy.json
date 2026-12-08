@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.164",
- "file": "assistant-admin-2.5.164-legacy.asb",
- "sha256": "df9f4c23d23b2900b99f73502b99b60e51283c8f2ce2f54e40279f9b198ca095",
- "size": 821776,
+ "version": "2.5.165",
+ "file": "assistant-admin-2.5.165-legacy.asb",
+ "sha256": "330fc60be3a058cae15e6f4088e6143994338ee9d68efcb726dd9b2fa2c967ef",
+ "size": 821855,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Провал в компанию из контакта — правка и юрлица",
- "date": "2026-12-08T07:35:31.309Z",
+ "notes": "Карандаш «Изменить» в окне контакта",
+ "date": "2026-12-08T07:51:24.412Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 / Win7; проверка в Electron 22"
  },
  "v": 2,
- "sig": "EKODUV/elMLtMZCQdxsX93A2t2xMCx0tR5DKgMuG4zzsXF4+GrT1ai8tYQJ4kJggCOaw6/QY8hxrb7M3aBEQAA=="
+ "sig": "yUB1dwkN7z3kYdeMKKF1goqX0nhjtpBUeSvxUeQ/lbn0bjLlik417A2xbKUYGSthZWMmmUNSbtZrPBHirFnECw=="
 }
