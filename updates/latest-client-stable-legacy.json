@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.166",
- "file": "assistant-client-2.5.166-legacy.asb",
- "sha256": "b1cb0df27d46c50cb96c7dbeda39244237fa8c9ddef85aecb36bab1b7d3107a2",
- "size": 1355186,
+ "version": "2.5.167",
+ "file": "assistant-client-2.5.167-legacy.asb",
+ "sha256": "eaf87c5c2f62dc76452743049156ca27ac509eeea0996cffc73ec484b2cbcf9d",
+ "size": 1356004,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Постановка задачи: сохранение, контакт, компания, юрлицо",
- "date": "2026-12-08T08:12:20.573Z",
+ "notes": "Новый контакт из задачи и чата: имя, ник, телефон, фото",
+ "date": "2026-12-08T08:26:27.025Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012"
  },
  "v": 2,
- "sig": "2LAQPReqBM1z+LnVPiDQGX4S6lpy8N3GGsve0OEjvJAQ9bexslyAomWOuk4d+JIe/FKVUN8BR5UMIhmDQM9lBg=="
+ "sig": "W0r0OoXMf3wQMUEdlA+H3avR2nqbX6bSXS8TJcXx77XuHzP4XfG44Ew/HmLZ9+na5pWSI0wcYd1LUL6kQ5uoCQ=="
 }
