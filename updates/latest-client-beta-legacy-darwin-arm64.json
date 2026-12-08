@@ -8,14 +8,14 @@
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
- "date": "2026-12-08T22:32:09.437Z",
+ "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
+ "date": "2026-12-08T22:33:15.091Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 �� �⮩ ��設�"
+  "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "E9Ir4rwxsgu5i5LepBBk4Ftr36v7FObbti479Y1Hz8EzoHwwTgXeWNqFiF24yDn9g8Ra2vxMujQdNzx7HZXlBg=="
+ "sig": "cosYoxCfY38cDHu5PFe7/md3qEc2FBL3FtDNAsGHWdC/82tYtBf7uE/ia0YUMJWHecxyI/cV6r6ZqNP03e0VAA=="
 }

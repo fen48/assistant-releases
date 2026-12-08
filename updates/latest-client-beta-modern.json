@@ -7,13 +7,13 @@
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "�����ᮢ����: � 稯� ⨯�� �⪫������ � �ࠢ���� �⠤��",
- "date": "2026-12-08T22:32:09.437Z",
+ "notes": "Согласование: явные чипы типов отклонений в правилах стадии",
+ "date": "2026-12-08T22:33:15.091Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 �� �⮩ ��設�"
+  "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "Wxvu6Cyz/d2I7R2BZgQhjy6f1eNRLyydHi9+9SAFFT3OjrZR71KtNHGReBq4RFnrK98nho1HTAs8UHhEntBLAQ=="
+ "sig": "IV/X35GeuDIWTYtw4lAS4dB3H0bigC3iV1wuURd1UaMWJ+7b4pGRl61mIJnAkgJalPjr98bRvQl96u0B+CGCCw=="
 }
