@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.169",
- "file": "assistant-admin-2.5.169-legacy.asb",
- "sha256": "35bf0b3e584b0350e285b2173c790f70f998cffdfe6ca98604855ef25b959e29",
- "size": 821854,
+ "version": "2.5.170",
+ "file": "assistant-admin-2.5.170-legacy.asb",
+ "sha256": "36f27144f8abcf82b3fb8c7559f18677d210b3cef14d3657a8a54463b55e1e3c",
+ "size": 821853,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Клиенты: вкладки Контакты, Компании, Юрлица — поиск и «+» по вкладке, без смешанного списка.",
- "date": "2026-12-08T09:02:22.608Z",
+ "notes": "Раздел «Номенклатура» переименован в «Товары» — меню, права, настройки и подбор в заказе.",
+ "date": "2026-12-08T09:26:46.350Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "j5XsAsZnrTnLwyp0N9i6nXBoqZ3IeY/6HcrZ6hOmyDQEtDlBQuuGrHOFvz58NvHgPtiM58eTQ5eM6OY9dS9JCw=="
+ "sig": "3qJSmJtoXMP7skzUi+1G2vIQd3OQrZFJ4uxzLJtQrzRjQnEF2lNNtLkELTXiTiduiA5MdlRMNuUtyxFSGFARDA=="
 }
