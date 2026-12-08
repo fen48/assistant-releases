@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.176",
- "file": "assistant-server-2.5.176-legacy.asb",
- "sha256": "a9f2ca5f409b6d1ca0e97787444ed468c769652f16fff59481ab8822a466ce40",
- "size": 2442430,
+ "version": "2.5.177",
+ "file": "assistant-server-2.5.177-legacy.asb",
+ "sha256": "c3900c9ec983eef0d438614c9bbcc3f06eceb17abb4ea2180075e8a1d3d02b47",
+ "size": 2443880,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Согласование: без плашки «Ждёт решения» на карточках",
- "date": "2026-12-08T22:20:01.460Z",
+ "notes": "Согласование: реальная очередь и типы отклонений в правилах стадии",
+ "date": "2026-12-08T22:25:11.009Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "h5LWSla/49EcQ4ockixHCgilxUzmPZ+I39xOAXbWZawWFFbKJvoJY+yF6yBVIpxFSX5eGU88YuNutHN04FnzAw=="
+ "sig": "IKo4aknigIyhDL5wMMTg95qhMwXGhQF+hB7WN17J+xT9PJ2hRWImng5xYTAio/4KD2jeQGG/FdBdKrtoqsb/BQ=="
 }
