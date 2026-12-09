@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.189",
- "file": "assistant-server-2.5.189-legacy.asb",
- "sha256": "73b1c75a30602f8a998f6a15a95d978f797008fb9a562a4a020fc1f23b712cd9",
- "size": 2452374,
+ "version": "2.5.190",
+ "file": "assistant-server-2.5.190-legacy.asb",
+ "sha256": "32f0a2fa965c08b7a8ff8878db52a08699ed3fcb936f7773750a8cc5e004c036",
+ "size": 2453484,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Каталог 1С: пакетная выгрузка как у Битрикс (запрос без ПолучитьОбъект/ТЧ, цены одним срезом на порцию, курсор ПЕРВЫЕ N), poll≈5 и catalog в лёгком опросе при sync; расширение 1.27.5",
- "date": "2026-12-09T18:13:30.685Z",
+ "notes": "Каталог 1С: в файловой базе выгрузка синхронно (не фон за track), сначала лёгкие пакеты без цен, цены enrich; этапы sync в статусе Товары; расширение 1.27.6",
+ "date": "2026-12-09T18:42:50.735Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "Pfr+uQt86/dZS5fb0qvrC+2ejTt4e8uEOt/chSehmj2YeT3nHj0vcWyhA6Oy08bRGdWiovbSWpBJmI6fFRu+Cg=="
+ "sig": "pxl+jTo05jyvxSnOKiwxRMsz+XKR4+jcsyi5oWkeumR0uzw7KSVELNQamMlSEioy2wAgIi+7imALAyNwM0XZDA=="
 }

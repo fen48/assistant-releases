@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.189",
- "file": "assistant-admin-2.5.189-legacy.asb",
- "sha256": "a33a69d94ced7da696ce3f35890d8a7e5dc79e99d02f36c7c9a3f64d5bb4fc4f",
- "size": 823552,
+ "version": "2.5.190",
+ "file": "assistant-admin-2.5.190-legacy.asb",
+ "sha256": "82f6e394e6f9f75480c596da3e21592f9c23def5d932c9dab5df3acc72af4333",
+ "size": 823553,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Каталог 1С: пакетная выгрузка как у Битрикс (запрос без ПолучитьОбъект/ТЧ, цены одним срезом на порцию, курсор ПЕРВЫЕ N), poll≈5 и catalog в лёгком опросе при sync; расширение 1.27.5",
- "date": "2026-12-09T18:13:23.236Z",
+ "notes": "Каталог 1С: в файловой базе выгрузка синхронно (не фон за track), сначала лёгкие пакеты без цен, цены enrich; этапы sync в статусе Товары; расширение 1.27.6",
+ "date": "2026-12-09T18:42:43.926Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "Hmz5mq+Z3sGdVXF+CWXPknPFoZUtpPy/pbFTfOTJXecc7/uaAWnc1W5afArplNJOW7hqBUA8YoHF6o47YsulDg=="
+ "sig": "XpO8Gy/ff/467sgHjI+HVCd5WZtyN0N0Bgtz5F8jX4QOLTEUR2lunoY1mucaXlWdjgv+mV68mTv/uxYp0CR3Cw=="
 }
