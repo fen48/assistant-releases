@@ -1,20 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.188",
- "file": "assistant-admin-2.5.188-legacy.asb",
- "sha256": "a9d35fdc6daf7b5095213ba67e858fdd0586eaf3ac457b28ecbad24d39310a6c",
- "size": 823553,
+ "version": "2.5.189",
+ "file": "assistant-admin-2.5.189-legacy.asb",
+ "sha256": "a33a69d94ced7da696ce3f35890d8a7e5dc79e99d02f36c7c9a3f64d5bb4fc4f",
+ "size": 823552,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: цены из 1С — устойчивый запрос регистра, merge пакетов, диагностика видов цен/позиций с ценами; расширение 1.27.4",
- "date": "2026-12-09T17:20:33.693Z",
+ "notes": "Каталог 1С: пакетная выгрузка как у Битрикс (запрос без ПолучитьОбъект/ТЧ, цены одним срезом на порцию, курсор ПЕРВЫЕ N), poll≈5 и catalog в лёгком опросе при sync; расширение 1.27.5",
+ "date": "2026-12-09T18:13:23.236Z",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "нет стенда Server 2012 R2"
- },
  "v": 2,
- "sig": "/u1ONhKh2n/v/SWqV4EcjcZbVcHIEDLXu3K/citQ7GOz+x2XBp1hsgErpPl4t2imtuS/sHLfzRtlP9Enjn4VDQ=="
+ "sig": "p4FErx3XxGWo4OX0c87u3rOO+KmLf32rlFTxMejUPVFS4Ug1/w9WEblnRmL9/ShK3ZY+r2FEJXtrU2/YJ6mwDw=="
 }
