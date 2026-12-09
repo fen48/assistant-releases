@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.191",
- "file": "assistant-admin-2.5.191-legacy.asb",
- "sha256": "824e3061b94b8e8018a5e84c8358f380614bcb7bf2c8d9f295596802c17fcaaf",
- "size": 823551,
+ "version": "2.5.194",
+ "file": "assistant-admin-2.5.194-legacy.asb",
+ "sha256": "1fc26d312f9de835a95bd33e7d29f3deebeb81194ec896f9ee4be6287a3e5b52",
+ "size": 823553,
  "minRuntime": "22.3.27",
- "notes": "Каталог 1С полностью отделён от сверки заказов: POST /api/1c/catalog/pull и регламент «Маяк: каталог» раз в 5 сек; расширение 1.28.0",
- "date": "2026-12-09T18:50:26.109Z",
- "sig": "9iWKLFPcppe5FwARW6wR++zmJzbBvoG6b575rOo3+bkyQHKsuuOoi/yqNZCa6voxZ5HQpQlrByB0QOWy9ZgTCw=="
+ "notes": "Каталог: имена видов цен из ВидыЦен (pt k→name); сервер переименовывает заглушку «Цена»; клиент показывает Розничная/Оптовая; расширение 1.28.6",
+ "date": "2026-12-09T20:11:33.441Z",
+ "sig": "NPa4LC8t9Bo399xRQZxEVXKjXxe7DCHKxxxd90TjSLCs8z50nUxYXgCRUUTvC2xHp98ysDa4LtFVZfgW+ff0Cw=="
 }
