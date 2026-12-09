@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.183",
- "file": "assistant-server-2.5.183-legacy.asb",
- "sha256": "5f43ddb10a3ff088d80f5d7d1d9c606e88fdd6a26abc0f2c04b96ba7cd7087d8",
- "size": 2449673,
+ "version": "2.5.185",
+ "file": "assistant-server-2.5.185-legacy.asb",
+ "sha256": "c418ba52e3cda8edf8a1a3e4f267d8c06bec1a847d035a3383bdf4ddde2b3cd1",
+ "size": 2450855,
  "minRuntime": "22.3.27",
- "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
- "date": "2026-12-09T12:06:06.236Z",
- "sig": "K2p+u5Mwtj8UHOzjZwmh/ZI46a1RZyFDxYikYf46XCyhjQAivlvMAoeRA0Jmqhc9tvpTDs10+/qpsKK0PDCmDQ=="
+ "notes": "Товары: приём крупных пакетов 1С, лог отказов, статус последнего ответа; расширение 1.27.1 — лёгкие пакеты и отчёт об ошибке",
+ "date": "2026-12-09T16:21:06.682Z",
+ "sig": "G6FQwGllNXlvQCZKaX/XaiQmoQSNT6P2nnWylQS1gDOpsdsfu1YJAewwviiqQHRh3p2OU9smvFA4SKqTIg39Bw=="
 }
