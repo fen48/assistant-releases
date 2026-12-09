@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.28.5",
- "file": "assistant-onec-1.28.5.asb",
- "sha256": "8b3ac0154e8797091fb2b41229462ceb4cf381f95ec92939b38975d48974a3e0",
- "size": 132322,
+ "version": "1.28.6",
+ "file": "assistant-onec-1.28.6.asb",
+ "sha256": "09752ded3d52539e787d259886500ad60315a4a54becd9dc22fc93b6f3dcdd38",
+ "size": 132799,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Виды цен: pt из справочника + синтез из prices (name); всегда в enrich",
- "date": "2026-12-09T20:02:57.402Z",
+ "notes": "Имена видов цен: pt[{k,name}] из ВидыЦен/ПРЕДСТАВЛЕНИЕ; в enrich всегда; сервер переименовывает заглушку «Цена»",
+ "date": "2026-12-09T20:11:55.208Z",
  "v": 2,
- "sig": "E0jpcamko9VXEAS/4onaLzeKTbz+nqCpae86mM3sPNiSm5xpzeLfR2tX1Thu6TdrMfbvnrMaMXjeJ+KRah1bDg=="
+ "sig": "lIe+l1rBGLckj6PeooY8qv920rI9uAAlbG8Sa7Hr/Dnimbx3eEzlSH9aZIOG+47zzc2I1DNCoOOdAlCaXhFZAw=="
 }
