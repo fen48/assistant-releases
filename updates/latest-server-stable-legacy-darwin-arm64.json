@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.198",
- "file": "assistant-server-2.5.198-legacy.asb",
- "sha256": "a1242617be62d0001f0809c27835b33e08e2240080f3a1d21f43ad4f80e81699",
- "size": 2462268,
+ "version": "2.5.199",
+ "file": "assistant-server-2.5.199-legacy.asb",
+ "sha256": "b67bb59c19598f3b213e9e9fcfafc86ab1beb70cb85827f686ade47ac139c034",
+ "size": 2463744,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Допуск: статус согласования на карточке воронки для отдела продаж; отклонения в панели; повторная отправка после отказа",
- "date": "2026-12-09T21:13:28.270Z",
+ "notes": "Черновик Маяка: вкладка «Позиции» как в 1С (общий OrderLines); правка позиций, цен, скидки; после правки согласование пересчитывается с пометкой «изменено после отправки»",
+ "date": "2026-12-09T21:21:21.300Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "JLya6pUCHcBMGt4UK/VB1Uh9/oD2HtR1bhuVQs2eJ59GMHnLirMIvT4aONRAA4PJhWYz+53hfbVSuoMLRBvRCA=="
+ "sig": "oGj+DjFYzA1p1gE7cwh8tDBlCjPnwlkZIYFJY1KWAB25OzmoX/GsJPN/tj5ikyLbAO7DkLwS6cGMx06sIV14Bg=="
 }

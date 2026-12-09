@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.195",
- "file": "assistant-admin-2.5.195-legacy.asb",
- "sha256": "e912ab5f49497e0312e23ab073af5bf5f6df05c86db88fabb76ab9cf2c76312c",
+ "version": "2.5.199",
+ "file": "assistant-admin-2.5.199-legacy.asb",
+ "sha256": "2247abb662b33a7e763869f9a9aa006264a7f2c5385462a3f57993623182de8f",
  "size": 823551,
  "minRuntime": "22.3.27",
- "notes": "Допуск: ручная цена без типа цены договора; gate для черновиков Маяка (order.stage); лог пропуска/missing",
- "date": "2026-12-09T20:33:22.140Z",
- "sig": "gwDzxxEJf8aEghw8nF3Bzu5KPUmlmFhiB/QqNkVY/DXMaM1DMNeTKhpijYPcb4QEkG2AqQIPF3/WbeJzB0YmAw=="
+ "notes": "Черновик Маяка: вкладка «Позиции» как в 1С (общий OrderLines); правка позиций, цен, скидки; после правки согласование пересчитывается с пометкой «изменено после отправки»",
+ "date": "2026-12-09T21:21:15.723Z",
+ "sig": "NKCGdVHGSlRMR34cZaO0x4Yn7QAi/PjKt14MqEtfTcQ2iiYIyUJQXU7isvv04ZyUmbd9ekkH1H5N6gZ6kmNeDA=="
 }
