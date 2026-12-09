@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.196",
- "file": "assistant-client-2.5.196-legacy.asb",
- "sha256": "95ee458df0f1ec69d9f6b53d40137a656b9195174c84a67a8013cfcfbb287c1a",
- "size": 1380678,
+ "version": "2.5.197",
+ "file": "assistant-client-2.5.197-legacy.asb",
+ "sha256": "d656b26c09d96ed7f6d55c205f9169efcbe09e4683bd509b095483bd39a7ab93",
+ "size": 1384309,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Допуск: модалка согласования при drag на любую стадию с when:gate; выбор согласующего если не указан; блок перехода до решения",
- "date": "2026-12-09T20:54:39.858Z",
+ "notes": "Допуск: факт/норма по параметрам правила (зел/крас), строки цены; клик по карточке открывает заявку",
+ "date": "2026-12-09T21:03:07.955Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "U4xNsspgfV/4OXBPWNgmdhR7SSQh2sl9uMWpwZgqclYHuiO4alac0AjTKZWgQKZ1q0eggHU845CraSXG59P2Bw=="
+ "sig": "gX9YwlrOO2fBI4kHcHdXmEdvuRk+e1yAGSvBfELvl2SbLttwUhlbl2B0h9RU0rx3eL1bORDepnlc12IMtZt2DA=="
 }

@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.196",
- "file": "assistant-admin-2.5.196-legacy.asb",
- "sha256": "11bd291bfbd4a99c5ef9ed3c93763ae5f81255072d86b17c8a8b656d8e794662",
+ "version": "2.5.197",
+ "file": "assistant-admin-2.5.197-legacy.asb",
+ "sha256": "0918ca9c544c243cb5e6c4eaf784d1592b39cd9b340719d4760858844097841e",
  "size": 823551,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Допуск: модалка согласования при drag на любую стадию с when:gate; выбор согласующего если не указан; блок перехода до решения",
- "date": "2026-12-09T20:54:53.594Z",
+ "notes": "Допуск: факт/норма по параметрам правила (зел/крас), строки цены; клик по карточке открывает заявку",
+ "date": "2026-12-09T21:03:21.976Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "iXj5lLHlOIF483ER9cV9mzr5Fr5F6DkZAWaesphAxSR9Fx/Bqb7J8UPTSgMzbvl8dUSVPobdOEbzaOsbmbQsCA=="
+ "sig": "uAqVSsMj6KUVtHUsMmzHizwGNHimB2ROdGNEtb9qNJcc3pzJsUZ4VePlHtZXEol816EZoUoJEGlTGy3BuFA4Dw=="
 }
