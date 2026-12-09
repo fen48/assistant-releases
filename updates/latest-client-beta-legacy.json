@@ -1,17 +1,17 @@
 {
  "product": "client",
- "version": "2.5.196",
- "file": "assistant-client-2.5.196-legacy.asb",
- "sha256": "95ee458df0f1ec69d9f6b53d40137a656b9195174c84a67a8013cfcfbb287c1a",
- "size": 1380678,
+ "version": "2.5.197",
+ "file": "assistant-client-2.5.197-legacy.asb",
+ "sha256": "d656b26c09d96ed7f6d55c205f9169efcbe09e4683bd509b095483bd39a7ab93",
+ "size": 1384309,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Допуск: модалка согласования при drag на любую стадию с when:gate; выбор согласующего если не указан; блок перехода до решения",
- "date": "2026-12-09T20:54:39.858Z",
+ "notes": "Допуск: факт/норма по параметрам правила (зел/крас), строки цены; клик по карточке открывает заявку",
+ "date": "2026-12-09T21:03:07.955Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "GzyRwRGrT3tG6FdMlnOJodCUFgCPmiV0137PSBJolesalfLoakfYzdQRUsEScj81U8+fsk7Dkp0TEAcVGoOQDA=="
+ "sig": "JpIonBuI7oYH/GvcJoeKeHJ3WVWio/JwyTPnP84r29/L4IocB1/zow0P4eSYJ1rRWvvW85wKBVy8NbAhCQR1Dg=="
 }
