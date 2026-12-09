@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.185",
- "file": "assistant-server-2.5.185-legacy.asb",
- "sha256": "c418ba52e3cda8edf8a1a3e4f267d8c06bec1a847d035a3383bdf4ddde2b3cd1",
- "size": 2450855,
+ "version": "2.5.186",
+ "file": "assistant-server-2.5.186-legacy.asb",
+ "sha256": "acc5db3848bd137f5c7ff60c930b0a518d6dfd9526791332811405917fd7f48f",
+ "size": 2451168,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: приём крупных пакетов 1С, лог отказов, статус последнего ответа; расширение 1.27.1 — лёгкие пакеты и отчёт об ошибке",
- "date": "2026-12-09T16:21:06.682Z",
+ "notes": "Товары: выгрузка номенклатуры сразу после опроса (не после сверки заказов), прогресс «N из M», первый пакет total без ожидания; расширение 1.27.2",
+ "date": "2026-12-09T16:45:55.970Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "peLgJvFYb65UAV5HjwG+gaP6PazVEFURr/l4PKIHkOfBhgVbMauOgiLcDf8Wp2kZFMZnYKcaThk8A0wOZBWhBQ=="
+ "sig": "8JqhzHzsklLO6TLRQBMD39NU4G4k8+e33oPEzfvBSJhsyR8KaZHcTG1eYf+L/BfOflk+0RnlfupIR8WmQEXxBg=="
 }
