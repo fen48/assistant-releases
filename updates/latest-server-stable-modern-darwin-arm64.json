@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.181",
- "file": "assistant-server-2.5.181-legacy.asb",
- "sha256": "dea6fd94e9cadbc6c5770767a07c19df5778c8d3136d822070c617090bb295b3",
- "size": 2447230,
+ "version": "2.5.182",
+ "file": "assistant-server-2.5.182-legacy.asb",
+ "sha256": "484bc095372b540466e0b25cc85cfdbaae6aa7c89d0c7458ee146a968a50615b",
+ "size": 2448475,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Товары: timeout sync 1C, status, Retry, log",
- "date": "2026-12-09T11:35:22.253Z",
+ "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
+ "date": "2026-12-09T11:56:50.459Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "gzXlX81kg5nVApgz61Z7/LpOHMfBp6TGYfLcYanvK3EsBOC0wcWqSNl7eSM4v/cWCCs4bGJ/M1F/l7xgthxUDw=="
+ "sig": "y/f/ruxD8kM6O4fYDFi/rQAlVlUWnscM/EwyXYNDmRiWGH+8hXaHG+93AjLetrp38tNzaGlJZ8mCDfhNiza7Bg=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.181",
- "file": "assistant-server-2.5.181-legacy.asb",
- "sha256": "dea6fd94e9cadbc6c5770767a07c19df5778c8d3136d822070c617090bb295b3",
- "size": 2447230,
+ "version": "2.5.182",
+ "file": "assistant-server-2.5.182-legacy.asb",
+ "sha256": "484bc095372b540466e0b25cc85cfdbaae6aa7c89d0c7458ee146a968a50615b",
+ "size": 2448475,
  "minRuntime": "22.3.27",
- "notes": "Товары: timeout sync 1C, status, Retry, log",
- "date": "2026-12-09T11:35:22.253Z",
- "sig": "096hJzBKwp9bOdwktBsZVSvfifRGSKVs92Sikf9nYLai7TWnvSkIT/KeFGQUtlOvqO1uFD3I2IxOE9KI4HzXCw=="
+ "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
+ "date": "2026-12-09T11:56:50.459Z",
+ "sig": "xmS8yLLSNeUNiMxtoMZRGkHJYCR0jqLmNG6S3EIk5FnX6JeLb/3UmntYQ5kVpB76wMB/gC2IV3aEGsgMD0nKBA=="
 }
