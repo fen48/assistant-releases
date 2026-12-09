@@ -1,0 +1,19 @@
+{
+ "product": "admin",
+ "version": "2.5.205",
+ "file": "assistant-admin-2.5.205-legacy.asb",
+ "sha256": "6c6728e7cab4acbe53fb5c67fb2b8acbe4db46d113dc20e8799de0c0cc5dfe73",
+ "size": 824143,
+ "line": "modern",
+ "minRuntime": "22.3.27",
+ "minOS": "10.0",
+ "notes": "Логистика: экран доставок (плитки и таблица), фильтры по способу отгрузки, адрес из условий клиента.",
+ "date": "2026-12-09T22:15:22.629Z",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "vhTYPs0yyS/Pqf3LSJJOuvM54T4jyyflcGz/o3QdN13bxCUv7J0dI9s5cS1P48+kmlGym19SvT+ZJ1cRJisEBw=="
+}

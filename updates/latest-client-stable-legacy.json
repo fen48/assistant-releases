@@ -1,0 +1,20 @@
+{
+ "product": "client",
+ "version": "2.5.205",
+ "file": "assistant-client-2.5.205-legacy.asb",
+ "sha256": "b60265a3cdca041fe02ca2151f89f8bab5680f31f02058da309366f3c29a5584",
+ "size": 1408550,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Логистика: экран доставок (плитки и таблица), фильтры по способу отгрузки, адрес из условий клиента.",
+ "date": "2026-12-09T22:15:08.264Z",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "EXGZh60hJHEc5/w10tdRqUfBTCWg+PQWo0VGL8rjqwB0b4oEvcdUhMtqs1u7VwEu2cfWwae0sDoNPBYehSyLBA=="
+}
