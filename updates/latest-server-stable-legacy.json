@@ -1,0 +1,20 @@
+{
+ "product": "server",
+ "version": "2.5.204",
+ "file": "assistant-server-2.5.204-legacy.asb",
+ "sha256": "ca3a13adac1a475879d8c208b06916025cae8a742a0e45b52e511edd5a063855",
+ "size": 2472806,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Склад: экран сборки по складам, факт выдачи по позициям, раздел стадии Склад/Логистика, права и склады сотрудника.",
+ "date": "2026-12-09T22:13:11.062Z",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "Rja+cIFmqUXAmKMPoS6aZWxD454NMFjS/Q9B7fn83dQ0SrLYSUSg6DcMgs7rgxI4yGLhZdL2nBSrFMZRvo8iDg=="
+}

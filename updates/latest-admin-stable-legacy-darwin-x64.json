@@ -1,0 +1,21 @@
+{
+ "product": "admin",
+ "version": "2.5.204",
+ "file": "assistant-admin-2.5.204-legacy.asb",
+ "sha256": "7545dc2ed48271fd2490e845a8b33cba217c5df8b453caac3929ec04743337b0",
+ "size": 824144,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Склад: экран сборки по складам, факт выдачи по позициям, раздел стадии Склад/Логистика, права и склады сотрудника.",
+ "date": "2026-12-09T22:13:05.716Z",
+ "platform": "darwin-x64",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "EDPdkL2Jabf9l344t+b6aMgeujASqOsNWD+a/9aIndBgje839tVUVbTC65BWKeWwkhkpSFC9vrBHO4b/2k0iCg=="
+}

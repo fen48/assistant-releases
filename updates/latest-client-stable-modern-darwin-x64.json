@@ -1,0 +1,19 @@
+{
+ "product": "client",
+ "version": "2.5.204",
+ "file": "assistant-client-2.5.204-legacy.asb",
+ "sha256": "23ca9c28cb35536727a04acb24467c057f3a4ab2f87db362eeabd83f2ad0ac45",
+ "size": 1401793,
+ "line": "modern",
+ "minRuntime": "22.3.27",
+ "notes": "Склад: экран сборки по складам, факт выдачи по позициям, раздел стадии Склад/Логистика, права и склады сотрудника.",
+ "date": "2026-12-09T22:12:51.840Z",
+ "platform": "darwin-x64",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "нет стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "h8/hi0Pv5CcFv8ALke2BORG5WXhXTCWYrf2zE0PJIq+/FZJuOqbWcOkEV8vaBKIN9ajCD0bC/Qru6+16fvjUCA=="
+}
