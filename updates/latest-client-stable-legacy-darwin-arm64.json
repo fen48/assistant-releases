@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.182",
- "file": "assistant-client-2.5.182-legacy.asb",
- "sha256": "c39cb5ed0a9515bc7b6b828eb1b1123487bdd5082cc61500734594e24aa0ea02",
- "size": 1374035,
+ "version": "2.5.183",
+ "file": "assistant-client-2.5.183-legacy.asb",
+ "sha256": "a2d258330a645ca2488001b6a24ebf4de9072cce199725651e8ed1195cb157ab",
+ "size": 1374189,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
- "date": "2026-12-09T11:56:30.601Z",
+ "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
+ "date": "2026-12-09T12:05:46.632Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "0K29GG4W1OFBNXFhI0rB7gurbqHM0yx4zM19oBrEl4uzUy3jrIgd8byDMMUujMPhiAArDFKtVcRiggmY8FaYDw=="
+ "sig": "OovM325ByJnbrYFsKoN4u+1a1r3+0s4vmE15Wb3cR3el5t5btfwEyb32mt7Mnt0VZx/vX4lgxAKzgDIko1U9AQ=="
 }

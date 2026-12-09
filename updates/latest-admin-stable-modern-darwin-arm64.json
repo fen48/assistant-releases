@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.182",
- "file": "assistant-admin-2.5.182-legacy.asb",
- "sha256": "f9ecb49eec1167e111d20e7b825b6bc9ac54abd85af04a2c03f7b76a357f6b16",
- "size": 823551,
+ "version": "2.5.183",
+ "file": "assistant-admin-2.5.183-legacy.asb",
+ "sha256": "802e14bda859aec3b4d955f50bb98e1e95476039ee7775c486c1e0cdb19a0309",
+ "size": 823552,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
- "date": "2026-12-09T11:56:44.682Z",
+ "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
+ "date": "2026-12-09T12:06:00.440Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "/TzfW8iIic5Wvz1fAMLBCno8FH9Xef6kxltxk8e5CTw4iNcxo6YkWUFOAg1aahiPaq5r4gX1WB0UD0qXHVBuAQ=="
+ "sig": "wqrjpgxHs0qMsTHZnPzJCKz3yMex3MZIBPIsrunrwk1TFBuKUp4igl9LrOvXIYjlmX5I1VRbR4LJhGmtqJx4CA=="
 }

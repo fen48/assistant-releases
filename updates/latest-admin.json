@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.182",
- "file": "assistant-admin-2.5.182-legacy.asb",
- "sha256": "f9ecb49eec1167e111d20e7b825b6bc9ac54abd85af04a2c03f7b76a357f6b16",
- "size": 823551,
+ "version": "2.5.183",
+ "file": "assistant-admin-2.5.183-legacy.asb",
+ "sha256": "802e14bda859aec3b4d955f50bb98e1e95476039ee7775c486c1e0cdb19a0309",
+ "size": 823552,
  "minRuntime": "22.3.27",
- "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
- "date": "2026-12-09T11:56:44.682Z",
- "sig": "zC+ZYVAQDz5auFYuXofy8y98Sg9qo7Vml4tfV87FCwWBMkYm1ausaj1od2iZpO1ymtTBFqC8LjBggkQSw+PmDQ=="
+ "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
+ "date": "2026-12-09T12:06:00.440Z",
+ "sig": "qd8/fa1TX3TwxC+/Mg746Ks2qs9kO5AoGjgZzJLK/l7YmaZgK7frGTQp+4fZv1RV1K9Erl05RBEbhRIGsDzMBQ=="
 }
