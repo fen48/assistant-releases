@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.179",
- "file": "assistant-client-2.5.179-legacy.asb",
- "sha256": "1c328fbecdec1af4f9bead9d87f9e1ea49fc2daccd46b4c4e21ec652ec84bdc3",
- "size": 1372787,
+ "version": "2.5.180",
+ "file": "assistant-client-2.5.180-legacy.asb",
+ "sha256": "4820680ddf885d3f8a19bc04702b91e0dbf5890fcc3e27eb986bc50cef586a22",
+ "size": 1372850,
  "minRuntime": "22.3.27",
- "notes": "Согласование: тип цены по договору из 1С, сравнение с заявкой",
- "date": "2026-12-08T22:45:01.168Z",
- "sig": "CrzhMD90Vu6h7ylNIwihoJfCFJzWYWD07eImqwc9h04x8Epjhjm4wFifdVIY7UR3cTJJFzfExS+q5TA67l8fBg=="
+ "notes": "Экран «Согласование» переименован в «Допуск»",
+ "date": "2026-12-09T07:30:07.423Z",
+ "sig": "NPiMPYpvk7U7Xx+naf7nfBCMs/29NBMgVInrVN6MajpizbmBUmVCnyFK/0JXWlPnz79VAN/iE/X5nuij/1L7Cw=="
 }
