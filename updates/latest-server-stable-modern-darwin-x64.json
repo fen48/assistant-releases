@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.197",
- "file": "assistant-server-2.5.197-legacy.asb",
- "sha256": "ea9483874ff8ee78872d789b5e92e87b2c7325b8c2cd26bde67e5d1841f6f9ce",
- "size": 2461907,
+ "version": "2.5.198",
+ "file": "assistant-server-2.5.198-legacy.asb",
+ "sha256": "a1242617be62d0001f0809c27835b33e08e2240080f3a1d21f43ad4f80e81699",
+ "size": 2462268,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Допуск: факт/норма по параметрам правила (зел/крас), строки цены; клик по карточке открывает заявку",
- "date": "2026-12-09T21:03:27.583Z",
+ "notes": "Допуск: статус согласования на карточке воронки для отдела продаж; отклонения в панели; повторная отправка после отказа",
+ "date": "2026-12-09T21:13:28.270Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "tLKgTTCdDwd5oia2enfBmjKHgqKyR6bQtRnHjSvM2KCTAkg1rUURjlGcMLY9phJAy5Lm4qaJYZvWzTiQ2TYcDA=="
+ "sig": "LkIFz1dQs6F5m10677380UwFwv2c/mwI7rPbJaBNU8L8qxW+aqIp/IKC9FJQr2xiQMeh++BUK3wtfcRRSM6eDg=="
 }
