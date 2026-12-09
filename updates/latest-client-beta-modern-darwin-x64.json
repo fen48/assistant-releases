@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.179",
- "file": "assistant-client-2.5.179-legacy.asb",
- "sha256": "1c328fbecdec1af4f9bead9d87f9e1ea49fc2daccd46b4c4e21ec652ec84bdc3",
- "size": 1372787,
+ "version": "2.5.180",
+ "file": "assistant-client-2.5.180-legacy.asb",
+ "sha256": "4820680ddf885d3f8a19bc04702b91e0dbf5890fcc3e27eb986bc50cef586a22",
+ "size": 1372850,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Согласование: тип цены по договору из 1С, сравнение с заявкой",
- "date": "2026-12-08T22:45:01.168Z",
+ "notes": "Экран «Согласование» переименован в «Допуск»",
+ "date": "2026-12-09T07:30:07.423Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "gZIEvxcNE8B44EaZTU5Bm3Y6I7lJf00N1DsE34v7hnwdO/BKHPbKH6FBKpAA9PMKxY/+2mwaljmrqns+tuSVDg=="
+ "sig": "vbe/enuVBlEaQFeVYOolTh43orlq7mBH4iArXNeIBOb7qIj4iZGBWlNzY5YlSusPsn5qCW0elrdiHElbDdN8Cw=="
 }
