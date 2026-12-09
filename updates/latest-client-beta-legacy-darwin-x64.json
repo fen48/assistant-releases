@@ -1,18 +1,18 @@
 {
  "product": "client",
- "version": "2.5.193",
- "file": "assistant-client-2.5.193-legacy.asb",
- "sha256": "954eced97b66cd66d41e76e8acc84ba8ccb2c08db83f5fb64a8083a644b93837",
- "size": 1377854,
+ "version": "2.5.194",
+ "file": "assistant-client-2.5.194-legacy.asb",
+ "sha256": "8a799b250b8b1849f8bf1d437bf0540ee248533d6812705b8942299de5ac1c49",
+ "size": 1378051,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Каталог: виды цен из ключей prices если pt пуст; расширение 1.28.5 шлёт pt/name; клиент показывает Розничная/Оптовая",
- "date": "2026-12-09T20:02:21.155Z",
+ "notes": "Каталог: имена видов цен из ВидыЦен (pt k→name); сервер переименовывает заглушку «Цена»; клиент показывает Розничная/Оптовая; расширение 1.28.6",
+ "date": "2026-12-09T20:11:19.521Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "FfqmeB3oNz4pPHoZ3aCO3N9oIaBrLtgzlG/MbJtzXYCOmldDVww3R1/dMgLJkWu/eRDcjUqK8MWgNkOYInv5Ag=="
+ "sig": "uV+bpfbaJxBJObUuK4Vq2zVC9kj32oAEVzjVjw5S5ZlMhgKkNolE92ZI2505285MRWLgtlpg6Xq7gMk9XXJsBA=="
 }
