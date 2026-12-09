@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.28.2",
- "file": "assistant-onec-1.28.2.asb",
- "sha256": "e2e1d4cbe4135dff11b3485b2bcce5ae070c7b5346ecb5625cf199aea3a0bf6c",
- "size": 128383,
+ "version": "1.28.3",
+ "file": "assistant-onec-1.28.3.asb",
+ "sha256": "6ecd8031e0ffe7c475b106e781637022976089a4855e8a14fe47480cd6307f4b",
+ "size": 129124,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Перед записью расширения: пауза регламентов Маяка и отмена фоновых (фикс исключительной блокировки ИБ из-за «Маяк: каталог»); из фона не ставим",
- "date": "2026-12-09T19:36:27.724Z",
+ "notes": "После успешной записи расширения не дергаем форму/модули до перезапуска — фикс непредвиденной ошибки 1С",
+ "date": "2026-12-09T19:43:19.491Z",
  "v": 2,
- "sig": "HlE3FCRo01UXWHH/9t5SgABqPQn/+RjMIm5ZNmBI5RnycgtYQJv9ucVPf3fU7s3ai7YYio3f3jvAkYsxc8D4AA=="
+ "sig": "1wkde75DG12VDGk/IA7LOZ+3ORpJQJntnI2bjL8znS6tcdw4QRkpCtWJFAim1X6k/L0T2BLn/k0UuqJYEdPuBg=="
 }
