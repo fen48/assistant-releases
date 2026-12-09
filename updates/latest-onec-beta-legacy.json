@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.5",
- "file": "assistant-onec-1.27.5.asb",
- "sha256": "f160bdcebbc9db2d455346afdf6bdc1fd24cf2322d81d007e6d9937345794b50",
- "size": 121001,
+ "version": "1.27.6",
+ "file": "assistant-onec-1.27.6.asb",
+ "sha256": "31d9fbe4c9d18bc46a162212f1ffe0babf55f0ceff76a7d403080c18bc7b47e9",
+ "size": 123510,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Каталог: пакетный запрос без ПолучитьОбъект/ТЧ, ЦеныДляМаякаПакет, курсор ПЕРВЫЕ N, БыстрыйОпросМаяка, catalog в лёгком опросе",
- "date": "2026-12-09T18:13:47.952Z",
+ "notes": "Каталог: файловая БД синхронно, лёгкие пакеты без цен, enrich цен, тайминг этапов в журнале и на сервер",
+ "date": "2026-12-09T18:43:07.395Z",
  "v": 2,
- "sig": "TsGCZk3jYdaXizspUcADnyrKJVmHqxjuHznh+/wBqdRMLIcoPXKgEeMfUET+JH+OlNuXJF/Nwj13uvOuGd6OBA=="
+ "sig": "1Pb5ueESNxu7lGgrNEQGmsg2wVlLnCy64k0w/lsk4Pl09BVaUAN8tOr9RLtAwg4l9XKfmP39IRjn9IC0bLeWCg=="
 }
