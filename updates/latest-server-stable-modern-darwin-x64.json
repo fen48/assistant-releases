@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.201",
- "file": "assistant-server-2.5.201-legacy.asb",
- "sha256": "5ba0d570f6f346b7a9c89c277c281793608adebe1f02c2524aea44ae2e87d7d6",
- "size": 2465261,
+ "version": "2.5.202",
+ "file": "assistant-server-2.5.202-legacy.asb",
+ "sha256": "68549b29b2019950446f65b51aa2b08b73a434560281bd3cd8f62789cb186b7e",
+ "size": 2466296,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "М-D9XGNJ: сброс устаревшего «Отклонено» без fid/col (поиск правила по имени стадии); подсказки отклонений на бейдже; авто-repair при старте",
- "date": "2026-12-09T21:35:43.302Z",
+ "notes": "После согласования и на стадиях от gate и дальше позиции/цены/условия только чтение; наличие «Есть/Под заказ» по-прежнему правится; order.edit отклоняет правку на сервере.",
+ "date": "2026-12-09T21:51:08.756Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "9GgBiYqJE7XVqzxG+ID60EGBOuk0xVE+AcHkwBcJ9niCA2f2RWVNQV+U61jZi7y6vmhLwIOffIT9PVXdrhfrDQ=="
+ "sig": "/bNRI5hBFGrj8VGeaQmZiRRDzQb7NvZEVp48wxi5Gi94ydAUhMMMuhsTxwoSxrEX1UUQzsCaOUsLcW3YZcCZCA=="
 }

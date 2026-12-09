@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.201",
- "file": "assistant-server-2.5.201-legacy.asb",
- "sha256": "5ba0d570f6f346b7a9c89c277c281793608adebe1f02c2524aea44ae2e87d7d6",
- "size": 2465261,
+ "version": "2.5.202",
+ "file": "assistant-server-2.5.202-legacy.asb",
+ "sha256": "68549b29b2019950446f65b51aa2b08b73a434560281bd3cd8f62789cb186b7e",
+ "size": 2466296,
  "minRuntime": "22.3.27",
- "notes": "М-D9XGNJ: сброс устаревшего «Отклонено» без fid/col (поиск правила по имени стадии); подсказки отклонений на бейдже; авто-repair при старте",
- "date": "2026-12-09T21:35:43.302Z",
- "sig": "eLEdcZ92dpVRnydV/JHCyYIztmA9cYGpeu46qLmb9GpMjdXuDTDvUXjSyHj4tQkzPRIj3ZOHp4S3it9/YmWRCw=="
+ "notes": "После согласования и на стадиях от gate и дальше позиции/цены/условия только чтение; наличие «Есть/Под заказ» по-прежнему правится; order.edit отклоняет правку на сервере.",
+ "date": "2026-12-09T21:51:08.756Z",
+ "sig": "rr4HCXx1NSWP8x9JGWZWZcsZYQhYwgufGaowTc0O9L3H0kySsdl3TY+5DH+WdJ2o0uM6ojuuI4+Rj9lio2l8BQ=="
 }
