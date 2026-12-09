@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.199",
- "file": "assistant-server-2.5.199-legacy.asb",
- "sha256": "b67bb59c19598f3b213e9e9fcfafc86ab1beb70cb85827f686ade47ac139c034",
- "size": 2463744,
+ "version": "2.5.200",
+ "file": "assistant-server-2.5.200-legacy.asb",
+ "sha256": "c06a2356b59d8e96a722edbc1bfb04c0a278cc4711f9327a22efc57ef72f801d",
+ "size": 2464338,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Черновик Маяка: вкладка «Позиции» как в 1С (общий OrderLines); правка позиций, цен, скидки; после правки согласование пересчитывается с пометкой «изменено после отправки»",
- "date": "2026-12-09T21:21:21.300Z",
+ "notes": "После правки отклонённой заявки: если отклонения сняты — бейдж «Отклонено» исчезает; если нет — обновляются параметры и «Отправить снова»",
+ "date": "2026-12-09T21:27:44.992Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "ytWpW72dJWVtM10rL0tjF2UG72tu7jNjIQqC68xsBkC0lS7JLEVvlH8RCozZ7/JaPQS9n5C6cwnjINzwNZTMAg=="
+ "sig": "6LaxrF2qQHJEV2M48Y/MNejPUxhdH9moyMhfiGHK7A2tLvfD9EtpbTTaUYdZ8p+uKbalmBxh/FNO15rGPhFtDg=="
 }

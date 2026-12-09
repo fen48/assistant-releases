@@ -1,18 +1,18 @@
 {
  "product": "admin",
- "version": "2.5.199",
- "file": "assistant-admin-2.5.199-legacy.asb",
- "sha256": "2247abb662b33a7e763869f9a9aa006264a7f2c5385462a3f57993623182de8f",
+ "version": "2.5.200",
+ "file": "assistant-admin-2.5.200-legacy.asb",
+ "sha256": "c3a2aefbdcd2be7f896bb8f8ea079c579efd7aaf7f4829127d14a84447eed2db",
  "size": 823551,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Черновик Маяка: вкладка «Позиции» как в 1С (общий OrderLines); правка позиций, цен, скидки; после правки согласование пересчитывается с пометкой «изменено после отправки»",
- "date": "2026-12-09T21:21:15.723Z",
+ "notes": "После правки отклонённой заявки: если отклонения сняты — бейдж «Отклонено» исчезает; если нет — обновляются параметры и «Отправить снова»",
+ "date": "2026-12-09T21:27:39.597Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "wMxySdSUmM2sBGzuXfDMzcl8w5DjknTwLYt55b72zeFmNQdehTGQKuwXJHwcGCNJv3Dmwtxj5V8kNU4V0ke4BQ=="
+ "sig": "pi1TGxA/IlBCvDagEGu1rb5paIk5T6kBQT+79WJL324jco1G8dNZo6wmfbYr3BHtYBF34i0jlHp/ZM4mZIqsDA=="
 }
