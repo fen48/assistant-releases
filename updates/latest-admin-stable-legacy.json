@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.202",
- "file": "assistant-admin-2.5.202-legacy.asb",
- "sha256": "bd47deeb1c0b5c2329b7f26861d3951df6d2978ee7bbc4d3e673ed17a530c7c7",
- "size": 823550,
+ "version": "2.5.203",
+ "file": "assistant-admin-2.5.203-legacy.asb",
+ "sha256": "38a003c35d646ae80c2f22947d67e3900cac4c12ab51e94166214e301ca5d8a6",
+ "size": 823577,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "После согласования и на стадиях от gate и дальше позиции/цены/условия только чтение; наличие «Есть/Под заказ» по-прежнему правится; order.edit отклоняет правку на сервере.",
- "date": "2026-12-09T21:51:03.255Z",
+ "notes": "Отмена лока правок после gate: любое материальное изменение на стадии согласования и дальше снова открывает Допуск (карточка остаётся на месте, вперёд нельзя); цена в списке позиций только чтение — правка в диалоге; комментарий и наличие без пересогласования.",
+ "date": "2026-12-09T21:59:32.807Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "APUz12urWOTgR9qFRj8OEWggc2egYueVuFIGMNcjU6ezC6i1mqljNYDJ/dh4MAJXXn5vXZ5TYASyHmrPBMwHDA=="
+ "sig": "RaRk/CKj++ZMPpILSI2yOhzjDkw0m12tdzbrcDCekQw6qGJFUv1QsdOEtve66cZiLzmM4SVnBD9cRnVUB+r9AQ=="
 }

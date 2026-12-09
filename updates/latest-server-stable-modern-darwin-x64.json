@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.202",
- "file": "assistant-server-2.5.202-legacy.asb",
- "sha256": "68549b29b2019950446f65b51aa2b08b73a434560281bd3cd8f62789cb186b7e",
- "size": 2466296,
+ "version": "2.5.203",
+ "file": "assistant-server-2.5.203-legacy.asb",
+ "sha256": "efc457cec53860fb98846de69e55efcc2567c5f66fccd2d513a2e8a66bdf1aa3",
+ "size": 2467636,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "После согласования и на стадиях от gate и дальше позиции/цены/условия только чтение; наличие «Есть/Под заказ» по-прежнему правится; order.edit отклоняет правку на сервере.",
- "date": "2026-12-09T21:51:08.756Z",
+ "notes": "Отмена лока правок после gate: любое материальное изменение на стадии согласования и дальше снова открывает Допуск (карточка остаётся на месте, вперёд нельзя); цена в списке позиций только чтение — правка в диалоге; комментарий и наличие без пересогласования.",
+ "date": "2026-12-09T21:59:38.420Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "/bNRI5hBFGrj8VGeaQmZiRRDzQb7NvZEVp48wxi5Gi94ydAUhMMMuhsTxwoSxrEX1UUQzsCaOUsLcW3YZcCZCA=="
+ "sig": "WvRER+BkBFDYQM+NPz1vCl4DuBW34iqrCzVx0OsALGiol38QFKX0by3FlxC9gJov9iNbOecRZl6X9RyzbMEnAw=="
 }

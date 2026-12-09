@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.202",
- "file": "assistant-client-2.5.202-legacy.asb",
- "sha256": "4f5d09939bf21c09dcdbc8cf659a150b75451ab1f437efa86e0493fd097aa6a2",
- "size": 1391121,
+ "version": "2.5.203",
+ "file": "assistant-client-2.5.203-legacy.asb",
+ "sha256": "f1ade3cab22af66097b2b6311fd03d77593b9063d7ab161d8f0d586b39352d8e",
+ "size": 1391539,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "После согласования и на стадиях от gate и дальше позиции/цены/условия только чтение; наличие «Есть/Под заказ» по-прежнему правится; order.edit отклоняет правку на сервере.",
- "date": "2026-12-09T21:50:49.364Z",
+ "notes": "Отмена лока правок после gate: любое материальное изменение на стадии согласования и дальше снова открывает Допуск (карточка остаётся на месте, вперёд нельзя); цена в списке позиций только чтение — правка в диалоге; комментарий и наличие без пересогласования.",
+ "date": "2026-12-09T21:59:19.178Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "NUOlDHkH+jL5FLdpjJYq85+VWxBxR8OoF7hS49mVpghlekG9oWubST8VDtuhO9TbJBaucaUzA5vbmWw0YigUBA=="
+ "sig": "yp/XQmDxHqfTjNLC32HA4TA8vv7hnpZ9wuLPHjdKpdZkLkKxgUDNYQYb3A+5eaM2W+DNSUWAAwrmpYp6d7XSCQ=="
 }
