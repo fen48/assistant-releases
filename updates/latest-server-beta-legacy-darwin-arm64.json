@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.184",
- "file": "assistant-server-2.5.184-legacy.asb",
- "sha256": "ebae94245ba0a4a531cb188873784b46f1c1aeb98a5295671c4aec7695feca4c",
- "size": 2449935,
+ "version": "2.5.185",
+ "file": "assistant-server-2.5.185-legacy.asb",
+ "sha256": "c418ba52e3cda8edf8a1a3e4f267d8c06bec1a847d035a3383bdf4ddde2b3cd1",
+ "size": 2450855,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: цены в карточке и списке, артикул из кода",
- "date": "2026-12-09T12:51:49.362Z",
+ "notes": "Товары: приём крупных пакетов 1С, лог отказов, статус последнего ответа; расширение 1.27.1 — лёгкие пакеты и отчёт об ошибке",
+ "date": "2026-12-09T16:21:06.682Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "qVcqMupKA+Snn8xKFTSQbon3NP0gkDAanlt1ZvMWTYWls5RIBC8Loa5M8pR57D/T5AqpwNjJATyN9K4kjw4dCg=="
+ "sig": "56kleiNvNNFNuMPPdNM9gM+2QmHowYmjZ0zBSIRqiJWV8dhWTLXoRTDXbrZdLewd4sHvWVY0HGUwvy8In1KFDw=="
 }
