@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.183",
- "file": "assistant-admin-2.5.183-legacy.asb",
- "sha256": "802e14bda859aec3b4d955f50bb98e1e95476039ee7775c486c1e0cdb19a0309",
- "size": 823552,
+ "version": "2.5.184",
+ "file": "assistant-admin-2.5.184-legacy.asb",
+ "sha256": "23ee3f4cd59826f9537fe7c48eaf03291b31c3c6fc37a109995dea2b3d692af3",
+ "size": 823553,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
- "date": "2026-12-09T12:06:00.440Z",
+ "notes": "Товары: цены в карточке и списке, артикул из кода",
+ "date": "2026-12-09T12:51:43.259Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 на этой машине"
+  "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "p70KA0cs8RQFpmBqK3j+B3ddZBj3GjtIKVo7fve8/T5ys2YU7oq4A0R8TF3EjFuoPncPRYAamCRWc5MjuooKBw=="
+ "sig": "cGDG+belXcH/HfZoMMy/3JG/BQ7M7gmSdvrJkPJQoOKZw/W/jQXUcNwXB7WsQhUA2cYne6iL8PCRB8b9yDRcAA=="
 }

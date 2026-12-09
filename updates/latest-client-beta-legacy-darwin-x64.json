@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.183",
- "file": "assistant-client-2.5.183-legacy.asb",
- "sha256": "a2d258330a645ca2488001b6a24ebf4de9072cce199725651e8ed1195cb157ab",
- "size": 1374189,
+ "version": "2.5.184",
+ "file": "assistant-client-2.5.184-legacy.asb",
+ "sha256": "0388f3b5321fdf182f03dcf302f216895d9440b5d36ff897c4251958fdd02b4e",
+ "size": 1375995,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
- "date": "2026-12-09T12:05:46.632Z",
+ "notes": "Товары: цены в карточке и списке, артикул из кода",
+ "date": "2026-12-09T12:51:28.821Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 на этой машине"
+  "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "VgsAqaCg/TX2MtSMSpdTvoiH26NSGzIXKQg/PjyhkVhWZ7KeqelKsaaKbTlBL02scIx/scblegjjxab9GlOyCw=="
+ "sig": "8eAZHh7nwerdbYBsfaf1jnCL6VlwdJVupxloZ6JPaWMaW8Crb6hQLyxgqaYeD1YwJ+p2nsrCAxX1suGv2eR4BA=="
 }
