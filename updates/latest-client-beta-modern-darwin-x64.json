@@ -1,16 +1,16 @@
 {
  "product": "client",
- "version": "2.5.194",
- "file": "assistant-client-2.5.194-legacy.asb",
- "sha256": "8a799b250b8b1849f8bf1d437bf0540ee248533d6812705b8942299de5ac1c49",
- "size": 1378051,
+ "version": "2.5.195",
+ "file": "assistant-client-2.5.195-legacy.asb",
+ "sha256": "cb8c15430c8b53ccba3d3b13c9e0a02344afc55d52472c5022d0a649a352e98f",
+ "size": 1378641,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Каталог: имена видов цен из ВидыЦен (pt k→name); сервер переименовывает заглушку «Цена»; клиент показывает Розничная/Оптовая; расширение 1.28.6",
- "date": "2026-12-09T20:11:19.521Z",
+ "notes": "Допуск: ручная цена без типа цены договора; gate для черновиков Маяка (order.stage); лог пропуска/missing",
+ "date": "2026-12-09T20:33:08.183Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "Ly1NG4ddt7AC31kSkF5ebyNu1KaLCcQSF70UWEqr+DBrtcZNK7IYqTQdk+mutJcUKwSCQR7xhjORVohdWO5UDQ=="
+ "sig": "DQzsVzwA+7V7wDHtw/AUrEoTwf+OCp+5xY5uH+MifdeiOIsOeBYuQ7RqYgQcCh/9i1VNNEJhTQ2Nu9c/XA4GAQ=="
 }
