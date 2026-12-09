@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.195",
- "file": "assistant-server-2.5.195-legacy.asb",
- "sha256": "a9aafa89cf4a93996d1725364cc83ddf0a726b94d534139502a52075d5e3c94d",
- "size": 2458109,
+ "version": "2.5.196",
+ "file": "assistant-server-2.5.196-legacy.asb",
+ "sha256": "a6b18fc3b665133c1e7595ed5e88cc7750c1b46dc84a52b70f576628a48116ec",
+ "size": 2459612,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Допуск: ручная цена без типа цены договора; gate для черновиков Маяка (order.stage); лог пропуска/missing",
- "date": "2026-12-09T20:33:27.761Z",
+ "notes": "Допуск: модалка согласования при drag на любую стадию с when:gate; выбор согласующего если не указан; блок перехода до решения",
+ "date": "2026-12-09T20:54:59.045Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "25TRPnGjnyAZdMBimXP+rLJhTTlHUetkGE/2u2ocsHvjhhd7ZGP0qiMR6p75BOfzNeMUSTjxDzjbHOF+mlrrDg=="
+ "sig": "qhgKT8Dr6m0iKcc0+mrsmkzIpF1D05O34Cas2Cb4YO4jw+e+gTnBRupRyvmWl1ztgY2XjuRI6Dz17ErA0MCnCQ=="
 }
