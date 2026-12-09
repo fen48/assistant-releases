@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.28.3",
- "file": "assistant-onec-1.28.3.asb",
- "sha256": "6ecd8031e0ffe7c475b106e781637022976089a4855e8a14fe47480cd6307f4b",
- "size": 129124,
+ "version": "1.28.4",
+ "file": "assistant-onec-1.28.4.asb",
+ "sha256": "c6c92103dc99c5f9b203ba1e0b671522454b9292693491608fdd1cf05a542db3",
+ "size": 131126,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "После успешной записи расширения не дергаем форму/модули до перезапуска — фикс непредвиденной ошибки 1С",
- "date": "2026-12-09T19:43:19.491Z",
+ "notes": "Тайминги выгрузки каталога в журнале Маяк.Каталог и в форме настройки (мс по этапам); подсказка если регламент выключен",
+ "date": "2026-12-09T19:52:48.634Z",
  "v": 2,
- "sig": "1wkde75DG12VDGk/IA7LOZ+3ORpJQJntnI2bjL8znS6tcdw4QRkpCtWJFAim1X6k/L0T2BLn/k0UuqJYEdPuBg=="
+ "sig": "gWj5xQm3TdnTQpfshp2G5lFAMcPU9LySyA2hjFeh58FbbtGZk4oxhAGec/R1REcgM51uh4riDMSzX/Lhf8zNBw=="
 }
