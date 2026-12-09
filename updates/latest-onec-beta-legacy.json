@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.6",
- "file": "assistant-onec-1.27.6.asb",
- "sha256": "31d9fbe4c9d18bc46a162212f1ffe0babf55f0ceff76a7d403080c18bc7b47e9",
- "size": 123510,
+ "version": "1.28.0",
+ "file": "assistant-onec-1.28.0.asb",
+ "sha256": "8ea41561dcb87b92f6b072211f7a0edeef2c95097e3415df935b0e7d6fc999c4",
+ "size": 125916,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Каталог: файловая БД синхронно, лёгкие пакеты без цен, enrich цен, тайминг этапов в журнале и на сервер",
- "date": "2026-12-09T18:43:07.395Z",
+ "notes": "Каталог: отдельный регламент Маяк: каталог → /api/1c/catalog/pull каждые 5 сек, без track/заявок; лёгкие пакеты + enrich цен + остатки",
+ "date": "2026-12-09T18:50:46.365Z",
  "v": 2,
- "sig": "1Pb5ueESNxu7lGgrNEQGmsg2wVlLnCy64k0w/lsk4Pl09BVaUAN8tOr9RLtAwg4l9XKfmP39IRjn9IC0bLeWCg=="
+ "sig": "0TjrMuEkVAW0VFKX03QC4Y79D5cMH+69v+Is8rNiATBcZ4FAoJ76l8JsGBePpUA37PTzX8o3nedr48JWMNg7Dw=="
 }
