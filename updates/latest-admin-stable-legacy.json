@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.180",
- "file": "assistant-admin-2.5.180-legacy.asb",
- "sha256": "054c8fd75d8e6af4c77c05a2510617a04152a23e1e8c13b98830e7a0fb5a5970",
- "size": 823553,
+ "version": "2.5.181",
+ "file": "assistant-admin-2.5.181-legacy.asb",
+ "sha256": "33af929adfea0009c62e4c77ed1585513ce939fe7e2675d9f2741b408ae516f9",
+ "size": 823552,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Экран «Согласование» переименован в «Допуск»",
- "date": "2026-12-09T07:30:21.073Z",
+ "notes": "Товары: timeout sync 1C, status, Retry, log",
+ "date": "2026-12-09T11:35:14.908Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "9U31HM1m6MPXNCceLfOkl/FDQ/YnPYWLSWLqkeOy1+UBEJ1uRTIYTQsjGaoPlfiKVVyevSaTQBpj0AD67jZmCg=="
+ "sig": "BUPGDZXrgPR4j8GSJmRHCM8Z8FcqJPdYBLjOXDe/e7oPXE79KCF0Tx5++XwiJg2uh0uyGp0Qf490uPAauFwtCQ=="
 }

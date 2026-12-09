@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.180",
- "file": "assistant-server-2.5.180-legacy.asb",
- "sha256": "72722106e0de8c6ea039f9214cbdd775b10735dc47e3c4032920743dce1f3c59",
- "size": 2445965,
+ "version": "2.5.181",
+ "file": "assistant-server-2.5.181-legacy.asb",
+ "sha256": "dea6fd94e9cadbc6c5770767a07c19df5778c8d3136d822070c617090bb295b3",
+ "size": 2447230,
  "minRuntime": "22.3.27",
- "notes": "Экран «Согласование» переименован в «Допуск»",
- "date": "2026-12-09T07:30:29.124Z",
- "sig": "b9nCSMGLf7rBMXuiIjVXcvXDqsu3JhzUQwYCbLRz9Dr2N50ZLVtzNOqwjhjDDQuYnZ4HhFXRVUCM8HuEu4x3Bw=="
+ "notes": "Товары: timeout sync 1C, status, Retry, log",
+ "date": "2026-12-09T11:35:22.253Z",
+ "sig": "096hJzBKwp9bOdwktBsZVSvfifRGSKVs92Sikf9nYLai7TWnvSkIT/KeFGQUtlOvqO1uFD3I2IxOE9KI4HzXCw=="
 }
