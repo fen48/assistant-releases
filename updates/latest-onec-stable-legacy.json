@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.0",
- "file": "assistant-onec-1.27.0.asb",
- "sha256": "6b7d9f79908668ce8208aeaa56e559ddc177bbeb563e9129033b9d003c95a60d",
- "size": 111061,
+ "version": "1.27.1",
+ "file": "assistant-onec-1.27.1.asb",
+ "sha256": "20cfdc1d8753f81a99d08cf626b18a50dc89727587dc3052348f6812b1e7b41b",
+ "size": 111935,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Вид цены договора и заказа в обмене с Маяком",
- "date": "2026-12-08T22:45:26.083Z",
+ "notes": "Каталог: лёгкие пакеты номенклатуры, отчёт ошибки на сервер, таймаут 120с",
+ "date": "2026-12-09T16:21:22.570Z",
  "v": 2,
- "sig": "uk9kGYRGE2kt3jlaOR46rE6xmt/OrP8CLcT7xe/vgXGxqsOrym/+BenH87kZHO1cQ2qfhCQ5PanQH6w1c5+vCQ=="
+ "sig": "qXDvarnajy2lBkwtaZeq85FDf5W+Isk6zEDicMiU+x39BLggYbu8mVxDpHOQPCZF/925wQR0EINMOlISgDzzDw=="
 }
