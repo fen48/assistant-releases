@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.195",
- "file": "assistant-admin-2.5.195-legacy.asb",
- "sha256": "e912ab5f49497e0312e23ab073af5bf5f6df05c86db88fabb76ab9cf2c76312c",
+ "version": "2.5.196",
+ "file": "assistant-admin-2.5.196-legacy.asb",
+ "sha256": "11bd291bfbd4a99c5ef9ed3c93763ae5f81255072d86b17c8a8b656d8e794662",
  "size": 823551,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Допуск: ручная цена без типа цены договора; gate для черновиков Маяка (order.stage); лог пропуска/missing",
- "date": "2026-12-09T20:33:22.140Z",
+ "notes": "Допуск: модалка согласования при drag на любую стадию с when:gate; выбор согласующего если не указан; блок перехода до решения",
+ "date": "2026-12-09T20:54:53.594Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "tNY3KYLoWCq+gnRfIhMeWgLBWB5EbA6Gr3xw+8sGvWBJ7aa6+kE2tvsajYmgOmOZ1v1qmZTIZEQCf7SzRJvwCg=="
+ "sig": "Ok1rsbmIj7oM25qcDFHwivJjVLoKWA+essZ+z6VIu2jxP2LhGiQam30S/LRPmLiNauGz6yxy08ho1l8INVKWBQ=="
 }
