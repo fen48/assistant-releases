@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.180",
- "file": "assistant-client-2.5.180-legacy.asb",
- "sha256": "4820680ddf885d3f8a19bc04702b91e0dbf5890fcc3e27eb986bc50cef586a22",
- "size": 1372850,
+ "version": "2.5.181",
+ "file": "assistant-client-2.5.181-legacy.asb",
+ "sha256": "c0774e4aa66477d583e34b8ba18e10816ca27f4bf8f2b241e8130b6ec9c226fd",
+ "size": 1373466,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Экран «Согласование» переименован в «Допуск»",
- "date": "2026-12-09T07:30:07.423Z",
+ "notes": "Товары: timeout sync 1C, status, Retry, log",
+ "date": "2026-12-09T11:35:01.149Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "qmhJioI/6PnfB+pPPlcslEwE78vu1EPMKS5RxPg1C16Qukvtk3rcJzlbc/5qe5tagsMTRkbYxTh03Qa5OrHpBA=="
+ "sig": "RsXBYn8nf+89gFxDfjOZJGWIM31pYtO3qGCKo6IdzlxmNSLiIZGUYa35gqJMnl017+bICxkOf7HINkDQPgmWCw=="
 }
