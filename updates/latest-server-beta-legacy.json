@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.204",
- "file": "assistant-server-2.5.204-legacy.asb",
- "sha256": "ca3a13adac1a475879d8c208b06916025cae8a742a0e45b52e511edd5a063855",
+ "version": "2.5.205",
+ "file": "assistant-server-2.5.205-legacy.asb",
+ "sha256": "f19515e2d9fb9b4f63d212f8291361547f5b426e58f6c2e65b36ff6665b8e1e6",
  "size": 2472806,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: экран сборки по складам, факт выдачи по позициям, раздел стадии Склад/Логистика, права и склады сотрудника.",
- "date": "2026-12-09T22:12:18.430Z",
+ "notes": "Логистика: экран доставок (плитки и таблица), фильтры по способу отгрузки, адрес из условий клиента.",
+ "date": "2026-12-09T22:14:32.373Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "x6wJRvD8yYzCVjcnjYBLuIfZLH/bEgyCxsSKSFhNG4oNZW+bVtVxlzuHpiiral8cM8Ybu5XCk49wM5r+jnLbBg=="
+ "sig": "lqH7VLRPQYQjOYbVvcEUDqANg5r3ZAU4TehlOhe85EKnjpnJ+q94cCIv6YfdAKUPghNoGCkEybd/y+fict88DQ=="
 }
