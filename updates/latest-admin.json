@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.189",
- "file": "assistant-admin-2.5.189-legacy.asb",
- "sha256": "a33a69d94ced7da696ce3f35890d8a7e5dc79e99d02f36c7c9a3f64d5bb4fc4f",
- "size": 823552,
+ "version": "2.5.190",
+ "file": "assistant-admin-2.5.190-legacy.asb",
+ "sha256": "82f6e394e6f9f75480c596da3e21592f9c23def5d932c9dab5df3acc72af4333",
+ "size": 823553,
  "minRuntime": "22.3.27",
- "notes": "Каталог 1С: пакетная выгрузка как у Битрикс (запрос без ПолучитьОбъект/ТЧ, цены одним срезом на порцию, курсор ПЕРВЫЕ N), poll≈5 и catalog в лёгком опросе при sync; расширение 1.27.5",
- "date": "2026-12-09T18:13:23.236Z",
- "sig": "sKPdXKB+jhed+tfF67EMHKzBd90nz6pCY/0BC+Jg5r0vYX7CCF3KkXm+Hpi0RqZjmo1CeKUYfkIDsosnDabbDg=="
+ "notes": "Каталог 1С: в файловой базе выгрузка синхронно (не фон за track), сначала лёгкие пакеты без цен, цены enrich; этапы sync в статусе Товары; расширение 1.27.6",
+ "date": "2026-12-09T18:42:43.926Z",
+ "sig": "lgMvety/0AXHPbj5JcgAML2jFsumTwXtslzE9f/fxN+ZzxNS7rPWy9E6CeQhJ8ogWjpGb62bG4IB9qm9kBKLBw=="
 }
