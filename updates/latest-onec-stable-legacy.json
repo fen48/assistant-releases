@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.28.0",
- "file": "assistant-onec-1.28.0.asb",
- "sha256": "8ea41561dcb87b92f6b072211f7a0edeef2c95097e3415df935b0e7d6fc999c4",
- "size": 125916,
+ "version": "1.28.1",
+ "file": "assistant-onec-1.28.1.asb",
+ "sha256": "d9baa2ce38fb0fddf65a8829998c19e4937f4b6d2110ade20c78ee0cf3c2c6c2",
+ "size": 126744,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Каталог: отдельный регламент Маяк: каталог → /api/1c/catalog/pull каждые 5 сек, без track/заявок; лёгкие пакеты + enrich цен + остатки",
- "date": "2026-12-09T18:50:46.361Z",
+ "notes": "Проверка обновлений: URL/причина в форме; сервер ≥2.5.192 тянет пакет при ping; каталог ПослеОбмена(ext1c)",
+ "date": "2026-12-09T19:19:44.737Z",
  "v": 2,
- "sig": "CrFOus8PXJ7mivy0YCG2No8ysWWKL/aL6SiOgBLB85e4WZunmP1Yp9tbo3GuRQF+uGfyMdKmXnuFFHJNbZ2+BQ=="
+ "sig": "qgqU7mTV+OcdAcFNyBJMr1b+GMPEblooTb7laG/PcdBJgnw92eydwJGQ0ia9/2aiR3CHUDmPJ9biEG/uwAi1Dw=="
 }
