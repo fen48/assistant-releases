@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.1",
- "file": "assistant-onec-1.27.1.asb",
- "sha256": "20cfdc1d8753f81a99d08cf626b18a50dc89727587dc3052348f6812b1e7b41b",
- "size": 111935,
+ "version": "1.27.2",
+ "file": "assistant-onec-1.27.2.asb",
+ "sha256": "481e1638b1330c53c8fbbf3b0b275c4bca6a04a0a8408b3976958e1a606ad883",
+ "size": 112420,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Каталог: лёгкие пакеты номенклатуры, отчёт ошибки на сервер, таймаут 120с",
- "date": "2026-12-09T16:21:22.570Z",
+ "notes": "Каталог: выгрузка сразу после pull, progress total, пакеты по 1 при малой базе",
+ "date": "2026-12-09T16:46:12.488Z",
  "v": 2,
- "sig": "qXDvarnajy2lBkwtaZeq85FDf5W+Isk6zEDicMiU+x39BLggYbu8mVxDpHOQPCZF/925wQR0EINMOlISgDzzDw=="
+ "sig": "q0zEWHT4D0xqYi2+FepD9QjivNTm6eUZD1sutJLP+kBe4cmV2mWC7+/zMyghMnsnXWBGhOCC7mSjtuujc/RDAA=="
 }
