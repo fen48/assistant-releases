@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.186",
- "file": "assistant-admin-2.5.186-legacy.asb",
- "sha256": "f3a421a6b5fcb37aa921c47fa3fbba7d99a408cf482f2ec3f1338c3d015e1261",
- "size": 823552,
+ "version": "2.5.187",
+ "file": "assistant-admin-2.5.187-legacy.asb",
+ "sha256": "2d8157f50d490e0f93ab66dd7c79d2f60f1e45ef1e6657954313a7d00e645a14",
+ "size": 823551,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: выгрузка номенклатуры сразу после опроса (не после сверки заказов), прогресс «N из M», первый пакет total без ожидания; расширение 1.27.2",
- "date": "2026-12-09T16:45:50.257Z",
+ "notes": "Товары: выгрузка номенклатуры отдельным фоном (не ждёт сверку заказов); сверка заказов инкрементальная; расширение 1.27.3",
+ "date": "2026-12-09T16:58:20.932Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "opUorYiiTlv7O0q19Unnv7zjTJwEiKtb5Fdoep0F9Nf9kCLMFWNcxz6nn+R7IFdLJqYphvDgtYmZZiGpqDhnDQ=="
+ "sig": "jvkaORCJG9WGLJmboGX+PQQrvSjSuPnw1YvzgWAzny52GvC6MrU83oa9DSGHQ4I4kI8QWJ0hTmeXAuoOv8XmDw=="
 }
