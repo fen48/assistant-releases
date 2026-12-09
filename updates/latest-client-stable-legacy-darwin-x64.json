@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.191",
- "file": "assistant-client-2.5.191-legacy.asb",
- "sha256": "06462ccc90a2485562f330f6309f869a68df45b94709325563e8980f2349f7f9",
- "size": 1377407,
+ "version": "2.5.192",
+ "file": "assistant-client-2.5.192-legacy.asb",
+ "sha256": "e6b42af2fc7e3bb34dbbf125c97b2dbf61b93bfcfdb141f9febbf06cf3ff31a0",
+ "size": 1377408,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Каталог 1С полностью отделён от сверки заказов: POST /api/1c/catalog/pull и регламент «Маяк: каталог» раз в 5 сек; расширение 1.28.0",
- "date": "2026-12-09T18:50:12.205Z",
+ "notes": "1С: проверка обновлений расширения тянет пакет onec с GitHub при ping/ext/check; в форме URL и причина; расширение 1.28.1",
+ "date": "2026-12-09T19:19:04.801Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "CdDQfBdzYTw6XuoYyomOgurtw+gp52zWMUyx0EVR946a/thz/jxp262DSUmoI/8ZGUY1y05hclhsw4qMnE9jDg=="
+ "sig": "oa9riX3bdZsWORX4cHp+OLzpJnA65aRr0VevwJe0hU+yucd0KkxfNnW3Q+Hu6EmtuLtIavl8dbi3c4LXmSI6CQ=="
 }

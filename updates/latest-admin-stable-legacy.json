@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.191",
- "file": "assistant-admin-2.5.191-legacy.asb",
- "sha256": "824e3061b94b8e8018a5e84c8358f380614bcb7bf2c8d9f295596802c17fcaaf",
+ "version": "2.5.192",
+ "file": "assistant-admin-2.5.192-legacy.asb",
+ "sha256": "2485f68c2e90fb7240a89e13746771388abb2ca8885146d71a9fc75ddef354e0",
  "size": 823551,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Каталог 1С полностью отделён от сверки заказов: POST /api/1c/catalog/pull и регламент «Маяк: каталог» раз в 5 сек; расширение 1.28.0",
- "date": "2026-12-09T18:50:26.109Z",
+ "notes": "1С: проверка обновлений расширения тянет пакет onec с GitHub при ping/ext/check; в форме URL и причина; расширение 1.28.1",
+ "date": "2026-12-09T19:19:18.521Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "5OXy5ObPChPGxthoMMFORbGwef1SMDq2YaYWuiFewsP1jELi7GiUz+nXsyBZRPR1LCJqrjv7y1mf/641OEUCAQ=="
+ "sig": "7vDk1UE1mKAl7LFlhlSGD1jxGDU1lV9BctdoxQ61OSo2B1n62ps5Zpbt6g6RfOIsPVI+RnmQtzwabfyWwhr2CQ=="
 }
