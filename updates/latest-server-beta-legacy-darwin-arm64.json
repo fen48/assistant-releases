@@ -1,18 +1,18 @@
 {
  "product": "server",
- "version": "2.5.190",
- "file": "assistant-server-2.5.190-legacy.asb",
- "sha256": "32f0a2fa965c08b7a8ff8878db52a08699ed3fcb936f7773750a8cc5e004c036",
- "size": 2453484,
+ "version": "2.5.191",
+ "file": "assistant-server-2.5.191-legacy.asb",
+ "sha256": "797ebc3d93ff7afdfcb0f1779da5bc3cfc78c446f40b7192cb227ff15c87af89",
+ "size": 2454071,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Каталог 1С: в файловой базе выгрузка синхронно (не фон за track), сначала лёгкие пакеты без цен, цены enrich; этапы sync в статусе Товары; расширение 1.27.6",
- "date": "2026-12-09T18:42:50.735Z",
+ "notes": "Каталог 1С полностью отделён от сверки заказов: POST /api/1c/catalog/pull и регламент «Маяк: каталог» раз в 5 сек; расширение 1.28.0",
+ "date": "2026-12-09T18:50:32.310Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "NIMeW2iP7IoXuSfafqIo91Hp801LEleum3K2n8tiBR6IXscYN2cpCKfkm+JGQRPTxop7fcuEaZi9YgJW331gBA=="
+ "sig": "TKKRzWNlAULO6o+EPBxVEJ3kD2+mlkUMSADBPp4vEilIqNzRSf/3ZlxKBdtc8CIt6/MOP2wpL/KKzN8pbFs9Bg=="
 }
