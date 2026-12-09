@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.28.1",
- "file": "assistant-onec-1.28.1.asb",
- "sha256": "d9baa2ce38fb0fddf65a8829998c19e4937f4b6d2110ade20c78ee0cf3c2c6c2",
- "size": 126744,
+ "version": "1.28.2",
+ "file": "assistant-onec-1.28.2.asb",
+ "sha256": "e2e1d4cbe4135dff11b3485b2bcce5ae070c7b5346ecb5625cf199aea3a0bf6c",
+ "size": 128383,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Проверка обновлений: URL/причина в форме; сервер ≥2.5.192 тянет пакет при ping; каталог ПослеОбмена(ext1c)",
- "date": "2026-12-09T19:19:44.741Z",
+ "notes": "Перед записью расширения: пауза регламентов Маяка и отмена фоновых (фикс исключительной блокировки ИБ из-за «Маяк: каталог»); из фона не ставим",
+ "date": "2026-12-09T19:36:27.724Z",
  "v": 2,
- "sig": "775p1KSGfEG8E30Rq4ExOEZGg7PCXzZJlnX/r77R92QVSeFpo8cjUqZWCw7/TuqHk/pvZnlptIf8MTCHcvUoAw=="
+ "sig": "HlE3FCRo01UXWHH/9t5SgABqPQn/+RjMIm5ZNmBI5RnycgtYQJv9ucVPf3fU7s3ai7YYio3f3jvAkYsxc8D4AA=="
 }
