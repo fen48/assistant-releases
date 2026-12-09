@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.185",
- "file": "assistant-server-2.5.185-legacy.asb",
- "sha256": "c418ba52e3cda8edf8a1a3e4f267d8c06bec1a847d035a3383bdf4ddde2b3cd1",
- "size": 2450855,
+ "version": "2.5.189",
+ "file": "assistant-server-2.5.189-legacy.asb",
+ "sha256": "73b1c75a30602f8a998f6a15a95d978f797008fb9a562a4a020fc1f23b712cd9",
+ "size": 2452374,
  "minRuntime": "22.3.27",
- "notes": "Товары: приём крупных пакетов 1С, лог отказов, статус последнего ответа; расширение 1.27.1 — лёгкие пакеты и отчёт об ошибке",
- "date": "2026-12-09T16:21:06.682Z",
- "sig": "G6FQwGllNXlvQCZKaX/XaiQmoQSNT6P2nnWylQS1gDOpsdsfu1YJAewwviiqQHRh3p2OU9smvFA4SKqTIg39Bw=="
+ "notes": "Каталог 1С: пакетная выгрузка как у Битрикс (запрос без ПолучитьОбъект/ТЧ, цены одним срезом на порцию, курсор ПЕРВЫЕ N), poll≈5 и catalog в лёгком опросе при sync; расширение 1.27.5",
+ "date": "2026-12-09T18:13:30.685Z",
+ "sig": "ivmCAz/f5jfk8yHuBeyRrgH21pGrDf0DJpZcJgibt730ZlHISDmliMohP8ij7C7OaxXgwdTwabysPlvJTvr/Bg=="
 }
