@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.203",
- "file": "assistant-server-2.5.203-legacy.asb",
- "sha256": "efc457cec53860fb98846de69e55efcc2567c5f66fccd2d513a2e8a66bdf1aa3",
- "size": 2467636,
+ "version": "2.5.204",
+ "file": "assistant-server-2.5.204-legacy.asb",
+ "sha256": "ca3a13adac1a475879d8c208b06916025cae8a742a0e45b52e511edd5a063855",
+ "size": 2472806,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Отмена лока правок после gate: любое материальное изменение на стадии согласования и дальше снова открывает Допуск (карточка остаётся на месте, вперёд нельзя); цена в списке позиций только чтение — правка в диалоге; комментарий и наличие без пересогласования.",
- "date": "2026-12-09T21:59:38.420Z",
+ "notes": "Склад: экран сборки по складам, факт выдачи по позициям, раздел стадии Склад/Логистика, права и склады сотрудника.",
+ "date": "2026-12-09T22:12:18.430Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "rRnzzvBazh+LWIp13XxdKG/7YcN0a0PWHgq55375Lm1gkvHAkjvFx612G8c9yeLxHDbAaUSl+1Z0rO/VtN6kAg=="
+ "sig": "Kh1ywx0iGxLE640mVavTl+uj9xv9M61cvy5Duius75/SJgJMwzUaryGjmpttr4IGDz59m4VBqPuOflSCKHmHBw=="
 }
