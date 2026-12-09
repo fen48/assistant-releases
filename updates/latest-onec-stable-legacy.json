@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.2",
- "file": "assistant-onec-1.27.2.asb",
- "sha256": "481e1638b1330c53c8fbbf3b0b275c4bca6a04a0a8408b3976958e1a606ad883",
- "size": 112420,
+ "version": "1.27.3",
+ "file": "assistant-onec-1.27.3.asb",
+ "sha256": "a087bd047ecb1f6f8752261986367a54b82c8fffe62811d02de73fa4d7398392",
+ "size": 116646,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Каталог: выгрузка сразу после pull, progress total, пакеты по 1 при малой базе",
- "date": "2026-12-09T16:46:12.488Z",
+ "notes": "Каталог отдельным фоном; сверка заказов инкрементальная по ВерсияДанных и свежим движениям",
+ "date": "2026-12-09T16:58:41.821Z",
  "v": 2,
- "sig": "q0zEWHT4D0xqYi2+FepD9QjivNTm6eUZD1sutJLP+kBe4cmV2mWC7+/zMyghMnsnXWBGhOCC7mSjtuujc/RDAA=="
+ "sig": "qK4bzhvF1SPsP30iJzFloOEjyDW1aAXIwMSQsm665XcUbXf7mAnbc9XN2htuYtg+M/zauMJOfQmU9rZ+fkw7Bw=="
 }
