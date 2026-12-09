@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.187",
- "file": "assistant-server-2.5.187-legacy.asb",
- "sha256": "ce289fdae8bda3eb9d98cd3aea80c6a59c485271df6618ed75132f845999e6d9",
- "size": 2451247,
+ "version": "2.5.188",
+ "file": "assistant-server-2.5.188-legacy.asb",
+ "sha256": "de79a6353502d3f5554eef351f20884eed2e0d1a1ae52aa2ea0246e1111183a8",
+ "size": 2452175,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Товары: выгрузка номенклатуры отдельным фоном (не ждёт сверку заказов); сверка заказов инкрементальная; расширение 1.27.3",
- "date": "2026-12-09T16:58:26.712Z",
+ "notes": "Товары: цены из 1С — устойчивый запрос регистра, merge пакетов, диагностика видов цен/позиций с ценами; расширение 1.27.4",
+ "date": "2026-12-09T17:20:39.590Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "06xldSFMx7RVVJsxebWZ1vhZNi/BP5DOy281+2/ilQBYqBwEYXqBegvqMlnGTDL/qqqnHD2VDA/AL4yOG5KsDw=="
+ "sig": "r7+Qt1UxB6sCk3+LmvxXhUQzcMr684jmr0aFHQ+F8MNKTDQe+qIjQGRTPkUYgZHQA93LW9aEqRiz8nSXhnMECA=="
 }

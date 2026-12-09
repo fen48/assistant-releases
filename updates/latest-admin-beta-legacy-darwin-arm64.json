@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.187",
- "file": "assistant-admin-2.5.187-legacy.asb",
- "sha256": "2d8157f50d490e0f93ab66dd7c79d2f60f1e45ef1e6657954313a7d00e645a14",
- "size": 823551,
+ "version": "2.5.188",
+ "file": "assistant-admin-2.5.188-legacy.asb",
+ "sha256": "a9d35fdc6daf7b5095213ba67e858fdd0586eaf3ac457b28ecbad24d39310a6c",
+ "size": 823553,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: выгрузка номенклатуры отдельным фоном (не ждёт сверку заказов); сверка заказов инкрементальная; расширение 1.27.3",
- "date": "2026-12-09T16:58:20.932Z",
+ "notes": "Товары: цены из 1С — устойчивый запрос регистра, merge пакетов, диагностика видов цен/позиций с ценами; расширение 1.27.4",
+ "date": "2026-12-09T17:20:33.693Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "NmWIorRE2MaG4MmyEDgRoxpAy3SoJAuVc+J5ko15Ml+uMZIueag9ZWzimepCRKFUHDN9uNAM3KCDVT4697zDDg=="
+ "sig": "Jz2EySNYn82jc80XXTtfHpQ7lePWLjNGiyHzZkQboFzlQ8WXJ5N9mjC69f4Mv3La4vBjt1EHEfXbloucAe1RDw=="
 }
