@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.28.4",
- "file": "assistant-onec-1.28.4.asb",
- "sha256": "c6c92103dc99c5f9b203ba1e0b671522454b9292693491608fdd1cf05a542db3",
- "size": 131126,
+ "version": "1.28.5",
+ "file": "assistant-onec-1.28.5.asb",
+ "sha256": "8b3ac0154e8797091fb2b41229462ceb4cf381f95ec92939b38975d48974a3e0",
+ "size": 132322,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Тайминги выгрузки каталога в журнале Маяк.Каталог и в форме настройки (мс по этапам); подсказка если регламент выключен",
- "date": "2026-12-09T19:52:48.634Z",
+ "notes": "Виды цен: pt из справочника + синтез из prices (name); всегда в enrich",
+ "date": "2026-12-09T20:02:57.407Z",
  "v": 2,
- "sig": "gWj5xQm3TdnTQpfshp2G5lFAMcPU9LySyA2hjFeh58FbbtGZk4oxhAGec/R1REcgM51uh4riDMSzX/Lhf8zNBw=="
+ "sig": "sKBu5QoLu8e0G0JTCtNaoAl66RS15cAVVXbGTaIQHL4daGy6fIbaO0XWz0As2WQ8D4yZllCy+8KNuXvLI72tCA=="
 }
