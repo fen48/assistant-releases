@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.183",
- "file": "assistant-server-2.5.183-legacy.asb",
- "sha256": "5f43ddb10a3ff088d80f5d7d1d9c606e88fdd6a26abc0f2c04b96ba7cd7087d8",
- "size": 2449673,
+ "version": "2.5.184",
+ "file": "assistant-server-2.5.184-legacy.asb",
+ "sha256": "ebae94245ba0a4a531cb188873784b46f1c1aeb98a5295671c4aec7695feca4c",
+ "size": 2449935,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: кнопка перезапуска, сброс stale, учёт опросов 1С",
- "date": "2026-12-09T12:06:06.236Z",
+ "notes": "Товары: цены в карточке и списке, артикул из кода",
+ "date": "2026-12-09T12:51:49.362Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 на этой машине"
+  "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "zzccA/VAIFw/Kr0hyM2yblYrhkYH0ni7aOy0382ZtIFMhocj4HpaIKnLNiFDy12yW8TzEgF6HA7TiqK+1O2bDQ=="
+ "sig": "UpN+D3I/qDz9YZHkx4bnwiGb3bQrUnyD4SlM6ET1lxyaNz3XGqLblC89L05KJ9kOOEkYvntvS/grBetjvYUrBg=="
 }
