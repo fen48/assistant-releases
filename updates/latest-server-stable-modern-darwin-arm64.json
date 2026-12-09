@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.200",
- "file": "assistant-server-2.5.200-legacy.asb",
- "sha256": "c06a2356b59d8e96a722edbc1bfb04c0a278cc4711f9327a22efc57ef72f801d",
- "size": 2464338,
+ "version": "2.5.201",
+ "file": "assistant-server-2.5.201-legacy.asb",
+ "sha256": "5ba0d570f6f346b7a9c89c277c281793608adebe1f02c2524aea44ae2e87d7d6",
+ "size": 2465261,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "После правки отклонённой заявки: если отклонения сняты — бейдж «Отклонено» исчезает; если нет — обновляются параметры и «Отправить снова»",
- "date": "2026-12-09T21:27:44.992Z",
+ "notes": "М-D9XGNJ: сброс устаревшего «Отклонено» без fid/col (поиск правила по имени стадии); подсказки отклонений на бейдже; авто-repair при старте",
+ "date": "2026-12-09T21:35:43.302Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "i/06ch+RiD40yw4z+9ov5/DrSnEzP4U+KoipyTowSLJHa1srDX1t/rxD3L/Ik00sa91uI3hgJB7QxjzNH3ZCCA=="
+ "sig": "qSl7jBcAlgi/GRdUsfmVLAHQVB+n2q/k3bhTa0Wby1/L3/JE4zh6wdsXsU1+Nc9OavpNEC6JLMIRwsozj+oqBQ=="
 }
