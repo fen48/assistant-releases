@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.4",
- "file": "assistant-onec-1.27.4.asb",
- "sha256": "b42de5b572f7ae8c5071f9fd69dd6ebd58f7dc1a5f6a1a43272c5a517a5c7180",
- "size": 117899,
+ "version": "1.27.5",
+ "file": "assistant-onec-1.27.5.asb",
+ "sha256": "f160bdcebbc9db2d455346afdf6bdc1fd24cf2322d81d007e6d9937345794b50",
+ "size": 121001,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Цены: устойчивый запрос ЦеныНоменклатуры по метаданным, Число(), срез без характеристики; лог пакетов с числом цен",
- "date": "2026-12-09T17:20:54.696Z",
+ "notes": "Каталог: пакетный запрос без ПолучитьОбъект/ТЧ, ЦеныДляМаякаПакет, курсор ПЕРВЫЕ N, БыстрыйОпросМаяка, catalog в лёгком опросе",
+ "date": "2026-12-09T18:13:47.948Z",
  "v": 2,
- "sig": "zgv8nqZJTbJIZF66av0VnF46L5glew2TPiDaa1wNqwfVcDr1x9+UZ4MQIleAzHt6b1PMRVrzrQtDo3hX7jZtDQ=="
+ "sig": "K0l03teeQBQEV/zuPy5gx1rhCavgfejEslq6T5VZX6PwC1sEvibDLuZd1oeXFDWRihU/D7Npk5ONabIHBM5gCA=="
 }
