@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.181",
- "file": "assistant-client-2.5.181-legacy.asb",
- "sha256": "c0774e4aa66477d583e34b8ba18e10816ca27f4bf8f2b241e8130b6ec9c226fd",
- "size": 1373466,
+ "version": "2.5.182",
+ "file": "assistant-client-2.5.182-legacy.asb",
+ "sha256": "c39cb5ed0a9515bc7b6b828eb1b1123487bdd5082cc61500734594e24aa0ea02",
+ "size": 1374035,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Товары: timeout sync 1C, status, Retry, log",
- "date": "2026-12-09T11:35:01.149Z",
+ "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
+ "date": "2026-12-09T11:56:30.601Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "K1ZgDh9OLlNnc3aw+HzJa03zd3S16Ce2YcfS70UtgQPxje6KPAAIrCq/Qg+GysRO6AYt/t3z3nl72OqSovgEDw=="
+ "sig": "i2+Z0pD27IyWIKPC5ckuEmYA6c6kGzcH4FNRWnNP8AWnCP57kAbwaaipgHYkGFn7cbzC46YqcLA7u8uOkzRCAQ=="
 }

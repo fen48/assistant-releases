@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.181",
- "file": "assistant-admin-2.5.181-legacy.asb",
- "sha256": "33af929adfea0009c62e4c77ed1585513ce939fe7e2675d9f2741b408ae516f9",
- "size": 823552,
+ "version": "2.5.182",
+ "file": "assistant-admin-2.5.182-legacy.asb",
+ "sha256": "f9ecb49eec1167e111d20e7b825b6bc9ac54abd85af04a2c03f7b76a357f6b16",
+ "size": 823551,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Товары: timeout sync 1C, status, Retry, log",
- "date": "2026-12-09T11:35:14.908Z",
+ "notes": "Товары: опрос 1С в статусе, время hm, выдача catalog в pull",
+ "date": "2026-12-09T11:56:44.682Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 на этой машине"
  },
  "v": 2,
- "sig": "6ewBZIcyvoGKCiQDI81ELLb/+ABl1uuk8R0azpqxuJr1vKA6SmS5EG1XJPU5xiGpVHP6RJXAVBFHFrwGyRs0DQ=="
+ "sig": "o9XHpFEg69lzm9ThvHiQLCXx5MgsKFvNSGCjIqdoqCNK8YWGvw18hKhdcA0Eiky0VuINUSaYIKZUJfenNKBVCA=="
 }
