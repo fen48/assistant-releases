@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.194",
- "file": "assistant-server-2.5.194-legacy.asb",
- "sha256": "de7f283769fbf7bb450e19a34014b4a59f86c6855fca303ffdb1daa863497daf",
- "size": 2456839,
+ "version": "2.5.195",
+ "file": "assistant-server-2.5.195-legacy.asb",
+ "sha256": "a9aafa89cf4a93996d1725364cc83ddf0a726b94d534139502a52075d5e3c94d",
+ "size": 2458109,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Каталог: имена видов цен из ВидыЦен (pt k→name); сервер переименовывает заглушку «Цена»; клиент показывает Розничная/Оптовая; расширение 1.28.6",
- "date": "2026-12-09T20:11:39.024Z",
+ "notes": "Допуск: ручная цена без типа цены договора; gate для черновиков Маяка (order.stage); лог пропуска/missing",
+ "date": "2026-12-09T20:33:27.761Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "jwtvH2OFlyNXSd14exfAGoW9p9UDK0fo37UeIXYAYeevMxvX0lxYmhBF3i05fnDs9DxG1OFoHhLCVYfZmrH8Ag=="
+ "sig": "UKUTiis4jq4gEmJkMbO9mFVG+OK88N3F4lRDIzPTWnXA9+3pHAEk7TLV5U7ZJZYxXhpxpRsXAe+ztYZaSXULBg=="
 }
