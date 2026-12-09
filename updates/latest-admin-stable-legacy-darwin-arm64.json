@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.192",
- "file": "assistant-admin-2.5.192-legacy.asb",
- "sha256": "2485f68c2e90fb7240a89e13746771388abb2ca8885146d71a9fc75ddef354e0",
+ "version": "2.5.193",
+ "file": "assistant-admin-2.5.193-legacy.asb",
+ "sha256": "f27e04796b7598029171d63a3902b20311b011e69c357d84f9d608ffb1729c3e",
  "size": 823551,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "1С: проверка обновлений расширения тянет пакет onec с GitHub при ping/ext/check; в форме URL и причина; расширение 1.28.1",
- "date": "2026-12-09T19:19:18.521Z",
+ "notes": "Каталог: виды цен из ключей prices если pt пуст; расширение 1.28.5 шлёт pt/name; клиент показывает Розничная/Оптовая",
+ "date": "2026-12-09T20:02:35.304Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "MIZ1iVql9mfCboGO3FdW6FGN5tm9h2TjXoTeFqj0gHiO3t7Xln0H8JrgJ/mlsOptmjzpe+4fiiKlMTVjkTlhDg=="
+ "sig": "dKXCLAXgKDPhrySRkYcIViAnYvhfmSFBzLO12USerOq/JnIDcUjQieCFAQVgZ7DFpoUx5sNdLTBN7+DxhTrODg=="
 }

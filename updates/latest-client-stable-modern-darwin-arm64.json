@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.192",
- "file": "assistant-client-2.5.192-legacy.asb",
- "sha256": "e6b42af2fc7e3bb34dbbf125c97b2dbf61b93bfcfdb141f9febbf06cf3ff31a0",
- "size": 1377408,
+ "version": "2.5.193",
+ "file": "assistant-client-2.5.193-legacy.asb",
+ "sha256": "954eced97b66cd66d41e76e8acc84ba8ccb2c08db83f5fb64a8083a644b93837",
+ "size": 1377854,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "1С: проверка обновлений расширения тянет пакет onec с GitHub при ping/ext/check; в форме URL и причина; расширение 1.28.1",
- "date": "2026-12-09T19:19:04.801Z",
+ "notes": "Каталог: виды цен из ключей prices если pt пуст; расширение 1.28.5 шлёт pt/name; клиент показывает Розничная/Оптовая",
+ "date": "2026-12-09T20:02:21.155Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "6f8yRxfs5KXP9SJVGcE5n4HevKRMTa5NrWH0WiE6lsOKMRpaTi8IM+arluJzueOWHFJT2KVanLn1HA8el0kRDg=="
+ "sig": "rtuAigMqWaL36ohmGZo1aLnjq/Vuo4FhCFoLEUBPqtKpMNffLB934YYMEAzTrTsGq5PylE1LPOvAVrquKxQxBQ=="
 }
