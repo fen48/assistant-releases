@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.186",
- "file": "assistant-server-2.5.186-legacy.asb",
- "sha256": "acc5db3848bd137f5c7ff60c930b0a518d6dfd9526791332811405917fd7f48f",
- "size": 2451168,
+ "version": "2.5.187",
+ "file": "assistant-server-2.5.187-legacy.asb",
+ "sha256": "ce289fdae8bda3eb9d98cd3aea80c6a59c485271df6618ed75132f845999e6d9",
+ "size": 2451247,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Товары: выгрузка номенклатуры сразу после опроса (не после сверки заказов), прогресс «N из M», первый пакет total без ожидания; расширение 1.27.2",
- "date": "2026-12-09T16:45:55.970Z",
+ "notes": "Товары: выгрузка номенклатуры отдельным фоном (не ждёт сверку заказов); сверка заказов инкрементальная; расширение 1.27.3",
+ "date": "2026-12-09T16:58:26.712Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "7ERPm/Dc8axotxuRYPCarXpAxn6NIoqnM7Wdo9MCmh/k6rkxDmD/6Ea+dxxMDQVMTbY3a18sx04jx0zMu9T4AQ=="
+ "sig": "b46Y3NQ63qcisRvGDDojQEdbTwI06K01umaDo5mUQTVObH9roXM3L0lNEH8EVfK8VozFZ6M7A6rDdfajJ/bXBg=="
 }

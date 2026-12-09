@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.186",
- "file": "assistant-client-2.5.186-legacy.asb",
- "sha256": "06bcecf8cbd7525ec8e280fbfec9ddc2ed75f97ba3b597df62fd5e030ed3a978",
+ "version": "2.5.187",
+ "file": "assistant-client-2.5.187-legacy.asb",
+ "sha256": "5d8a8c804a0dbe1f091f4269289438022c5e3023453ee0f08d30b7d740061519",
  "size": 1376340,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Товары: выгрузка номенклатуры сразу после опроса (не после сверки заказов), прогресс «N из M», первый пакет total без ожидания; расширение 1.27.2",
- "date": "2026-12-09T16:45:36.439Z",
+ "notes": "Товары: выгрузка номенклатуры отдельным фоном (не ждёт сверку заказов); сверка заказов инкрементальная; расширение 1.27.3",
+ "date": "2026-12-09T16:58:07.169Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "7QePjUZ8IJHFt/DASspAx7jjyLgBEG31CoCH8h0ddoUXoy3O/aSIaNaxehyATSQSqUWKd/4HRXTljYevNB+IDQ=="
+ "sig": "C0jDFox1QEhTUMfixlSrShNtnLfY1Em9wL9LrvPwpcqTHDtHv92D6EnFnP+IFe8bf/OtpIGD70aGiV0tcfQGCQ=="
 }
