@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.190",
- "file": "assistant-admin-2.5.190-legacy.asb",
- "sha256": "82f6e394e6f9f75480c596da3e21592f9c23def5d932c9dab5df3acc72af4333",
- "size": 823553,
+ "version": "2.5.191",
+ "file": "assistant-admin-2.5.191-legacy.asb",
+ "sha256": "824e3061b94b8e8018a5e84c8358f380614bcb7bf2c8d9f295596802c17fcaaf",
+ "size": 823551,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Каталог 1С: в файловой базе выгрузка синхронно (не фон за track), сначала лёгкие пакеты без цен, цены enrich; этапы sync в статусе Товары; расширение 1.27.6",
- "date": "2026-12-09T18:42:43.926Z",
+ "notes": "Каталог 1С полностью отделён от сверки заказов: POST /api/1c/catalog/pull и регламент «Маяк: каталог» раз в 5 сек; расширение 1.28.0",
+ "date": "2026-12-09T18:50:26.109Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "qAaiGgEbY5vrjoiJePDDs1uupiAYYxcZn3i44bY0QHPNT5QxYgorAFSLBm+LuMOLvZNREe4vOjD1FPB+DnagBw=="
+ "sig": "nqTVoYV6mY1qeEXiE5xFsLFdobU0dO+YKYjfdXl+ovlMcenPenJQ0mpOEXgrQqP8JKxL0UXtRCjW5J5BH15wCQ=="
 }
