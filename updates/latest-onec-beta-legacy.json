@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.27.3",
- "file": "assistant-onec-1.27.3.asb",
- "sha256": "a087bd047ecb1f6f8752261986367a54b82c8fffe62811d02de73fa4d7398392",
- "size": 116646,
+ "version": "1.27.4",
+ "file": "assistant-onec-1.27.4.asb",
+ "sha256": "b42de5b572f7ae8c5071f9fd69dd6ebd58f7dc1a5f6a1a43272c5a517a5c7180",
+ "size": 117899,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Каталог отдельным фоном; сверка заказов инкрементальная по ВерсияДанных и свежим движениям",
- "date": "2026-12-09T16:58:41.825Z",
+ "notes": "Цены: устойчивый запрос ЦеныНоменклатуры по метаданным, Число(), срез без характеристики; лог пакетов с числом цен",
+ "date": "2026-12-09T17:20:54.700Z",
  "v": 2,
- "sig": "nI+JDKlRKS/3GIPV9kTaSduCU2Ux71drXXd5gRzv2JUPJIAG5nP8CDiAlZtk714hVtdRjWmDmcLy/VCZUrucDw=="
+ "sig": "bXIBVErN8eDei22mz5l86tkEQjP/3222B8f7gjY+ZZjgEPHeyAz0G0BAkYSQUSIBfXkIacCc12L4azPjisOmBw=="
 }
