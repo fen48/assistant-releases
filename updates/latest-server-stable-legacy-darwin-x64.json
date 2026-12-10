@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.209",
- "file": "assistant-server-2.5.209-legacy.asb",
- "sha256": "74e03694ce7ec4999cf9747719df6b169e1527ead6d2df26a9efe15e2aae9a82",
+ "version": "2.5.210",
+ "file": "assistant-server-2.5.210-legacy.asb",
+ "sha256": "96dc63350bfeaa80fee6b89b452f7b8ba088ea9e03e5b995cb9bb049651dbfab",
  "size": 2478460,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Каналы: индекс ReminderWatch (tick O(чаты), не O(чаты×msgs)); debounce channels.json / syncMarks / updateState; stream-hash входящих media без двойного буфера в RAM.",
- "date": "2026-12-10T08:18:35.317Z",
+ "notes": "UI: замок повторного Enter в Composer; DnD редактора воронок без setState на каждый dragOver; каталог: seq против гонки поиска, poll 4с только при sync pending.",
+ "date": "2026-12-10T08:22:27.852Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Slve15I9CjDJLaZ9oP9Y5+DUMOegV9DnPVdGx4unWlbe44XlayV7NNe9AxrpHe6BW46ZRJOkaR9vlSRf/y2kBw=="
+ "sig": "owytxNajpEds/rOWIMmlYcMRPX1LsT9jvaLux2F+jFNbvV82rm5w1hCmfyAInszc1LK8LDeXesetQqBwlu82Bg=="
 }

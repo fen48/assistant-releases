@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.209",
- "file": "assistant-admin-2.5.209-legacy.asb",
- "sha256": "48c00fdcddbb52045ee7cd5be0485acce5892df9c96ae2ee53b9c68148c66ae2",
+ "version": "2.5.210",
+ "file": "assistant-admin-2.5.210-legacy.asb",
+ "sha256": "9316104ffc430b0537d23bb2ac6e4ceb9c8c080c4d8c31171b065e8b96ccd6f7",
  "size": 824144,
  "minRuntime": "22.3.27",
- "notes": "Каналы: индекс ReminderWatch (tick O(чаты), не O(чаты×msgs)); debounce channels.json / syncMarks / updateState; stream-hash входящих media без двойного буфера в RAM.",
- "date": "2026-12-10T08:18:29.904Z",
- "sig": "dbTIaDCy7rlGFUixrafiPw0Uu7iy7DSW7TJncKwqRpwmpOGLKH+F1Kp8ZYPrEUzsfjnpHasvFdAf2nYpE8oxCg=="
+ "notes": "UI: замок повторного Enter в Composer; DnD редактора воронок без setState на каждый dragOver; каталог: seq против гонки поиска, poll 4с только при sync pending.",
+ "date": "2026-12-10T08:22:22.508Z",
+ "sig": "KXnf9rkVXqgs+F+i6bwmkrGse16zEVGfCvq60FTM6h6CingLSJznelLHELRMTl1Quy9LhKq/SgP4SaJUSidiCQ=="
 }

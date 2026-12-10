@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.209",
- "file": "assistant-client-2.5.209-legacy.asb",
- "sha256": "625eed4526e0405cae84b70544569f0c19bd63a4706c1dd220547d029b4907d5",
- "size": 1412746,
+ "version": "2.5.210",
+ "file": "assistant-client-2.5.210-legacy.asb",
+ "sha256": "6c1002d9b3d8c746d82cd584832d7c967be4d1f03f878bfa99af212b1b0ba064",
+ "size": 1413238,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Каналы: индекс ReminderWatch (tick O(чаты), не O(чаты×msgs)); debounce channels.json / syncMarks / updateState; stream-hash входящих media без двойного буфера в RAM.",
- "date": "2026-12-10T08:18:16.279Z",
+ "notes": "UI: замок повторного Enter в Composer; DnD редактора воронок без setState на каждый dragOver; каталог: seq против гонки поиска, poll 4с только при sync pending.",
+ "date": "2026-12-10T08:22:08.594Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Crx8BW5JioGdD7oLVkix4jQocN/E/f2Brl6pZE5IPGB5Y/Xn3AHuXAWD15DoJ2hJjgnwFaufLrB8MmDfw7HWBA=="
+ "sig": "r6gGL3Orb3ZB9CdBulMdF0mqPWHTbx8k1AiKOatFgJyTTrA50H8t/erLvUuzVtxdMITGQLIynO4Gj+T5n7YwDQ=="
 }
