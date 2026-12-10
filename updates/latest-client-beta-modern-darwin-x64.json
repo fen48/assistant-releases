@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.219",
- "file": "assistant-client-2.5.219-legacy.asb",
- "sha256": "f8feed8283fcd50a2ae1bd8604da7ce9f99d15043f3dcb6799815d6f6ff85e49",
- "size": 1414970,
+ "version": "2.5.220",
+ "file": "assistant-client-2.5.220-legacy.asb",
+ "sha256": "140edfe7d2bac31b6679b224101a750d40cd2cd297c48b29cb6a98435c7673dd",
+ "size": 1416523,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:50:13.457Z",
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:02:07.718Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "8XufZxo9xKzPgIWzEbgQQD1T/aMHLhO0li4SU8uMdKcOY0GvG+7ibor0GsvomGy7wQ3ENdZqu/CoFMbIrthNCQ=="
+ "sig": "0nFcji3kr0mHJ2W39lZqNdEbkXIGpn7UE9CLhgTiELFDUJH+7FhXfYDj83RBrPB6Nlugx7GizZzY2I+xHmj0BA=="
 }

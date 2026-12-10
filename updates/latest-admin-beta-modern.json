@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.219",
- "file": "assistant-admin-2.5.219-legacy.asb",
- "sha256": "54f13de8639da02a0ca0a13c8866104a908e486c0a96aa544cf24f0835391843",
- "size": 824134,
+ "version": "2.5.220",
+ "file": "assistant-admin-2.5.220-legacy.asb",
+ "sha256": "f19d5cb103ac5d1a1a762f65c4902ca5488e2aa2adf35fc95b77fb82c0df19a0",
+ "size": 824322,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:50:27.642Z",
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:02:22.062Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "/MU0MqU3Ap1vZvwDqz2rypOCgyUBtNlmoqAKVghfFLo9HVT0WmFvsSmeClvWBpI9KO/LMX6zdoypwkpoo+DTAg=="
+ "sig": "OjkcaEzsPcmiF1wf/GGhM1cKdesBOAV79uDShjio3mrYuwDDtuupbt6KBewt5vY8RTKG0sqJ98sViuP5jfrxAg=="
 }
