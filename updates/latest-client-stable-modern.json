@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.211",
- "file": "assistant-client-2.5.211-legacy.asb",
- "sha256": "378ff0ce2200d00897ebd52458e537e009b07d9cc777212aaea3174eac51d253",
- "size": 1413238,
+ "version": "2.5.212",
+ "file": "assistant-client-2.5.212-legacy.asb",
+ "sha256": "dc660614db9a440e0d78d06b9e5890ca4d664efdbaab453852c72f18a0b99721",
+ "size": 1413575,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Broadcast: c1c.set — один проход orders1c на событие и mineCtx раз на подключение (без O(conn×all orders)).",
- "date": "2026-12-10T08:24:55.245Z",
+ "notes": "Допуск: правило с «Лимит» без эталона больше не пропускает переход; lim=0 — закрытый кредит; approve после правки на исходной стадии переносит карточку.",
+ "date": "2026-12-10T13:58:15.554Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Ah3mW24R/nazVEfjERIQQw1eR1sHCljqeCClrsrzaw591kpy+yM+rGSJA0bF2exRhBf+XEXYm91IuyOkltdkCQ=="
+ "sig": "nYGqtgWRG8BkOZTXs6NEGVrVX+i5UY5r5Ao4JhjHsCWvwhPITrwIUDshX9DhSD7CR0J9onrHvUaBmzRQJcY1Aw=="
 }
