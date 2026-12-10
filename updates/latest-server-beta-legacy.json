@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.212",
- "file": "assistant-server-2.5.212-legacy.asb",
- "sha256": "d3aec47b9f94fd02bb3b387ac47ec4a28787223f6e53f9f0e38ac3aa7c57d0d0",
+ "version": "2.5.213",
+ "file": "assistant-server-2.5.213-legacy.asb",
+ "sha256": "7283ad4b56b5fd525585ade723f46c2060db515d09a0f88a2fa1e6ae4e25aaaa",
  "size": 2479374,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "�����: �ࠢ��� � ?�����? ��� �⠫��� ����� �� �ய�᪠�� ���室; lim=0 ? ������� �।��; approve ��᫥ �ࠢ�� �� ��室��� �⠤�� ��७��� ������.",
- "date": "2026-12-10T13:47:29.680Z",
+ "notes": "Резерв (мок): панель «Поставить в резерв» под Есть/Под заказ у позиции — без записи в 1С.",
+ "date": "2026-12-10T14:01:26.552Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 R2"
+  "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "OizRztqVlfE+k8XVx5sZIo/GN7texEanU7+J8Esfv22vLEz45f2tJXjMqRtTNklKiKVMDeIJq86t1hVZMeboCw=="
+ "sig": "9odXQc85wRYg5zDjbvmdRMuyZq9aXMi7KUPeDLROMbNKFvlgbCRaT+vh40+2SWqhQRuL0SfDal+b2CPKfzQCCQ=="
 }
