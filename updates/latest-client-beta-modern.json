@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.218",
- "file": "assistant-client-2.5.218-legacy.asb",
- "sha256": "4be893d5d2e5c2de9515559434e9f60c9bb46ab348a6b7efef2b85417a8ca3e0",
- "size": 1414971,
+ "version": "2.5.219",
+ "file": "assistant-client-2.5.219-legacy.asb",
+ "sha256": "f8feed8283fcd50a2ae1bd8604da7ce9f99d15043f3dcb6799815d6f6ff85e49",
+ "size": 1414970,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "����������� ⮫쪮 �� 1�: ᢮����� ����樨 � ������ ����饭� �� ����㦥���� ��⠫���; �ࠢ��� ?ᮧ���� ⮢��? ���; ����� orphan-��ப ��� ���㤠�����.",
- "date": "2026-12-10T16:43:32.723Z",
+ "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
+ "date": "2026-12-10T16:50:13.457Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "PQPBerEGN3HeBeG22ugwYtsG+f4i+lkpWu8jp+vBjkaKPAcpiu+a0aSL0DdpsUTjV4fA2QWL1H3gAemsSJYxDQ=="
+ "sig": "x+hKvwh4ciya5CTW+6Mzof8NfB3qsJr5IjY6cqlLfPDNvyJs8u0OWcW4W2kO48SM+w9L3HB9cOoNhvaHttw+AQ=="
 }
