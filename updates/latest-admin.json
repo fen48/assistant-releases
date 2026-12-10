@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.208",
- "file": "assistant-admin-2.5.208-legacy.asb",
- "sha256": "1494c3f51e1fbf878a02b3eab25e100daa3b41f6ed67ed2029f5def47d53fce8",
+ "version": "2.5.209",
+ "file": "assistant-admin-2.5.209-legacy.asb",
+ "sha256": "48c00fdcddbb52045ee7cd5be0485acce5892df9c96ae2ee53b9c68148c66ae2",
  "size": 824144,
  "minRuntime": "22.3.27",
- "notes": "Надёжность: fsync при cold.put; пакетный commitBatch для каталога 1С; mid-log не обрезает хвост после битой строки; mutex OutboundQueue.tick; кэш filesStats для adminState; быстрее таймауты poll каталога (2–3 мин).",
- "date": "2026-12-10T08:14:01.494Z",
- "sig": "PLjPl9Yx9Ce4WXti1rbzdeABSacP+/z+kKLYHisf3NZG9boo1yBxQP34jdGEzntOaahgt7Z4l4l9mlmvJGIvBQ=="
+ "notes": "Каналы: индекс ReminderWatch (tick O(чаты), не O(чаты×msgs)); debounce channels.json / syncMarks / updateState; stream-hash входящих media без двойного буфера в RAM.",
+ "date": "2026-12-10T08:18:29.904Z",
+ "sig": "dbTIaDCy7rlGFUixrafiPw0Uu7iy7DSW7TJncKwqRpwmpOGLKH+F1Kp8ZYPrEUzsfjnpHasvFdAf2nYpE8oxCg=="
 }
