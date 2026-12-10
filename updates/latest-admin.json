@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.212",
- "file": "assistant-admin-2.5.212-legacy.asb",
- "sha256": "8bb76e5b5a448edca326cea9cc664b47e97e0b3ce151ef4d8ea319393187d38e",
- "size": 824144,
+ "version": "2.5.213",
+ "file": "assistant-admin-2.5.213-legacy.asb",
+ "sha256": "fc5e6a2d20e0b38425746892f837523523fa90daec0b1b5bdc66e01794da7fdf",
+ "size": 824322,
  "minRuntime": "22.3.27",
- "notes": "Допуск: правило с «Лимит» без эталона больше не пропускает переход; lim=0 — закрытый кредит; approve после правки на исходной стадии переносит карточку.",
- "date": "2026-12-10T13:58:29.264Z",
- "sig": "eAkLrXJRzlfx0wgFHBHY/Clb7qGOLQcBtSPCu+wauMgOU4q2wETRBfvX/YNZp24404kVUDXrhOpOe+xrKd7hBA=="
+ "notes": "Резерв (мок): панель «Поставить в резерв» под Есть/Под заказ у позиции — без записи в 1С.",
+ "date": "2026-12-10T14:02:11.377Z",
+ "sig": "w5fP0MzcNACYzaCwOGDKlqKfHqqM1SP4shJRJJmVDxKRh08N+38NS8QHq6oMI/parfbmU3chmArw8ewnzm75Aw=="
 }
