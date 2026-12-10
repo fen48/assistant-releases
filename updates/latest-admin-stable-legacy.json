@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.215",
- "file": "assistant-admin-2.5.215-legacy.asb",
- "sha256": "3a1a9ad9371506eeeaafc18b57975b8f8cc7ca27e7824869aa6317821c87d4aa",
- "size": 824323,
+ "version": "2.5.216",
+ "file": "assistant-admin-2.5.216-legacy.asb",
+ "sha256": "82d2a811b6de78f3553a6464f59469026b896828dd3175d725e90deb1c60d84c",
+ "size": 824322,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Hello: тонкий первый кадр (defer) — CRM и заказы 1С догружаются crmAll/o1cAll сразу после входа.",
- "date": "2026-12-10T14:12:41.812Z",
+ "notes": "Поиск: глобально без скана cold.log (кнопка «искать в истории»); в чате — как раньше, лимит ×2.",
+ "date": "2026-12-10T14:23:01.886Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "XAE0qAjtOPEu8ecSiG27twW3DBNO2/O8/upVyGBsLqfGX+ViJGCDKpOPZOrmal7h8E3r8HVBhqjeek2Dcb2pAQ=="
+ "sig": "Rx0ng+8krr50ZT4blYDLbawk0ZFA168mgfzrOlQiJC1UgHuRCT1pHFnZMILUz0QfTs26bEqb7qgbUwzLS0mPDA=="
 }

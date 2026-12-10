@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.215",
- "file": "assistant-server-2.5.215-legacy.asb",
- "sha256": "0f2e358bf0e306b4b129873bb34aac17ca012f886e899a4122081f7120f61a3b",
- "size": 2480755,
+ "version": "2.5.216",
+ "file": "assistant-server-2.5.216-legacy.asb",
+ "sha256": "46ecd5ea06fd80dbb47af600d1b0ce9de62ece1b0dc9e489a13a37b696e12da7",
+ "size": 2481001,
  "minRuntime": "22.3.27",
- "notes": "Hello: тонкий первый кадр (defer) — CRM и заказы 1С догружаются crmAll/o1cAll сразу после входа.",
- "date": "2026-12-10T14:12:47.316Z",
- "sig": "uamUuk+gNBuyYeYcQJCSFCFc49Tr7Dd3E6qVd59aXQOvmesT2IGPKw7LNTca+eBK/RsBj2i+fBDngo5JNHt6Cg=="
+ "notes": "Поиск: глобально без скана cold.log (кнопка «искать в истории»); в чате — как раньше, лимит ×2.",
+ "date": "2026-12-10T14:23:07.409Z",
+ "sig": "LxebaxbYZgzN1NsQAze/HQmzQGLnnZytEJyE6x01s/2nJeMFS7Tm/Up1oCRJLpszaJpsPc2rEo3g0iEc13OXCQ=="
 }
