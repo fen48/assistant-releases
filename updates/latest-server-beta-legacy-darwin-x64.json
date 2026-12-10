@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.214",
- "file": "assistant-server-2.5.214-legacy.asb",
- "sha256": "506145a6d39b560b8626bc199d86630c88814ca75734ead578e59c8fe8d53aed",
+ "version": "2.5.215",
+ "file": "assistant-server-2.5.215-legacy.asb",
+ "sha256": "d19be97fddbf440b0ea53ddb7086f18ee9a5ec4776b85b0161d664b20f86b467",
  "size": 2479665,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Broadcast: distAll при смене dist/leadFunnels — без полного списка clients; o1cAll только при people1cMap.",
- "date": "2026-12-10T14:04:14.115Z",
+ "notes": "Hello: тонкий первый кадр (defer) — CRM и заказы 1С догружаются crmAll/o1cAll сразу после входа.",
+ "date": "2026-12-10T14:09:40.502Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "QcdGDYgB79TXbI3zL1XTw6dcY3GI3VhXwW76afS/jq3+RqPaXw4KLW80S/hwts50L3ZkFDEAfn7QkU8EZw8LAg=="
+ "sig": "+RGiIJznJmWlQxQC/IFfVqpVDg4pwgGrLOBDlLLpU1vdJdRQzgww/6quvZ4YxTlHvrWe3yLGC1WfUp6Ta8K1Cg=="
 }
