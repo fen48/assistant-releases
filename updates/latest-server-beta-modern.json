@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.207",
- "file": "assistant-server-2.5.207-legacy.asb",
- "sha256": "79541f159d132b4ed800cb47dc4d7a10213dfec9bec0c2947ed371dfdc73b0a5",
- "size": 2474719,
+ "version": "2.5.208",
+ "file": "assistant-server-2.5.208-legacy.asb",
+ "sha256": "4613c82934c6a4ace08f3ec12e2a8dffd4408dc558a4605ff6530faf8f0d10c8",
+ "size": 2476343,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Склад/Логистика: встроенные воронки __wh и __log в меню воронок (как «Товар под заказ»); настройка стадий в «Настроить воронки», миграция board=wh|log; клик открывает мозаику Склада/Логистики; боковое меню оставлено.",
- "date": "2026-12-10T06:42:09.127Z",
+ "notes": "Надёжность: fsync при cold.put; пакетный commitBatch для каталога 1С; mid-log не обрезает хвост после битой строки; mutex OutboundQueue.tick; кэш filesStats для adminState; быстрее таймауты poll каталога (2–3 мин).",
+ "date": "2026-12-10T08:13:19.407Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "B22CT7n9WC3YAIvBDzhGO6ZrEJGEbSkGSB0H4ni4PHHq99ezAC/KE3z8+Trci/oMX+BjO7xmxL80PKGdBc70CA=="
+ "sig": "C59fp5ZybeQradcpTtN3N/3Iip7dfu+Q14/2RwDi0KOvElxZo+rI10kXm2aPkmogvGbqid8IjvoPmeDRDHQzAw=="
 }
