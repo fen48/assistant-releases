@@ -9,12 +9,12 @@
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
  "notes": "Hello: тонкий первый кадр (defer) — CRM и заказы 1С догружаются crmAll/o1cAll сразу после входа.",
- "date": "2026-12-10T14:09:34.921Z",
+ "date": "2026-12-10T14:11:52.983Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "McEQAEOxooF3g26ATUN4nYRrKUzAi7Mj4QC01SnATSQk3+Qhbba6R97FDeMBZq+xKlu9P8QsEpJZr7FyXeZXDw=="
+ "sig": "R9vpwJ5Uon57rZqVudQ30wgEJ3QnRYTkWQKTMabaxEfyWbJCtgfIEJzGVZwdnuSGdbZYk3+rX035GHEIjhhiBw=="
 }
