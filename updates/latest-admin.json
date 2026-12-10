@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.205",
- "file": "assistant-admin-2.5.205-legacy.asb",
- "sha256": "6c6728e7cab4acbe53fb5c67fb2b8acbe4db46d113dc20e8799de0c0cc5dfe73",
+ "version": "2.5.206",
+ "file": "assistant-admin-2.5.206-legacy.asb",
+ "sha256": "fa4223bb9d1bc950641a42b75f42566d70a252a51d0d1393da8eb7edb3ea5f87",
  "size": 824143,
  "minRuntime": "22.3.27",
- "notes": "Логистика: экран доставок (плитки и таблица), фильтры по способу отгрузки, адрес из условий клиента.",
- "date": "2026-12-09T22:15:22.629Z",
- "sig": "/m3qj51ZZNr3lR8wPJdQzEvWvj07m+ZsmJHQAMckh/02C/MM9KLmNC5bTy5kbphzToEDBGVmefuinnD32fQ5DA=="
+ "notes": "Склад/Логистика: крупные плитки сборки на весь экран; на Складе и Логистике скрыты заявки без позиций и без склада (без группы «Без склада»); при пустом профиле складов — предупреждение и пустое состояние «Мой склад», а не все заявки.",
+ "date": "2026-12-10T06:28:47.518Z",
+ "sig": "Yckj7S0KtqI2cK2UhDjSuWDuQxiqE4vYF4bneJgIkgHensRje4ISxZcpbSELj02t39iMMpknya14NxyfDG70CA=="
 }
