@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.218",
- "file": "assistant-server-2.5.218-legacy.asb",
- "sha256": "c03ea469d44b86bf9cc153d6c688ffbc9b1847123b59dd10652dfaf3a368141d",
- "size": 2481672,
+ "version": "2.5.219",
+ "file": "assistant-server-2.5.219-legacy.asb",
+ "sha256": "651fe16d54cce573a0ab7210b33b83f2078662a3e5d2fd8789e4cf3381df1cfa",
+ "size": 2485690,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "����������� ⮫쪮 �� 1�: ᢮����� ����樨 � ������ ����饭� �� ����㦥���� ��⠫���; �ࠢ��� ?ᮧ���� ⮢��? ���; ����� orphan-��ப ��� ���㤠�����.",
- "date": "2026-12-10T16:44:47.163Z",
+ "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
+ "date": "2026-12-10T16:51:24.405Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "6gQytULenwA1nqlzwm2efnfRw3wYLk/FN7DVyQJdhFnwIRi8Brv76qriOugJ9StL0ajdCwWnMp9GQ9ZkaS9pCg=="
+ "sig": "ppWUiq0HAtEmonxkOyhFX/wH10ftMPJ/z5lToMTmYCFbItYdV0MiP/aN7kPQvCaE6a9urrx2nlH5fSg3cW+tBA=="
 }

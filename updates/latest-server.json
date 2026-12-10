@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.218",
- "file": "assistant-server-2.5.218-legacy.asb",
- "sha256": "c03ea469d44b86bf9cc153d6c688ffbc9b1847123b59dd10652dfaf3a368141d",
- "size": 2481672,
+ "version": "2.5.219",
+ "file": "assistant-server-2.5.219-legacy.asb",
+ "sha256": "651fe16d54cce573a0ab7210b33b83f2078662a3e5d2fd8789e4cf3381df1cfa",
+ "size": 2485690,
  "minRuntime": "22.3.27",
- "notes": "����������� ⮫쪮 �� 1�: ᢮����� ����樨 � ������ ����饭� �� ����㦥���� ��⠫���; �ࠢ��� ?ᮧ���� ⮢��? ���; ����� orphan-��ப ��� ���㤠�����.",
- "date": "2026-12-10T16:44:47.163Z",
- "sig": "W2vlvKA/A6eCymZ+BZSNmCNwmYdDvykvOgahoJ+uHsItTPPFyxjQ2BQ04rRPWjy53CrLi18/m9IwtgGkMz6DDA=="
+ "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
+ "date": "2026-12-10T16:51:24.405Z",
+ "sig": "arscEUnl9egHjGIBanKN0qY15BDuRcTviyKqYqGcWXvQakZR2KhvkMEaBtLsGf/kO8OM1ZWd0UzMq6R+GI8lCw=="
 }
