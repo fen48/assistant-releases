@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.208",
- "file": "assistant-server-2.5.208-legacy.asb",
- "sha256": "4613c82934c6a4ace08f3ec12e2a8dffd4408dc558a4605ff6530faf8f0d10c8",
- "size": 2476343,
+ "version": "2.5.209",
+ "file": "assistant-server-2.5.209-legacy.asb",
+ "sha256": "74e03694ce7ec4999cf9747719df6b169e1527ead6d2df26a9efe15e2aae9a82",
+ "size": 2478460,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Надёжность: fsync при cold.put; пакетный commitBatch для каталога 1С; mid-log не обрезает хвост после битой строки; mutex OutboundQueue.tick; кэш filesStats для adminState; быстрее таймауты poll каталога (2–3 мин).",
- "date": "2026-12-10T08:13:19.407Z",
+ "notes": "Каналы: индекс ReminderWatch (tick O(чаты), не O(чаты×msgs)); debounce channels.json / syncMarks / updateState; stream-hash входящих media без двойного буфера в RAM.",
+ "date": "2026-12-10T08:17:47.816Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "C59fp5ZybeQradcpTtN3N/3Iip7dfu+Q14/2RwDi0KOvElxZo+rI10kXm2aPkmogvGbqid8IjvoPmeDRDHQzAw=="
+ "sig": "Dg0sKtve3JWF7AjzpXnz4GeGc3X9OfKR3BAJHIsOpYm/PkIbbNiIerSUTHc0YDiCpj8iPQmOwwi27tDQI1s8DA=="
 }
