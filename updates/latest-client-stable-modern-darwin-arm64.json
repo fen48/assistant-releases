@@ -2,12 +2,12 @@
  "product": "client",
  "version": "2.5.215",
  "file": "assistant-client-2.5.215-legacy.asb",
- "sha256": "87105308f8e2a1e06c3d3852c126da6f1b44fcb9b8fa3d5f23445b2ae7d85e0b",
- "size": 1414815,
+ "sha256": "afcc81b0f99575e9ca00b13d2d4ac789536c0c04b084be99989167f5b24992fc",
+ "size": 1415128,
  "line": "modern",
  "minRuntime": "22.3.27",
  "notes": "Hello: тонкий первый кадр (defer) — CRM и заказы 1С догружаются crmAll/o1cAll сразу после входа.",
- "date": "2026-12-10T14:10:09.427Z",
+ "date": "2026-12-10T14:12:27.800Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "g5M4fz8uq8yp2FWEtfqC16LGHt9TkebLMfXDmC67N/znk/ZKZyYaVYPAEESXkkhQ3RpRTMQQgSIGU6GIAR+HCA=="
+ "sig": "dThZgGHZMNX28pOVfyjmU9qqLpGBxszirJ3bf0YlzCZHziumbGru9EoR6W7ARZiJ67L8UEDMxFKnIxo4kobhAw=="
 }
