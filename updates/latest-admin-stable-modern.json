@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.213",
- "file": "assistant-admin-2.5.213-legacy.asb",
- "sha256": "fc5e6a2d20e0b38425746892f837523523fa90daec0b1b5bdc66e01794da7fdf",
- "size": 824322,
+ "version": "2.5.214",
+ "file": "assistant-admin-2.5.214-legacy.asb",
+ "sha256": "5bcd6103dbe54373b1c63695a7aae026fbf0c7280df6fe6886e83c7017339428",
+ "size": 824323,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Резерв (мок): панель «Поставить в резерв» под Есть/Под заказ у позиции — без записи в 1С.",
- "date": "2026-12-10T14:02:11.377Z",
+ "notes": "Broadcast: distAll при смене dist/leadFunnels — без полного списка clients; o1cAll только при people1cMap.",
+ "date": "2026-12-10T14:05:13.157Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "A03XFNIzAieV2ghxKDMdzNbKN4b1RXA0N+8BvJgxA62pG5FSLgBmBkkgFr4Hn3rUOjHWY4lk6a3XJT7sAYC3Aw=="
+ "sig": "yRadoy9cDbKPfGlOfX4eAlSugczrl5uhLq8AvqszILSo80i3idfii1AQJrZLb28RtkSGf2BAv1SEUvRZgUQICw=="
 }

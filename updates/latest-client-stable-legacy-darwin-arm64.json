@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.213",
- "file": "assistant-client-2.5.213-legacy.asb",
- "sha256": "68b848736dbb835cb4a66d8c6c67cb9f225cb7018b5310f6f5da80fa5a53a8b3",
+ "version": "2.5.214",
+ "file": "assistant-client-2.5.214-legacy.asb",
+ "sha256": "3de1817d43a43a9e48d094555642b0a0f825e6541d53a0eabf4ac3850944a46a",
  "size": 1414815,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Резерв (мок): панель «Поставить в резерв» под Есть/Под заказ у позиции — без записи в 1С.",
- "date": "2026-12-10T14:01:57.356Z",
+ "notes": "Broadcast: distAll при смене dist/leadFunnels — без полного списка clients; o1cAll только при people1cMap.",
+ "date": "2026-12-10T14:04:59.114Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "4KaN0++vbAtWwJ0/YUAPbGq5Qic3myZTxzBpiG49GJc/HpWe/YwL21/Iw4tGuJoIYfNBHhZHruoqfaoRINYICQ=="
+ "sig": "/Pz3yrlZyPYCNM95obcVzHAwTQwFHDMyi3a0Ex7j9MAl3uz+hUBnISS9Oj++XCXpdgdJBXKgQ3e2lkzid1PFAQ=="
 }
