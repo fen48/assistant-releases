@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.216",
- "file": "assistant-admin-2.5.216-legacy.asb",
- "sha256": "82d2a811b6de78f3553a6464f59469026b896828dd3175d725e90deb1c60d84c",
+ "version": "2.5.217",
+ "file": "assistant-admin-2.5.217-legacy.asb",
+ "sha256": "53745775448fc12a4cff99a9035d72138f4f15e648ff49d691de03af6eef9dfd",
  "size": 824322,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Поиск: глобально без скана cold.log (кнопка «искать в истории»); в чате — как раньше, лимит ×2.",
- "date": "2026-12-10T14:23:01.886Z",
+ "notes": "Фронт: «печатает…» вне глобального st; DispatchCtx для toast — меньше лишних ререндеров.",
+ "date": "2026-12-10T14:26:15.209Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "qRm2Oalacio8Sa9mBsUIMyrrpK4qWJlnkKt4opzEjKESWg9PSrVP6IjdkUA41HGGonrWVRuJ8AppU6nyNwLvAQ=="
+ "sig": "gmGzsIVIcS6VZoYRk+VJU9LfnZDrzmXRcJVpc6GfmB/h8U+yFoi3IplAaVw8WrwOkyTORqUolmaKhU5CqtTcAA=="
 }
