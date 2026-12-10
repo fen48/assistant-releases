@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.210",
- "file": "assistant-server-2.5.210-legacy.asb",
- "sha256": "96dc63350bfeaa80fee6b89b452f7b8ba088ea9e03e5b995cb9bb049651dbfab",
- "size": 2478460,
+ "version": "2.5.211",
+ "file": "assistant-server-2.5.211-legacy.asb",
+ "sha256": "9cb06a40ef8a75c01c9a391cec5e0090f8dc0759641e9c7c89603394e0eed466",
+ "size": 2478559,
  "minRuntime": "22.3.27",
- "notes": "UI: замок повторного Enter в Composer; DnD редактора воронок без setState на каждый dragOver; каталог: seq против гонки поиска, poll 4с только при sync pending.",
- "date": "2026-12-10T08:22:27.852Z",
- "sig": "/JNU8xIxh3Z+1Kze5jBsOfuX2SzkUcxXtiYBYfBiq5pOXPBmAt6sd63JCX7aytc9kb6Sz2SpE1pehDSg4GTqBQ=="
+ "notes": "Broadcast: c1c.set — один проход orders1c на событие и mineCtx раз на подключение (без O(conn×all orders)).",
+ "date": "2026-12-10T08:25:14.478Z",
+ "sig": "A5PkQskU+k8xScLf7Ktcd9eGQ0iCMPgRTQnZPVSJsbXQccPqkOS0Rk1fiw/MlhZojP3z/Eb3P8IRuyxHHZKkBQ=="
 }
