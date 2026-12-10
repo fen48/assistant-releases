@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.206",
- "file": "assistant-server-2.5.206-legacy.asb",
- "sha256": "e7f4d3fd857966539b2f69307f7f8339b310125a988fb914b5ec08a921688590",
- "size": 2472807,
+ "version": "2.5.207",
+ "file": "assistant-server-2.5.207-legacy.asb",
+ "sha256": "79541f159d132b4ed800cb47dc4d7a10213dfec9bec0c2947ed371dfdc73b0a5",
+ "size": 2474719,
  "minRuntime": "22.3.27",
- "notes": "Склад/Логистика: крупные плитки сборки на весь экран; на Складе и Логистике скрыты заявки без позиций и без склада (без группы «Без склада»); при пустом профиле складов — предупреждение и пустое состояние «Мой склад», а не все заявки.",
- "date": "2026-12-10T06:28:53.273Z",
- "sig": "PdGjv7m2wtkVZGb/AMERwVjt0TnoifzbKATF0ajJACivXJRtRW1rZCNo0ZcXlCmF679O236gKsRtPAqbGs2iBw=="
+ "notes": "Склад/Логистика: встроенные воронки __wh и __log в меню воронок (как «Товар под заказ»); настройка стадий в «Настроить воронки», миграция board=wh|log; клик открывает мозаику Склада/Логистики; боковое меню оставлено.",
+ "date": "2026-12-10T06:42:57.311Z",
+ "sig": "zjX+yRKdCcCwW/mKOohLuztV5x6q0YiY2n+t25B02h4hfV+iMvBwZIvEt/QHU+x4a3fUxqTAkPrrO9SlDFbeDA=="
 }
