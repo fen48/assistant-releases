@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.219",
- "file": "assistant-admin-2.5.219-legacy.asb",
- "sha256": "54f13de8639da02a0ca0a13c8866104a908e486c0a96aa544cf24f0835391843",
- "size": 824134,
+ "version": "2.5.220",
+ "file": "assistant-admin-2.5.220-legacy.asb",
+ "sha256": "f19d5cb103ac5d1a1a762f65c4902ca5488e2aa2adf35fc95b77fb82c0df19a0",
+ "size": 824322,
  "minRuntime": "22.3.27",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:51:18.887Z",
- "sig": "xGrMAih69al22BiV1NLfbFq8U2D5YWgs2v6StedWOnlvcHlNGK8JEsyYVe4rdDNGDnl+uTr8rkbJQSupwb3MAQ=="
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:03:16.147Z",
+ "sig": "xWQcmB5/wU+ZD+j5Gv+vl+khb0NDlN/dMjY75kQJRFY11v0MkN11DPzztSQjjdcJFS7WK1qJ4c4onjUjBQN+Bw=="
 }

@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.219",
- "file": "assistant-client-2.5.219-legacy.asb",
- "sha256": "f8feed8283fcd50a2ae1bd8604da7ce9f99d15043f3dcb6799815d6f6ff85e49",
- "size": 1414970,
+ "version": "2.5.220",
+ "file": "assistant-client-2.5.220-legacy.asb",
+ "sha256": "140edfe7d2bac31b6679b224101a750d40cd2cd297c48b29cb6a98435c7673dd",
+ "size": 1416523,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:51:04.827Z",
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:02:58.481Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "jtu0boldpwjZhjL0i63rymMx7xSDdaCwYCHoyU5vS2PrpCfPeiQQrMs9SK8NPdD9M1gwCLUJGUREfLZ67xupCw=="
+ "sig": "rNlvrGMWcTX8/ieKTUaYLummIYqYHXFOAJBQ0hSUyFeuwWnAC0CK4ysNeQk/e+tUgDDpxUA1OxmQ6OdqJUSmBA=="
 }

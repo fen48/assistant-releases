@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.219",
- "file": "assistant-client-2.5.219-legacy.asb",
- "sha256": "f8feed8283fcd50a2ae1bd8604da7ce9f99d15043f3dcb6799815d6f6ff85e49",
- "size": 1414970,
+ "version": "2.5.220",
+ "file": "assistant-client-2.5.220-legacy.asb",
+ "sha256": "140edfe7d2bac31b6679b224101a750d40cd2cd297c48b29cb6a98435c7673dd",
+ "size": 1416523,
  "minRuntime": "22.3.27",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:51:04.827Z",
- "sig": "h15/dmNkS8+2EZ4fxdSZ6pT49agLPYGcvp1v5e9Mb3Q9qiGMqhAvoKAw9dOlbqzpe+L2QaY9HbNvLHrKdE6KAw=="
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:02:58.481Z",
+ "sig": "IriNI6tv8ioEJRBJF2G5Wn7Aqpqc5+/WnXPiAIVxsRdibR1P7RtV4NVK2U+yCdOvHIZof5X2SOrwrgFgY4BdAQ=="
 }

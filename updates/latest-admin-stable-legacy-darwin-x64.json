@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.219",
- "file": "assistant-admin-2.5.219-legacy.asb",
- "sha256": "54f13de8639da02a0ca0a13c8866104a908e486c0a96aa544cf24f0835391843",
- "size": 824134,
+ "version": "2.5.220",
+ "file": "assistant-admin-2.5.220-legacy.asb",
+ "sha256": "f19d5cb103ac5d1a1a762f65c4902ca5488e2aa2adf35fc95b77fb82c0df19a0",
+ "size": 824322,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:51:18.887Z",
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:03:16.147Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "wpwD7sJwforWPnBRL3H3nPuyUMeVbWnguMQ6WLgQ/he+fo0G/CAyy29mVt4sAOara4kDOJ6dysRqSccyYdzuBg=="
+ "sig": "0oTc8iiAfbIMS85Vb4zynGKc3VxdjLpTCFJXfPm/FpRyQlF9bpt2SZ54O6pdkrtq0oJA9Pm/QScPwsPO8F8tAw=="
 }

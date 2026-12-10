@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.219",
- "file": "assistant-server-2.5.219-legacy.asb",
- "sha256": "651fe16d54cce573a0ab7210b33b83f2078662a3e5d2fd8789e4cf3381df1cfa",
- "size": 2485690,
+ "version": "2.5.220",
+ "file": "assistant-server-2.5.220-legacy.asb",
+ "sha256": "eb2705f2f2b5dc29c3782b5ec4ae0ceb1593382b55c7d5de023287746d1792f9",
+ "size": 2482242,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "���⪠ ����� ᢮������ ����権 ��� nref: ����ࠧ���� ������ �� ���� (�����+��ୠ�), ������ ��࠭����� ���� ����묨; 1� �� �ண���.",
- "date": "2026-12-10T16:51:24.405Z",
+ "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
+ "date": "2026-12-10T17:03:22.467Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "oD57/RfiLsh7s0sAiWCFtIhwlc88BwEY6Hi+96IL7gOGhVWmDTE8z6OHJwEZbpiMdIZSSQSapOZ4kGUGYTGACw=="
+ "sig": "8muJXB12NyDZ3+K2/P6DhNlTm76sQBiezTsKXbnE3w7yaS3upTACO9LAgNJT2WxyefsHrpATvZODKzGltvx2Dw=="
 }
