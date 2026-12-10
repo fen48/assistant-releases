@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.211",
- "file": "assistant-client-2.5.211-legacy.asb",
- "sha256": "378ff0ce2200d00897ebd52458e537e009b07d9cc777212aaea3174eac51d253",
- "size": 1413238,
+ "version": "2.5.212",
+ "file": "assistant-client-2.5.212-legacy.asb",
+ "sha256": "dc660614db9a440e0d78d06b9e5890ca4d664efdbaab453852c72f18a0b99721",
+ "size": 1413575,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Broadcast: c1c.set — один проход orders1c на событие и mineCtx раз на подключение (без O(conn×all orders)).",
- "date": "2026-12-10T08:24:07.725Z",
+ "notes": "�����: �ࠢ��� � ?�����? ��� �⠫��� ����� �� �ய�᪠�� ���室; lim=0 ? ������� �।��; approve ��᫥ �ࠢ�� �� ��室��� �⠤�� ��७��� ������.",
+ "date": "2026-12-10T13:47:07.885Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 R2"
+  "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "tfPu0P85jTlMQkg8nOHQggfv3JKVT3ytpnWnUBAYSX6740Ktfu2s1Lj2CRTXAbbNPgPtLlobflYRTYMxQC4dAQ=="
+ "sig": "xesfzmdJ3FXSTauG70mychkdxPMIelUWKOV/vZI8+WTWD+7GN4zboSUF+gzLT/tirYRsaQSf6KissNsBZGkwCQ=="
 }
