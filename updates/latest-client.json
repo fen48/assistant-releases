@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.207",
- "file": "assistant-client-2.5.207-legacy.asb",
- "sha256": "ac9a82be0c991ee2dd4d191582ba735a3b73ce778ab76adcb8cfa15878a2da94",
- "size": 1412746,
+ "version": "2.5.208",
+ "file": "assistant-client-2.5.208-legacy.asb",
+ "sha256": "de511c0cf8f314cc7e3c3add8b8e9f3dce074aae914a0ed2b1d455e24645996f",
+ "size": 1412747,
  "minRuntime": "22.3.27",
- "notes": "Склад/Логистика: встроенные воронки __wh и __log в меню воронок (как «Товар под заказ»); настройка стадий в «Настроить воронки», миграция board=wh|log; клик открывает мозаику Склада/Логистики; боковое меню оставлено.",
- "date": "2026-12-10T06:42:37.742Z",
- "sig": "qxbKozKpdG2FtORVOeKtTwUzgzokSBuYuMD5o6T6xovd6He7tkpJPDWNRZVvcJBtdLn6Xe/CrBh++4h/4320Bg=="
+ "notes": "Надёжность: fsync при cold.put; пакетный commitBatch для каталога 1С; mid-log не обрезает хвост после битой строки; mutex OutboundQueue.tick; кэш filesStats для adminState; быстрее таймауты poll каталога (2–3 мин).",
+ "date": "2026-12-10T08:13:47.968Z",
+ "sig": "Y0a5b4uD29Fqn4xYqcO9LhHL18u2O0pUpqZ6w9Guma30w++mjZdWK6omm2WtsxD114yE6v76erwAqVmEAZPeBQ=="
 }
