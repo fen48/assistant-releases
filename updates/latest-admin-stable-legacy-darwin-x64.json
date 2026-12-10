@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.217",
- "file": "assistant-admin-2.5.217-legacy.asb",
- "sha256": "53745775448fc12a4cff99a9035d72138f4f15e648ff49d691de03af6eef9dfd",
- "size": 824322,
+ "version": "2.5.218",
+ "file": "assistant-admin-2.5.218-legacy.asb",
+ "sha256": "5eca96a7fdc0e66ebfa83cd3ed1a8f6d756a2ec92f46b9512f9a9193009a7064",
+ "size": 824134,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Фронт: «печатает…» вне глобального st; DispatchCtx для toast — меньше лишних ререндеров.",
- "date": "2026-12-10T14:26:15.209Z",
+ "notes": "����������� ⮫쪮 �� 1�: ᢮����� ����樨 � ������ ����饭� �� ����㦥���� ��⠫���; �ࠢ��� ?ᮧ���� ⮢��? ���; ����� orphan-��ப ��� ���㤠�����.",
+ "date": "2026-12-10T16:44:41.448Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 R2"
+  "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "zjPss3h2vuLf9V9Gsa+reOLjsZwTjKaKnR3dRZQ6bT/emT0cE7/WVdTY13KWnCYy/9pgkUHG+8gS86zVXwTzDQ=="
+ "sig": "f7Y18+yfCs3AA5S74QIEzFP4/HBSvFJHhO3sPitiMhQpPA9nxcyevYV3FD58WuEgoSS8hkZ+zlaL6isgC06NBQ=="
 }

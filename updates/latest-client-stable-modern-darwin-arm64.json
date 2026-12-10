@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.217",
- "file": "assistant-client-2.5.217-legacy.asb",
- "sha256": "69e1a637abc9c23b02c3f260235094182e8ffaf162efe6d8213be154b557d54e",
- "size": 1415878,
+ "version": "2.5.218",
+ "file": "assistant-client-2.5.218-legacy.asb",
+ "sha256": "4be893d5d2e5c2de9515559434e9f60c9bb46ab348a6b7efef2b85417a8ca3e0",
+ "size": 1414971,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Фронт: «печатает…» вне глобального st; DispatchCtx для toast — меньше лишних ререндеров.",
- "date": "2026-12-10T14:26:01.412Z",
+ "notes": "����������� ⮫쪮 �� 1�: ᢮����� ����樨 � ������ ����饭� �� ����㦥���� ��⠫���; �ࠢ��� ?ᮧ���� ⮢��? ���; ����� orphan-��ப ��� ���㤠�����.",
+ "date": "2026-12-10T16:44:27.517Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "нет стенда Server 2012 R2"
+  "waived": "��� �⥭�� Server 2012 R2"
  },
  "v": 2,
- "sig": "rSrAeTM5fEbLpDHEGyTOdkntnEaPe2R798S0ygjALf5oI/0ko6QbsqUCvg4JtvKDAAFCu73uL55eBsG0GpgKBA=="
+ "sig": "SXIaYJGWoGMaJjdcdEvt2j0yIIkKzaWEC2JFAt10l/toGvkakctNLQsHLaYJ5T9Bp5vaWFMMSm62qty6A/s5Cg=="
 }
