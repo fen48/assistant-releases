@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.206",
- "file": "assistant-admin-2.5.206-legacy.asb",
- "sha256": "fa4223bb9d1bc950641a42b75f42566d70a252a51d0d1393da8eb7edb3ea5f87",
+ "version": "2.5.207",
+ "file": "assistant-admin-2.5.207-legacy.asb",
+ "sha256": "b44ff62bf735a45e0d6b467a1a70c4aa7d40eb1e22769316c7d0f98f29d846d2",
  "size": 824143,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Склад/Логистика: крупные плитки сборки на весь экран; на Складе и Логистике скрыты заявки без позиций и без склада (без группы «Без склада»); при пустом профиле складов — предупреждение и пустое состояние «Мой склад», а не все заявки.",
- "date": "2026-12-10T06:27:58.018Z",
+ "notes": "Склад/Логистика: встроенные воронки __wh и __log в меню воронок (как «Товар под заказ»); настройка стадий в «Настроить воронки», миграция board=wh|log; клик открывает мозаику Склада/Логистики; боковое меню оставлено.",
+ "date": "2026-12-10T06:42:03.534Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "oJvnc4yf1GQYgB1a44xKMBvoOqieg6st121Tc0N6cTuxsy+X3A9xiiQJD27tB0vSgO91Ly6eU3k47udHKKWyDw=="
+ "sig": "2RB+SwmLZViolCAviq+ttgFJgN+zyTHdiiSdLQfLpMqEf0exQtan8wJmOtf3DYEZgzau5CNMQBdhLpgIipcZBg=="
 }
