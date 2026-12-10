@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.205",
- "file": "assistant-admin-2.5.205-legacy.asb",
- "sha256": "6c6728e7cab4acbe53fb5c67fb2b8acbe4db46d113dc20e8799de0c0cc5dfe73",
+ "version": "2.5.206",
+ "file": "assistant-admin-2.5.206-legacy.asb",
+ "sha256": "fa4223bb9d1bc950641a42b75f42566d70a252a51d0d1393da8eb7edb3ea5f87",
  "size": 824143,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Логистика: экран доставок (плитки и таблица), фильтры по способу отгрузки, адрес из условий клиента.",
- "date": "2026-12-09T22:14:26.841Z",
+ "notes": "Склад/Логистика: крупные плитки сборки на весь экран; на Складе и Логистике скрыты заявки без позиций и без склада (без группы «Без склада»); при пустом профиле складов — предупреждение и пустое состояние «Мой склад», а не все заявки.",
+ "date": "2026-12-10T06:27:58.018Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "1P9RoKBgljEJlIbWlZ9moQ66zYC0mZaTZXfTPnQMranDdAbb2kgqVSdlKQUceXR4T5wtjZYpBo9HBF9y8L1eBg=="
+ "sig": "dCKG8y0M5C1+n6fi1KGiy2GeasWlw12EaMMhaStRaKrq0wUGyb8gwpoKyvdX3zELcB0hAR7OFf/eP3iyXRjQAg=="
 }
