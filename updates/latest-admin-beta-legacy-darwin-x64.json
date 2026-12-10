@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.210",
- "file": "assistant-admin-2.5.210-legacy.asb",
- "sha256": "9316104ffc430b0537d23bb2ac6e4ceb9c8c080c4d8c31171b065e8b96ccd6f7",
+ "version": "2.5.211",
+ "file": "assistant-admin-2.5.211-legacy.asb",
+ "sha256": "2fe04c9bea208a6b0d4eab95bc54a6c236648564f68d18e0d8df1742c4c9605d",
  "size": 824144,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "UI: замок повторного Enter в Composer; DnD редактора воронок без setState на каждый dragOver; каталог: seq против гонки поиска, poll 4с только при sync pending.",
- "date": "2026-12-10T08:21:35.172Z",
+ "notes": "Broadcast: c1c.set — один проход orders1c на событие и mineCtx раз на подключение (без O(conn×all orders)).",
+ "date": "2026-12-10T08:24:21.336Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "нет стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "iXYiRy4+y5kolI9sAcMT38TwZuoPW9HxlbT/iit4bprbizVPL8agLXR2e6N4hkCPuF3v0JCl9bg5UHdr3rlpAA=="
+ "sig": "7fry0v1MNconxOEd5nJ9gKQhi1CjSyuFnIWJIh8Nnq/rBngX0obezGUsfeiazOZbBCSPe0dvBW3PhKnVFtbECg=="
 }
