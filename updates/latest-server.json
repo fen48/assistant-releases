@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.221",
- "file": "assistant-server-2.5.221-legacy.asb",
- "sha256": "962b53197a19c7640c4f749f81cc8f028090acafd0b830a5503c694cf035ea4c",
- "size": 2486680,
+ "version": "2.5.222",
+ "file": "assistant-server-2.5.222-legacy.asb",
+ "sha256": "d49d5dda29c76f6b6e9f4a6033743fc4b7fd8bbc6a72c0436a965bc7fb6d5578",
+ "size": 2489331,
  "minRuntime": "22.3.27",
- "notes": "Контакты: в карточке контакта появился крестик «Отвязать от компании» — связь снимается с обеих сторон, действие доступно по правам. Обновления: «Что нового» и вывод служебных процессов теперь читаются правильно на любой кодировке консоли Windows; испорченный текст больше не показывается.",
- "date": "2026-12-11T17:19:04.501Z",
- "sig": "fFFXuOifFuCDs+ZBtDpzAqFv6HnIAL36xd1pqKGFbKmg5WPqscPUZc8SfP6ogF2ZtonJhlN4DRH0/Vjl0cEWAQ=="
+ "notes": "Подбор номенклатуры: слева появилось дерево групп из 1С (вкладки «Категории» и «Группы») — выбор группы показывает товары вместе с подгруппами, есть пункт «Нет группы». Окно подбора на компьютере стало шире.",
+ "date": "2026-12-11T18:44:17.873Z",
+ "sig": "Fu3s6Hr4wTIOWgg3limjWg+xrn4PlUf0KhrXelO07CvOLYuzGULYMcK+UQZKWn8XOiTcLPkxMbmoOSTbe9uTBA=="
 }
