@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.220",
- "file": "assistant-admin-2.5.220-legacy.asb",
- "sha256": "f19d5cb103ac5d1a1a762f65c4902ca5488e2aa2adf35fc95b77fb82c0df19a0",
- "size": 824322,
+ "version": "2.5.221",
+ "file": "assistant-admin-2.5.221-legacy.asb",
+ "sha256": "ab0c0c5f6f10d4011c4d901cebde00afc90797f022a99ae0405b1aeab828faa6",
+ "size": 826465,
  "minRuntime": "22.3.27",
- "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
- "date": "2026-12-10T17:03:16.147Z",
- "sig": "xWQcmB5/wU+ZD+j5Gv+vl+khb0NDlN/dMjY75kQJRFY11v0MkN11DPzztSQjjdcJFS7WK1qJ4c4onjUjBQN+Bw=="
+ "notes": "Контакты: в карточке контакта появился крестик «Отвязать от компании» — связь снимается с обеих сторон, действие доступно по правам. Обновления: «Что нового» и вывод служебных процессов теперь читаются правильно на любой кодировке консоли Windows; испорченный текст больше не показывается.",
+ "date": "2026-12-11T17:18:58.746Z",
+ "sig": "uRmy7QKA+Syodnp6o7RrHMhRLxSuNNBHHpd7+YCxvunYAi+B4fwfMt6n7LxOxsMDcAKOO9C8+SjG71c+UG2MBg=="
 }
