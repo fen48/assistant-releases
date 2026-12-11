@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.220",
- "file": "assistant-server-2.5.220-legacy.asb",
- "sha256": "eb2705f2f2b5dc29c3782b5ec4ae0ceb1593382b55c7d5de023287746d1792f9",
- "size": 2482242,
+ "version": "2.5.221",
+ "file": "assistant-server-2.5.221-legacy.asb",
+ "sha256": "962b53197a19c7640c4f749f81cc8f028090acafd0b830a5503c694cf035ea4c",
+ "size": 2486680,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
- "date": "2026-12-10T17:02:27.789Z",
+ "notes": "Контакты: в карточке контакта появился крестик «Отвязать от компании» — связь снимается с обеих сторон, действие доступно по правам. Обновления: «Что нового» и вывод служебных процессов теперь читаются правильно на любой кодировке консоли Windows; испорченный текст больше не показывается.",
+ "date": "2026-12-11T17:18:15.992Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 R2"
+  "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ac4JAnFkuDq1YDC5QN2OwpJehoacD6XJSMZYjhkyHLGM5gwR3gM5rJsLGhrNZiMz1lIvjuH2CYbDm5GU7HYPAA=="
+ "sig": "R4WS6d5bD3TNCF1alKlgWVcqekFdWlF5dDX0EnBDJkFEicUMHVVFz1NV+s+078nuNxHTpjHmRS5t2yIv8pJ7Dw=="
 }

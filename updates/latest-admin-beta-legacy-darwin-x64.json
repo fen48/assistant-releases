@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.220",
- "file": "assistant-admin-2.5.220-legacy.asb",
- "sha256": "f19d5cb103ac5d1a1a762f65c4902ca5488e2aa2adf35fc95b77fb82c0df19a0",
- "size": 824322,
+ "version": "2.5.221",
+ "file": "assistant-admin-2.5.221-legacy.asb",
+ "sha256": "ab0c0c5f6f10d4011c4d901cebde00afc90797f022a99ae0405b1aeab828faa6",
+ "size": 826465,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "���⠪�: � ᯨ᪥ �������� ���⨪ ?��易��? ? ��� 㤠����� ���⠪� � ��������; �᭮����/��� � ��� ������뢠����.",
- "date": "2026-12-10T17:02:22.062Z",
+ "notes": "Контакты: в карточке контакта появился крестик «Отвязать от компании» — связь снимается с обеих сторон, действие доступно по правам. Обновления: «Что нового» и вывод служебных процессов теперь читаются правильно на любой кодировке консоли Windows; испорченный текст больше не показывается.",
+ "date": "2026-12-11T17:18:08.512Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "��� �⥭�� Server 2012 R2"
+  "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "T4wDG9CJPsTjRgcjWQlS2zo3eCXRf4sr/NHss+I+Ub+fZ/YGgB5ZafE/ol1So76ktPMf9QZLEQZkA1YEiF7VDg=="
+ "sig": "Xq/67DR7TO/vplypOp2gI1pKfHwzhl4prN3IUabMTnIzmsmv1PmX8zU4W0k+D86gvH4RfP+h1noNu8oNilQVCA=="
 }
