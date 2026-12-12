@@ -1,0 +1,14 @@
+{
+ "product": "onec",
+ "version": "1.29.0",
+ "file": "assistant-onec-1.29.0.asb",
+ "sha256": "76a83efe255d081ca1b4f5ba69aee6c701c0a2f56edac6f8a8e6b10e8f829f37",
+ "size": 134458,
+ "line": "legacy",
+ "channel": "stable",
+ "rollout": 100,
+ "notes": "Расширение 1С 1.29.0: возвращает склад и номер строки документа, Маяк сопоставляет строки заказа по rid (одна номенклатура с разных складов); предупреждение, если в документе с одним складом в шапке выбраны разные склады; группы и категории номенклатуры для подбора.",
+ "date": "2026-12-12T06:52:05.638Z",
+ "v": 2,
+ "sig": "pLuj1xVrYIIea2dUOK8AfygFNtRGzJOTiC5MqzxjJQ5g7GpjEqKvOFv/WCq/l7eOiKpl3nync4vlQV7J/h1EAQ=="
+}
