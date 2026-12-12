@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.228",
- "file": "assistant-server-2.5.228-legacy.asb",
- "sha256": "66173705775a1ddc89ea0fd960996efe74efaec3b84dcf6cc54914d8e2c42424",
- "size": 2496984,
+ "version": "2.5.229",
+ "file": "assistant-server-2.5.229-legacy.asb",
+ "sha256": "b97cefca6e96401c4ee64849bfe893e4a3453a98c86f7e7c386fae8776ce3f17",
+ "size": 2496983,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправление расширения 1С: логика складов и диагностика заказа защищены от сбоев, ошибка в ней больше не нарушает обмен с 1С, а превращается в предупреждение заказа. Требуется расширение 1С 1.29.4; после обновления расширения полностью перезапустите 1С.",
- "date": "2026-12-12T14:44:05.955Z",
+ "notes": "Исправление расширения 1С 1.29.5: опечатка КраткоеОписаниеОшибки в обработчике складов валила «Загрузить заявки» с «непредвиденной ошибкой». После установки расширения полностью перезапустите 1С; для ручной установки есть файл Mayak-1.29.5.cfe.",
+ "date": "2026-12-12T15:04:54.106Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "PSFi/ZNFlMuE/yPY4VwqY1fi0vQ/HYFUa6syKpcoSTAFeHTyLwh056r6y7ohZsN1C6Yjg8aXpwdGGYC1ND51Cw=="
+ "sig": "nRyyCYzEmsuPsUcElZoPo5rA/wJX6nGHFk2sRHsUFCuBSv+FzLd3zLfkfb9zfc58axNg9D2ZVyNR+/w+YovFBg=="
 }
