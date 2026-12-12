@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.230",
- "file": "assistant-client-2.5.230-legacy.asb",
- "sha256": "5732305d71297d55fd67ea48216ac7258179d75b82b0febb53ef3fc9143e84b6",
- "size": 1427727,
+ "version": "2.5.231",
+ "file": "assistant-client-2.5.231-legacy.asb",
+ "sha256": "dac7a1fcc13cd905823b4830affef0cb2e1a1beecad37e142a066745431ace96",
+ "size": 1428371,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправление расширения 1С 1.29.6: в заказе покупателя колонки «В резерв» и «Склад (резерв)» показывали «<Для товаров>» и были недоступны — расширение не выставляло признак «Тип номенклатуры: запас» в строке. После установки расширения полностью перезапустите 1С; для ручной установки есть файл Mayak-1.29.6.cfe.",
- "date": "2026-12-12T16:56:04.504Z",
+ "notes": "Резерв из Маяка только явный: заказ в 1С уходит со складом строки, но «В резерв» пустой, пока позиция не поставлена в резерв кнопкой «Поставить в резерв» в карточке заказа. Расширение 1С 1.29.7; для ручной установки есть файл Mayak-1.29.7.cfe.",
+ "date": "2026-12-12T17:20:37.643Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ZwRCrGsaKg9TQ+SbhQraeMAwqNGy5aDdg1L8NnSyJ+Vto+RqOeqNh2RekxsnUfUkzwFBEHvCnsQI7GNAhmFLBA=="
+ "sig": "KFBN5PQR2dfPb5cFVDC9TKSYsUHJWJ9Td0P7BZCUYvuzEITDCl8zTNWOpoFkT4V0aPpBhE9Tk+U3vGH7hG30Dg=="
 }
