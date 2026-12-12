@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.229",
- "file": "assistant-client-2.5.229-legacy.asb",
- "sha256": "becf1d599da4bf47df44cff91ca13c1758138405f45c3f564f1af9e13a2f519b",
+ "version": "2.5.230",
+ "file": "assistant-client-2.5.230-legacy.asb",
+ "sha256": "5732305d71297d55fd67ea48216ac7258179d75b82b0febb53ef3fc9143e84b6",
  "size": 1427727,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправление расширения 1С 1.29.5: опечатка КраткоеОписаниеОшибки в обработчике складов валила «Загрузить заявки» с «непредвиденной ошибкой». После установки расширения полностью перезапустите 1С; для ручной установки есть файл Mayak-1.29.5.cfe.",
- "date": "2026-12-12T15:04:34.420Z",
+ "notes": "Исправление расширения 1С 1.29.6: в заказе покупателя колонки «В резерв» и «Склад (резерв)» показывали «<Для товаров>» и были недоступны — расширение не выставляло признак «Тип номенклатуры: запас» в строке. После установки расширения полностью перезапустите 1С; для ручной установки есть файл Mayak-1.29.6.cfe.",
+ "date": "2026-12-12T16:56:52.306Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "keRMisMQhDJb4XCEmWQGI4ZsK6ezgYzgGwRGxQXaZUnhtwl58KEoTETfvYoMft7OlrmwzS8e1iLKH/B2TuNVDA=="
+ "sig": "ZJeWl/PwswY04OqzeRndKWXtEg9CS5qSxs8QBb2LmdZJiCXvvCQjpMdU3AuANSxLV6jJHQfJOdDIlPgOIofRAg=="
 }
