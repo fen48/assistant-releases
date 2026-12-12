@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.227",
- "file": "assistant-server-2.5.227-legacy.asb",
- "sha256": "8b1d185a9e0bcba662b8952196f4669500d3afe41e7d3ceb8c0ae3644be0e729",
- "size": 2496983,
+ "version": "2.5.228",
+ "file": "assistant-server-2.5.228-legacy.asb",
+ "sha256": "66173705775a1ddc89ea0fd960996efe74efaec3b84dcf6cc54914d8e2c42424",
+ "size": 2496984,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Заказ из Маяка с позициями с разных складов: расширение 1С переводит склад заказа УНФ в «В табличной части», чтобы УНФ не переписывала склад каждой строки складом шапки. Если склад или резерв всё же не сохранились, в предупреждениях заказа появляется диагностика 1С. Требуется расширение 1С 1.29.3.",
- "date": "2026-12-12T14:16:38.876Z",
+ "notes": "Исправление расширения 1С: логика складов и диагностика заказа защищены от сбоев, ошибка в ней больше не нарушает обмен с 1С, а превращается в предупреждение заказа. Требуется расширение 1С 1.29.4; после обновления расширения полностью перезапустите 1С.",
+ "date": "2026-12-12T14:43:18.760Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "c+aM1TGjKytSSw64NnISO361dTJRXn0yAna36jM04jNpjhH8dFjchqansKIydjMOEnq4XK/mg5Gmptu+tS11CQ=="
+ "sig": "psOyEnk4GYPt7LL2r2iCvKCfG26c8zF+pStrw8WKwMmO7TkoqgMYPUWtwHYJ8nqv/yAms1zpRV9tWddlB9zbCw=="
 }
