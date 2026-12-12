@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.225",
- "file": "assistant-server-2.5.225-legacy.asb",
- "sha256": "b25269f36baae8588d1aeb619c4b36f424a2ad7979fd7cc83431237630ded016",
- "size": 2496589,
+ "version": "2.5.226",
+ "file": "assistant-server-2.5.226-legacy.asb",
+ "sha256": "3fccb7c98709af61e865df56f0d27a6691560aa402c68f8e430c996c7e2258ef",
+ "size": 2496983,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад строки заказа Маяка теперь передаётся в 1С и записывается в колонку «Склад (резерв)» заказа покупателя УНФ: если у позиции выбран склад, он попадает в документ, а Маяк сверяет результат после записи. Требуется расширение 1С 1.29.1.",
- "date": "2026-12-12T10:57:52.897Z",
+ "notes": "Заказ из Маяка в 1С: резерв по строке («В резерв») и склад резерва в шапке заказа покупателя УНФ заполняются до строк, чтобы УНФ не сбрасывала склад и резерв позиций. Требуется расширение 1С 1.29.2.",
+ "date": "2026-12-12T11:35:05.932Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Ot0MiccSXzjD0kLnINwGA62RQmkgJku6QQ7wkpW1kEevqjcojbCccUzhzPuN/wLUSdH5CUE5kqxFt7MwtU3fBg=="
+ "sig": "NIGRJmY2IKCsGmXxHmv7eLULWXUdKQ+JBdnAigoFym1ZFAarFnpxVYhl2n4GSUEAKuwwsbPZ3LWUXCVjVLO1AA=="
 }
