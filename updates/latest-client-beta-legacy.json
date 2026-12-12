@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.223",
- "file": "assistant-client-2.5.223-legacy.asb",
- "sha256": "422fdf7efdee1eacd056793be30504a23119cd14b4a3ed200ce0da7e3ad1d26c",
- "size": 1427696,
+ "version": "2.5.224",
+ "file": "assistant-client-2.5.224-legacy.asb",
+ "sha256": "2bf085e1f00f45057f6e5a3c8b6e3c59852974b075899ef2b39c04b533d99c77",
+ "size": 1427727,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В подборе заказа кнопка «В корзину» теперь у каждой строки склада: одну и ту же номенклатуру можно выписать несколько раз с разных складов. Количество проверяется по остатку именно этого склада, склад строки передаётся в 1С.",
- "date": "2026-12-12T06:38:25.212Z",
+ "notes": "В подборе заказа убрана кнопка «+» с карточек товара: товар добавляется «В корзину» из панели остатков по складу, там же счётчик количества (не больше свободного остатка склада). Исправлены дубли номенклатуры в «Часто заказывают».",
+ "date": "2026-12-12T09:55:20.091Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "2LYWdXsI0uv+/oDtpo4xBZ3YPSu183H045UxxeyIMKvk2Mv7Dr883mxkboz/MdyTeMc51a+w/HZicZbsjm6nCw=="
+ "sig": "sv/uHbRqrbqL/xfJEvChdYNnjE0wBeMl5pE0mCn9SXO2SDkofwa8Kkwme4BEVQdvj1qYOrc+25OIPom+bNyyCg=="
 }

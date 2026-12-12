@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.223",
- "file": "assistant-admin-2.5.223-legacy.asb",
- "sha256": "a8c2ca5871afed01a5bf9f4a049598f3dc903043093cddf1b97740304b509df5",
- "size": 827446,
+ "version": "2.5.224",
+ "file": "assistant-admin-2.5.224-legacy.asb",
+ "sha256": "68b7c19536c8a649c6766d51c3f44c3352188386b18ad6b21f0494e1e4b6dfe4",
+ "size": 827444,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В подборе заказа кнопка «В корзину» теперь у каждой строки склада: одну и ту же номенклатуру можно выписать несколько раз с разных складов. Количество проверяется по остатку именно этого склада, склад строки передаётся в 1С.",
- "date": "2026-12-12T06:38:39.146Z",
+ "notes": "В подборе заказа убрана кнопка «+» с карточек товара: товар добавляется «В корзину» из панели остатков по складу, там же счётчик количества (не больше свободного остатка склада). Исправлены дубли номенклатуры в «Часто заказывают».",
+ "date": "2026-12-12T09:55:34.109Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "6zF9UNzbowmfmRlZaB/VuZYbLEQPF/+LEZgyZE9DguTtiKcfxLlx4zKNtMiNu/OlYMBxaVNsTJvjZWfSLN/7DA=="
+ "sig": "IDNXluB1jOfjW0LO0iw/LdKa3UW7oeFeQp8i9wJvYMn45sJZqZQjwF9m8BbpR/bbBD6hZ6/5NK51ze6YxKDRDA=="
 }
