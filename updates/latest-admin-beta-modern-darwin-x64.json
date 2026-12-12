@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.224",
- "file": "assistant-admin-2.5.224-legacy.asb",
- "sha256": "68b7c19536c8a649c6766d51c3f44c3352188386b18ad6b21f0494e1e4b6dfe4",
- "size": 827444,
+ "version": "2.5.225",
+ "file": "assistant-admin-2.5.225-legacy.asb",
+ "sha256": "1d068c4984e333b9053b45379a2f32706a60d2c38aa4da884cfe9bbbf27ea48b",
+ "size": 827445,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В подборе заказа убрана кнопка «+» с карточек товара: товар добавляется «В корзину» из панели остатков по складу, там же счётчик количества (не больше свободного остатка склада). Исправлены дубли номенклатуры в «Часто заказывают».",
- "date": "2026-12-12T09:55:34.109Z",
+ "notes": "Склад строки заказа Маяка теперь передаётся в 1С и записывается в колонку «Склад (резерв)» заказа покупателя УНФ: если у позиции выбран склад, он попадает в документ, а Маяк сверяет результат после записи. Требуется расширение 1С 1.29.1.",
+ "date": "2026-12-12T10:56:59.978Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "y6j4PmoQs/IYItJjfgzdfLjmIzk43SrWHHN/867EoXUp4/x/Wh18J5rTcpFPkI8IT1rx3ing6dgWc+C/u1jeAg=="
+ "sig": "Hutwd6fIcIndHihXFkjiI2w6UEQVRAJ55yVd4xEI84w9bW4hEr+IA/LDoUWEpjVzXMsrw3n3Uo7fBHpb4jZmDg=="
 }
