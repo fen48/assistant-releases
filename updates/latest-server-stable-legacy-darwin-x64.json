@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.223",
- "file": "assistant-server-2.5.223-legacy.asb",
- "sha256": "7b3fd9139ecc7a173f5ea731208ff4c9ab9f97a40a06a1135d91361b455c0aad",
+ "version": "2.5.224",
+ "file": "assistant-server-2.5.224-legacy.asb",
+ "sha256": "dea12ebde8691db146785e36708d464e645e903dd91fcf17269a3e006e162582",
  "size": 2496021,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В подборе заказа кнопка «В корзину» теперь у каждой строки склада: одну и ту же номенклатуру можно выписать несколько раз с разных складов. Количество проверяется по остатку именно этого склада, склад строки передаётся в 1С.",
- "date": "2026-12-12T06:39:32.438Z",
+ "notes": "В подборе заказа убрана кнопка «+» с карточек товара: товар добавляется «В корзину» из панели остатков по складу, там же счётчик количества (не больше свободного остатка склада). Исправлены дубли номенклатуры в «Часто заказывают».",
+ "date": "2026-12-12T09:56:29.769Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "pHN3/QHZDBZP90KWN7OHfHvsJbWQYSWT4EMKlwaOwcgYNPTZaFwJjw7w7AOYHMBpBHijUmVqil6P81cxPtSQDw=="
+ "sig": "0+ZowI+2h2kuqKBPIG41//QnCqEm41hvSmo7+HLSiqta1CvIqL8bmVcwurFOeQWRoBkM2tSzFPtOmpVWNxm+DA=="
 }
