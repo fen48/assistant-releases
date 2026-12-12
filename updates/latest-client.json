@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.222",
- "file": "assistant-client-2.5.222-legacy.asb",
- "sha256": "d9a7354a552bb25c60d269ee86c332b66d560b5e665e4b0b579cbb8a96ba68dc",
- "size": 1424723,
+ "version": "2.5.223",
+ "file": "assistant-client-2.5.223-legacy.asb",
+ "sha256": "422fdf7efdee1eacd056793be30504a23119cd14b4a3ed200ce0da7e3ad1d26c",
+ "size": 1427696,
  "minRuntime": "22.3.27",
- "notes": "Подбор номенклатуры: слева появилось дерево групп из 1С (вкладки «Категории» и «Группы») — выбор группы показывает товары вместе с подгруппами, есть пункт «Нет группы». Окно подбора на компьютере стало шире.",
- "date": "2026-12-11T18:43:57.430Z",
- "sig": "+bI7zL4jswVJv1nREluy64vWVvfXmygtZ3K0CZI2+dOwbDyG1K4rw87tvA3E9pn7jV6lTbuUMK9HH3/HCUogDg=="
+ "notes": "В подборе заказа кнопка «В корзину» теперь у каждой строки склада: одну и ту же номенклатуру можно выписать несколько раз с разных складов. Количество проверяется по остатку именно этого склада, склад строки передаётся в 1С.",
+ "date": "2026-12-12T06:39:12.848Z",
+ "sig": "Mt3615TIAZybbvauW1atBX6eV2sdWx0TlglzeWF66BaNC5I4KnDfdKONXhP44lvyiLbGKmluB5HyxtULGkAmCw=="
 }

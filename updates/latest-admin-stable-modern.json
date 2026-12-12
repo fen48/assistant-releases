@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.222",
- "file": "assistant-admin-2.5.222-legacy.asb",
- "sha256": "19e40ab577bb31ec079a128ed7a4ab2f54eea98cc6ce5e7943997d65fba6bc2b",
- "size": 827016,
+ "version": "2.5.223",
+ "file": "assistant-admin-2.5.223-legacy.asb",
+ "sha256": "a8c2ca5871afed01a5bf9f4a049598f3dc903043093cddf1b97740304b509df5",
+ "size": 827446,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Подбор номенклатуры: слева появилось дерево групп из 1С (вкладки «Категории» и «Группы») — выбор группы показывает товары вместе с подгруппами, есть пункт «Нет группы». Окно подбора на компьютере стало шире.",
- "date": "2026-12-11T18:44:11.867Z",
+ "notes": "В подборе заказа кнопка «В корзину» теперь у каждой строки склада: одну и ту же номенклатуру можно выписать несколько раз с разных складов. Количество проверяется по остатку именно этого склада, склад строки передаётся в 1С.",
+ "date": "2026-12-12T06:39:26.794Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "cJEf0vbT7ETzKImkAvVt9ulv+eMmCAFITWelFN+Zr68wbrDT8u+u5SV9+e6XXcl5YSTRvkUD9M6UXRuL+HJSAg=="
+ "sig": "x5P/S6aLBJ75f340VLk3C3eufpSA0kjs97+sq1bq9aW+5TGuCITJpPmLzinKb8aBv/A9ztAIcOrgWoHZNnjKAg=="
 }
