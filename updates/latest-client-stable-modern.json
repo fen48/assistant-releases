@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.231",
- "file": "assistant-client-2.5.231-legacy.asb",
- "sha256": "dac7a1fcc13cd905823b4830affef0cb2e1a1beecad37e142a066745431ace96",
- "size": 1428371,
+ "version": "2.5.232",
+ "file": "assistant-client-2.5.232-legacy.asb",
+ "sha256": "e97f2f6253f60a9e954c52f4a6cba54bd9d8f9970166c4ca9fdf2379dd198a59",
+ "size": 1435632,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Резерв из Маяка только явный: заказ в 1С уходит со складом строки, но «В резерв» пустой, пока позиция не поставлена в резерв кнопкой «Поставить в резерв» в карточке заказа. Расширение 1С 1.29.7; для ручной установки есть файл Mayak-1.29.7.cfe.",
- "date": "2026-12-12T17:21:24.433Z",
+ "notes": "Склад: задания на сборку по складам (заказ × склад), включается настройкой компании pickTasksOn; сервер проверяет склад кладовщика при сборке: кладовщик без заданных складов не может вносить факт.",
+ "date": "2026-12-13T12:14:23.934Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "OUio2vSrNZOk/O4L23Llp0/OVvqs+KAqaDKRb+MV95mQiwM0QptFc2y6rgHvvPya25MhMZRl62Vwp7hyIQeKCw=="
+ "sig": "FR+LFyjBM7Tfpv7/jFr6OIONlufFRHZ7RnpMEOJ/eZ8+apqz2fWp0fjk/0sPcm6wYW12qy3h+bJC3yoZh3uqDA=="
 }
