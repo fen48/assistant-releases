@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.234",
- "file": "assistant-client-2.5.234-legacy.asb",
- "sha256": "df26fe44c1c077402c1861759070cfb9939e27163e6ef979f29fb0fabf71390e",
+ "version": "2.5.235",
+ "file": "assistant-client-2.5.235-legacy.asb",
+ "sha256": "a07655a2ada837d7502070cf40fa10b880be04fe6ce05cee846ae78a434e9575",
  "size": 1438387,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Задания на сборку: переключатель «Задания на сборку» в консоли (Доступ, группа «Склад»); задания получают статус «отгружено», когда заказ полностью отгружен в 1С. Для проверки включите переключатель после обновления сервера.",
- "date": "2026-12-13T12:33:02.918Z",
+ "notes": "Задания на сборку: заявки из Маяка, ещё не выгруженные в 1С, теперь делятся по складам строк на отдельные задания (раньше на экране заданий оставались пустыми).",
+ "date": "2026-12-13T13:03:56.030Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Y2rIxaddPKs2LF5fTFjXIF1oVKhHCwSooRQNszUfWT5YtjjIC3lhdmyLyWsJ+HSfORcxsc0On/78WpEVIx+DDQ=="
+ "sig": "oMt2z2vxBAG7bw88kp2RKND3zTXmmpa5T8TjAPJBuYBALcBac6KkttNi17Ghbs+ulw37JY0BKycUlCscmV+SCA=="
 }
