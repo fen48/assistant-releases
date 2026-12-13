@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.232",
- "file": "assistant-admin-2.5.232-legacy.asb",
- "sha256": "6b050001c312f73451a3f108617bc84cdab3bec3ce14540260296d640f41ab9e",
- "size": 827443,
+ "version": "2.5.233",
+ "file": "assistant-admin-2.5.233-legacy.asb",
+ "sha256": "2ea7d7de337c5e95674897e98cc0e5959ec489da123c3e458687fe2cacf3740d",
+ "size": 827444,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Склад: задания на сборку по складам (заказ × склад), включается настройкой компании pickTasksOn; сервер проверяет склад кладовщика при сборке: кладовщик без заданных складов не может вносить факт.",
- "date": "2026-12-13T12:14:37.846Z",
+ "notes": "Склад по заданиям: готовность склада как условие правил воронки (событие «Склад собрал заказ», требование стадии «Сборка на складах»), Логистика работает по заданиям: доставка одним рейсом после готовности всех складов. Включается настройкой компании pickTasksOn.",
+ "date": "2026-12-13T12:27:06.304Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "MbtNSMcDCBDPjzI9kwM1PNRgSjHMgdG11K6w8PkHr3xdta3Wxe3PDwqeuJBjngOp8gIyWr6UhHFSFm25jQh0Ag=="
+ "sig": "08e+GOxB4xaXrx9255OtNPAhdm7scKKsWDX3F+piixyWHsjon5+R0dD4f6gyDcGFUFryQDIRseCDzTt743BdBQ=="
 }
