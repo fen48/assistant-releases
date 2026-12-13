@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.233",
- "file": "assistant-client-2.5.233-legacy.asb",
- "sha256": "21be82866f3c0a6f328f58f5cd380d5d836f203cef8b17e1f665762b9c163019",
+ "version": "2.5.234",
+ "file": "assistant-client-2.5.234-legacy.asb",
+ "sha256": "df26fe44c1c077402c1861759070cfb9939e27163e6ef979f29fb0fabf71390e",
  "size": 1438387,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Склад по заданиям: готовность склада как условие правил воронки (событие «Склад собрал заказ», требование стадии «Сборка на складах»), Логистика работает по заданиям: доставка одним рейсом после готовности всех складов. Включается настройкой компании pickTasksOn.",
- "date": "2026-12-13T12:26:04.370Z",
+ "notes": "Задания на сборку: переключатель «Задания на сборку» в консоли (Доступ, группа «Склад»); задания получают статус «отгружено», когда заказ полностью отгружен в 1С. Для проверки включите переключатель после обновления сервера.",
+ "date": "2026-12-13T12:32:15.566Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "l/5RNU+WTlWQmU8+7qGspG9saDxYGCIwJ10TxgdLI+1sq1FhhrG9DAiiMEKrkadejUt91Pu6WhNepcgAxvG1Cw=="
+ "sig": "rr7R7BUxrnvbH4IxQodzs5R+cDopCnQ2rTOPZTbnN6XKzwYG6q6ygegNOL7eZBPCKwFfrkivkeP3r5RmoFNFAg=="
 }
