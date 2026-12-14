@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.258",
- "file": "assistant-client-2.5.258-legacy.asb",
- "sha256": "a8062a458fd6d5cfd4120c8a4436516193709d233bef47bd4d4e62f58b73fbb0",
- "size": 1556886,
+ "version": "2.5.259",
+ "file": "assistant-client-2.5.259-legacy.asb",
+ "sha256": "865755320aebae3bb5e9456c6bbfa4663fe1663ec4870e1b76f84a6f9fc85667",
+ "size": 1560023,
  "minRuntime": "22.3.27",
- "notes": "Коммерческие предложения получили сквозную нумерацию КП-000001: номер присваивается при формировании документа, при изменении позиций заказа создаётся новая редакция. Расширение 1С не менялось.",
- "date": "2026-12-14T14:18:59.919Z",
- "sig": "CFiOdlIpMEwXJdsNfjZGSzjpdiIgwc2Q+CjGFPGEXlnwyqBgFSJ7PWUIIbpeoEmthXDZbE54orRrPG/5SqxDAw=="
+ "notes": "Склад и логистика. Обновили кнопки, поля ввода и оформление карточек. На ТСД упростили ввод количества. При выборе доставок видны загрузка машины и предупреждения, на телефоне можно вернуться к списку из рейса. Фон учитывает личные настройки цвета и узора. Расширение 1С не менялось.",
+ "date": "2026-12-14T15:00:35.245Z",
+ "sig": "kUVaPUn9wIzI9FmB1JubuJfg97gnBnBQlTkH/gou6Py224BjNklJpejRJhI3Y8Le0C4b1uRBKmjYB5dmzZFqDg=="
 }

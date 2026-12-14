@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.258",
- "file": "assistant-server-2.5.258-legacy.asb",
- "sha256": "97e3f63e873d133640093bdf6852b2a4a7e2a4d89d45d7d45e9c76cbdf21b63f",
- "size": 2559337,
+ "version": "2.5.259",
+ "file": "assistant-server-2.5.259-legacy.asb",
+ "sha256": "db4065732c66fa15536177df64e030cf40f021bbd15d25cac92d5edde4f852e2",
+ "size": 2540768,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Коммерческие предложения получили сквозную нумерацию КП-000001: номер присваивается при формировании документа, при изменении позиций заказа создаётся новая редакция. Расширение 1С не менялось.",
- "date": "2026-12-14T14:19:19.237Z",
+ "notes": "Склад и логистика. Обновили кнопки, поля ввода и оформление карточек. На ТСД упростили ввод количества. При выборе доставок видны загрузка машины и предупреждения, на телефоне можно вернуться к списку из рейса. Фон учитывает личные настройки цвета и узора. Расширение 1С не менялось.",
+ "date": "2026-12-14T15:00:57.737Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "X+OUJj4cF4lgHaZjCau1YbZfm9rSs0/94qLlkjxowmyGEEu1nIlX+H88aGpLH7aqJWJsN+VFluhm0EV8ia54Aw=="
+ "sig": "Ehs1xEzzvhaUFq8t5bc6BuGjCJO5X+YTl+ZBCZ2mxGKMZFz0ByQnXyLO49sWzt8h2v1hV1M3yzxmdIYeqhMuAw=="
 }
