@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.250",
- "file": "assistant-admin-2.5.250-legacy.asb",
- "sha256": "bf355254736bf4bde4af643385e20874c6382d1b3e436a8b6a73f061c59ffc9c",
+ "version": "2.5.251",
+ "file": "assistant-admin-2.5.251-legacy.asb",
+ "sha256": "51cd3b194dcfe7dc2824440e233881f8eb3a57e94650b2c2576b8fe23105c1e3",
  "size": 829167,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Товары: список номенклатуры переработан по новому макету (строки как в списке чатов, группы и категории в подборе); сортировка применяется ко всей выборке на сервере, а не только к загруженной части; в списке показывается единица измерения.",
- "date": "2026-12-14T12:09:08.487Z",
+ "notes": "Склад: сборка накладной по новому макету — крупные карточки позиций, удобные для работы с планшета и телефона.",
+ "date": "2026-12-14T12:12:58.978Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "QWQ67mG4wWf+LtN4kq+hAe1OVST9Y2hv1cwEgsyP5w0yZpi5Bx53CVPhGkBad2HeO/X8pKM/etFNcxPTV+2MDg=="
+ "sig": "f2HoCynwAE5g0VpOtTyIdj367IytiDOaGAwn4Y86089SSSRPdoL8VvGBtzltryPkxc/2aE7Vr8j5ldhlnKMzBw=="
 }
