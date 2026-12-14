@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.244",
- "file": "assistant-admin-2.5.244-legacy.asb",
- "sha256": "a2d3784f7ec56b4ad758084095e0eefcbe2fdc438e7588888a72906d9a273470",
- "size": 829196,
+ "version": "2.5.245",
+ "file": "assistant-admin-2.5.245-legacy.asb",
+ "sha256": "969b6a4a35389c622e3279b331de11d9b6ba8ae90bd3932d75036ab614f1ed73",
+ "size": 829197,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Склад: экран по новому дизайну. Очередь расходных накладных, экран накладной с итогом и отгрузкой, сборка по позициям, проекция рейса и водителя для склада, адаптивная вёрстка и фокус с клавиатуры. Рейс и водитель видны кладовщику на накладной.",
- "date": "2026-12-14T11:06:00.216Z",
+ "notes": "Исправления: воронка заказов по умолчанию больше не записывается в настройки компании при первом чтении, поэтому стадии из 1С подхватываются, а клиент не получает обновление воронок раньше начального hello. Перенос карточки назад в колонку с согласованием после согласования больше не теряется.",
+ "date": "2026-12-14T11:15:44.553Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "uwG+NWWNovzbg+x+dR4XSXjE0/wKCKUZC1M0YjmH5ucWj9YHrAMAzWsxltmgJyKEHxLonnTfJcp7GzUFaTcEAg=="
+ "sig": "/wKyanLQ9JDAKSVd07dmxsNQwa/ubl7aLVQ0MM+xr/b+PWEghmytmbmF+g3YASZH2+b5w7m54XhTIQVvJVdvAA=="
 }

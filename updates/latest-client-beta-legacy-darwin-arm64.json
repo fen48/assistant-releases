@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.244",
- "file": "assistant-client-2.5.244-legacy.asb",
- "sha256": "b9473c0e1040ca2893720c339716e735fa553727a0af885bcd1b274e21f05883",
+ "version": "2.5.245",
+ "file": "assistant-client-2.5.245-legacy.asb",
+ "sha256": "5c7dee2e9dabbfb143a1432d73d082271bcb993e8158240a38e643537ccab445",
  "size": 1480174,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: экран по новому дизайну. Очередь расходных накладных, экран накладной с итогом и отгрузкой, сборка по позициям, проекция рейса и водителя для склада, адаптивная вёрстка и фокус с клавиатуры. Рейс и водитель видны кладовщику на накладной.",
- "date": "2026-12-14T11:05:46.432Z",
+ "notes": "Исправления: воронка заказов по умолчанию больше не записывается в настройки компании при первом чтении, поэтому стадии из 1С подхватываются, а клиент не получает обновление воронок раньше начального hello. Перенос карточки назад в колонку с согласованием после согласования больше не теряется.",
+ "date": "2026-12-14T11:15:30.887Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "YcO8kt0q1Ik/J/RU9Es9qCYfvAHVtGTV6wjfOKNwPXlA/hSmzUj19MJC7Vd5vdIrNrkPyNMq/r/D55YeQSanCw=="
+ "sig": "sfDS693SssRUPlzppJtUVvryMRqMcOIJve64xpFj+B2Wa/Nk2Q48I9m547i+RWj0fLlZLNVhbM1E4X3dtFmnDA=="
 }
