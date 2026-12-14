@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.257",
- "file": "assistant-admin-2.5.257-legacy.asb",
- "sha256": "9d88e96979d1ddc39dfa8f876f16c275c6c57eba083cab662faeffb622285e87",
- "size": 829658,
+ "version": "2.5.258",
+ "file": "assistant-admin-2.5.258-legacy.asb",
+ "sha256": "eff8065b94a574a6bfeaedc54282924e5ac6c83c12a75a16fcd60034ba0054d3",
+ "size": 829873,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В окне коммерческого предложения появилась кнопка «Сформировать»: сам по себе предпросмотр документ больше не формирует, документ создаётся (и срабатывает условие воронок «Сформирован документ») только по нажатию кнопки. Расширение 1С не менялось.",
- "date": "2026-12-14T13:14:07.558Z",
+ "notes": "Коммерческие предложения получили сквозную нумерацию КП-000001: номер присваивается при формировании документа, при изменении позиций заказа создаётся новая редакция. Расширение 1С не менялось.",
+ "date": "2026-12-14T14:18:25.383Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "/3nPVG79+qlHzihIhLsPQ05BhfT5eVYdqlLpbDMFUb3t3MTGf0HrJvLBHi1j1S1CRghHLQoz+3Vp32ljSVLJBQ=="
+ "sig": "73TiMfj6WpKF0w0T4StPJ0pMcw+bDPChjOhnq7c3gn8zC4vDpiLiYuZupWO27P6kJtp2rrRQljZj3e4G7vX4DA=="
 }
