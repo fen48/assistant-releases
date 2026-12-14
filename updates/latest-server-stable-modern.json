@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.261",
- "file": "assistant-server-2.5.261-legacy.asb",
- "sha256": "1fc2e2eebeb95f42692fd539fc99fcda3a24847028f1bc667b84a7c41cb3b1dd",
+ "version": "2.5.262",
+ "file": "assistant-server-2.5.262-legacy.asb",
+ "sha256": "724f133cad253f8811d7afc426fe409a5d1b473ac6e6631dbd8c754b9304352d",
  "size": 2540768,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Логистика. На каждой остановке рейса и при его формировании можно открыть товары отдельной заявки. На компьютере — таблица, на телефоне — полноэкранный список. Добавили поиск, количество, единицы измерения и вес без цен.",
- "date": "2026-12-14T15:40:15.319Z",
+ "notes": "Логистика. При подборе доставок нажмите на строку, чтобы посмотреть товары, или на кружок слева, чтобы выбрать заказ. Добавлять и убирать доставки можно и из карточки заказа. Поиск учитывает название товара, код и артикул.",
+ "date": "2026-12-14T16:10:41.871Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ACIv0l3GfM8P7AJdlDKsJnj6yMzbBPm5aYeDF3h3WCx+G6pSZgz9QQpE72QIppoycHOPUf9CWnl+O8xc4jqrBg=="
+ "sig": "T+cdsxBqhI+W0JMDaEagpRAGU31WjBrWkVuN4mFMOdyrkIHUMwc/mBiRr6IrOcr55Vc8lqh7INnLN3at5eYcCA=="
 }
