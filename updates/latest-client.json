@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.249",
- "file": "assistant-client-2.5.249-legacy.asb",
- "sha256": "240ee730bbfc6457ecdb64b209f1f252a6e628847cc89ba7ca26a5b7ce792bf8",
- "size": 1504209,
+ "version": "2.5.250",
+ "file": "assistant-client-2.5.250-legacy.asb",
+ "sha256": "8a6ac76a29ac0649baf543cb7f5dff5c7ebfc3868aff2e8a20ef6000049fd9f7",
+ "size": 1512726,
  "minRuntime": "22.3.27",
- "notes": "Логистика: сначала выбирается машина, затем собирается рейс; вместо нескольких кнопок одна кнопка «Сформировать рейс».",
- "date": "2026-12-14T12:04:25.084Z",
- "sig": "C+N9RB2XXKSPW8LUsckV4MVvfB1ZAm2YTWmf4rc2bNORzHEi4GItPd4w9weHdZQxYao1l8jZuA1XxenLzoxSBg=="
+ "notes": "Товары: список номенклатуры переработан по новому макету (строки как в списке чатов, группы и категории в подборе); сортировка применяется ко всей выборке на сервере, а не только к загруженной части; в списке показывается единица измерения.",
+ "date": "2026-12-14T12:08:54.671Z",
+ "sig": "Gvn/ESyAhpxDc1syHcZSkU5Ha2dYEa62G7PWa1ZjgZAHkvFwFwAW91OAAwgrMl1eKZvE52Y0uLM3i/jMAISXDQ=="
 }
