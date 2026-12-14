@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.254",
- "file": "assistant-client-2.5.254-legacy.asb",
- "sha256": "3894cd7cd4eaa3165111a35b64029c08a53a2a5315f6266d1ed8dc0d91f29523",
- "size": 1549723,
+ "version": "2.5.255",
+ "file": "assistant-client-2.5.255-legacy.asb",
+ "sha256": "891d7d138c322e3c559eebc8c4f42fcd1b5253fc9bd29d8eab5e9134dacdf548",
+ "size": 1552063,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Карточка товара в каталоге оформлена как окно контакта: те же отступы, шапка и разделы, исправлена прокрутка содержимого карточки.",
- "date": "2026-12-14T12:31:10.439Z",
+ "notes": "Склад и Логистика показывают только заказы на связанных стадиях: заказы в «неудаче», закрытые и отменённые из списков убираются (единое правило). Сервер сам пересчитывает признак через несколько секунд после запуска, поэтому фильтр действует и без нового клиента — после обновления сервер нужно перезапустить.",
+ "date": "2026-12-14T12:48:38.609Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ggQ2FzElubFGhnJZ4X/flT6cWrcxATvuDfQPh+LTBaVTnzKCefUPrm7+ZR+MygtkB0Ykdw/ICt4PvoVH3GDVAw=="
+ "sig": "PGOIZdpVYQqZkJO+V5XwuomHWm3OS0vXXIhfxMtk46/6+PITvVAJS56QeHElEt14RSNA20mieQnEG45FQd3tAw=="
 }
