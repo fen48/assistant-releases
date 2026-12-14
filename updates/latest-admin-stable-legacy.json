@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.259",
- "file": "assistant-admin-2.5.259-legacy.asb",
- "sha256": "74952ecf4c1f68ece519759299e957766b4a7ffd7d021696a8ede145604dcdd7",
- "size": 828866,
+ "version": "2.5.260",
+ "file": "assistant-admin-2.5.260-legacy.asb",
+ "sha256": "4ebc98d883bdb2eba70d045b520484d4b58bb27c6ccc5658cb37f71ea59c29c4",
+ "size": 829006,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад и логистика. Обновили кнопки, поля ввода и оформление карточек. На ТСД упростили ввод количества. При выборе доставок видны загрузка машины и предупреждения, на телефоне можно вернуться к списку из рейса. Фон учитывает личные настройки цвета и узора. Расширение 1С не менялось.",
- "date": "2026-12-14T15:00:49.293Z",
+ "notes": "В логистике у списка доставок теперь сплошной фон. На складе и в панели рейса виден выбранный узор. В настройках фона появились два градиента — «Роща» и «Сияние» со светлыми и тёмными вариантами. Ваш выбор сохранён.",
+ "date": "2026-12-14T15:14:25.339Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ZWsl0wtIkrfBhHNdeN5ORTLm9TUGEeAGfc1x6pb6lJ+JnsAfkVJiTceabuOC6Vs1RFLEqYjlAdc6aeajpjWJDQ=="
+ "sig": "xxjhQH7UnFOcLS5vm6kTPfepWW6QIOq6XqoA2wpXSx+fJcMeOXmFByQK54JDueD5+PFsAkjbjkpHzr1pQEalCw=="
 }
