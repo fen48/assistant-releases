@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.250",
- "file": "assistant-server-2.5.250-legacy.asb",
- "sha256": "dafac4b5de6e3b01bff9e27ec70c5eb8b88f4495cf8ed8d22b799e4fac56a873",
+ "version": "2.5.251",
+ "file": "assistant-server-2.5.251-legacy.asb",
+ "sha256": "d25bb074954b7b1560209b6b27d7a00c982ed95f9fc24d9197f81929f78d2cec",
  "size": 2549169,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Товары: список номенклатуры переработан по новому макету (строки как в списке чатов, группы и категории в подборе); сортировка применяется ко всей выборке на сервере, а не только к загруженной части; в списке показывается единица измерения.",
- "date": "2026-12-14T12:08:20.340Z",
+ "notes": "Склад: сборка накладной по новому макету — крупные карточки позиций, удобные для работы с планшета и телефона.",
+ "date": "2026-12-14T12:12:17.450Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "2CLzAodYYpevQSbj6/SxiDBS6sbuwVe8h/mbcO+au5MZ7/DbB6v+HMBmkpPbby04V/3fLAltnzlh+G8ockTuDw=="
+ "sig": "mKjMlWYUtLSqPBRWXVBI1cwXfcqCxlxabyXz6k2bT6LzJllOoG3lOoDZEH0AWojTVS8t+VxxI46gdnmaSylJDg=="
 }
