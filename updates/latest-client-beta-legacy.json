@@ -9,12 +9,12 @@
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
  "notes": "Исправления: воронка заказов по умолчанию больше не записывается в настройки компании при первом чтении, поэтому стадии из 1С подхватываются, а клиент не получает обновление воронок раньше начального hello. Перенос карточки назад в колонку с согласованием после согласования больше не теряется.",
- "date": "2026-12-14T11:15:30.887Z",
+ "date": "2026-12-14T11:16:46.724Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "n72Edc2IlMnI8gBOaGFeIe12Y5TAmvOZgBEBTFsZ3hBc+e8aD7Gyg2MqAnIiPggfwNALt5ywct57mHQxm2ANAA=="
+ "sig": "l9U+i02gY0VdxVWOtYvwttImCRGm1NMxxhnbAG88y6IC7UNDLOZJd/LWaS1UA324ph8Ko7ObHAJXTcVivdHGCA=="
 }
