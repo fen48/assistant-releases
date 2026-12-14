@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.248",
- "file": "assistant-client-2.5.248-legacy.asb",
- "sha256": "5a2e593a950377815651b63fce6139862adfc3f4001c2a563a683c6e0b2ccd67",
- "size": 1501210,
+ "version": "2.5.249",
+ "file": "assistant-client-2.5.249-legacy.asb",
+ "sha256": "240ee730bbfc6457ecdb64b209f1f252a6e628847cc89ba7ca26a5b7ce792bf8",
+ "size": 1504209,
  "minRuntime": "22.3.27",
- "notes": "Логистика: между плашками строк в списках «Доставки» и «Рейсы» добавлен зазор, выбранные тёмные плашки больше не слипаются.",
- "date": "2026-12-14T11:58:54.279Z",
- "sig": "IDbAwnKuutkmDGGw3DVUJGUu/ziucyeYW4oqXYKdWM8RKMvfAiREDO7TTUZSa/oV0iaiUQwooWlkucgvP7HfCA=="
+ "notes": "Логистика: сначала выбирается машина, затем собирается рейс; вместо нескольких кнопок одна кнопка «Сформировать рейс».",
+ "date": "2026-12-14T12:04:25.084Z",
+ "sig": "C+N9RB2XXKSPW8LUsckV4MVvfB1ZAm2YTWmf4rc2bNORzHEi4GItPd4w9weHdZQxYao1l8jZuA1XxenLzoxSBg=="
 }
