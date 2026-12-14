@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.248",
- "file": "assistant-admin-2.5.248-legacy.asb",
- "sha256": "fd6b559ef3f761aafe611acdede3aff21ee012b78ea76637786a6b1b610d1716",
- "size": 829196,
+ "version": "2.5.249",
+ "file": "assistant-admin-2.5.249-legacy.asb",
+ "sha256": "16b956568dd6de6f6bd0805b5cf513537893e4237b3863ce2cc8ac94e2c7668f",
+ "size": 829197,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Логистика: между плашками строк в списках «Доставки» и «Рейсы» добавлен зазор, выбранные тёмные плашки больше не слипаются.",
- "date": "2026-12-14T11:58:20.383Z",
+ "notes": "Логистика: сначала выбирается машина, затем собирается рейс; вместо нескольких кнопок одна кнопка «Сформировать рейс».",
+ "date": "2026-12-14T12:03:51.022Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "212VPZqRQPfQ8amjdkEHIJwQm1UEvn+WUdOSVRJB+tFui+ZgB8Flx8vwSMPE8YzARS7B/jzrXe3+kwN/QV2FAA=="
+ "sig": "esRA/T4BUAXK5s9kXws/8U0fR/KlyMX9rRfHbmVD5z6wNiupKa9GFSUTJNSj50y0tJj449mvNPAn/wPMP5arAQ=="
 }

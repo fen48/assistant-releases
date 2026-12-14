@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.248",
- "file": "assistant-client-2.5.248-legacy.asb",
- "sha256": "5a2e593a950377815651b63fce6139862adfc3f4001c2a563a683c6e0b2ccd67",
- "size": 1501210,
+ "version": "2.5.249",
+ "file": "assistant-client-2.5.249-legacy.asb",
+ "sha256": "240ee730bbfc6457ecdb64b209f1f252a6e628847cc89ba7ca26a5b7ce792bf8",
+ "size": 1504209,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Логистика: между плашками строк в списках «Доставки» и «Рейсы» добавлен зазор, выбранные тёмные плашки больше не слипаются.",
- "date": "2026-12-14T11:58:06.652Z",
+ "notes": "Логистика: сначала выбирается машина, затем собирается рейс; вместо нескольких кнопок одна кнопка «Сформировать рейс».",
+ "date": "2026-12-14T12:03:36.907Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "pUsb7pImazMHE+Tm9NrY2uzbgLLhPXQPsqEQJXUVjWErZSwrrlwCVWF4Xr0T37ntkGyYpM+KWhgN8coalpJSBA=="
+ "sig": "/oZAwhq8VCFqP4XdIL4vGsG7zX78/0r3dZ/O/25IUi6lReGvCyoKGsG/2UB5fa5dkyqavj+elfiaBdiDiDA0AA=="
 }
