@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.255",
- "file": "assistant-client-2.5.255-legacy.asb",
- "sha256": "891d7d138c322e3c559eebc8c4f42fcd1b5253fc9bd29d8eab5e9134dacdf548",
- "size": 1552063,
+ "version": "2.5.256",
+ "file": "assistant-client-2.5.256-legacy.asb",
+ "sha256": "99b92aa8992e4a28a52267ad9f9a2972d20697278a57a971f946267be5392a80",
+ "size": 1553338,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад и Логистика показывают только заказы на связанных стадиях: заказы в «неудаче», закрытые и отменённые из списков убираются (единое правило). Сервер сам пересчитывает признак через несколько секунд после запуска, поэтому фильтр действует и без нового клиента — после обновления сервер нужно перезапустить.",
- "date": "2026-12-14T12:47:50.245Z",
+ "notes": "В условиях воронок появился признак «Сформирован документ»: правило срабатывает, когда по заказу в 1С сформирован документ (в редакторе правил и в карточке заказа). Расширение 1С не менялось.",
+ "date": "2026-12-14T12:55:45.385Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "x//wXPxjEOqaiF6Zi5LHCopH+YVVNRs89EVY7WTf5uFnwcKWeSwP3qN4eTVzSaUSWPNHQ78e+n+yFLvugTBJBg=="
+ "sig": "uRyZgcu22taV6MJZVfStvQQR7NO8JD1hpcGSm2tVg8uIp4bsc8RShj7XHZX2jU9ZFfNrnxVinofMI2vzJsL9Bw=="
 }
