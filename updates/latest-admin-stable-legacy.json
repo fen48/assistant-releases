@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.247",
- "file": "assistant-admin-2.5.247-legacy.asb",
- "sha256": "a1c779386624f70d53b8191b34f1da659e0577b140b665a97707cffb897882b6",
+ "version": "2.5.248",
+ "file": "assistant-admin-2.5.248-legacy.asb",
+ "sha256": "fd6b559ef3f761aafe611acdede3aff21ee012b78ea76637786a6b1b610d1716",
  "size": 829196,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Логистика: строки списков «Доставки» и «Рейсы» оформлены как в списке чатов: белый фон, наведение, аватар, тёмная плашка выбранной строки (в том числе при выборе доставок для рейса). Смысловые подсветки («Нужны данные», вес не задан, «Адрес не указан») остались цветом текста.",
- "date": "2026-12-14T11:45:36.636Z",
+ "notes": "Логистика: между плашками строк в списках «Доставки» и «Рейсы» добавлен зазор, выбранные тёмные плашки больше не слипаются.",
+ "date": "2026-12-14T11:59:08.189Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "BuV948+2AOISmKkWlBogCpvfkxTk3ZKyRKYqvPVzPWNPC+JzXO3l1I3bzQZva8SuofoRKUtUAr5cEWI6jmUgAg=="
+ "sig": "OJJfZgyJUuCXvq49nZpoefaUr1kWeBk28F0TuyW4Ok/KFj8RSfG1bz25F79aGtjFE7ZtnLwbfwXevYd41STUBg=="
 }

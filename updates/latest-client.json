@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.247",
- "file": "assistant-client-2.5.247-legacy.asb",
- "sha256": "a9c344e3e09cbe71fec05b739754f7f1fa7eec3224911f8ecf4850ec228b2978",
- "size": 1501193,
+ "version": "2.5.248",
+ "file": "assistant-client-2.5.248-legacy.asb",
+ "sha256": "5a2e593a950377815651b63fce6139862adfc3f4001c2a563a683c6e0b2ccd67",
+ "size": 1501210,
  "minRuntime": "22.3.27",
- "notes": "Логистика: строки списков «Доставки» и «Рейсы» оформлены как в списке чатов: белый фон, наведение, аватар, тёмная плашка выбранной строки (в том числе при выборе доставок для рейса). Смысловые подсветки («Нужны данные», вес не задан, «Адрес не указан») остались цветом текста.",
- "date": "2026-12-14T11:45:22.266Z",
- "sig": "O91ke9JNcIUeauCHqadfGSiwAtZYJF66gilcp/FNIyYBfE5Ot6tKoC9jVV/tuVrPvadyGV9DKXvYlEINj4utCw=="
+ "notes": "Логистика: между плашками строк в списках «Доставки» и «Рейсы» добавлен зазор, выбранные тёмные плашки больше не слипаются.",
+ "date": "2026-12-14T11:58:54.279Z",
+ "sig": "IDbAwnKuutkmDGGw3DVUJGUu/ziucyeYW4oqXYKdWM8RKMvfAiREDO7TTUZSa/oV0iaiUQwooWlkucgvP7HfCA=="
 }
