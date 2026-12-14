@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.249",
- "file": "assistant-server-2.5.249-legacy.asb",
- "sha256": "6353592fde623368abdaf5fd0faed886718f1a12062f9392c9c68228e43a1722",
- "size": 2547722,
+ "version": "2.5.250",
+ "file": "assistant-server-2.5.250-legacy.asb",
+ "sha256": "dafac4b5de6e3b01bff9e27ec70c5eb8b88f4495cf8ed8d22b799e4fac56a873",
+ "size": 2549169,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Логистика: сначала выбирается машина, затем собирается рейс; вместо нескольких кнопок одна кнопка «Сформировать рейс».",
- "date": "2026-12-14T12:03:56.665Z",
+ "notes": "Товары: список номенклатуры переработан по новому макету (строки как в списке чатов, группы и категории в подборе); сортировка применяется ко всей выборке на сервере, а не только к загруженной части; в списке показывается единица измерения.",
+ "date": "2026-12-14T12:08:20.340Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "JpcgdggmOECgKmbgJs8Fq0x0ROCzxB8CtpuTE7i+IVthuT20hi4p0zhE3znE0HeNE6dmumhR0LLkJzgHl+NdBQ=="
+ "sig": "WNIN6Nov+U4oER+gcTsLuMawWZBbc4O9PFhqBQR86aMbbIS4fpK4p3icAx5BZa93Ha/1GDm1BTcGcDn04SHXBQ=="
 }
