@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.262",
- "file": "assistant-client-2.5.262-legacy.asb",
- "sha256": "5792a719fb2735a36f4a885f1bb694a88e0bd43fffdaf37c8d0cd1a4f63596d8",
- "size": 1565723,
+ "version": "2.5.263",
+ "file": "assistant-client-2.5.263-legacy.asb",
+ "sha256": "bc731bffc5bbefb2e7340f53bb7074da9049798d63ca7410a4aa2c76f557144e",
+ "size": 1565481,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Логистика. При подборе доставок нажмите на строку, чтобы посмотреть товары, или на кружок слева, чтобы выбрать заказ. Добавлять и убирать доставки можно и из карточки заказа. Поиск учитывает название товара, код и артикул.",
- "date": "2026-12-14T16:10:21.308Z",
+ "notes": "Логистика. При подборе доставок заявка открывается поверх списка и конструктора рейса. Короткие заказы помещаются в компактное окно, длинные можно прокручивать. Выбор доставок и параметры рейса сохраняются.",
+ "date": "2026-12-14T16:17:08.062Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "NiZjKmQa585diulULZ4RDOz53InRaqt0Ab9AANDkUAhD3PaYWE2SupVSYliS8HjABcl8BOj3EqXSBoV7s8RFBg=="
+ "sig": "GSMTIIJg36cQB1vTEdDiQVFbZWe6RlDNVUyKtMcPYwI1UHLuFjcwnorL2W5kSim18SHOr8IpUtgH3vn71xJeAA=="
 }
