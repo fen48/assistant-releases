@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.260",
- "file": "assistant-client-2.5.260-legacy.asb",
- "sha256": "684f49a2fc6633f9eba55e08630deb047cc08e7e14f4bec8aeb82ef5ae942278",
- "size": 1560792,
+ "version": "2.5.261",
+ "file": "assistant-client-2.5.261-legacy.asb",
+ "sha256": "fb0c57f83f74389f41f71891f40f1ca04d982e3c3ca102123875573ca9e10b64",
+ "size": 1563980,
  "minRuntime": "22.3.27",
- "notes": "В логистике у списка доставок теперь сплошной фон. На складе и в панели рейса виден выбранный узор. В настройках фона появились два градиента — «Роща» и «Сияние» со светлыми и тёмными вариантами. Ваш выбор сохранён.",
- "date": "2026-12-14T15:14:11.644Z",
- "sig": "C5dt0cbZGS07LKZXxxZQ864oo1LOjWrqOvrPDATlbsX0J0PyGd0uM/QNf9tVqcF36PziIaXWy1C3LxrbKYFcCQ=="
+ "notes": "Логистика. На каждой остановке рейса и при его формировании можно открыть товары отдельной заявки. На компьютере — таблица, на телефоне — полноэкранный список. Добавили поиск, количество, единицы измерения и вес без цен.",
+ "date": "2026-12-14T15:39:55.823Z",
+ "sig": "35/JVusOOp9mC23ElKUBdkRpIRILl89vzIdD4HZ1eIE5YSwvv8szpQ1INC98g1zKG9Ky8LU3R0JtqebaWinAAg=="
 }

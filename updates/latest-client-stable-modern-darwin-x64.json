@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.260",
- "file": "assistant-client-2.5.260-legacy.asb",
- "sha256": "684f49a2fc6633f9eba55e08630deb047cc08e7e14f4bec8aeb82ef5ae942278",
- "size": 1560792,
+ "version": "2.5.261",
+ "file": "assistant-client-2.5.261-legacy.asb",
+ "sha256": "fb0c57f83f74389f41f71891f40f1ca04d982e3c3ca102123875573ca9e10b64",
+ "size": 1563980,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В логистике у списка доставок теперь сплошной фон. На складе и в панели рейса виден выбранный узор. В настройках фона появились два градиента — «Роща» и «Сияние» со светлыми и тёмными вариантами. Ваш выбор сохранён.",
- "date": "2026-12-14T15:14:11.644Z",
+ "notes": "Логистика. На каждой остановке рейса и при его формировании можно открыть товары отдельной заявки. На компьютере — таблица, на телефоне — полноэкранный список. Добавили поиск, количество, единицы измерения и вес без цен.",
+ "date": "2026-12-14T15:39:55.823Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "dIexbv6ZW2N/eZuDV9SCZ5+ajco09Kw+MIf1JAXhT+xqMMxzACWGh0SFu4jbkZcVyba+rN48DkJbMGq7DFdKDQ=="
+ "sig": "2Nd05sMTPWzoxx3WWj4uOxr1WKkeEhFo4tPZkvI0irOj2whpOu9dEG9k5vkspg/PTpBBjfEczSOjjdPaa4jqCA=="
 }
