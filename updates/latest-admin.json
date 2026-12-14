@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.251",
- "file": "assistant-admin-2.5.251-legacy.asb",
- "sha256": "51cd3b194dcfe7dc2824440e233881f8eb3a57e94650b2c2576b8fe23105c1e3",
- "size": 829167,
+ "version": "2.5.252",
+ "file": "assistant-admin-2.5.252-legacy.asb",
+ "sha256": "d039aede6cc1011261aaee66d58b82004e7c74410781048b841076e9a1ec2115",
+ "size": 829443,
  "minRuntime": "22.3.27",
- "notes": "Склад: сборка накладной по новому макету — крупные карточки позиций, удобные для работы с планшета и телефона.",
- "date": "2026-12-14T12:12:58.978Z",
- "sig": "5JcXvrdAPqqamaP42fK8yycyVuOEpHPcbksW5+dMuwC9UprrVs+kG/Ih3TSxNzCv4DEUcGL1KoOaU/0MAMq+Cw=="
+ "notes": "Поле «Город» теперь выпадающий список со справочником городов России: подсказки при вводе, быстрый выбор, значение сохраняется в условиях работы клиента и используется в логистике.",
+ "date": "2026-12-14T12:16:22.488Z",
+ "sig": "XbxCf/R48UlRN3E549RbUs1TuhNJRNz+1o39xJ7H62odilqW+I35w4bI2eK14IgOt4B1FNZmnVsTqJCBrrxxBA=="
 }

@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.251",
- "file": "assistant-server-2.5.251-legacy.asb",
- "sha256": "d25bb074954b7b1560209b6b27d7a00c982ed95f9fc24d9197f81929f78d2cec",
- "size": 2549169,
+ "version": "2.5.252",
+ "file": "assistant-server-2.5.252-legacy.asb",
+ "sha256": "6f0610b869ff85ae74860bb93e51a2f902d2bff45bd26ce5a815a1eede32cbb4",
+ "size": 2549372,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Склад: сборка накладной по новому макету — крупные карточки позиций, удобные для работы с планшета и телефона.",
- "date": "2026-12-14T12:13:04.808Z",
+ "notes": "Поле «Город» теперь выпадающий список со справочником городов России: подсказки при вводе, быстрый выбор, значение сохраняется в условиях работы клиента и используется в логистике.",
+ "date": "2026-12-14T12:16:27.827Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "NNAIG/ShDzQZ5dRGlMyTvXX9x/TLm4EzeTBJUXMSBmp7kTjoNcWWLC7+nVI82wZBd3xdI2r9WsD9J8/fyfTMDA=="
+ "sig": "YWNHKwXZBbuKGK/qLRh2Ped06SVK5F3JyyE6fPvIei7cDCQwuy/E9WmPNZaSclNPWt3rmKYgcxuzmP/P/ZMBBA=="
 }
