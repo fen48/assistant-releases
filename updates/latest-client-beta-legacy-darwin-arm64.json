@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.252",
- "file": "assistant-client-2.5.252-legacy.asb",
- "sha256": "39615c6d43dc8689b5a7e657124c3e4dbd25feef7fbd85419f00e33c2d967190",
- "size": 1547211,
+ "version": "2.5.253",
+ "file": "assistant-client-2.5.253-legacy.asb",
+ "sha256": "dcde5b9a730ae9ed81ff37c8bd67142fc945d9edb46b9f3f67ed15db6f6d5c5c",
+ "size": 1550375,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Поле «Город» теперь выпадающий список со справочником городов России: подсказки при вводе, быстрый выбор, значение сохраняется в условиях работы клиента и используется в логистике.",
- "date": "2026-12-14T12:15:21.304Z",
+ "notes": "Вес товара из 1С: сервер принимает вес номенклатуры, единицу и упаковки от расширения 1С 1.31.0, один раз сам перезагружает справочник (бэкфилл) и показывает вес в карточке товара, заказе и логистике с пометкой «1С». Вес, заданный логистом вручную, приоритетнее и не затирается обменом, его можно сбросить. Расширение 1С 1.31.0 опубликовано в обоих каналах; после установки расширения полностью перезапустите 1С.",
+ "date": "2026-12-14T12:21:43.627Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "nZ3fS0hcq00mnFxEK/dZ15rxJHZIrYc8CGci66Ay7CxmokupCnq3Vii3SFPGcp2UdxVqqPpSnBJYIAYhfzUjDw=="
+ "sig": "VAZKe6Ed+F42O9DGEEpyD0dtLdkoIL/mD51QZTKiOIv/0bEq34sKmzRLI7XpHQ3yPDoNawMPI+sNZS1OcrlmAA=="
 }
