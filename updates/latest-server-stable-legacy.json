@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.253",
- "file": "assistant-server-2.5.253-legacy.asb",
- "sha256": "8a047302907a6bb09c316d8ec27f8abe1b36a4e9df22fccf4b5c787372efaad9",
+ "version": "2.5.254",
+ "file": "assistant-server-2.5.254-legacy.asb",
+ "sha256": "94b3dfabb3c8a0a408e72f946c58474213d22e5e1880f4f6b44cfb1834443f56",
  "size": 2551833,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Вес товара из 1С: сервер принимает вес номенклатуры, единицу и упаковки от расширения 1С 1.31.0, один раз сам перезагружает справочник (бэкфилл) и показывает вес в карточке товара, заказе и логистике с пометкой «1С». Вес, заданный логистом вручную, приоритетнее и не затирается обменом, его можно сбросить. Расширение 1С 1.31.0 опубликовано в обоих каналах; после установки расширения полностью перезапустите 1С.",
- "date": "2026-12-14T12:22:56.556Z",
+ "notes": "Карточка товара в каталоге оформлена как окно контакта: те же отступы, шапка и разделы, исправлена прокрутка содержимого карточки.",
+ "date": "2026-12-14T12:31:29.276Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "yXCeYsW4Bi75GH2DZSmU5nkRnAU3n/vNCF67PDWJTZU9R8mQ49P1Apm1UYBqjwQTegnNrjSY5DpEaK5YZUoVCA=="
+ "sig": "q6wj0BjLy+AOWZmsbVTsnfEkth9Ej13CuxomTksO4xnI+YX2jwzyrCPIXl66UNT0/ZCVRhKIJ5/DE3EAY+R9Aw=="
 }
