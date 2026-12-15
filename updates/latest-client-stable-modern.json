@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.265",
- "file": "assistant-client-2.5.265-legacy.asb",
- "sha256": "0bdc49c39e8eb0c7019bda871803a14a1159e1db5ff57a665b9bb77be340ef6e",
- "size": 1580418,
+ "version": "2.5.266",
+ "file": "assistant-client-2.5.266-legacy.asb",
+ "sha256": "5ef89d90a1d050d7957de953af8311df4792041d97475eaa34573a527e587bd4",
+ "size": 1583042,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправлена ошибка открытия редактора воронок и выбора цвета стадии.",
- "date": "2026-12-15T11:14:38.867Z",
+ "notes": "Единый конструктор условий запуска воронок и переходов. Добавлены группы И / ИЛИ, поиск, проверка условий на заказе и повторная проверка при изменении данных.",
+ "date": "2026-12-15T12:03:05.961Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2. Проверено в Electron 22"
+  "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "UrgrcyHtKFVdPywCy/xXaQqGz3c79MbE2+91qOh4eAYp8a/OVkEpuNH3LHlC/BjuVQgbwmqDzIYL7HqHqy3rBA=="
+ "sig": "aurHY3MLF8R/3LNEiIbeX6iqAaiuuID7EHYT489WbM4GXAFK8eK7aKUAS08rizZbxvw3/h7apM0RvuEZjjQLCA=="
 }

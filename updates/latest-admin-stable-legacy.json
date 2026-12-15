@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.265",
- "file": "assistant-admin-2.5.265-legacy.asb",
- "sha256": "c5c0b21e37a9577e8c7d65b8828f9e9fe65640c7d9a544cb6ac657f9fd5dc44f",
+ "version": "2.5.266",
+ "file": "assistant-admin-2.5.266-legacy.asb",
+ "sha256": "d4be9190e002f85dffc14a3088ece9f2f048912387f40a29534c88bac927a994",
  "size": 830513,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлена ошибка открытия редактора воронок и выбора цвета стадии.",
- "date": "2026-12-15T11:14:52.890Z",
+ "notes": "Единый конструктор условий запуска воронок и переходов. Добавлены группы И / ИЛИ, поиск, проверка условий на заказе и повторная проверка при изменении данных.",
+ "date": "2026-12-15T12:03:20.333Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2. Проверено в Electron 22"
+  "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "cvBTm9kxztoFyNRlj3f5NXnEJDEUJQ3pWYnxhHRAJKQgGli22jd/cmEHWH9JLd01FOtKKW3vK9oDdeNUYT+JBg=="
+ "sig": "TvYi2oyHjrcVqHx6jvgkcthSSo0N3iWMdhHH6x22EP/CARFju8snm8zKQya8iah+IeI/+FJQ+0kPqQE/S8Q/Cw=="
 }

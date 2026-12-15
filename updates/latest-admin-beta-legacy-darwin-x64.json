@@ -1,18 +1,18 @@
 {
  "product": "admin",
- "version": "2.5.265",
- "file": "assistant-admin-2.5.265-legacy.asb",
- "sha256": "c5c0b21e37a9577e8c7d65b8828f9e9fe65640c7d9a544cb6ac657f9fd5dc44f",
+ "version": "2.5.266",
+ "file": "assistant-admin-2.5.266-legacy.asb",
+ "sha256": "d4be9190e002f85dffc14a3088ece9f2f048912387f40a29534c88bac927a994",
  "size": 830513,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлена ошибка открытия редактора воронок и выбора цвета стадии.",
- "date": "2026-12-15T11:14:52.890Z",
+ "notes": "Единый конструктор условий запуска воронок и переходов. Добавлены группы И / ИЛИ, поиск, проверка условий на заказе и повторная проверка при изменении данных.",
+ "date": "2026-12-15T12:03:20.333Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "/8xW2UcTCm85xQz2BAaUEGLHzN5/NlWB3PvmeXpyITiLCSfDpHlSYIaBvUzdxsxr0w9ckr3wOjTK6V6iAVE+Aw=="
+ "sig": "+6zk5H13mMh/s1YuBVzpAXBrgnl4ksbjB3Sy4FUG4KmHADzxJ36yCmUe05h/MpXOob44nyvhHwgpskJUT5AqDQ=="
 }

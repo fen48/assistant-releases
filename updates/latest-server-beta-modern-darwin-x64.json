@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.265",
- "file": "assistant-server-2.5.265-legacy.asb",
- "sha256": "a45c08944a0eee8a492758385225a3869236b06f86314cb71f9f34946fb8732a",
- "size": 2561304,
+ "version": "2.5.266",
+ "file": "assistant-server-2.5.266-legacy.asb",
+ "sha256": "5bbb31594d7738b6322ee96e1bad4a5a2166ed9aea9355840ad771ddd2177a37",
+ "size": 2565783,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлена ошибка открытия редактора воронок и выбора цвета стадии.",
- "date": "2026-12-15T11:14:58.748Z",
+ "notes": "Единый конструктор условий запуска воронок и переходов. Добавлены группы И / ИЛИ, поиск, проверка условий на заказе и повторная проверка при изменении данных.",
+ "date": "2026-12-15T12:03:26.611Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "tgAm1w0L91nRmOdXH8Riu0baXEvXFM9gAvHGJyHigJ73V/UQVj7LOmCqO+OlgJ1OXKHVFml0ZZhK23zApgiaDw=="
+ "sig": "b75ibxkJyiBiLVCJe7fkPUucoCe3CB5X/MbsYAkV69F2Pw+E/jDtgTJu64c0Worm1qJcd93HAWnpxn5xJUkGAw=="
 }
