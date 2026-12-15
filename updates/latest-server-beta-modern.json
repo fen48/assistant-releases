@@ -1,16 +1,16 @@
 {
  "product": "server",
- "version": "2.5.271",
- "file": "assistant-server-2.5.271-legacy.asb",
- "sha256": "dd578785c08a814b516ce20f45863bdb9cea901e0ab59cec29944e149b10d015",
- "size": 2572610,
+ "version": "2.5.272",
+ "file": "assistant-server-2.5.272-legacy.asb",
+ "sha256": "79f5fdda3add4bf104c57d0bb3c0de6694b5fd11d8dd69e3bc720f00cd8bad9c",
+ "size": 2574096,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Договор в воронке теперь берётся из условий юрлица. Из заказа можно открыть и изменить реквизиты и договор, перейти к другим юрлицам компании. Добавлены проверка срока действия договора, выбор договора 1С и настройка срока процесса в минутах, часах или днях.",
- "date": "2026-12-15T18:15:03.572Z",
+ "notes": "Остатки по товарам заказа и складам строк. Изменение резерва отдельной позиции с подтверждением 1С требует расширения 1.32.0. Цвет выделения карточек следует настройке акцента.",
+ "date": "2026-12-15T18:44:25.924Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "3iGJbKy5ZK/0CHT7BdIL/HHlpYtaUMCOeJ0iCWSrtFpIUm9M5IrbHExYCEIQXOhJ2Yh/cVpQEPav3Y7kZIbcDA=="
+ "sig": "bAOKrI20pOtebFfblcJox+5oNWKwCsQWvlU9WjOP6gsEuyReYHiIYNVLCE07Pb0/0pP5ijulCtwzVibq5f0KBw=="
 }
