@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.266",
- "file": "assistant-admin-2.5.266-legacy.asb",
- "sha256": "d4be9190e002f85dffc14a3088ece9f2f048912387f40a29534c88bac927a994",
- "size": 830513,
+ "version": "2.5.267",
+ "file": "assistant-admin-2.5.267-legacy.asb",
+ "sha256": "43b86d57354f143dff8e21834928a6d1880e6a82083a769a0e5b76a4ac1a7ab5",
+ "size": 830967,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Единый конструктор условий запуска воронок и переходов. Добавлены группы И / ИЛИ, поиск, проверка условий на заказе и повторная проверка при изменении данных.",
- "date": "2026-12-15T12:03:20.333Z",
+ "notes": "Единая доска правил воронки. В каждой рабочей стадии доступны условия входа, параллельные процессы, действия, переходы и статусы карточки. Кнопка «Правила» открывает нужную колонку.",
+ "date": "2026-12-15T12:32:40.630Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "KC3lwm1wuvX49kszD/pcpSQ80IU1KPq2lJKUVjSFTRat1lCwR83h3VwkIGhv3NuueD/vVOloVAdkIJ6lAvbcDg=="
+ "sig": "r7yvkNmmwL6z94CjO6H3+yo7xQFaGC9QJs3/sn8Xae/7Irp4BIUQECUzM1cnnr0eajqvclEwSSa4g2CaF7ZjDQ=="
 }

@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.266",
- "file": "assistant-client-2.5.266-legacy.asb",
- "sha256": "5ef89d90a1d050d7957de953af8311df4792041d97475eaa34573a527e587bd4",
- "size": 1583042,
+ "version": "2.5.267",
+ "file": "assistant-client-2.5.267-legacy.asb",
+ "sha256": "0f5c4544bf14425d2dd3eded139376b5e3b9985c7ac1a6285652a73710694cd4",
+ "size": 1585093,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Единый конструктор условий запуска воронок и переходов. Добавлены группы И / ИЛИ, поиск, проверка условий на заказе и повторная проверка при изменении данных.",
- "date": "2026-12-15T12:03:05.961Z",
+ "notes": "Единая доска правил воронки. В каждой рабочей стадии доступны условия входа, параллельные процессы, действия, переходы и статусы карточки. Кнопка «Правила» открывает нужную колонку.",
+ "date": "2026-12-15T12:32:26.475Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "GkYNI176sWWvHot9b8tgCqGorvdxzxx30f9djWSxW3XfwkNWFxMmcmX/lw+7Jn521dgUBDdMIcaLSAtHhL7NBg=="
+ "sig": "uQ8XOiWrUsj32x1umNVXYEHqBvrpzegoh+5LFsF7uak3T/Go7dWV/v3jsUpPEzwheAW9Z6ezMm6297vxhJHyCQ=="
 }
