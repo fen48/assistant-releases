@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.264",
- "file": "assistant-client-2.5.264-legacy.asb",
- "sha256": "0d53da4c1f2c25608f93136db967d23ab5c07c4e7ec7aeb4f11d812fa86ab3fb",
- "size": 1580402,
+ "version": "2.5.265",
+ "file": "assistant-client-2.5.265-legacy.asb",
+ "sha256": "0bdc49c39e8eb0c7019bda871803a14a1159e1db5ff57a665b9bb77be340ef6e",
+ "size": 1580418,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Воронки. В правилах стадии можно настроить параллельные процессы, ответственных и условия перехода. На карточке заказа видны статусы, прогресс и история. Стадию отдельного процесса меняет ответственный или редактор воронок с подтверждением. Старое сопоставление заявок по клиенту и номеру отключено. Настройте новые правила перед тестированием. Обновите сервер и клиент вместе.",
- "date": "2026-12-15T11:03:44.734Z",
+ "notes": "Исправлена ошибка открытия редактора воронок и выбора цвета стадии.",
+ "date": "2026-12-15T11:14:38.867Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2. Проверено в Electron 22"
  },
  "v": 2,
- "sig": "NeOD1dnUCAYMBUVVYlvfCgoGvT6+6Bu1PfnP2vyrrgB4TesOsUiRsu2MBPoUtBtlISErfP/6l7frkJivFN13DQ=="
+ "sig": "N3y9vX8EmD2Lohg45YbQqreGtMRjPYMPNKQkycUvE6qInw4DMyq8hQb/S2ROC9xQoza7F8Sfu11SMaz3UbpBCw=="
 }
