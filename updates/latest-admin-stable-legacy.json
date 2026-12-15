@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.274",
- "file": "assistant-admin-2.5.274-legacy.asb",
- "sha256": "9cd21fd9bf751c29d5d76b3690a994dfd9c0b64c6e604b65325c354df4beaa3b",
+ "version": "2.5.275",
+ "file": "assistant-admin-2.5.275-legacy.asb",
+ "sha256": "6b9689ec9230c2bbbf671aeab329ae743605d1c6e0ec698011fed47097ae2b66",
  "size": 830916,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Чек-лист карточки: статус «Резерв» снова показывается, если включён в «Статусы на карточке» (учитывается rsv строк и свободный остаток не прячет строку). Степпер резерва: потолок по qty и свободному остатку, плюс/минус на границах. Обмен резерва с 1С — сразу (poll:5 и HTTP /line.reserve); расширение 1С 1.32.1 в исходниках, не публиковалось.",
- "date": "2026-12-15T19:29:52.477Z",
+ "notes": "Остатки: поставленный резерв снова виден в колонке «Резерв» (оверлей line.rsv поверх регистра без измерения заказа; после line.reserve остатки обновляются сразу). Склад: расходные накладные Маяка 1:1 с расходными 1С — при одной накладной в 1С лишние задания по складам снимаются. В исходниках расширения 1С 1.32.2 (предпочтение регистра «Запасы» с заказом) — CFE не публиковалось.",
+ "date": "2026-12-15T20:24:36.160Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "pQOvkRJuIMFOEjnD24J8p/SLKjSpV73T7eYWtj0teJsM3oVvjO3aLr1EzPR1ngGVW/jK6s+T6kGnlptGSZj1Dw=="
+ "sig": "8PDJpVxhZ5Wei6+wsm0+RRWwtFIA7ME/L11cLv3h1Z78wJjA6oS1xzUyF3jqem14LClcFLjxYG6M7x5lFF89CQ=="
 }
