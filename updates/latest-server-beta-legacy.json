@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.276",
- "file": "assistant-server-2.5.276-legacy.asb",
- "sha256": "5b65aceac6cb6b4a0cdde9d41dc315948d4f144c6b6fbf0cfef419a066a524fb",
+ "version": "2.5.277",
+ "file": "assistant-server-2.5.277-legacy.asb",
+ "sha256": "500d7d6613c237c9b71813a3bdc0f83fb810a0669f43b36e2615834e973afe91",
  "size": 2581876,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Правила воронки: действия 1С — провести заказ, создать расходную, сменить статус (список из 1С), поставить всё в резерв. Те же кнопки в карточке заказа («Действия»). Нужно расширение Маяк 1С 1.32.3+.",
- "date": "2026-12-15T20:47:43.367Z",
+ "notes": "Правила воронки: в блоке «Действия при входе» у стадии видны быстрые пункты 1С (провести, расходная, статус, резерв) — раньше они были только внутри редактора правила. Карточка заказа: блок «Действия» без изменений с 2.5.276. Нужно расширение Маяк 1С 1.32.3+.",
+ "date": "2026-12-15T21:04:22.923Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "9ACog/gZq7B0rcz/4vzgVNiRVlSTFBIPIjqOIgT9OZb7ty3RkMVS26iPv/4Sr6R6nJR0uZKvIUkanczygX8WAg=="
+ "sig": "PcM0cu3sEX8rJQdfbtcyQjHfZE3XO8erKmeLCcYEOP2isJSZxLJib5w0zYREo9dToMZ8DZfkgk7nZmoX/7+FBQ=="
 }
