@@ -1,16 +1,19 @@
 {
  "product": "server",
- "version": "2.5.268",
- "file": "assistant-server-2.5.268-legacy.asb",
- "sha256": "4750e863cf1fa1d499b2c151ccb2120d17c6e351e53c92119789fc9a619f502f",
- "size": 2569426,
+ "version": "2.5.269",
+ "file": "assistant-server-2.5.269-legacy.asb",
+ "sha256": "d6f2b1b2fd6ae0968e53c14e1f859d1a7717e70c7d0c75c4d7bf8dff842de907",
+ "size": 2563388,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
- "date": "2026-12-15T12:56:25.443Z",
+ "notes": "Связи воронок: привязка по id записи (bound) и предупреждение при дублях (matchConflict). Расширение 1С не менялось.",
+ "date": "2026-12-15T16:32:00.319Z",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "Без стенда Server 2012 R2"
+ },
  "v": 2,
- "sig": "mpylzqfBM/9uMkL7hAvQfQ/7BfY48V5oddB1lZ61fURpBsN58eHO1cNH/mRcJWXVbb3AjAajBQdNP08Xc83PDg=="
+ "sig": "HkXCLXO1eWQU/7M/OVlu05meIamqa7F2DivjjgpID/4gWrXmMrj9zg1fX2NoCPbSI04eEDVeR/mvr2O0yyCYBQ=="
 }

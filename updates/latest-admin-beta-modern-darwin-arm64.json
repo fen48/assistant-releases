@@ -1,16 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.268",
- "file": "assistant-admin-2.5.268-legacy.asb",
- "sha256": "737ce92c6b923b14605addaaaeb77b0ea418beffe53dc6a5d26d907e49bf9979",
- "size": 830967,
+ "version": "2.5.269",
+ "file": "assistant-admin-2.5.269-legacy.asb",
+ "sha256": "7e05c89599b970e1eb5cdbe49e136e1c135290fa5fb941a68ccbff6463fec77d",
+ "size": 829876,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
- "date": "2026-12-15T12:56:19.617Z",
+ "notes": "Связи воронок: привязка по id записи (bound) и предупреждение при дублях (matchConflict). Расширение 1С не менялось.",
+ "date": "2026-12-15T16:31:53.498Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "Без стенда Server 2012 R2"
+ },
  "v": 2,
- "sig": "394qFdep5D42L/+kdWvxhAQiEpj0vyygYY+5HLTjzEJuwEUP8dZzgshJRZ9/w1zLTuZo+h29/FQbLU+IASY/Aw=="
+ "sig": "T2oJWkm9D75ggQbtVFE5Foa1w7DjY54uzPpuoI6K4ZLvNUCqLaSuVtbFL8sBkYaj8zgyPzN0FWQNdgRSKGyQDw=="
 }
