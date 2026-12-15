@@ -1,18 +1,21 @@
 {
  "product": "client",
- "version": "2.5.272",
- "file": "assistant-client-2.5.272-legacy.asb",
- "sha256": "13223481de27e3ee8dab540246c1b9495ee6e9f58b10fcae171294d68aba0c1e",
- "size": 1590017,
+ "version": "2.5.273",
+ "file": "assistant-client-2.5.273-legacy.asb",
+ "sha256": "460a8ba2ed62801e9e8f314c08fd588488612828c0c27b3ce9afa66d4b874e62",
+ "size": 1589859,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Остатки по товарам заказа и складам строк. Изменение резерва отдельной позиции с подтверждением 1С требует расширения 1.32.0. Цвет выделения карточек следует настройке акцента.",
- "date": "2026-12-15T18:44:06.111Z",
+ "notes": "В панели «Поставить в резерв» снова показывается количество (раньше из‑за строки в степпере было «?»), панель приведена к порядку. Расширение 1С не менялось.",
+ "date": "2026-12-15T19:10:27.073Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "Без стенда Server 2012 R2"
+ },
  "v": 2,
- "sig": "KY5Tv79MyZmaY1Jcz55ISA/GsrN/O1Ufjgg+YT8Km5KCvguGIAL6Ua52E94y9emkX3fDI8NJHMN8wZxQR/mVCg=="
+ "sig": "mek1HzN7GpxfOuAWnRd3E26lGq1IY7emTY7RD9+xcX9PLjBDCI/sSP4JSxnwVQotA4NekQKKWJSB98KD3HRwCA=="
 }
