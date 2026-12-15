@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.270",
- "file": "assistant-client-2.5.270-legacy.asb",
- "sha256": "5c123b828e643942c4ddcd17a400de4853335ca94d9b6a2676f9635834ad166f",
- "size": 1585577,
+ "version": "2.5.271",
+ "file": "assistant-client-2.5.271-legacy.asb",
+ "sha256": "fac75ee74b5e2aef2f7f595b6a6583c519ea85fe5585d70de8718a2629ac3457",
+ "size": 1588974,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Восстановлены доска правил, параллельные процессы, чек-листы и условия переходов. При сопоставлении заказов учитывается владелец связи. Дубли и смена юрлица требуют сверки.",
- "date": "2026-12-15T17:52:49.747Z",
+ "notes": "Договор в воронке теперь берётся из условий юрлица. Из заказа можно открыть и изменить реквизиты и договор, перейти к другим юрлицам компании. Добавлены проверка срока действия договора, выбор договора 1С и настройка срока процесса в минутах, часах или днях.",
+ "date": "2026-12-15T18:14:43.633Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "qfWlel4nmJqTAdG+hV3S+bVlWjsFRfHC+FbcEqBhPFeGiTvW0hu4kimeUY1whHOlPlXfU4sXdtp8eHnWNZTMBw=="
+ "sig": "GJXHFgAw/xHadWNql5jGeu50cXPPQBriMxw0INSXcSVXdS2zC/wlobmFkNVnUJ/OYNvJumciORxY307toE0RDw=="
 }

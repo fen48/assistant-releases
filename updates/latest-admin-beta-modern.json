@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.270",
- "file": "assistant-admin-2.5.270-legacy.asb",
- "sha256": "d1272dd26254d03b85c3f9a9f9bfe8fdbc496ba11e9906f9d5a006ea434e8017",
- "size": 830967,
+ "version": "2.5.271",
+ "file": "assistant-admin-2.5.271-legacy.asb",
+ "sha256": "2eebc2bed56b6538d1a8836e1e779ac994da813483d4e6eef63957e32c30fb73",
+ "size": 831056,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Восстановлены доска правил, параллельные процессы, чек-листы и условия переходов. При сопоставлении заказов учитывается владелец связи. Дубли и смена юрлица требуют сверки.",
- "date": "2026-12-15T17:53:03.723Z",
+ "notes": "Договор в воронке теперь берётся из условий юрлица. Из заказа можно открыть и изменить реквизиты и договор, перейти к другим юрлицам компании. Добавлены проверка срока действия договора, выбор договора 1С и настройка срока процесса в минутах, часах или днях.",
+ "date": "2026-12-15T18:14:57.706Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "ZD5LpZ/dzyEMPlMwupSteDPufsUS/L6jbtT/6PNwzFtfdgK3nKyUoemWmj8VvyRmkStJM5xMWjVaxPaooDu8Bw=="
+ "sig": "yt9hY8NkUFf1xlX31mmwWqUncKYTvdFI5V9Vs/G7ZxGzr3KW9/PzRWMt9OL2+T0yVVaMJs5xAGzqSGb5h7tJCg=="
 }
