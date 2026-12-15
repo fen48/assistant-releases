@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.268",
- "file": "assistant-client-2.5.268-legacy.asb",
- "sha256": "d66ac57d5ccbfe9870f78f13bf72e2809bf2c86d42d4f52386ce30c47be6f0f7",
- "size": 1585578,
+ "version": "2.5.269",
+ "file": "assistant-client-2.5.269-legacy.asb",
+ "sha256": "80d45c45bc187c50eaab6427874d1a83fe09f84c8dfe4be3fd8221f98caa8e85",
+ "size": 1559395,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
- "date": "2026-12-15T12:56:05.200Z",
+ "notes": "Связи воронок: привязка по id записи (bound) и предупреждение при дублях (matchConflict). Расширение 1С не менялось.",
+ "date": "2026-12-15T16:32:34.793Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
+  "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "1qSeDhGRAbQyeX9JvMGL2RQNvcmwR52eFl8TWYMHJvnHzzyLiROTb/fLyVKzpwSlKgR5g7A0GAeIpnyoB5gwAg=="
+ "sig": "U+0NUOSBu1HYmDUPtexacrIon4kOlsIzRKuSsBHhkcnDGghBOSDhmEEf7GAaiJ7wowObmO5NrNOF30dvqWG4Cg=="
 }
