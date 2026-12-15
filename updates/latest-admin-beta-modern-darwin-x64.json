@@ -1,16 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.267",
- "file": "assistant-admin-2.5.267-legacy.asb",
- "sha256": "43b86d57354f143dff8e21834928a6d1880e6a82083a769a0e5b76a4ac1a7ab5",
+ "version": "2.5.268",
+ "file": "assistant-admin-2.5.268-legacy.asb",
+ "sha256": "737ce92c6b923b14605addaaaeb77b0ea418beffe53dc6a5d26d907e49bf9979",
  "size": 830967,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Единая доска правил воронки. В каждой рабочей стадии доступны условия входа, параллельные процессы, действия, переходы и статусы карточки. Кнопка «Правила» открывает нужную колонку.",
- "date": "2026-12-15T12:32:40.630Z",
+ "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
+ "date": "2026-12-15T12:56:19.617Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "k6jfURfoTf2DXYBp5cIlL3BbOxOSNwgAlKCTM3OxbPZl6KogsBNSGwvAI+Jpau8xv4+V5Z7vIDaKJmAIusSvCw=="
+ "sig": "awZIe6XRPlc0JKz8WPP7HI9ELD2FC9Azxfp19I+O2Y9/dHpA+8hhHYgc+f48Ds/d26pHFvO6Lsy0v5+JQxtGAw=="
 }

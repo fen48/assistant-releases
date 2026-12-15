@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.267",
- "file": "assistant-admin-2.5.267-legacy.asb",
- "sha256": "43b86d57354f143dff8e21834928a6d1880e6a82083a769a0e5b76a4ac1a7ab5",
+ "version": "2.5.268",
+ "file": "assistant-admin-2.5.268-legacy.asb",
+ "sha256": "737ce92c6b923b14605addaaaeb77b0ea418beffe53dc6a5d26d907e49bf9979",
  "size": 830967,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Единая доска правил воронки. В каждой рабочей стадии доступны условия входа, параллельные процессы, действия, переходы и статусы карточки. Кнопка «Правила» открывает нужную колонку.",
- "date": "2026-12-15T12:32:40.630Z",
+ "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
+ "date": "2026-12-15T12:56:19.617Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "v/bY5Yv2AQrLZLXs6VJnzkRYQ9PepXiEgQ7Fs3l4E94AowlYxaAuYXEkq5qFNwOhdF+umRIJHYd0CWDQLNrLDA=="
+ "sig": "a8DtZFaUg/EB58e1c2kbV/8Sq0GP0O/ap9CJo2CWFOBQggKeNkidIX/9K0GbYH0AfUjeAc/QaP72C1JWP2ZvBQ=="
 }
