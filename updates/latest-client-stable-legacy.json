@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.268",
- "file": "assistant-client-2.5.268-legacy.asb",
- "sha256": "d66ac57d5ccbfe9870f78f13bf72e2809bf2c86d42d4f52386ce30c47be6f0f7",
- "size": 1585578,
+ "version": "2.5.270",
+ "file": "assistant-client-2.5.270-legacy.asb",
+ "sha256": "5c123b828e643942c4ddcd17a400de4853335ca94d9b6a2676f9635834ad166f",
+ "size": 1585577,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
- "date": "2026-12-15T12:56:05.200Z",
+ "notes": "Восстановлены доска правил, параллельные процессы, чек-листы и условия переходов. При сопоставлении заказов учитывается владелец связи. Дубли и смена юрлица требуют сверки.",
+ "date": "2026-12-15T17:52:49.747Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "WCc8W7FcQWlDtXceJcM24PP2AMde7nzKKoXPkG5Sp9xhbWJCxt/GXbfEUFC9YkpIs86Pi3nyG17EMgSrZHiRCQ=="
+ "sig": "qfWlel4nmJqTAdG+hV3S+bVlWjsFRfHC+FbcEqBhPFeGiTvW0hu4kimeUY1whHOlPlXfU4sXdtp8eHnWNZTMBw=="
 }

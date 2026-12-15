@@ -1,16 +1,16 @@
 {
  "product": "client",
- "version": "2.5.268",
- "file": "assistant-client-2.5.268-legacy.asb",
- "sha256": "d66ac57d5ccbfe9870f78f13bf72e2809bf2c86d42d4f52386ce30c47be6f0f7",
- "size": 1585578,
+ "version": "2.5.270",
+ "file": "assistant-client-2.5.270-legacy.asb",
+ "sha256": "5c123b828e643942c4ddcd17a400de4853335ca94d9b6a2676f9635834ad166f",
+ "size": 1585577,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
- "date": "2026-12-15T12:56:05.200Z",
+ "notes": "Восстановлены доска правил, параллельные процессы, чек-листы и условия переходов. При сопоставлении заказов учитывается владелец связи. Дубли и смена юрлица требуют сверки.",
+ "date": "2026-12-15T17:52:49.747Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "m5ikF5/ktUJGGEQUiQb8SOcp+4szrxGngNqwM9PUXXmcLT4zSAhwcA+ZZ30A77JD1VVdtooidkIAIhzhCQZ9Cg=="
+ "sig": "AbisuhfKyPSa44T5sepZ9Yk/uC8jPPDLA+wrEe7VZZMoIO8reM0ukm5Ep/MLh0vRc4BkgJ/ao9cd+q7pjbpxBw=="
 }

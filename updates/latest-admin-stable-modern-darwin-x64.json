@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.268",
- "file": "assistant-admin-2.5.268-legacy.asb",
- "sha256": "737ce92c6b923b14605addaaaeb77b0ea418beffe53dc6a5d26d907e49bf9979",
+ "version": "2.5.270",
+ "file": "assistant-admin-2.5.270-legacy.asb",
+ "sha256": "d1272dd26254d03b85c3f9a9f9bfe8fdbc496ba11e9906f9d5a006ea434e8017",
  "size": 830967,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
- "date": "2026-12-15T12:56:19.617Z",
+ "notes": "Восстановлены доска правил, параллельные процессы, чек-листы и условия переходов. При сопоставлении заказов учитывается владелец связи. Дубли и смена юрлица требуют сверки.",
+ "date": "2026-12-15T17:53:03.723Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Нет стендов Windows 7 и Server 2012 R2. Проверено в Electron 22."
  },
  "v": 2,
- "sig": "IRH01zp0z20Ob2GPwxsj/MMlsJBIyca9kT/28CQD8vHDJUApDzv5ZWVZuo6t/fXv0GmWjfxdWY3ygPJ9SXdOBg=="
+ "sig": "XQGqjVgAjQfC5Vh4De9QiRhvAw436l0CwwMJ68g+d1v5zt/xYlFrsEkgV70tHQdxzPozQbTcGaRzsT9ET9pSBg=="
 }
