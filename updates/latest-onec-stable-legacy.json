@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.32.2",
- "file": "assistant-onec-1.32.2.asb",
- "sha256": "d70b46982292ab583f7f7d66f17a464ecf97cec6c0ca319d0ea60d198f9eb1a2",
- "size": 152733,
+ "version": "1.32.3",
+ "file": "assistant-onec-1.32.3.asb",
+ "sha256": "5d5014e5555ee760c411adf5c6c48fe4280f0bb0cc5a5045c81bca57f09d793c",
+ "size": 155129,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Остатки для Маяка: предпочитаем регистр с измерением заказа («Запасы»), чтобы колонка «Резерв» отражала поставленный резерв, а не весь остаток как свободный. После установки расширения полностью перезапустите 1С.",
- "date": "2026-12-15T20:29:45.129Z",
+ "notes": "Команды из Маяка: провести заказ покупателя (order.post), создать расходную накладную по заказу (ship.create, без дубля если уже есть), поставить в резерв все товарные строки со складом (order.reserveAll). После установки расширения полностью перезапустите 1С.",
+ "date": "2026-12-15T20:48:40.776Z",
  "v": 2,
- "sig": "Y4iwp8gAd5oceuZ7CuA6mb8jETUDGPBdhhIu9psNXpEBBOBT+flo7suWrMThcTLYPg2vMWsOfuOlJCkBrWwZCw=="
+ "sig": "BnuEVMykmKyCEOFQneSWG+3PUq7771RH4OLe9eVzSbUV+OXWiIojw9Q3veD6ppB4S4CLfb4nF+/Y4l0PlW1oDw=="
 }
