@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.32.0",
- "file": "assistant-onec-1.32.0.asb",
- "sha256": "c99ae6c90b333ff1986b8c007b943d4f0fd8e12a3aeb958de8156b4babbaa898",
- "size": 152001,
+ "version": "1.32.2",
+ "file": "assistant-onec-1.32.2.asb",
+ "sha256": "d70b46982292ab583f7f7d66f17a464ecf97cec6c0ca319d0ea60d198f9eb1a2",
+ "size": 152733,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Резерв одной строки заказа покупателя с проверкой версии документа, склада, товара и количества.",
- "date": "2026-12-15T18:43:41.987Z",
+ "notes": "Остатки для Маяка: предпочитаем регистр с измерением заказа («Запасы»), чтобы колонка «Резерв» отражала поставленный резерв, а не весь остаток как свободный. После установки расширения полностью перезапустите 1С.",
+ "date": "2026-12-15T20:29:45.129Z",
  "v": 2,
- "sig": "wm60DKNRi/5346LAFm6IVppv/Wx4cdtDoml3jcQA4lmvt0WesBYzLNXIgz1AVoTNxzqk8o8dY5aafBOi7OksAQ=="
+ "sig": "Y4iwp8gAd5oceuZ7CuA6mb8jETUDGPBdhhIu9psNXpEBBOBT+flo7suWrMThcTLYPg2vMWsOfuOlJCkBrWwZCw=="
 }
