@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.269",
- "file": "assistant-server-2.5.269-legacy.asb",
- "sha256": "d6f2b1b2fd6ae0968e53c14e1f859d1a7717e70c7d0c75c4d7bf8dff842de907",
- "size": 2563388,
+ "version": "2.5.268",
+ "file": "assistant-server-2.5.268-legacy.asb",
+ "sha256": "4750e863cf1fa1d499b2c151ccb2120d17c6e351e53c92119789fc9a619f502f",
+ "size": 2569426,
  "minRuntime": "22.3.27",
- "notes": "Связи воронок: привязка по id записи (bound) и предупреждение при дублях (matchConflict). Расширение 1С не менялось.",
- "date": "2026-12-15T16:33:01.927Z",
- "sig": "fiojBas77vUjQAXqBh+psH8u8+EuxQPDVnyYyDui/0G/S6am9I7FjZvR94t7i93fVpSO/CJsXyCnATelrBsDBw=="
+ "notes": "В правилах запуска можно выбрать сопоставление по номеру заказа, по юрлицу или отдельный процесс. Общая стадия учитывается в чек-листах связанных заказов. При нескольких совпадениях требуется сверка.",
+ "date": "2026-12-15T12:56:25.443Z",
+ "sig": "6CkMteeO/qxXlL4amrXQQvSsNlIKHSbjNoEsgpIjZgc7OTnuwrJZAvh5NY8uCOPEwRNZ4WSN1ofezf0cK3xwBw=="
 }
