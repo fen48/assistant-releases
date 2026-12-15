@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.263",
- "file": "assistant-server-2.5.263-legacy.asb",
- "sha256": "97108ca9675bf63e038dc65d49ce2c9514f2ed5d08c351f70dec3e21f85704ab",
- "size": 2540768,
+ "version": "2.5.264",
+ "file": "assistant-server-2.5.264-legacy.asb",
+ "sha256": "8b731bd3b7c57934c5cac9a2d494eeeb4893eb315d479787b70d9f8307c88268",
+ "size": 2561304,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Логистика. При подборе доставок заявка открывается поверх списка и конструктора рейса. Короткие заказы помещаются в компактное окно, длинные можно прокручивать. Выбор доставок и параметры рейса сохраняются.",
- "date": "2026-12-14T16:17:27.460Z",
+ "notes": "Воронки. В правилах стадии можно настроить параллельные процессы, ответственных и условия перехода. На карточке заказа видны статусы, прогресс и история. Стадию отдельного процесса меняет ответственный или редактор воронок с подтверждением. Старое сопоставление заявок по клиенту и номеру отключено. Настройте новые правила перед тестированием. Обновите сервер и клиент вместе.",
+ "date": "2026-12-15T11:04:06.691Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2"
+  "waived": "Без стенда Server 2012 R2. Проверено в Electron 22"
  },
  "v": 2,
- "sig": "OjpmgZqmGGnOX9cIxuWu80tkQAWUK7Tjb4Bp/x8R2W1Tx5yg7Tktb2Hfq3WASpQNJyuVNBfCmn+rMB0JwHU4Cw=="
+ "sig": "5IS9iiiqbactbDLvZUNYhPgMLifAarf8vj55oi/nL1ukvHHYc8HF+N76D3n6lvj8HKAye/cEq6iXNZzbo0lnAg=="
 }
