@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.273",
- "file": "assistant-client-2.5.273-legacy.asb",
- "sha256": "460a8ba2ed62801e9e8f314c08fd588488612828c0c27b3ce9afa66d4b874e62",
- "size": 1589859,
+ "version": "2.5.274",
+ "file": "assistant-client-2.5.274-legacy.asb",
+ "sha256": "728fc6e52dce97df2d6ee380b91cf5f3a6019421888cf195a362d573659049c5",
+ "size": 1590695,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В панели «Поставить в резерв» снова показывается количество (раньше из‑за строки в степпере было «?»), панель приведена к порядку. Расширение 1С не менялось.",
- "date": "2026-12-15T19:10:27.073Z",
+ "notes": "Чек-лист карточки: статус «Резерв» снова показывается, если включён в «Статусы на карточке» (учитывается rsv строк и свободный остаток не прячет строку). Степпер резерва: потолок по qty и свободному остатку, плюс/минус на границах. Обмен резерва с 1С — сразу (poll:5 и HTTP /line.reserve); расширение 1С 1.32.1 в исходниках, не публиковалось.",
+ "date": "2026-12-15T19:26:34.470Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "9LJFwdA4pEQQxYDwBc4KI3AK35hBFBajn75op6xwm14LP20ZXwgL8/ZgkoRBoeQp0yXMY5dJw3lEVH46MYjRBw=="
+ "sig": "yfyYA73FPGSbDdSYS2TB9CffE5SBErxxZ1h7/cA67ChJyR56k8iNGarvM2coaOrx+JOC/jJ5Rc7o34i4U2xZDw=="
 }
