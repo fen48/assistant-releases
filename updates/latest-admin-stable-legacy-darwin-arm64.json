@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.275",
- "file": "assistant-admin-2.5.275-legacy.asb",
- "sha256": "6b9689ec9230c2bbbf671aeab329ae743605d1c6e0ec698011fed47097ae2b66",
+ "version": "2.5.276",
+ "file": "assistant-admin-2.5.276-legacy.asb",
+ "sha256": "58a6658f92cd124fb77e6bc54ca693667247ea71ade7834da13afd70c3e1b2e2",
  "size": 830916,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Остатки: поставленный резерв снова виден в колонке «Резерв» (оверлей line.rsv поверх регистра без измерения заказа; после line.reserve остатки обновляются сразу). Склад: расходные накладные Маяка 1:1 с расходными 1С — при одной накладной в 1С лишние задания по складам снимаются. В исходниках расширения 1С 1.32.2 (предпочтение регистра «Запасы» с заказом) — CFE не публиковалось.",
- "date": "2026-12-15T20:24:36.160Z",
+ "notes": "Правила воронки: действия 1С — провести заказ, создать расходную, сменить статус (список из 1С), поставить всё в резерв. Те же кнопки в карточке заказа («Действия»). Нужно расширение Маяк 1С 1.32.3+.",
+ "date": "2026-12-15T20:48:26.277Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "aercYVzTc/xBvE7HwXNPHBG6jCNaZc11Qd28YRvUqx9ijweEk1aISbmvzn09cEvHKrU+lXoOZzYNLf7cJUEsCA=="
+ "sig": "Ica5rsaPYlZLSpcKqXFY3UAWmAm5rUyMVt7UOW/8h+kLombbEEPetgYy6ypI+bxV+vauzNC6yP053hT0KqV7DQ=="
 }
