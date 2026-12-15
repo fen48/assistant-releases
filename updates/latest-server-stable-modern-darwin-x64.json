@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.273",
- "file": "assistant-server-2.5.273-legacy.asb",
- "sha256": "c589b8d9f6b97e241e896cf73f44b142faae88322e242f71bbb256085d54c47e",
- "size": 2574186,
+ "version": "2.5.274",
+ "file": "assistant-server-2.5.274-legacy.asb",
+ "sha256": "edfac7f7160b680859658e1fd614a230be3a920a29f996870b8283ee4371a5a6",
+ "size": 2575366,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В панели «Поставить в резерв» снова показывается количество (раньше из‑за строки в степпере было «?»), панель приведена к порядку. Расширение 1С не менялось.",
- "date": "2026-12-15T19:11:36.634Z",
+ "notes": "Чек-лист карточки: статус «Резерв» снова показывается, если включён в «Статусы на карточке» (учитывается rsv строк и свободный остаток не прячет строку). Степпер резерва: потолок по qty и свободному остатку, плюс/минус на границах. Обмен резерва с 1С — сразу (poll:5 и HTTP /line.reserve); расширение 1С 1.32.1 в исходниках, не публиковалось.",
+ "date": "2026-12-15T19:29:58.142Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "tVPEqx6aPB9sfP5H/OTeOoGhHFApHR+soHEk6YT6Sf+RS8ZZG9cjJVM+CjoTd6bBmcUaoW9c/k41tJ83ThTgDQ=="
+ "sig": "K2U6Y/EKqVxhAp0/CkxDp5nMaMyss+jgSKR7ms4RgbeEjVK8szRvtm1fzRjcAe4ti/7JSQvun8dxjBDHk8aiCQ=="
 }
