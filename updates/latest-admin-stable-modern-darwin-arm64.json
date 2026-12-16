@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.280",
- "file": "assistant-admin-2.5.280-legacy.asb",
- "sha256": "b1666860a43a963adba255eea3f7f0641e12d22a9b8cacbadcde60cb235db614",
+ "version": "2.5.281",
+ "file": "assistant-admin-2.5.281-legacy.asb",
+ "sha256": "e0f6ce07f35dcbd19a9489aa1a025f177efbb69774fbf2f991398facba947a5b",
  "size": 831493,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Карточка черновика: блок Действия (провести, расходная, статус, резерв). По клику — диалог: надо выгрузить заказ в 1С, кнопка Выгрузить. После выгрузки на карточке заказа 1С — обычные команды. Кнопка Выгрузить в 1С в футере больше не обрезается.",
- "date": "2026-12-16T10:18:15.035Z",
+ "notes": "Карточка заказа: в блоке «Действия» при клике сразу справа прелоадер и «идёт в 1С…». Pending держится по очереди cmds1c до успеха/ошибки, остальные пункты и UI не блокируются.",
+ "date": "2026-12-16T11:16:29.306Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "96Sn9FILTzxA/k7rc5GdxNr9g04wAjtD8/hq6Z6HPt3SFCKev+3X3poatmu4qSd6+l2a0aLZC4wvO9Sa5OFnAQ=="
+ "sig": "qqWpC7via+mxnC01E1JDv6orf6iroNIS64AUYPypzBQFLfdEWiAhHz5tuGvYL6B1+8TJDkm3UR4MFMiAHMoQAw=="
 }
