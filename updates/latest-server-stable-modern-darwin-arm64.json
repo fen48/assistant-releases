@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.296",
- "file": "assistant-server-2.5.296-legacy.asb",
- "sha256": "e35f96d3d46180c2c8a4b94133003f6aec27ff9f8a669dcaaf727849d65c0bce",
+ "version": "2.5.297",
+ "file": "assistant-server-2.5.297-legacy.asb",
+ "sha256": "100647943b5cce9d84d68766ee6d04f113a3d101eec49f19c576f541afb9baea",
  "size": 2600998,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Воронки и задачи: лёгкая шапка в духе Telegram — контурные действия, компактный выбор воронки, круглая кнопка создания. Исправлен поиск на узком экране: вместо сжатого обрезанного поля показывается иконка с раскрытием полноценной строки поиска, автофокусом и закрытием по Enter/Escape. Данные и бизнес-логика не изменены.",
- "date": "2026-12-16T19:03:27.132Z",
+ "notes": "Исправлены акценты шапки воронок и задач: кнопка создания, активные вкладки и счётчики, поиск, фильтры и переключатель вида используют акцентный цвет из настроек оформления. Изменение цвета применяется сразу, включая светлую и тёмную темы. Бизнес-логика не изменена.",
+ "date": "2026-12-16T19:17:47.885Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "UI toolbar/search only; Electron 22 UI, responsive 1471 to 360px, search autofocus and Escape tested; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "Toolbar accent CSS only; Electron 22 all 8 palettes in light/dark checked; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "o35jF8I4Yc+Yva9PRpcYrUqk13AjIIX5saf/QWqy7iHDONRphqNsHPz6JHcE3KyDFqV0M7JQuhkNWNdAo5p5AQ=="
+ "sig": "oKSRdY2pZsfC1ouGZJsMMKHyDv4AuL+qxVMOFwGw4lnEITavbXZRdshs6EmoOvxbsIpcenxggq6ftt2ZQOh1Cg=="
 }
