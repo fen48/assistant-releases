@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.290",
- "file": "assistant-server-2.5.290-legacy.asb",
- "sha256": "de180a27fabe15b4c074e8867ca3349beef7f0882550b75b3dd2600e4acc2a7e",
- "size": 2583061,
+ "version": "2.5.291",
+ "file": "assistant-server-2.5.291-legacy.asb",
+ "sha256": "f182fdebd17da0a10413fc92631eddf6be99df698139f3315e429506d0bb8f6b",
+ "size": 2600998,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Обмен с 1С: заявки Маяк→1С только по кнопке выгрузки, пакеты ~20 с пока очередь; сверка 1С→Маяк — период в минутах в расширении (по умолчанию 10); команды с heartbeat/poll пока pending; срочные print/reserve/lines — poll 5 / HTTP; справочник печатных форм кэшируется до часа; договоры — кнопка и раз в сутки.",
- "date": "2026-12-16T15:36:05.777Z",
+ "notes": "Карточки заказов со статусами на доске: отдельные рамки и скругления, выровненные отступы и статусы, отдельная строка «Процессы». Без анимации, смещения и подсветки при наведении. Колонки, фильтры и бизнес-логика не изменены.",
+ "date": "2026-12-16T17:42:50.755Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2"
+  "waived": "UI-only CSS change; Electron 22 checked locally on Windows; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "eF7NAzb9SIUvGE1b3tSUpIze6E/qCprrpRW7v0rS1QcmVgOJknAUorjQRS64VMt4nSOOqw4rlkltVrrUSAlUBA=="
+ "sig": "7h3UsGqTDyGeWcD0Futzoqc1NX2yzW6Byn244Yz+b5kjmYRqz20tgwzBruoeHxVmcp2v8cssXpv49+1D6RF7Dw=="
 }
