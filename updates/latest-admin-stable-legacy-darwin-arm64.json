@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.297",
- "file": "assistant-admin-2.5.297-legacy.asb",
- "sha256": "6943d63dc55ba601656813e71ff6865346ec4cca14032898e41f510b0e6434df",
- "size": 835357,
+ "version": "2.5.298",
+ "file": "assistant-admin-2.5.298-legacy.asb",
+ "sha256": "b07c23a11431d1dc2929ed5106c613ab2938d2be32f163edd3e7087241790fd5",
+ "size": 835356,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлены акценты шапки воронок и задач: кнопка создания, активные вкладки и счётчики, поиск, фильтры и переключатель вида используют акцентный цвет из настроек оформления. Изменение цвета применяется сразу, включая светлую и тёмную темы. Бизнес-логика не изменена.",
- "date": "2026-12-16T19:17:41.427Z",
+ "notes": "Windows 10/11: верхняя панель окна стала светло-серой в духе Telegram. Сохранены системные кнопки сворачивания, разворачивания и закрытия, перетаскивание окна. Цвета рабочей области и выбранные акценты не менялись. На старых Windows и macOS сохранена стандартная системная рамка.",
+ "date": "2026-12-16T19:25:26.159Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Toolbar accent CSS only; Electron 22 all 8 palettes in light/dark checked; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "Windows10+ titlebar overlay; Electron22 preload/gray draggable bar/layout/native fallback and window state smoke checked; no Windows7/Server2012R2 test machine"
  },
  "v": 2,
- "sig": "53VkBNOKR9Ln/KIeaUfmY3QRnRDE5lcBPeyJzTENOiIcf8CTsIIO3JCjPYUS+cXOWnt2cK5kElzLj5AHQUCnAA=="
+ "sig": "TghDphncwgcijZaCKDgC9KcmUSFwnoiZcbLBMHAxGY+e/2+lhVrWGR2AKexVtilscYXB0/bhyo6QhCsx3l3sBQ=="
 }

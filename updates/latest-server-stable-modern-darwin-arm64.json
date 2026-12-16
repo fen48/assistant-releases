@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.297",
- "file": "assistant-server-2.5.297-legacy.asb",
- "sha256": "100647943b5cce9d84d68766ee6d04f113a3d101eec49f19c576f541afb9baea",
+ "version": "2.5.298",
+ "file": "assistant-server-2.5.298-legacy.asb",
+ "sha256": "9042177aa8f1095ec91d5f7abc934b73309924034311490e70a16ef9af13e29f",
  "size": 2600998,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлены акценты шапки воронок и задач: кнопка создания, активные вкладки и счётчики, поиск, фильтры и переключатель вида используют акцентный цвет из настроек оформления. Изменение цвета применяется сразу, включая светлую и тёмную темы. Бизнес-логика не изменена.",
- "date": "2026-12-16T19:17:47.885Z",
+ "notes": "Windows 10/11: верхняя панель окна стала светло-серой в духе Telegram. Сохранены системные кнопки сворачивания, разворачивания и закрытия, перетаскивание окна. Цвета рабочей области и выбранные акценты не менялись. На старых Windows и macOS сохранена стандартная системная рамка.",
+ "date": "2026-12-16T19:25:34.004Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Toolbar accent CSS only; Electron 22 all 8 palettes in light/dark checked; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "Windows10+ titlebar overlay; Electron22 preload/gray draggable bar/layout/native fallback and window state smoke checked; no Windows7/Server2012R2 test machine"
  },
  "v": 2,
- "sig": "oKSRdY2pZsfC1ouGZJsMMKHyDv4AuL+qxVMOFwGw4lnEITavbXZRdshs6EmoOvxbsIpcenxggq6ftt2ZQOh1Cg=="
+ "sig": "vcrXcN5J4Z6aDM+5O3e3icjbcQtSM3AqqlZUrl/m8fqTtTCWPdUsejBtHykRdb5/pYZNDgAQ0E05tUqF/qTeDw=="
 }
