@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.285",
- "file": "assistant-admin-2.5.285-legacy.asb",
- "sha256": "368fad40a21bcdb1c8de1a9cb7893011ab5dd326f54ba2265a88a2cd5e4d9ff5",
+ "version": "2.5.286",
+ "file": "assistant-admin-2.5.286-legacy.asb",
+ "sha256": "2ea429972b3736cdcdc83b2aaa1c895a8c25668dccebad7729bfedcbf7154335",
  "size": 831505,
  "minRuntime": "22.3.27",
- "notes": "Цвета статусов на карточке заказа: «Договор · Нет юрлица» красный; «Склад» жёлтый, если расходная есть, но ещё не проведена/не собрана, зелёный после проведения или сборки. Больше не серое «Нет накладных» при уже созданной РН (учитывает o.docs, как sync 2.5.284).",
- "date": "2026-12-16T14:21:09.802Z",
- "sig": "AVAAEpzlvvQ1tBSBGz+QEQyCPAwt5ky59bYuDbFZrMFo/ejPwiIzgiLOmGHvnds7xwMZNesrtNS+zrQM2AosAQ=="
+ "notes": "Стадии 1С двусторонне без сверки: смена статуса из 1С принимается сразу, из Маяка (параметры заказа) — без ошибки «сначала сверьте». Убран legacy processConflict / process.reconcile.",
+ "date": "2026-12-16T14:30:40.972Z",
+ "sig": "mxpEUsLQvpfbO22gEJxputx9iqGGW6Ql6+nCiu9q5CA8SYjc1UVPv1Q2E7McTPsm7jVWy1fNPZgawXKX1GIaAA=="
 }
