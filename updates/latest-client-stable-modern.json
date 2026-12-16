@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.286",
- "file": "assistant-client-2.5.286-legacy.asb",
- "sha256": "4cece1df8506a525dfb7a2568adfa3455014bcaa375dfcd7887c80b1588ce2e6",
+ "version": "2.5.287",
+ "file": "assistant-client-2.5.287-legacy.asb",
+ "sha256": "25c0f1ce769c2226f63496d981d1c599d2c68e60a3ff046164efcab7601568a5",
  "size": 1597928,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Стадии 1С двусторонне без сверки: смена статуса из 1С принимается сразу, из Маяка (параметры заказа) — без ошибки «сначала сверьте». Убран legacy processConflict / process.reconcile.",
- "date": "2026-12-16T14:30:26.607Z",
+ "notes": "Статус «Склад» на карточке заказа — по расходным накладным (Новая / В сборке / Собраны / Отгружены), как на экране склада. Не вес и не «проведён» заказа в 1С.",
+ "date": "2026-12-16T14:38:25.253Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Ivgm7B+q2Pvuu/D5VD9fpqKYrtijxCduPn78v7T/urAbcEvtIswyBTFh6qwj+JckQ+vsagF51+NiCp1BK5P8Dg=="
+ "sig": "6n7RQ/3iIck6i6JU2AmxcXnmvBkhfpvnrlhN4QEuN2wuXtUB9DTYZkcNpK0X2TM5a1kJa1g2KT8K4j91Sxz9AQ=="
 }
