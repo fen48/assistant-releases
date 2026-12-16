@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.285",
- "file": "assistant-server-2.5.285-legacy.asb",
- "sha256": "7136610dc234b02fb137ab4ea067fbe57b98c957ad693fb82a1a57ae2ce03a74",
- "size": 2600576,
+ "version": "2.5.286",
+ "file": "assistant-server-2.5.286-legacy.asb",
+ "sha256": "c768879fb2f4afd0578d1821e1dbd5496ab22d38252a032a125f691a7e21604f",
+ "size": 2600164,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Цвета статусов на карточке заказа: «Договор · Нет юрлица» красный; «Склад» жёлтый, если расходная есть, но ещё не проведена/не собрана, зелёный после проведения или сборки. Больше не серое «Нет накладных» при уже созданной РН (учитывает o.docs, как sync 2.5.284).",
- "date": "2026-12-16T14:20:20.559Z",
+ "notes": "Стадии 1С двусторонне без сверки: смена статуса из 1С принимается сразу, из Маяка (параметры заказа) — без ошибки «сначала сверьте». Убран legacy processConflict / process.reconcile.",
+ "date": "2026-12-16T14:29:55.395Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "XHAAg8PgH4POXKIHWniGUpDkbJD+0/KH7S+rnZrh7J0tG5kJ3KSMKpQWlzYwV1rpAYxz/w8i6IxmAxcIlEJKCw=="
+ "sig": "LLKbHF6kwefU08vUi3PjjIKGcFzlFVjKKRotghB024iNtXfVUgTw+gpgDM6HuyeGT87zwyPPL1x7qKMBDNVQAw=="
 }
