@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.282",
- "file": "assistant-server-2.5.282-legacy.asb",
- "sha256": "84045ea009d75a24e4627495dd5eede47d6715aee3563293b9c58ccc9afe43a8",
- "size": 2599566,
+ "version": "2.5.283",
+ "file": "assistant-server-2.5.283-legacy.asb",
+ "sha256": "a13290bd32a2799a013ead208080d698e53237e7add8fb8821e5ccd150ef5e9a",
+ "size": 2599599,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Смена статуса в 1С: после записи Маяк обновляет/сбрасывает ver (не шлёт устаревший), на pull берёт живой ver, setState не уходит в одной пачке с проведением/резервом того же заказа. Ошибка «не изменено…» в карточке больше не ломает вёрстку. Исправление сравнения ВерсияДанных — в расширении 1.32.4 (публикация CFE отдельно).",
- "date": "2026-12-16T12:21:43.836Z",
+ "notes": "Смена статуса, резерв всех и доставка в 1С больше не сверяют ВерсияДанных: раз команду дали — применяем. Ошибка резерва больше не рисуется под статусом; прелоадер «идёт в 1С» не залипает после ответа. Нужно расширение 1С 1.32.5 (на старом CFE Маяк уже не шлёт ver — тоже обходит проверку).",
+ "date": "2026-12-16T12:46:27.876Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "MySO42xwt0c/4kaptKOpGBMREQ/3CfSOr7JRA6LTNVhqAjlid86yP63PS1n8PeWsmip0JZcP6kz6adIN8yJ/CA=="
+ "sig": "ukCPCcMvHBszmGWr+Fu7Mqt42tvvJwdchVAr4gCkemIw8jSzxkdi/k9gaWySI4i/yysTJDuADP7y9ntVkItdAA=="
 }
