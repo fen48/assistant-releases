@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.303",
- "file": "assistant-server-2.5.303-legacy.asb",
- "sha256": "30b1ff3a9d29beab76aaa4100fde3a9c3a003cd7d510ccbb1cb8338bcbba5f59",
- "size": 2600998,
+ "version": "2.5.304",
+ "file": "assistant-server-2.5.304-legacy.asb",
+ "sha256": "fbeaa098418a1d5adc2fbac66a938bcdb8bb91d2cf13687be317239106e94bb3",
+ "size": 2601107,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: новая накладная сразу открывается на экране сборки, без промежуточного шага «Взять в работу». Карточки приведены к согласованному Telegram-прототипу. Кнопка «Собрать» сохраняет факт и завершает сборку с возвратом в список собранных накладных, без отдельного экрана проверки. При недосборе запрашивается причина, пустые или некорректные количества не завершаются. Отгрузка остаётся отдельным действием; права складов сохранены.",
- "date": "2026-12-16T20:27:54.800Z",
+ "notes": "Исправлена выдача заказов из очереди «Ждёт обмена с 1С»: подтверждённые к выгрузке заявки остаются доступны до обработки, даже если опрос 1С пришёл позже 45 секунд или сервер был перезапущен. Черновики, отменённые и завершённые заявки не выдаются. Исправление находится на сервере Маяка; расширение 1С не менялось. Создание расходных накладных и разделение сборки по складам этим выпуском не исправляются.",
+ "date": "2026-12-16T21:51:12.982Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Direct assembly routing and completion fixture verified in Electron22: missing facts, server error, shortage reason, read-only and terminal states; 13 focused tests pass; no Windows7/Server2012R2 machine"
+  "waived": "No Windows 7 / Server 2012 R2 test host available; Electron 22 syntax and UI gates executed locally."
  },
  "v": 2,
- "sig": "UmLNTc/1oXpDgYIzXmOsSPYK/KgM0C+S7hyfUGk6OlPp9I0Ys9BMPXS6hTp6V86mjoWdndAWWpSRe3S+Hm2cCA=="
+ "sig": "DhdFMFqKxlPON66i31n8le/xXsoV/9t7nvQUYL/eC1iAK3N2tm8niLuYGB9wKnDPTmMFP0/aKrsccW3lJBkUCw=="
 }
