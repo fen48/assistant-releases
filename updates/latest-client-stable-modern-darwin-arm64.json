@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.293",
- "file": "assistant-client-2.5.293-legacy.asb",
- "sha256": "fb4a58a9cd4bebdba9b20f0b517aa7f5a9482caa9a052ee13204642ca60066ba",
- "size": 1598813,
+ "version": "2.5.294",
+ "file": "assistant-client-2.5.294-legacy.asb",
+ "sha256": "659e408f0cd9aea7b3c501760f4413956de316fb26a12c8f31a9f1d2ee4f19af",
+ "size": 1598951,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Детальная карточка заказа на всю высоту раздела, как карточка собеседника в чатах. Шапка, фильтры и доска сжимаются слева. На узком экране показывается только карточка заказа. Для заказов 1С и Маяка; логика заказа не изменена.",
- "date": "2026-12-16T18:02:04.556Z",
+ "notes": "Исправлен фон обычных карточек заказов и задач на досках: каждая карточка снова имеет собственную поверхность, рамку и скругление. Промежутки остаются прозрачными. Без эффектов при наведении; бизнес-логика не изменена.",
+ "date": "2026-12-16T18:09:00.688Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "UI layout only; Electron 22 UI and responsive layout checked locally; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "CSS surface fix only; Electron 22 UI and light/dark card surfaces checked locally; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "WEIgMJJYp0FOwjtZ5h5R69jUKj/bx6VtfzyyQjyXV1d4g+7LJGNxWURpWfFYBJmRXCVlxIK/ARFbrYzGGv3WAg=="
+ "sig": "abNH2OXkvTMor2n4DhMm4WyXHhAxUBtZzD1Fl+iEbzus9ntkixPBssIvNwXre8TLJgxVDV397/5a145Yh7snDQ=="
 }
