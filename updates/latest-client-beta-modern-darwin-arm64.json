@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.287",
- "file": "assistant-client-2.5.287-legacy.asb",
- "sha256": "25c0f1ce769c2226f63496d981d1c599d2c68e60a3ff046164efcab7601568a5",
+ "version": "2.5.288",
+ "file": "assistant-client-2.5.288-legacy.asb",
+ "sha256": "d01a019583ae76fb96d5f84bbcea18d43985a585120396df7dc90c2502f1bf2b",
  "size": 1597928,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Статус «Склад» на карточке заказа — по расходным накладным (Новая / В сборке / Собраны / Отгружены), как на экране склада. Не вес и не «проведён» заказа в 1С.",
- "date": "2026-12-16T14:37:34.120Z",
+ "notes": "Склад: задания только по реальным расходным/товарным накладным из 1С. Без РН мусор снимается. Склад задания — из строк/резерва (не «Без склада», если склады уже есть).",
+ "date": "2026-12-16T14:49:55.458Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "I1zKhxRarPw1vMA5t8C0gN77oZn9eqcOiKqo82FfC+L4gXAfKjBiXaz847WH+I+gM43zd13YtwULDktPGv8cCA=="
+ "sig": "bET+Sd0usA4OkrwCj2RYYxYGBWeVFnMHyMswojffc226BxxPliH14JXAhsp8H69c7beIGVnuyTjGzd6noBuKBg=="
 }
