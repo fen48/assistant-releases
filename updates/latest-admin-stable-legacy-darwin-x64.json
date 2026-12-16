@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.291",
- "file": "assistant-admin-2.5.291-legacy.asb",
- "sha256": "52de6611172dffee75815e59a1554dcaca4b8057be549ef6eba9cfda35f7049b",
- "size": 832443,
+ "version": "2.5.292",
+ "file": "assistant-admin-2.5.292-legacy.asb",
+ "sha256": "40dfa31b95c1b493c8986679423a1dbcc06565d459669352559cae7782591368",
+ "size": 832446,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карточки заказов со статусами на доске: отдельные рамки и скругления, выровненные отступы и статусы, отдельная строка «Процессы». Без анимации, смещения и подсветки при наведении. Колонки, фильтры и бизнес-логика не изменены.",
- "date": "2026-12-16T17:42:43.085Z",
+ "notes": "Убрана общая подложка между карточками заказов на доске. Фон остаётся у самих карточек; оформление колонок, заголовков и бизнес-логика не изменены. Без эффектов при наведении.",
+ "date": "2026-12-16T17:52:52.853Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "UI-only CSS change; Electron 22 checked locally on Windows; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "UI-only CSS background change; Electron 22 checked locally on Windows; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "IJBSJCkYCrJtUiUerpAevcXnTfAED4erGetzqTfWSGhm3W+daokKcgFLfRtMigz3xR4BRAUPNc4ZoRyOhQs2Bw=="
+ "sig": "fhpcOVEie0muOuowj8Vlm9W5sY4JdjJJzLDvWU3JKkaaP8J8OLrgyDM7rL+nCJ81JXwFxKEep1w0CBZ7qiH1AA=="
 }

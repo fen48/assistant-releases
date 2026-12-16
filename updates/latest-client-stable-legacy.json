@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.291",
- "file": "assistant-client-2.5.291-legacy.asb",
- "sha256": "dfd7a92b892684049f5d8c6191d7302a2fa32b84f7b16a1c6c7b12395a946bf4",
- "size": 1598547,
+ "version": "2.5.292",
+ "file": "assistant-client-2.5.292-legacy.asb",
+ "sha256": "f576d4f4d9a5bfdac66abd0d0e70c6c3ad9e42c4aa7e2b9347c4b20e6940af98",
+ "size": 1598550,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карточки заказов со статусами на доске: отдельные рамки и скругления, выровненные отступы и статусы, отдельная строка «Процессы». Без анимации, смещения и подсветки при наведении. Колонки, фильтры и бизнес-логика не изменены.",
- "date": "2026-12-16T17:42:28.622Z",
+ "notes": "Убрана общая подложка между карточками заказов на доске. Фон остаётся у самих карточек; оформление колонок, заголовков и бизнес-логика не изменены. Без эффектов при наведении.",
+ "date": "2026-12-16T17:52:38.577Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "UI-only CSS change; Electron 22 checked locally on Windows; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "UI-only CSS background change; Electron 22 checked locally on Windows; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "vmKRkcz+ur4H2iaCi0NHfkeY/wXXnrD0DsQPkfK1W/b2dQkSvYjbOURDkJA5I058DVXGbCjHhpyKRyC7l1xDAA=="
+ "sig": "ZCCty2Ne7dPP52TKc9kmn/1Q/tjuamz1kwtX9yYMikQUbABKWM3zG7ThFlBCwXHwzW+R1TcdCxi9jgq1uHpaCQ=="
 }
