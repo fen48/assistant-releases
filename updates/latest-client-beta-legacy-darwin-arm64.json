@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.278",
- "file": "assistant-client-2.5.278-legacy.asb",
- "sha256": "b87fcdb21400ffe40a0c1aac853cf5fad0603644d6a1e40f8cc653896794e33c",
- "size": 1592956,
+ "version": "2.5.280",
+ "file": "assistant-client-2.5.280-legacy.asb",
+ "sha256": "0046ab997f2bd908f2327bb22f14a58b9a90e4b087c7a035175a5ac7b4eb4bc8",
+ "size": 1594692,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронка заказов больше не привязана к стадиям 1С: колонки — только в Маяке, статус 1С на карточке отдельно (приходит из 1С, уходит правилами/кнопкой «Сменить статус в 1С»). Перенос по доске не меняет статус в 1С. Убраны сопоставление в настройках воронки и подписи «в 1С: …». Заказы без размещения получают колонку автоматически (миграция).",
- "date": "2026-12-16T09:33:08.920Z",
+ "notes": "Карточка черновика: блок Действия (провести, расходная, статус, резерв). По клику — диалог: надо выгрузить заказ в 1С, кнопка Выгрузить. После выгрузки на карточке заказа 1С — обычные команды. Кнопка Выгрузить в 1С в футере больше не обрезается.",
+ "date": "2026-12-16T10:17:09.355Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "W6oX6sNL8ZgJ4aZ0jQYAictWmRlHXqVQQLTvDVda/zgnF+z+zvU37yLKsUp3yufWzJUMCasNrJaGQo2fYH6QCw=="
+ "sig": "d9AuiqN2KJFEenbjinrBY7CEIu6R2+pnFenwGLxWJgRUboaemiTxgjn+M+VUc6G37w3AhOL23sSRA011OySdBw=="
 }
