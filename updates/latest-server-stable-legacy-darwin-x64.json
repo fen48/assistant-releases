@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.283",
- "file": "assistant-server-2.5.283-legacy.asb",
- "sha256": "a13290bd32a2799a013ead208080d698e53237e7add8fb8821e5ccd150ef5e9a",
- "size": 2599599,
+ "version": "2.5.284",
+ "file": "assistant-server-2.5.284-legacy.asb",
+ "sha256": "3920581b51a28e64c813f4591dab3f6a2ef769ca5fb7dd72f12804f42a275ee5",
+ "size": 2600011,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Смена статуса, резерв всех и доставка в 1С больше не сверяют ВерсияДанных: раз команду дали — применяем. Ошибка резерва больше не рисуется под статусом; прелоадер «идёт в 1С» не залипает после ответа. Нужно расширение 1С 1.32.5 (на старом CFE Маяк уже не шлёт ver — тоже обходит проверку).",
- "date": "2026-12-16T12:46:27.876Z",
+ "notes": "Действия 1С: после успеха справа отметки — резерв «всё в резерве», расходная «№ …»/создано, проведение «проведён». Расходная из ship.create больше не теряется в чек-листе «Нет накладных»: задания создаются и по docs вне складской стадии; track с пустым docs не затирает свежую расходную.",
+ "date": "2026-12-16T13:52:40.778Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "+KBmvlQBS5F0nlNcIXVIdCuJ7/r0wlTd4HlsnUeWHXaGmESUk/q89YcVwLSIow8bXPqxft6Mf/ayktoUCn9cBw=="
+ "sig": "uSGIBHAdC53oq4wXyi12gadVt5IAixQib438ccx7WCG5AvK3K4pPi2ew+6C9uaBSJAOpawNkzt60eg5KPpWrDA=="
 }
