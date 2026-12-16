@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.281",
- "file": "assistant-client-2.5.281-legacy.asb",
- "sha256": "56b1499861f3ceeba0b6d8dcba4965eb5bf31665164b4e0d11f65beb9b52b9dc",
- "size": 1596147,
+ "version": "2.5.282",
+ "file": "assistant-client-2.5.282-legacy.asb",
+ "sha256": "a698c647a8d11b6dd96de781b24a52f05edced5c4a657481cd16c48df2302502",
+ "size": 1596409,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Карточка заказа: в блоке «Действия» при клике сразу справа прелоадер и «идёт в 1С…». Pending держится по очереди cmds1c до успеха/ошибки, остальные пункты и UI не блокируются.",
- "date": "2026-12-16T11:16:15.090Z",
+ "notes": "Смена статуса в 1С: после записи Маяк обновляет/сбрасывает ver (не шлёт устаревший), на pull берёт живой ver, setState не уходит в одной пачке с проведением/резервом того же заказа. Ошибка «не изменено…» в карточке больше не ломает вёрстку. Исправление сравнения ВерсияДанных — в расширении 1.32.4 (публикация CFE отдельно).",
+ "date": "2026-12-16T12:21:23.623Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "05/BsOdrn4/eUUk9L/yGB9Ojgso246+znZXxWtwt0YwzMD/gEVnNYe2J63+7xknkqBTHL5JUt9wLje4LHJVZCg=="
+ "sig": "8G7Vvls4a2wx4fY+AKAFh+V9Hfv/6SHL0Ijrg1FaOQ8gq+WmGyuCKvhkwdbXhnj2Jn/fPSTXZpp5+ZoqPCveCg=="
 }
