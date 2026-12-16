@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.302",
- "file": "assistant-client-2.5.302-legacy.asb",
- "sha256": "16baf0e53ced99e73f269fd4a7a03b8369b91e94e7a34aa5755206c747210c7a",
- "size": 1605890,
+ "version": "2.5.303",
+ "file": "assistant-client-2.5.303-legacy.asb",
+ "sha256": "b242e44dbd0efd58ac057f238f873b7a80eaad33546fad0ac7c48bbb3266b757",
+ "size": 1607096,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Склад: очередь накладных в стиле Telegram — компактные строки в непрозрачных группах по складам, аватары клиентов, номера заказов, доставка, статусы и прогресс справа. Тонкие вкладки с акцентом из настроек, системный фон вокруг списков. Сохранены поиск, выбор склада, скрытые накладные, сворачивание, расхождения и режим просмотра. Экран сборки и бизнес-логика не менялись.",
- "date": "2026-12-16T20:17:40.346Z",
+ "notes": "Склад: новая накладная сразу открывается на экране сборки, без промежуточного шага «Взять в работу». Карточки приведены к согласованному Telegram-прототипу. Кнопка «Собрать» сохраняет факт и завершает сборку с возвратом в список собранных накладных, без отдельного экрана проверки. При недосборе запрашивается причина, пустые или некорректные количества не завершаются. Отгрузка остаётся отдельным действием; права складов сохранены.",
+ "date": "2026-12-16T20:27:34.334Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Warehouse queue UI only; Electron22 real WhCard responsive 1280/600/360, light/dark and keyboard checked; 10 focused tests pass, twh-rides blocked by EPERM on hardcoded temp directory; no Windows7/Server2012R2 machine"
+  "waived": "Direct assembly routing and completion fixture verified in Electron22: missing facts, server error, shortage reason, read-only and terminal states; 13 focused tests pass; no Windows7/Server2012R2 machine"
  },
  "v": 2,
- "sig": "YciOa2lALRPdrFgjXhIXJBg2J/iGIMcdppNmBYxGT4Mq5afqPprHe8RWXVhgm0zWW9P7a/45QgsCnOcslwjtCw=="
+ "sig": "nVNV67O4125QsnqJhjPxUOEvs4EyA9VUG33sv92VKQNbszAs9Zn9EliU7g4mMJHDP1ui24ea8yxTLN6BD5dHBw=="
 }

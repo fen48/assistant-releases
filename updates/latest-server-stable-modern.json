@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.302",
- "file": "assistant-server-2.5.302-legacy.asb",
- "sha256": "ea26a60e06a8ecfbc20df5fa836493efad35255c91a3694bb7505871c20c5d5a",
- "size": 2600997,
+ "version": "2.5.303",
+ "file": "assistant-server-2.5.303-legacy.asb",
+ "sha256": "30b1ff3a9d29beab76aaa4100fde3a9c3a003cd7d510ccbb1cb8338bcbba5f59",
+ "size": 2600998,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Склад: очередь накладных в стиле Telegram — компактные строки в непрозрачных группах по складам, аватары клиентов, номера заказов, доставка, статусы и прогресс справа. Тонкие вкладки с акцентом из настроек, системный фон вокруг списков. Сохранены поиск, выбор склада, скрытые накладные, сворачивание, расхождения и режим просмотра. Экран сборки и бизнес-логика не менялись.",
- "date": "2026-12-16T20:18:01.262Z",
+ "notes": "Склад: новая накладная сразу открывается на экране сборки, без промежуточного шага «Взять в работу». Карточки приведены к согласованному Telegram-прототипу. Кнопка «Собрать» сохраняет факт и завершает сборку с возвратом в список собранных накладных, без отдельного экрана проверки. При недосборе запрашивается причина, пустые или некорректные количества не завершаются. Отгрузка остаётся отдельным действием; права складов сохранены.",
+ "date": "2026-12-16T20:27:54.800Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Warehouse queue UI only; Electron22 real WhCard responsive 1280/600/360, light/dark and keyboard checked; 10 focused tests pass, twh-rides blocked by EPERM on hardcoded temp directory; no Windows7/Server2012R2 machine"
+  "waived": "Direct assembly routing and completion fixture verified in Electron22: missing facts, server error, shortage reason, read-only and terminal states; 13 focused tests pass; no Windows7/Server2012R2 machine"
  },
  "v": 2,
- "sig": "Jp/2HpeAqn4zP3Q403+AJsr8USNABOeiN7magSNzKecF+spuXg8GpWskYTTbJLp/V8D4Y7iLnnGhLfLSuazWAA=="
+ "sig": "7Tkxmc/x50c4JjfDRFh/ZVWH4pUL+drpIoQzFoSlj7ptsAL28BMJQc7dbwOTRbVcM8GoQ1GLVy7WaatUDLvKDw=="
 }
