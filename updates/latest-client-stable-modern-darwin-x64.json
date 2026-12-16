@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.301",
- "file": "assistant-client-2.5.301-legacy.asb",
- "sha256": "773033347b22905f41164b21e4e89daa12b5c0b7a01f3136409d3f46db755edf",
- "size": 1604486,
+ "version": "2.5.302",
+ "file": "assistant-client-2.5.302-legacy.asb",
+ "sha256": "16baf0e53ced99e73f269fd4a7a03b8369b91e94e7a34aa5755206c747210c7a",
+ "size": 1605890,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Окно процессов заказа в стиле Telegram: аватар клиента, лёгкая шапка, вкладки с тонким подчёркиванием, контурные иконки статусов, отдельный блок параллельных процессов и кнопка «Готово». Акценты и поверхности следуют настройкам оформления и светлой/тёмной теме. Реальные статусы, история, чек-листы, права доступа и смена стадий сохранены.",
- "date": "2026-12-16T20:04:23.731Z",
+ "notes": "Склад: очередь накладных в стиле Telegram — компактные строки в непрозрачных группах по складам, аватары клиентов, номера заказов, доставка, статусы и прогресс справа. Тонкие вкладки с акцентом из настроек, системный фон вокруг списков. Сохранены поиск, выбор склада, скрытые накладные, сворачивание, расхождения и режим просмотра. Экран сборки и бизнес-логика не менялись.",
+ "date": "2026-12-16T20:17:40.346Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Process modal UI only; Electron22 real modal with fixture history/checklist/close, 1280/600/360 layout and light/dark checked; no Windows7/Server2012R2 test machine"
+  "waived": "Warehouse queue UI only; Electron22 real WhCard responsive 1280/600/360, light/dark and keyboard checked; 10 focused tests pass, twh-rides blocked by EPERM on hardcoded temp directory; no Windows7/Server2012R2 machine"
  },
  "v": 2,
- "sig": "M1HfhKblsXC8MsXC/Uvf/XV8fznSZyyrd7U2Fu96HcnC0bUTOXMK1FIYDuIFeLlMcmFI/V9uZ/tFJXpxVFu1CA=="
+ "sig": "D7D641dqUgRw2o6SkSVIk1OyFCinMakP7e0RwT63t2CcJ+khldbwBBt75Pu7GH6i3aCoRAlZn2LY8fRdklC4DA=="
 }
