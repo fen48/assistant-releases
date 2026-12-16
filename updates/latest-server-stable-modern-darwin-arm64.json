@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.299",
- "file": "assistant-server-2.5.299-legacy.asb",
- "sha256": "7f764ce9c02ecd24cfe01e4422bfd09c4b0d88147d5cbe1507bc9f35a4b93e3e",
- "size": 2600998,
+ "version": "2.5.300",
+ "file": "assistant-server-2.5.300-legacy.asb",
+ "sha256": "89848b6636a06600fc09db412d377e278e90b86df512ea81a7676eff4b68475d",
+ "size": 2600997,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Список заказов в духе Telegram: белая таблица на спокойном фоне темы вместо зелёной заливки, тонкие разделители, компактные статусы и сводка. Все столбцы и действия сохранены, включая отгрузку. Сортировка суммы и к оплате стала заметнее: стрелки, подсветка активного поля и переключение направления. Числовые строки сортируются как суммы. Открытие строки также доступно по Enter. Данные и логика 1С не изменены.",
- "date": "2026-12-16T19:48:47.720Z",
+ "notes": "Список заказов: вокруг непрозрачной таблицы восстановлен системный фон с узором из настроек оформления, как на доске. Изменение фона и включение/выключение узора применяются к списку автоматически. Сортировка и бизнес-логика не менялись.",
+ "date": "2026-12-16T19:54:04.022Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Order list UI only; actual React component Electron22 numeric sort both directions, keyboard open, opaque light/dark checked; no Windows7/Server2012R2 test machine"
+  "waived": "One CSS wallpaper fix; Electron22 light/dark pattern on/off verified with opaque table; no Windows7/Server2012R2 test machine"
  },
  "v": 2,
- "sig": "UWwnSE3tLf4X8TbgEn/zNaMxg81lCNL66qPgUdGVZzomqUFX3WBX1FBT6e11v/xyNJW0aAwfyXFRnY3RF9DVAA=="
+ "sig": "9PmReGHk1rtfTyQ/4DGh62tFNMub1MvrvpHCaMTN9AGH1Sucu4nvik0lxCYed+9nQXORC2ZCezwHBjZUQlQsAQ=="
 }
