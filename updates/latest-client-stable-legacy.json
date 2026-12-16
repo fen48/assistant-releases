@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.295",
- "file": "assistant-client-2.5.295-legacy.asb",
- "sha256": "bf310199621fb8af85d6513e77756198126f6e2871e6e2032247eaefd5e51c6e",
- "size": 1600103,
+ "version": "2.5.296",
+ "file": "assistant-client-2.5.296-legacy.asb",
+ "sha256": "3e544814a76a63a023de6eb5a1d156539091d834728f44edc5ab9dbf6be132c6",
+ "size": 1601218,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки и задачи: компактная однострочная панель «Минимум шума». Фильтры и период под иконкой фильтра, настройка воронки и правила рядом с созданием. На узкой ширине вкладки доступны в меню фильтров. Сохранены поиск, счётчики, выбор воронок, доска/список и существующие действия.",
- "date": "2026-12-16T18:47:00.247Z",
+ "notes": "Воронки и задачи: лёгкая шапка в духе Telegram — контурные действия, компактный выбор воронки, круглая кнопка создания. Исправлен поиск на узком экране: вместо сжатого обрезанного поля показывается иконка с раскрытием полноценной строки поиска, автофокусом и закрытием по Enter/Escape. Данные и бизнес-логика не изменены.",
+ "date": "2026-12-16T19:03:06.779Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "UI toolbar only; Electron 22 UI, responsive 1471 to 360px and filter interactions checked; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "UI toolbar/search only; Electron 22 UI, responsive 1471 to 360px, search autofocus and Escape tested; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "CJGAFCybO/6kuiPGT3WmwnoodFS3TtZol9t+dQE2UKlFKxoaoXlW9LFWjrkZbO4Q3jCGiv5WOoiXRZ1uyHXaCQ=="
+ "sig": "GKWo3YnSME1WjQFDGIT/1P5ETGkhU5ErxJrkrk3dd1rCZeQbDvxAYOBu8WODma9HGT6zQQngC+njhWlj4ratAQ=="
 }
