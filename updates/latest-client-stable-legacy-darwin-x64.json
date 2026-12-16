@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.294",
- "file": "assistant-client-2.5.294-legacy.asb",
- "sha256": "659e408f0cd9aea7b3c501760f4413956de316fb26a12c8f31a9f1d2ee4f19af",
- "size": 1598951,
+ "version": "2.5.295",
+ "file": "assistant-client-2.5.295-legacy.asb",
+ "sha256": "bf310199621fb8af85d6513e77756198126f6e2871e6e2032247eaefd5e51c6e",
+ "size": 1600103,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлен фон обычных карточек заказов и задач на досках: каждая карточка снова имеет собственную поверхность, рамку и скругление. Промежутки остаются прозрачными. Без эффектов при наведении; бизнес-логика не изменена.",
- "date": "2026-12-16T18:09:00.688Z",
+ "notes": "Воронки и задачи: компактная однострочная панель «Минимум шума». Фильтры и период под иконкой фильтра, настройка воронки и правила рядом с созданием. На узкой ширине вкладки доступны в меню фильтров. Сохранены поиск, счётчики, выбор воронок, доска/список и существующие действия.",
+ "date": "2026-12-16T18:47:00.247Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "CSS surface fix only; Electron 22 UI and light/dark card surfaces checked locally; no Windows 7/Server 2012 R2 test machine available"
+  "waived": "UI toolbar only; Electron 22 UI, responsive 1471 to 360px and filter interactions checked; no Windows 7/Server 2012 R2 test machine available"
  },
  "v": 2,
- "sig": "0Yw7vCIuqbVI889zohj+K7T3D9rPk+U0Q8rRFDCQpS0tHmSCkhZEW4rRXbX7IiE/D8MUvoeVvreI1G7l9c6nCg=="
+ "sig": "/3dObRgUNr14khTAfIhK3Hk9d3NazPb2WjP9gqxON/V4qEOUBfIxuLZj9KiaKhj1kJE5g3RRD4u0Oh5mLiOmBA=="
 }
