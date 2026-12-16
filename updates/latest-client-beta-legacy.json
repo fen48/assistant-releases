@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.288",
- "file": "assistant-client-2.5.288-legacy.asb",
- "sha256": "d01a019583ae76fb96d5f84bbcea18d43985a585120396df7dc90c2502f1bf2b",
- "size": 1597928,
+ "version": "2.5.289",
+ "file": "assistant-client-2.5.289-legacy.asb",
+ "sha256": "6e2658346c1160e7bb55196662a17a0ea547c49cdfe00db02929b8c2a77130fa",
+ "size": 1597978,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: задания только по реальным расходным/товарным накладным из 1С. Без РН мусор снимается. Склад задания — из строк/резерва (не «Без склада», если склады уже есть).",
- "date": "2026-12-16T14:49:55.458Z",
+ "notes": "Склад: очередь по наличию РН из 1С — не ждём складскую стадию/комплектацию. Терминальные заказы по-прежнему скрыты.",
+ "date": "2026-12-16T15:06:50.740Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "qHPVQnCgT0PVJ7DVARvCB4HKvHD6KR0fqcsa2P3mQh3NRR7Xbb2tnxIGSgppdBNz8vn5Nsn0nwkIME5Xb1eYDA=="
+ "sig": "4aq52A9BvwuMCX9/ll7n/4W/CE2rQ0XCgfuSWDvS7G2NCDnU+NuV9fxnqRXCvvacSwmL6u7gOHbXrhtzZr3rDg=="
 }
