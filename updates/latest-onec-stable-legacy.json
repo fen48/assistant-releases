@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.32.5",
- "file": "assistant-onec-1.32.5.asb",
- "sha256": "2168d42baf1c482abc98c6acc8f95535675fd2683d5dc3aa1fe8b428216e5142",
- "size": 155311,
+ "version": "1.32.6",
+ "file": "assistant-onec-1.32.6.asb",
+ "sha256": "ec2a56bb78c501273a0f3c43da832eb70b8ae4676cb94c1e49358a98a02188b4",
+ "size": 157432,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Расширение 1С 1.32.5: убран optimistic lock по ВерсияДанных при смене состояния, резерве (все/строка) и записи доставки — команда из Маяка применяется без отказа «заказ изменили». После установки полностью перезапустите 1С.",
- "date": "2026-12-16T12:46:37.064Z",
+ "notes": "Расписание обмена: период сверки заказов 1С→Маяк в минутах (дефолт 10); каталог — минуты вместо 5 сек; poll 5/20 с паузой в фоне; базовый регламент — heartbeat команд и настроек, заявки Маяк→1С забираются по окну выгрузки с сервера.",
+ "date": "2026-12-16T15:36:15.955Z",
  "v": 2,
- "sig": "5WIX9ouRJHBwDEq6m0QsElYSxUz/KbADKK6XZqO/pDAxUws1GyDI195GOVezKCEZxoV9D6E27hUKblKFVgu3Cg=="
+ "sig": "5Z3V5Qacc8OgzdC8x/eGvRYJ/i9JlKq2ie36JyTYqQtrZ6d9lCduqnvrHZ4gqGQZu4nCHwYFh3tTrPOKnFjjCA=="
 }
