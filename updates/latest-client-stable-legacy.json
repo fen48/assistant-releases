@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.300",
- "file": "assistant-client-2.5.300-legacy.asb",
- "sha256": "f79d07f1882c0cec76bc4fa31ba663ed7b81dc3e9df619a0a84cdb1c3dcfe2ab",
- "size": 1603339,
+ "version": "2.5.301",
+ "file": "assistant-client-2.5.301-legacy.asb",
+ "sha256": "773033347b22905f41164b21e4e89daa12b5c0b7a01f3136409d3f46db755edf",
+ "size": 1604486,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Список заказов: вокруг непрозрачной таблицы восстановлен системный фон с узором из настроек оформления, как на доске. Изменение фона и включение/выключение узора применяются к списку автоматически. Сортировка и бизнес-логика не менялись.",
- "date": "2026-12-16T19:53:42.299Z",
+ "notes": "Окно процессов заказа в стиле Telegram: аватар клиента, лёгкая шапка, вкладки с тонким подчёркиванием, контурные иконки статусов, отдельный блок параллельных процессов и кнопка «Готово». Акценты и поверхности следуют настройкам оформления и светлой/тёмной теме. Реальные статусы, история, чек-листы, права доступа и смена стадий сохранены.",
+ "date": "2026-12-16T20:04:23.731Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "One CSS wallpaper fix; Electron22 light/dark pattern on/off verified with opaque table; no Windows7/Server2012R2 test machine"
+  "waived": "Process modal UI only; Electron22 real modal with fixture history/checklist/close, 1280/600/360 layout and light/dark checked; no Windows7/Server2012R2 test machine"
  },
  "v": 2,
- "sig": "EW7/lttiVDyx6qeH6dhwp/DQkIcJctpuAWy1jYH44YxG3Hq/jGdO1cdCRycqFc8DHCl3rDI4mzd7aCAkJ41vAQ=="
+ "sig": "4Vz+1I7M3m9scnSfGT1KvInO9FssyVLcsEYHtMtMwh5NqLPVM0XOtz93ArzSsua6DroUY8cuO6dxjDtgULB6DQ=="
 }
