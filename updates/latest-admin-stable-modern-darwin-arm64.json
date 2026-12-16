@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.288",
- "file": "assistant-admin-2.5.288-legacy.asb",
- "sha256": "caf4e32e73cfb5ec1843b6299c248cb2ef3e9495dfb0c5e30183c2ebf0bcd33e",
+ "version": "2.5.289",
+ "file": "assistant-admin-2.5.289-legacy.asb",
+ "sha256": "f5a50e2959cafdfe63dab9e009e836627505ce8f44d425f43de6ec4e46dfd1a7",
  "size": 831505,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Склад: задания только по реальным расходным/товарным накладным из 1С. Без РН мусор снимается. Склад задания — из строк/резерва (не «Без склада», если склады уже есть).",
- "date": "2026-12-16T14:51:01.685Z",
+ "notes": "Склад: очередь по наличию РН из 1С — не ждём складскую стадию/комплектацию. Терминальные заказы по-прежнему скрыты.",
+ "date": "2026-12-16T15:07:53.861Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "bVDS2M8MEDg/AZSWqyFluGlb4qE9VVObYPF2mTmqK+iAdg8DbHt6hrpp3qweNnFrz1ytpqEnYvU+8uerdJHwBQ=="
+ "sig": "JBPeT1YuvCkONAXal1c5apAv14szlBCE/AlyHzojaKQ99bOlkuyauu07xGeo0gyOgv4L06uCeGm/8PczoipKBg=="
 }
