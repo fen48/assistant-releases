@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.289",
- "file": "assistant-client-2.5.289-legacy.asb",
- "sha256": "6e2658346c1160e7bb55196662a17a0ea547c49cdfe00db02929b8c2a77130fa",
- "size": 1597978,
+ "version": "2.5.290",
+ "file": "assistant-client-2.5.290-legacy.asb",
+ "sha256": "c083a045e0dc2b0e080d79a88743f5ffacd824b30f718b517a892e9c5bca552c",
+ "size": 1597193,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: очередь по наличию РН из 1С — не ждём складскую стадию/комплектацию. Терминальные заказы по-прежнему скрыты.",
- "date": "2026-12-16T15:06:50.740Z",
+ "notes": "Обмен с 1С: заявки Маяк→1С только по кнопке выгрузки, пакеты ~20 с пока очередь; сверка 1С→Маяк — период в минутах в расширении (по умолчанию 10); команды с heartbeat/poll пока pending; срочные print/reserve/lines — poll 5 / HTTP; справочник печатных форм кэшируется до часа; договоры — кнопка и раз в сутки.",
+ "date": "2026-12-16T15:34:52.081Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Ry6HY7mctRK5DSPlgJIznUZ8U5ESUPgw7pEe+h+/CVYg6S8bqLlmyPoHQOwbgxjdPLSL+Wuk44ZN4wvr7hrRDg=="
+ "sig": "sOdKKb2SESnT59ZGdKRpO3jwEu47MFa7IYDT3f3/pyqqs1rvOuZSkLk8TJS9ygrclOUEu4iysmLWxsXoYuv5Aw=="
 }
