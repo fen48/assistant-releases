@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.32.3",
- "file": "assistant-onec-1.32.3.asb",
- "sha256": "5d5014e5555ee760c411adf5c6c48fe4280f0bb0cc5a5045c81bca57f09d793c",
- "size": 155129,
+ "version": "1.32.4",
+ "file": "assistant-onec-1.32.4.asb",
+ "sha256": "9175414e66f1a416ab748cd6b5cf3cef12f225f08c3c42b1232cb3a4330fa124",
+ "size": 155507,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Команды из Маяка: провести заказ покупателя (order.post), создать расходную накладную по заказу (ship.create, без дубля если уже есть), поставить в резерв все товарные строки со складом (order.reserveAll). После установки расширения полностью перезапустите 1С.",
- "date": "2026-12-15T20:48:40.781Z",
+ "notes": "Расширение 1С 1.32.4: смена состояния и запись доставки сравнивают ВерсияДанных через Строка() (без ложного «заказ изменили»); после смены состояния в ответ уходит новый ver. После установки полностью перезапустите 1С.",
+ "date": "2026-12-16T12:31:54.566Z",
  "v": 2,
- "sig": "jLF/coKb8Xg9zUiygNIweenz9CdtKGhrtT6yvmm3OnAxOcsyHHqRFedRQ6Xk9YvlNvxM353aaJvPP41I9GWADg=="
+ "sig": "/8jrIUdAlVXUIGbuOOn7Z2Ht53XszuXPMIbOa4GipA+fETj9v/9mgbmJ2yXUWEpzvtf+cTggw2tAGhPwH9C2Cg=="
 }
