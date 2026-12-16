@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.284",
- "file": "assistant-server-2.5.284-legacy.asb",
- "sha256": "3920581b51a28e64c813f4591dab3f6a2ef769ca5fb7dd72f12804f42a275ee5",
- "size": 2600011,
+ "version": "2.5.285",
+ "file": "assistant-server-2.5.285-legacy.asb",
+ "sha256": "7136610dc234b02fb137ab4ea067fbe57b98c957ad693fb82a1a57ae2ce03a74",
+ "size": 2600576,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Действия 1С: после успеха справа отметки — резерв «всё в резерве», расходная «№ …»/создано, проведение «проведён». Расходная из ship.create больше не теряется в чек-листе «Нет накладных»: задания создаются и по docs вне складской стадии; track с пустым docs не затирает свежую расходную.",
- "date": "2026-12-16T13:51:48.150Z",
+ "notes": "Цвета статусов на карточке заказа: «Договор · Нет юрлица» красный; «Склад» жёлтый, если расходная есть, но ещё не проведена/не собрана, зелёный после проведения или сборки. Больше не серое «Нет накладных» при уже созданной РН (учитывает o.docs, как sync 2.5.284).",
+ "date": "2026-12-16T14:20:20.559Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ImNBOXOR7jAdfOuYDMMetJjbieYu7JuhpUtJuxUBvfUeKICWp0oHt1FsF3mtzquzcH4bTiWILbx6MI/jKtKbCQ=="
+ "sig": "8vZORpMZ86kNeSjcrh/v4jUaooR5flIVJaUlAopN/vZ59YANiMUq7axb0i/5VNNmN8AVPCNAQZ92PP97khv7AA=="
 }
