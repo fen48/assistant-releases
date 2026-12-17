@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.314",
- "file": "assistant-client-2.5.314-legacy.asb",
- "sha256": "653d2b824da8fedb985d18e4bba2b0df1273ac58f42cbc67fda83d3b7fd86b59",
+ "version": "2.5.315",
+ "file": "assistant-client-2.5.315-legacy.asb",
+ "sha256": "64df412c2c5da44180a005df2c5f8678751452b596da6463ca6641400aa1f478",
  "size": 1610543,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Добавлена кнопка «Повторить отправку» в диагностику ошибки расходной накладной. Повтор сохраняет идентификатор команды и локальный план, проверяет существующий документ в 1С без принудительного создания. Повторные нажатия и отправка уже связанной расходной блокируются. Экран склада не изменён.",
- "date": "2026-12-17T17:30:51.558Z",
+ "notes": "Добавлена передача информационного статуса сборки расходной в 1С (расширение 1.34.0): «Не начата», «На сборке», «Собрано». Готовность определяется по всем неотменённым складским заданиям расходной. Документ не создаётся повторно и не перепроводится, экран склада не изменён. Серверные тесты пройдены; отображение и обмен проверяются пользователем в тестовой базе после установки.",
+ "date": "2026-12-17T18:48:32.591Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 checks passed; physical Windows 7/Server 2012 test hosts unavailable."
+  "waived": "Electron 22 validation required by publisher; physical Windows 7/Server 2012 hosts unavailable. User will validate shipment pick status in test 1C database after publication."
  },
  "v": 2,
- "sig": "xgfsn+CZ7Pd08ZlexujFw4Yhc3j92dyTFw2Zny3qEo9Ys0fjGmGynXnrop0ivRfQRIzMktboSYLo7oSBYJ4UBg=="
+ "sig": "aRwIBBFCcQyuk4tSgPDwk8LjImAWmdxdCRxJ3WMLIbWQ22wjvzYA13QZtdWk7a98CHi7YfQUCYTSO3SHJ2L2BA=="
 }
