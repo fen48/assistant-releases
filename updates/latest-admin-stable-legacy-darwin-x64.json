@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.311",
- "file": "assistant-admin-2.5.311-legacy.asb",
- "sha256": "fb7e195ba081617aeea2628df74229a652ac3b1ec1fd6f15cb2e1361b6165673",
+ "version": "2.5.312",
+ "file": "assistant-admin-2.5.312-legacy.asb",
+ "sha256": "8ddcf8c589cfab849bd29b140ca0d7e2251509ded5adb92431314102ca050294",
  "size": 839959,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Администрирование → Интеграция с 1С: внизу добавлен общий журнал обмена с просмотром последних 500 событий и скачиванием общего JSONL-файла за 124 часа. Журнал фиксирует локальные запросы и HTTP-коды, исходящие HTTP-вызовы, обмен через облако, получение пакетов, состояния команд, результаты и причины ошибок. Отдельно отображается блокировка отправки расходной из-за старой версии расширения с текущей и требуемой версиями. Хранение локальное, переживает перезапуск, старые записи удаляются автоматически; ключи, заголовки и тела документов не записываются, известные секреты и URL в ошибках скрываются. Экран склада и документы УНФ не менялись. Расширение остаётся 1.33.1.",
- "date": "2026-12-17T09:09:46.094Z",
+ "notes": "Исправлена диагностика ошибок создания расходной в 1С: если запуск останавливается до постановки команды обмена, ошибка теперь сохраняется в журнале заказа и открывается в модальном окне «Диагностика обмена с 1С». Повторная расходная и повторная передача в 1С автоматически не создаются.",
+ "date": "2026-12-17T16:27:05.540Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "No Windows 7 / Server 2012 R2 test host available; Electron22 gates executed. Administrator exchange journal visually checked on isolated server in Chromium."
+  "waived": "Нет стенда Windows 7 / Server 2012 R2; Electron 22 gates выполнены, локальные проверки пройдены"
  },
  "v": 2,
- "sig": "z6pQK2/nmAtx5YtrxtkVK27ymPRWCVhC+3/TqF1UbJstdzmOoXh/FHSiazUYbmJ8eO2W7PCJc7BZWjfhWvY/DQ=="
+ "sig": "kMmmicWsLmdpvMDsCaAFUmKuuRkhdSp5yw8EV6Himuw0ktxgFfEi/Vsq7fT51ieh8xCJZ6LbB5vF8ttGtTtSBA=="
 }
