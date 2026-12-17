@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.313",
- "file": "assistant-client-2.5.313-legacy.asb",
- "sha256": "826d57101102214c17274d0921c5a6f88748242a477ce8438477b8a4e64233cf",
+ "version": "2.5.314",
+ "file": "assistant-client-2.5.314-legacy.asb",
+ "sha256": "653d2b824da8fedb985d18e4bba2b0df1273ac58f42cbc67fda83d3b7fd86b59",
  "size": 1610543,
  "minRuntime": "22.3.27",
- "notes": "Добавлена кнопка «Повторить отправку» в диагностику обмена с 1С для ошибочной расходной накладной. Повтор использует уже сохранённый локальный план и не создаёт дубликат расходной.",
- "date": "2026-12-17T17:28:54.980Z",
- "sig": "dFUHe8apOpDylmKf3i10P2BJA0HfPzDurFxAozFBrkEAsabfY0nkFnFVHZAqJdSIehRi6Tz2Jm0xll657HaOAQ=="
+ "notes": "Добавлена кнопка «Повторить отправку» в диагностику ошибки расходной накладной. Повтор сохраняет идентификатор команды и локальный план, проверяет существующий документ в 1С без принудительного создания. Повторные нажатия и отправка уже связанной расходной блокируются. Экран склада не изменён.",
+ "date": "2026-12-17T17:30:51.558Z",
+ "sig": "ibwaydlHlBI/acYIgVKg3XRLbOi+KC0X6sCyGKQlnsmxRBMu/gfmx56E0Bd+RcM/r9OV5UrzkzAwwiTQxkHTDA=="
 }
