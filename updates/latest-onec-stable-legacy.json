@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.33.2",
- "file": "assistant-onec-1.33.2.asb",
- "sha256": "dcac84dbb05322d4287de245605683ea80fcc7efea3d676db63862ee7521ff50",
- "size": 160828,
+ "version": "1.33.3",
+ "file": "assistant-onec-1.33.3.asb",
+ "sha256": "98c83f2f0fb5e931dbcd644eea7a98ef7ab22cfa667c8d839dffc91c1685eb40",
+ "size": 160739,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Исправлена передача расходных накладных в конфигурациях УНФ, где строки табличной части возвращаются объектами без метода «Получить». Проверка состава теперь безопасно читает поля строки и не меняет документ автоматически.",
- "date": "2026-12-17T16:33:57.362Z",
+ "notes": "Исправлена проверка состава расходной накладной для всех вариантов представления строк 1С: структура, соответствие и строка табличной части. Ошибка «Метод объекта не обнаружен (Получить)» больше не возникает при чтении строки фактического состава.",
+ "date": "2026-12-17T16:56:44.032Z",
  "v": 2,
- "sig": "diZFK/vNCqVUpOizypKago8WkBEbyvaB0nnL6k6U79Y1/ENRTc99aG/l2yVByzgbdx64l5hXKNbAmeBYUtv2AA=="
+ "sig": "hmYbacYFfLjfWaAhS2e1udDtREwkf/wUENmZpw7x5wDUjj6ymq82OD3SDbRNQZ3RsauEIujWILgFTSCIQayCBA=="
 }
