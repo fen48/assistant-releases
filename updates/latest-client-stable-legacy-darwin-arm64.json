@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.313",
- "file": "assistant-client-2.5.313-legacy.asb",
- "sha256": "826d57101102214c17274d0921c5a6f88748242a477ce8438477b8a4e64233cf",
+ "version": "2.5.314",
+ "file": "assistant-client-2.5.314-legacy.asb",
+ "sha256": "653d2b824da8fedb985d18e4bba2b0df1273ac58f42cbc67fda83d3b7fd86b59",
  "size": 1610543,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Добавлена кнопка «Повторить отправку» в диагностику обмена с 1С для ошибочной расходной накладной. Повтор использует уже сохранённый локальный план и не создаёт дубликат расходной.",
- "date": "2026-12-17T17:28:54.980Z",
+ "notes": "Добавлена кнопка «Повторить отправку» в диагностику ошибки расходной накладной. Повтор сохраняет идентификатор команды и локальный план, проверяет существующий документ в 1С без принудительного создания. Повторные нажатия и отправка уже связанной расходной блокируются. Экран склада не изменён.",
+ "date": "2026-12-17T17:30:51.558Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Локальная проверка интерфейса Electron 22 и серверные регрессионные тесты пройдены; стенд Windows 7/Server 2012 недоступен в текущем окружении."
+  "waived": "Electron 22 checks passed; physical Windows 7/Server 2012 test hosts unavailable."
  },
  "v": 2,
- "sig": "qTq6CfXE+7ZEuJ5F2KSpbbWCLiTVyCX1ZiIAV0e1GnimGmmMBbuLVyvzi6+nF19LG7wK3NyfErv1bqRThWH3Dg=="
+ "sig": "LgHy/H5IlOQGYhF1j5bfjAphS6ieBtpymH22poIDoy5FjbRA2jueCwLWH6iGvBVSIDJG6cYcQ0ttUUxpWthEDA=="
 }
