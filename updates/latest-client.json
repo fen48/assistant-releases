@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.290",
- "file": "assistant-client-2.5.290-legacy.asb",
- "sha256": "c083a045e0dc2b0e080d79a88743f5ffacd824b30f718b517a892e9c5bca552c",
- "size": 1597193,
+ "version": "2.5.313",
+ "file": "assistant-client-2.5.313-legacy.asb",
+ "sha256": "826d57101102214c17274d0921c5a6f88748242a477ce8438477b8a4e64233cf",
+ "size": 1610543,
  "minRuntime": "22.3.27",
- "notes": "Обмен с 1С: заявки Маяк→1С только по кнопке выгрузки, пакеты ~20 с пока очередь; сверка 1С→Маяк — период в минутах в расширении (по умолчанию 10); команды с heartbeat/poll пока pending; срочные print/reserve/lines — poll 5 / HTTP; справочник печатных форм кэшируется до часа; договоры — кнопка и раз в сутки.",
- "date": "2026-12-16T15:35:45.201Z",
- "sig": "3+mvspAsaft8cms6FmepXBv+EUpzKc/vaic4+0RzaddCezsCIAnUWzu4WkgK9arFy7I6E9WU1yAfjfN0+jSiCQ=="
+ "notes": "Добавлена кнопка «Повторить отправку» в диагностику обмена с 1С для ошибочной расходной накладной. Повтор использует уже сохранённый локальный план и не создаёт дубликат расходной.",
+ "date": "2026-12-17T17:28:54.980Z",
+ "sig": "dFUHe8apOpDylmKf3i10P2BJA0HfPzDurFxAozFBrkEAsabfY0nkFnFVHZAqJdSIehRi6Tz2Jm0xll657HaOAQ=="
 }
