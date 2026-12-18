@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.319",
- "file": "assistant-admin-2.5.319-legacy.asb",
- "sha256": "68b61cb0ce7d49f81113ec7afbdb336439dcf120a0c738c8dcd603f30493eebb",
- "size": 843678,
+ "version": "2.5.320",
+ "file": "assistant-admin-2.5.320-legacy.asb",
+ "sha256": "6e9f5d573f4488c8566a59dc6e1a876dcafda34226654d9d846a76a63ac101c5",
+ "size": 844622,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Записи звонков оформлены как голосовые сообщения Telegram: круглая кнопка воспроизведения и паузы, волна с перемоткой, длительность и размер записи. Кнопка →A справа открывает готовую расшифровку под плеером или запрашивает срочное распознавание. Добавлены сообщения об ошибках воспроизведения и управление перемоткой с клавиатуры.\n\nЕсли запись звонка ещё не загружена с АТС, показывается её статус и кнопка «Получить запись». Повторная загрузка проверяет права доступа к чату. Прослушивание и распознавание доступны после получения аудиозаписи от АТС.",
- "date": "2026-12-18T10:34:19.965Z",
+ "notes": "Карточки отгрузки приведены к согласованному прототипу: клиент, документ и номер, сумма и оплата, способ получения и дата, сведения о рейсе и исполнении расположены отдельными последовательными блоками. Причина проверки склада показана одним сообщением. Процессы сохранены отдельным блоком, добавлен явный переход «Заказ →». Убраны повторяющиеся заголовки статусов над карточками в разделённых ветках. Используются действующие токены и темы Маяка. Настроенные поля карточек, перетаскивание и существующие переходы сохранены; обычные стадии не изменены.",
+ "date": "2026-12-18T11:09:24.678Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and call-player UI tests passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment card UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "4EJBHZhCDyYmLTKaeEuKP3CG7syjKBpBpCPnU/QszDSerd2bk6ag5AlihC6/0ES2gj4VbBkyvNsk0dvM8mAwAg=="
+ "sig": "ZoJ2cnGiaoqMc7L4Udmr/zXgi/wJKN182SRDRmlNsnsSVwjNqeYdDFj58a+K/kl8cMrO4Z6DaawXz5j0kLNwBw=="
 }

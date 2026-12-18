@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.319",
- "file": "assistant-server-2.5.319-legacy.asb",
- "sha256": "57ad91b3ac014b0c008c4318c88ab2815259c2ea6dc8b99ff4af0eb508fa8621",
- "size": 2624670,
+ "version": "2.5.320",
+ "file": "assistant-server-2.5.320-legacy.asb",
+ "sha256": "82e8fae83122d0c9b5eb3f92c3304d7f20cd60a6f11c79797c52d24b624782b2",
+ "size": 2624669,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Записи звонков оформлены как голосовые сообщения Telegram: круглая кнопка воспроизведения и паузы, волна с перемоткой, длительность и размер записи. Кнопка →A справа открывает готовую расшифровку под плеером или запрашивает срочное распознавание. Добавлены сообщения об ошибках воспроизведения и управление перемоткой с клавиатуры.\n\nЕсли запись звонка ещё не загружена с АТС, показывается её статус и кнопка «Получить запись». Повторная загрузка проверяет права доступа к чату. Прослушивание и распознавание доступны после получения аудиозаписи от АТС.",
- "date": "2026-12-18T10:34:25.939Z",
+ "notes": "Карточки отгрузки приведены к согласованному прототипу: клиент, документ и номер, сумма и оплата, способ получения и дата, сведения о рейсе и исполнении расположены отдельными последовательными блоками. Причина проверки склада показана одним сообщением. Процессы сохранены отдельным блоком, добавлен явный переход «Заказ →». Убраны повторяющиеся заголовки статусов над карточками в разделённых ветках. Используются действующие токены и темы Маяка. Настроенные поля карточек, перетаскивание и существующие переходы сохранены; обычные стадии не изменены.",
+ "date": "2026-12-18T11:09:30.588Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and call-player UI tests passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment card UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "qwyWPPKAJTaULbzvOulH7vofXkCkBpXh+GPmWtimdxKv0Mk6yGbSiY10CsXsMLwpvF74yA4+nRWhimjtcyMUBQ=="
+ "sig": "c08gWFDsB+TM4P163arj9eIFuU7EdK8+pBWPpjKkcMxldv4CuKJqQyq2OJzCHEyyVAXp/8pFcrNL/d8ri2ExAA=="
 }
