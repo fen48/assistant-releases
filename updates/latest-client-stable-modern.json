@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.326",
- "file": "assistant-client-2.5.326-legacy.asb",
- "sha256": "e5c7a8ba13d2e9128bd2ea7a34b468111581227c0d1f1112d9c82f40cc1f6478",
- "size": 1630407,
+ "version": "2.5.327",
+ "file": "assistant-client-2.5.327-legacy.asb",
+ "sha256": "75bfeee00d5f40060bf6835094628929cf5914a13492520ca2e180ddba0ec49a",
+ "size": 1630116,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "В доставках вкладка «Без рейса» расположена первой и выбрана по умолчанию; далее идут «Все» и «Проверить». При возврате из карточки выбранный фильтр сохраняется. Список рейсов приведён к оформлению доставок: общие отступы, номер и дата сверху, машина второй строкой, водитель и статус снизу.\n\nДля своей доставки добавлено поле «Город» с тем же выбором, что в условиях работы клиента. Если город заказа не указан, подставляется город клиента. Изменение города в заказе не перезаписывает условия клиента. Город сохраняется, отображается в карточке отгрузки, используется в логистике и передаётся в комментарий 1С.",
- "date": "2026-12-18T12:46:54.618Z",
+ "notes": "Исправлено ложное предупреждение «Нужно уточнить: способ отгрузки» в логистике. Способ получения и транспортная компания теперь берутся в первую очередь из доставки конкретного заказа, а не только из условий клиента. Условия клиента используются, если способ в заказе не указан. Старый тип «Доставка» распознаётся как своя доставка. Убрана устаревшая подсказка о редактировании способа только в карточке клиента.",
+ "date": "2026-12-18T12:53:49.206Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, trip row spacing/theme/open tests and 201 delivery/logistics/order regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks and 253 delivery/logistics/shipping regression checks passed on Windows, including order-method precedence and legacy delivery mapping. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "RcfSmNkIVX35etIAsRWItCbWQKP5f0M3l9Hz7lU/3Ur+udY1/JLeb5D59ysK1UkBf/c6Vc1dN7u1OcWK064tAw=="
+ "sig": "qTydKi7sz6c4x+jLSsAHi1WRATX0Vx3cS63YfIabHJikKH8tcEVuyr95MViUgS4eimvUcOi5ep+r9laKs3PNBA=="
 }
