@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.321",
- "file": "assistant-server-2.5.321-legacy.asb",
- "sha256": "ffd93fe8028e0d85042b0ac6886d8df11162a08d4ffde280dc1ae4ac40ccb083",
- "size": 2624670,
+ "version": "2.5.322",
+ "file": "assistant-server-2.5.322-legacy.asb",
+ "sha256": "af3afa9a2e12c02600660cc233bd2d28095b1846068a85ceb11f99f17f6a980c",
+ "size": 2624669,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлено оформление карточек отгрузки: старые стили доски больше не добавляют лишние внешние отступы и промежутки. Блок процессов использует токены Маяка, без стандартной рамки кнопки, с выровненными статусами и корректными цветами. Метки 1С и отгрузочного документа перенесены в строку документа и не сжимают имя клиента. Исправлены переносы длинных статусов на узких карточках. Проверено на ширине 280 px в светлой и тёмной темах.",
- "date": "2026-12-18T11:43:33.678Z",
+ "notes": "Убран лишний вертикальный зазор между шапкой стадии «Отгрузка» и подстатусами «Самовывоз / Доставка». Название, переход «Открыть» и сумма расположены в одной строке; уменьшены высота шапки и нижний отступ. Пустые ветки и границы не изменены.",
+ "date": "2026-12-18T11:50:22.321Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and shipment computed-style checks at 280 px in light/dark themes passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment header spacing UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "IZoQ5Yf62kQPbpEFCksfpwhLdvnmiHcTgQwYcfEht3IJ1z7BfCrG/d5zy0JSwyQbqlq8v3MBpe0GJxs5U71bBQ=="
+ "sig": "HbgIIPjnXT5sj/3nF8hK+XwriO3GXwBjGcfAvMGSRR6Awtzy7wHajzx+I8ITwx7oVLTig5A+v7rxhvvFuzLWCA=="
 }
