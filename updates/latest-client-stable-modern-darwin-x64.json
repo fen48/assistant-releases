@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.322",
- "file": "assistant-client-2.5.322-legacy.asb",
- "sha256": "c7eee9df5430bbd92b974c81cac5e6c31e34ee59bd84865e61223cf0dd730f0d",
- "size": 1627470,
+ "version": "2.5.323",
+ "file": "assistant-client-2.5.323-legacy.asb",
+ "sha256": "437f9d8a6a52728aa7db62e19d830ef268ee32a1b744c78b45dfac34e32dfc52",
+ "size": 1627425,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Убран лишний вертикальный зазор между шапкой стадии «Отгрузка» и подстатусами «Самовывоз / Доставка». Название, переход «Открыть» и сумма расположены в одной строке; уменьшены высота шапки и нижний отступ. Пустые ветки и границы не изменены.",
- "date": "2026-12-18T11:50:02.126Z",
+ "notes": "Убраны цветные линии по верхней границе блока «Отгрузка» в воронке заказов и колонок общего экрана отгрузки, включая «Требует проверки». Остальное оформление и цветовые обозначения других стадий не изменены.",
+ "date": "2026-12-18T11:56:45.495Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and shipment header spacing UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment top-border computed-style checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "UgXIwl78lCXFhx7d7EIsg9yzEzK27hcmXh4xELDeExKUloNctYTBnPTRy1+P9cdYPjNIzP54ldKNXBtS2FD5BQ=="
+ "sig": "TPjekxbrMtlFQpeU1CK9NgVxPJaAknl3nWkP7RbFYDWqB7DAsUC7ojWOw/GndHqudSKfFpgTouYMeuf8kMHTBQ=="
 }
