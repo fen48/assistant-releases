@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.329",
- "file": "assistant-server-2.5.329-legacy.asb",
- "sha256": "3eb1c08317f9a645934404c71024c01b6cf9e597330d6413d077c9d4a64e7302",
- "size": 2624766,
+ "version": "2.5.330",
+ "file": "assistant-server-2.5.330-legacy.asb",
+ "sha256": "8c94c7af81a4fb747016aa03da6160c070c2e3621aebf37b8f0cc13b1d53bd25",
+ "size": 2624765,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлена блокировка ручного переноса заказа по колонкам Маяка при ожидающей команде изменения состояния в 1С. Переход из «Выставлено предложение» в «Отгрузку» и другие локальные переходы больше не требуют завершения обмена с 1С. Состояние 1С не подменяется, проверки требований стадии, полей доставки и согласований сохранены. Ожидание команды 1С также не мешает подтверждению локального согласования, если заказ и запрос не изменились.",
- "date": "2026-12-18T13:27:15.905Z",
+ "notes": "Исправлен перенос заказа из обычной стадии во внутренние блоки «Самовывоз» и «Доставка» стадии «Отгрузка». После выбора способа получения теперь выполняется и перенос стадии Маяка. Если подходящий способ уже выбран, перенос выполняется сразу с сохранением штатных проверок требований и согласований. Перемещение между ветками внутри отгрузки меняет только способ получения, не меняя стадию. Ожидание обмена с 1С для локального переноса не требуется.",
+ "date": "2026-12-18T13:39:19.835Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and 348 funnel/delivery/gate regression checks passed on Windows, including local shipment-stage movement while a 1C state command is pending. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, Electron drag-and-drop regression into the shipment delivery branch and 348 funnel/delivery/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "BnvQiTSd36v37zSgi1YAvh/fKFjJ3kGm+02KfgtPY21ipYv0IMT6KngIsf9uZ53aaL+63Q8jTTg2lHgcebKnBg=="
+ "sig": "1zXhvBMQRx5/SaVT1NklBqSLoaEaYLEZWZ/RiPtQsdDDHbYeTwSXNw9V2sKx6T/ewZnbKvw3F2zOVFrgZAjoDg=="
 }
