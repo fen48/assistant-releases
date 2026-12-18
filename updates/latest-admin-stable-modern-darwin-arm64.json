@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.320",
- "file": "assistant-admin-2.5.320-legacy.asb",
- "sha256": "6e9f5d573f4488c8566a59dc6e1a876dcafda34226654d9d846a76a63ac101c5",
- "size": 844622,
+ "version": "2.5.321",
+ "file": "assistant-admin-2.5.321-legacy.asb",
+ "sha256": "0574336b94b501348e72843dda93e13d9b5455a35abfb31c580767e8f4ccd2bf",
+ "size": 844863,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Карточки отгрузки приведены к согласованному прототипу: клиент, документ и номер, сумма и оплата, способ получения и дата, сведения о рейсе и исполнении расположены отдельными последовательными блоками. Причина проверки склада показана одним сообщением. Процессы сохранены отдельным блоком, добавлен явный переход «Заказ →». Убраны повторяющиеся заголовки статусов над карточками в разделённых ветках. Используются действующие токены и темы Маяка. Настроенные поля карточек, перетаскивание и существующие переходы сохранены; обычные стадии не изменены.",
- "date": "2026-12-18T11:09:24.678Z",
+ "notes": "Исправлено оформление карточек отгрузки: старые стили доски больше не добавляют лишние внешние отступы и промежутки. Блок процессов использует токены Маяка, без стандартной рамки кнопки, с выровненными статусами и корректными цветами. Метки 1С и отгрузочного документа перенесены в строку документа и не сжимают имя клиента. Исправлены переносы длинных статусов на узких карточках. Проверено на ширине 280 px в светлой и тёмной темах.",
+ "date": "2026-12-18T11:43:27.674Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and shipment card UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment computed-style checks at 280 px in light/dark themes passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "x9Gtj2sLVrdmNJcJC63K92T+q3i9Q8AWDOjsj0u75Cwh/wyCrAxaa3m0gOpY5xnc5BzMk+WKDcMlu9+jRFa6BA=="
+ "sig": "/wv1H5My3SCaa6Xp4Oe78qoU7QK+Gz2q+C69h7l0xaCL4eI78sl3JyGP9VNwFHeCssobWaspm3NlUbN9AL4FDA=="
 }

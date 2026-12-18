@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.320",
- "file": "assistant-client-2.5.320-legacy.asb",
- "sha256": "1b21fb60304baa17540f0fce4fe03ea4e577aa01d724fe717cee15b270607e58",
- "size": 1627164,
+ "version": "2.5.321",
+ "file": "assistant-client-2.5.321-legacy.asb",
+ "sha256": "f247358b78d5ffad636fcc90ab01ac5048dc30f93372fbd5b93ed360f2ed325c",
+ "size": 1627435,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карточки отгрузки приведены к согласованному прототипу: клиент, документ и номер, сумма и оплата, способ получения и дата, сведения о рейсе и исполнении расположены отдельными последовательными блоками. Причина проверки склада показана одним сообщением. Процессы сохранены отдельным блоком, добавлен явный переход «Заказ →». Убраны повторяющиеся заголовки статусов над карточками в разделённых ветках. Используются действующие токены и темы Маяка. Настроенные поля карточек, перетаскивание и существующие переходы сохранены; обычные стадии не изменены.",
- "date": "2026-12-18T11:09:10.784Z",
+ "notes": "Исправлено оформление карточек отгрузки: старые стили доски больше не добавляют лишние внешние отступы и промежутки. Блок процессов использует токены Маяка, без стандартной рамки кнопки, с выровненными статусами и корректными цветами. Метки 1С и отгрузочного документа перенесены в строку документа и не сжимают имя клиента. Исправлены переносы длинных статусов на узких карточках. Проверено на ширине 280 px в светлой и тёмной темах.",
+ "date": "2026-12-18T11:43:13.694Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and shipment card UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment computed-style checks at 280 px in light/dark themes passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "Zqd8HIWgpsLe+5D36QAOxpX+pM7Z9D6Mc8uOMRw51QhfhA0fJb4FkE1a5Ec290SkkZ9VkK69Ohj3DzLqGnJ4Bg=="
+ "sig": "4kVyuRx4PLbjQ/S7Doc+1Q0pW8XkccyZU70/Y8C+H/eqioQr1re6VFwCRTqW5wepjECnOi8hp6nxzn/dH8NyBA=="
 }

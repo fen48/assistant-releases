@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.320",
- "file": "assistant-server-2.5.320-legacy.asb",
- "sha256": "82e8fae83122d0c9b5eb3f92c3304d7f20cd60a6f11c79797c52d24b624782b2",
- "size": 2624669,
+ "version": "2.5.321",
+ "file": "assistant-server-2.5.321-legacy.asb",
+ "sha256": "ffd93fe8028e0d85042b0ac6886d8df11162a08d4ffde280dc1ae4ac40ccb083",
+ "size": 2624670,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карточки отгрузки приведены к согласованному прототипу: клиент, документ и номер, сумма и оплата, способ получения и дата, сведения о рейсе и исполнении расположены отдельными последовательными блоками. Причина проверки склада показана одним сообщением. Процессы сохранены отдельным блоком, добавлен явный переход «Заказ →». Убраны повторяющиеся заголовки статусов над карточками в разделённых ветках. Используются действующие токены и темы Маяка. Настроенные поля карточек, перетаскивание и существующие переходы сохранены; обычные стадии не изменены.",
- "date": "2026-12-18T11:09:30.588Z",
+ "notes": "Исправлено оформление карточек отгрузки: старые стили доски больше не добавляют лишние внешние отступы и промежутки. Блок процессов использует токены Маяка, без стандартной рамки кнопки, с выровненными статусами и корректными цветами. Метки 1С и отгрузочного документа перенесены в строку документа и не сжимают имя клиента. Исправлены переносы длинных статусов на узких карточках. Проверено на ширине 280 px в светлой и тёмной темах.",
+ "date": "2026-12-18T11:43:33.678Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and shipment card UI checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and shipment computed-style checks at 280 px in light/dark themes passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "jOu3bpSdBXy2fu01CgdBy0LI1R2Leh+7ueqqPOngerXQxg/V5QSQaD+n2Mmtc8ScLPg/7YRSB6ut8GChW3eoCQ=="
+ "sig": "RWmOL4DhSgcSEh1sFsZcGNrzF8l9wJIqnTxRcJoV8QN0TNdM5Eg4Zlm/q9xpN8We5BfIXFuhhRe04oS1qxWoCQ=="
 }
