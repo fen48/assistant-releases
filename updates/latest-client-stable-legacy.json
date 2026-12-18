@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.315",
- "file": "assistant-client-2.5.315-legacy.asb",
- "sha256": "64df412c2c5da44180a005df2c5f8678751452b596da6463ca6641400aa1f478",
- "size": 1610543,
+ "version": "2.5.316",
+ "file": "assistant-client-2.5.316-legacy.asb",
+ "sha256": "03381f14fcdb9e82d181c45ced83be3304af4ae0675eb52b7235b76c1fb54812",
+ "size": 1620105,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Добавлена передача информационного статуса сборки расходной в 1С (расширение 1.34.0): «Не начата», «На сборке», «Собрано». Готовность определяется по всем неотменённым складским заданиям расходной. Документ не создаётся повторно и не перепроводится, экран склада не изменён. Серверные тесты пройдены; отображение и обмен проверяются пользователем в тестовой базе после установки.",
- "date": "2026-12-17T18:48:32.591Z",
+ "notes": "В «Заказах» появилась общая доска «Отгрузка» с поиском, готовностью склада и назначением рейса. В настройках воронки можно добавить штатную стадию «Отгрузка» с ветками «Самовывоз» и «Доставка». Способ получения выбирается в карточке заказа. Для новой стадии доступны три условия успеха: после получения, по данным 1С или вручную. Существующие стадии сохраняют свои настройки.",
+ "date": "2026-12-18T09:39:11.045Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 validation required by publisher; physical Windows 7/Server 2012 hosts unavailable. User will validate shipment pick status in test 1C database after publication."
+  "waived": "Electron 22 package checks and shipment UI tests on Windows; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "bUQPJSdhimo9SVRRS3l6ysIrnVX867agdSLcJxwfD3pjIgG05GncL1XWTH2UeLdj9B5sAetmZSI2t4UqLtI4Dw=="
+ "sig": "KJ+khq5hyLMiJQSOmjY14cXzx72Fs+s9HPOM06GsuCezSaLgwk3LvnmnZ9logos0L0rPVRVg94vRjY7JevhoCQ=="
 }
