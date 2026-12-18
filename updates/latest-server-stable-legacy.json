@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.316",
- "file": "assistant-server-2.5.316-legacy.asb",
- "sha256": "cc3b1dafb4447deeba897f4a0c38a0e3d1559c6796568b52054a989b0d6afa51",
- "size": 2614330,
+ "version": "2.5.317",
+ "file": "assistant-server-2.5.317-legacy.asb",
+ "sha256": "e63850fb1192b41819a3032d4cb8a542b1bc7ea41b5620556dfdaacc338bb11f",
+ "size": 2614769,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В «Заказах» появилась общая доска «Отгрузка» с поиском, готовностью склада и назначением рейса. В настройках воронки можно добавить штатную стадию «Отгрузка» с ветками «Самовывоз» и «Доставка». Способ получения выбирается в карточке заказа. Для новой стадии доступны три условия успеха: после получения, по данным 1С или вручную. Существующие стадии сохраняют свои настройки.",
- "date": "2026-12-18T09:39:33.373Z",
+ "notes": "При ручном переносе заказа на штатную стадию «Отгрузка» требуется выбрать тип доставки, если он ещё не указан. Используются существующие типы: «Самовывоз», «Своя доставка», «Транспортная компания», и поля штатного блока доставки. Своя доставка и ТК отображаются в ветке «Доставка» с сохранением выбранного типа в заказе. Отмена выбора оставляет заказ на прежней стадии. Условия работы клиента не изменяются.",
+ "date": "2026-12-18T09:50:20.760Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package checks and shipment UI tests on Windows; physical Windows 7 and Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package checks and delivery-selection UI tests on Windows; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "E5VAbRPnp2jP+NUv1cbbHpJ/FO1dp3ZcvYuOOdwxE74mOG0SpM9iH1civN2jtWsZxVWKJfvHaxY1O7141K8/Dg=="
+ "sig": "pJdFMIA5bOT2MpnXAiXDscd3JoyZjD0A8cXDHDRRffFHRXtIbCLFHVASrHI8oC2QY5IHkYSW2L/DYyku5fOIAg=="
 }
