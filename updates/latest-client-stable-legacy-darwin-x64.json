@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.317",
- "file": "assistant-client-2.5.317-legacy.asb",
- "sha256": "7c6f7e28ec69bdca57129ceb07d588483368678c1221083d69c75479b3ea8ec7",
- "size": 1621162,
+ "version": "2.5.318",
+ "file": "assistant-client-2.5.318-legacy.asb",
+ "sha256": "575de4327635c8b7b783eb74d1e011ec8745a7dfd4d2b55ffc9946a4bbdaed95",
+ "size": 1622851,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "При ручном переносе заказа на штатную стадию «Отгрузка» требуется выбрать тип доставки, если он ещё не указан. Используются существующие типы: «Самовывоз», «Своя доставка», «Транспортная компания», и поля штатного блока доставки. Своя доставка и ТК отображаются в ветке «Доставка» с сохранением выбранного типа в заказе. Отмена выбора оставляет заказ на прежней стадии. Условия работы клиента не изменяются.",
- "date": "2026-12-18T09:50:00.612Z",
+ "notes": "Распознавание звонков: добавлен локальный GigaAM v3 e2e CTC с моделью в памяти, срочная очередь из звонка и админки, восстановление заданий после перезапуска, повторы временных ошибок и проверка доступа. Python-окружение и веса устанавливаются отдельно на сервере по инструкции server/GIGAAM.md; для работы без облака выберите «Только локально». GigaAM требует современную ОС; на старых Windows остаётся Whisper. Действующие настройки автоматически не переключаются.\n\nПоля получения заказа зависят от типа. Самовывоз: кто заберёт, телефон, номер машины, дата и время, без адреса доставки. Своя доставка: прежние поля адреса и получателя. Транспортная компания: выбор ТК и адреса терминала из справочника, дата и время, без получателя. В админке добавлен справочник «Транспортные компании» с несколькими терминалами и архивированием. Адреса ТК не записываются в адреса клиента. Выбранные сведения передаются в комментарий заказа 1С.",
+ "date": "2026-12-18T10:19:01.457Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package checks and delivery-selection UI tests on Windows; physical Windows 7 and Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, shipping forms, queue tests and CPU GigaAM speech test passed on Windows. Physical Windows 7/Server 2012 R2 unavailable; GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "awoG3qV5YcAGIpDCbtYB4C8O46BfRGBEzQ7kcP7hktoeYP8UwGFyHAKZnCfgk19/1yo2AFDDlqWnBO2gMT6GAA=="
+ "sig": "wwqEZ+gKpw/QS+n5k7n0GuKSh31r2JZnAY63Fo8WIJ+XJ6jgAU+QrYGlDjozWE+1nXDExU1gfzcoP3leZ9KPCw=="
 }
