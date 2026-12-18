@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.327",
- "file": "assistant-admin-2.5.327-legacy.asb",
- "sha256": "e4b23b680105ab497977177cc900a18ce1c122d9fa00e422461ad6cd850fb90c",
- "size": 844944,
+ "version": "2.5.328",
+ "file": "assistant-admin-2.5.328-legacy.asb",
+ "sha256": "7b0c1d31fa427adf345162a3b14a1db6b709b11eb933928c1ddc20a6bd843f59",
+ "size": 845195,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправлено ложное предупреждение «Нужно уточнить: способ отгрузки» в логистике. Способ получения и транспортная компания теперь берутся в первую очередь из доставки конкретного заказа, а не только из условий клиента. Условия клиента используются, если способ в заказе не указан. Старый тип «Доставка» распознаётся как своя доставка. Убрана устаревшая подсказка о редактировании способа только в карточке клиента.",
- "date": "2026-12-18T12:54:03.225Z",
+ "notes": "Строка рейса в карточке отгрузки стала кликабельной: рейс водителя открывается в модальном окне без перехода с доски. В окне используется существующая карточка рейса с машиной, водителем, остановками, статусами и действиями по правам пользователя. Оформление использует компоненты и токены Маяка.",
+ "date": "2026-12-18T12:59:41.794Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and 253 delivery/logistics/shipping regression checks passed on Windows, including order-method precedence and legacy delivery mapping. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, shipment trip modal opening test and 92 shipping/logistics regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "rue1Prd1SzbvQWl2DYQJ7lg4g/w+XwymXImBa/yJsX/1dpWB0EfvmV179/FcZNjMUBNL+nlHupReUSp7HlgRCA=="
+ "sig": "mispGkdNKDXjrlIa0rZhv0/xrpd0Fa/qKmI0KY2n9pujMolyVcNlZF6tlTPM13vf9pcDt5ZZgH7Kg6MT8eiJCA=="
 }
