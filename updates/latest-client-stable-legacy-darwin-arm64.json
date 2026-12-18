@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.328",
- "file": "assistant-client-2.5.328-legacy.asb",
- "sha256": "251b27bf1c025a9afaec9960352c77b5cde75b20e07cc7d90f6e835a3ca33655",
+ "version": "2.5.329",
+ "file": "assistant-client-2.5.329-legacy.asb",
+ "sha256": "be0c3e28418d826674bf952ce30194b115aca18f51e9f81806b8c3a1e4a777f8",
  "size": 1630818,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Строка рейса в карточке отгрузки стала кликабельной: рейс водителя открывается в модальном окне без перехода с доски. В окне используется существующая карточка рейса с машиной, водителем, остановками, статусами и действиями по правам пользователя. Оформление использует компоненты и токены Маяка.",
- "date": "2026-12-18T12:59:27.816Z",
+ "notes": "Исправлена блокировка ручного переноса заказа по колонкам Маяка при ожидающей команде изменения состояния в 1С. Переход из «Выставлено предложение» в «Отгрузку» и другие локальные переходы больше не требуют завершения обмена с 1С. Состояние 1С не подменяется, проверки требований стадии, полей доставки и согласований сохранены. Ожидание команды 1С также не мешает подтверждению локального согласования, если заказ и запрос не изменились.",
+ "date": "2026-12-18T13:26:55.609Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, shipment trip modal opening test and 92 shipping/logistics regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks and 348 funnel/delivery/gate regression checks passed on Windows, including local shipment-stage movement while a 1C state command is pending. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "CJ59xjbMmuJ5oHGMIAEmTSJGfI/ZxDZj2EIxdNPeul5XHLb7WApBv4g85DliP0ct1RIkogBq1lIuspJjDPQnCg=="
+ "sig": "EpS4tx17micoQV5PQIyn57iUa0MGArEJnjg0Q8Bo/kA64qypPY9HisVbx+YkmJc0lazFPZCheMBbnSlt4W70CA=="
 }

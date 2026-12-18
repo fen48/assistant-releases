@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.328",
- "file": "assistant-admin-2.5.328-legacy.asb",
- "sha256": "7b0c1d31fa427adf345162a3b14a1db6b709b11eb933928c1ddc20a6bd843f59",
+ "version": "2.5.329",
+ "file": "assistant-admin-2.5.329-legacy.asb",
+ "sha256": "fff3dc994d4e090bc6760521aa5f715d4ccc75048a67086e2c3af77bd7b82b2d",
  "size": 845195,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Строка рейса в карточке отгрузки стала кликабельной: рейс водителя открывается в модальном окне без перехода с доски. В окне используется существующая карточка рейса с машиной, водителем, остановками, статусами и действиями по правам пользователя. Оформление использует компоненты и токены Маяка.",
- "date": "2026-12-18T12:59:41.794Z",
+ "notes": "Исправлена блокировка ручного переноса заказа по колонкам Маяка при ожидающей команде изменения состояния в 1С. Переход из «Выставлено предложение» в «Отгрузку» и другие локальные переходы больше не требуют завершения обмена с 1С. Состояние 1С не подменяется, проверки требований стадии, полей доставки и согласований сохранены. Ожидание команды 1С также не мешает подтверждению локального согласования, если заказ и запрос не изменились.",
+ "date": "2026-12-18T13:27:09.644Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, shipment trip modal opening test and 92 shipping/logistics regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks and 348 funnel/delivery/gate regression checks passed on Windows, including local shipment-stage movement while a 1C state command is pending. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "mispGkdNKDXjrlIa0rZhv0/xrpd0Fa/qKmI0KY2n9pujMolyVcNlZF6tlTPM13vf9pcDt5ZZgH7Kg6MT8eiJCA=="
+ "sig": "E8C/1BiMLcXILYJInMjmbdV504lC9ZgASPI28y/cqj7j1lg00roAIYe6rDrJtVy5heMOCyLpWMCxeEhz6c6VAA=="
 }
