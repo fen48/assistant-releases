@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.325",
- "file": "assistant-client-2.5.325-legacy.asb",
- "sha256": "bff397596c8373d967195ae9bd5e273bc0401a466540ae0fcc50e72b55076567",
- "size": 1629724,
+ "version": "2.5.326",
+ "file": "assistant-client-2.5.326-legacy.asb",
+ "sha256": "e5c7a8ba13d2e9128bd2ea7a34b468111581227c0d1f1112d9c82f40cc1f6478",
+ "size": 1630407,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Добавлен перенос карточки между ветками «Самовывоз» и «Доставка» внутри стадии отгрузки. При перетаскивании открывается существующая модалка способа получения: для доставки доступны своя доставка или транспортная компания с соответствующими полями, для самовывоза — сведения о получении. После сохранения заказ меняет ветку без смены стадии; отмена оставляет заказ без изменений.",
- "date": "2026-12-18T12:26:30.935Z",
+ "notes": "В доставках вкладка «Без рейса» расположена первой и выбрана по умолчанию; далее идут «Все» и «Проверить». При возврате из карточки выбранный фильтр сохраняется. Список рейсов приведён к оформлению доставок: общие отступы, номер и дата сверху, машина второй строкой, водитель и статус снизу.\n\nДля своей доставки добавлено поле «Город» с тем же выбором, что в условиях работы клиента. Если город заказа не указан, подставляется город клиента. Изменение города в заказе не перезаписывает условия клиента. Город сохраняется, отображается в карточке отгрузки, используется в логистике и передаётся в комментарий 1С.",
+ "date": "2026-12-18T12:46:54.618Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, shipment branch drag/drop modal test and 304 delivery/logistics/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, trip row spacing/theme/open tests and 201 delivery/logistics/order regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "XSL9p2i236ZJciORDHagRT5OQ3UH+GJEHCDcIwSQf0sK5HPiViyJz3zAYFnkqzIFbx2qJWPtgCC25jRI6zf+DQ=="
+ "sig": "fTcVeGxZVzjlEAiV4LJ5/FJLo6bgvIUzZeRwh3v1gXBM2UvQEdEjxrt1CXpi4IqVCevgo5eaDfJpjU+DjGMVAw=="
 }

@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.325",
- "file": "assistant-server-2.5.325-legacy.asb",
- "sha256": "ad68cfbfe0c783e862ec64450c7e2ab88b95e70d61b6f0b74cff701f514502c2",
- "size": 2624669,
+ "version": "2.5.326",
+ "file": "assistant-server-2.5.326-legacy.asb",
+ "sha256": "02800268322857f285cc56179aa7ddf13da8ceb04c36877267b9568021e082a9",
+ "size": 2624723,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Добавлен перенос карточки между ветками «Самовывоз» и «Доставка» внутри стадии отгрузки. При перетаскивании открывается существующая модалка способа получения: для доставки доступны своя доставка или транспортная компания с соответствующими полями, для самовывоза — сведения о получении. После сохранения заказ меняет ветку без смены стадии; отмена оставляет заказ без изменений.",
- "date": "2026-12-18T12:26:51.174Z",
+ "notes": "В доставках вкладка «Без рейса» расположена первой и выбрана по умолчанию; далее идут «Все» и «Проверить». При возврате из карточки выбранный фильтр сохраняется. Список рейсов приведён к оформлению доставок: общие отступы, номер и дата сверху, машина второй строкой, водитель и статус снизу.\n\nДля своей доставки добавлено поле «Город» с тем же выбором, что в условиях работы клиента. Если город заказа не указан, подставляется город клиента. Изменение города в заказе не перезаписывает условия клиента. Город сохраняется, отображается в карточке отгрузки, используется в логистике и передаётся в комментарий 1С.",
+ "date": "2026-12-18T12:47:14.757Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, shipment branch drag/drop modal test and 304 delivery/logistics/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, trip row spacing/theme/open tests and 201 delivery/logistics/order regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "G+ASvU/8TYnCtce4MBBr8HMQEkum5jCSfgFcrPrN4ftyvgp4Ut4nxMqt7LTkpLuCZm4NdvKML/5a2T7cceH0Aw=="
+ "sig": "+nBDiNqp9x1kkLiLJFMbhPDOlCHhSGPwbo/6CzNtsdXuUKmaSrQ0kCKY57AzKVV2xLVtv+efIDhuzTJu3d1LCw=="
 }
