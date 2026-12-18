@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.324",
- "file": "assistant-server-2.5.324-legacy.asb",
- "sha256": "6e3fb0699b4c5d4d26f8767be5e9b174370968e1a1387720a32827bbec0d27df",
+ "version": "2.5.325",
+ "file": "assistant-server-2.5.325-legacy.asb",
+ "sha256": "ad68cfbfe0c783e862ec64450c7e2ab88b95e70d61b6f0b74cff701f514502c2",
  "size": 2624669,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "После формирования коммерческого предложения в заказе и через чат показывается подтверждение «Отправить в чат?». Можно выбрать связанный чат клиента и отправить КП PDF-файлом либо отказаться от отправки. Для уже сформированного КП доступна кнопка «Отправить в чат». PDF создаётся локально в приложении; отправка выполняется только после подтверждения. При отсутствии связанного чата показывается объяснение, при ошибке можно повторить отправку.",
- "date": "2026-12-18T12:16:47.205Z",
+ "notes": "Добавлен перенос карточки между ветками «Самовывоз» и «Доставка» внутри стадии отгрузки. При перетаскивании открывается существующая модалка способа получения: для доставки доступны своя доставка или транспортная компания с соответствующими полями, для самовывоза — сведения о получении. После сохранения заказ меняет ветку без смены стадии; отмена оставляет заказ без изменений.",
+ "date": "2026-12-18T12:26:51.174Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, KP confirmation/send UI tests for order/chat and actual PDF generation passed on Windows. Existing docmade 1C transition test failure reproduced against published 2.5.323 server. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, shipment branch drag/drop modal test and 304 delivery/logistics/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "7TWkPGZTb4GKtjFyODElifHFAVCtqtdOiQbWJAUy1tgQxFZtgnNx+ifNZavp0qrVooHljrxkc7rHOTj26oXHAQ=="
+ "sig": "G+ASvU/8TYnCtce4MBBr8HMQEkum5jCSfgFcrPrN4ftyvgp4Ut4nxMqt7LTkpLuCZm4NdvKML/5a2T7cceH0Aw=="
 }

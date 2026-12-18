@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.324",
- "file": "assistant-admin-2.5.324-legacy.asb",
- "sha256": "368dff01e79fd84eb1967f9db67cfaa22b203bd0f7f3537246509d5078831573",
+ "version": "2.5.325",
+ "file": "assistant-admin-2.5.325-legacy.asb",
+ "sha256": "61d304367946f60d03a5a921f510276651d9f3d896547e039552ccd19ebb8f07",
  "size": 844944,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "После формирования коммерческого предложения в заказе и через чат показывается подтверждение «Отправить в чат?». Можно выбрать связанный чат клиента и отправить КП PDF-файлом либо отказаться от отправки. Для уже сформированного КП доступна кнопка «Отправить в чат». PDF создаётся локально в приложении; отправка выполняется только после подтверждения. При отсутствии связанного чата показывается объяснение, при ошибке можно повторить отправку.",
- "date": "2026-12-18T12:16:41.153Z",
+ "notes": "Добавлен перенос карточки между ветками «Самовывоз» и «Доставка» внутри стадии отгрузки. При перетаскивании открывается существующая модалка способа получения: для доставки доступны своя доставка или транспортная компания с соответствующими полями, для самовывоза — сведения о получении. После сохранения заказ меняет ветку без смены стадии; отмена оставляет заказ без изменений.",
+ "date": "2026-12-18T12:26:45.012Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, KP confirmation/send UI tests for order/chat and actual PDF generation passed on Windows. Existing docmade 1C transition test failure reproduced against published 2.5.323 server. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, shipment branch drag/drop modal test and 304 delivery/logistics/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "hhI+DwY3fnU+cYYfFXnJw6a2TxYU2R61yErHWdk7wRVogKsYSpZJcWQU3LjwPimtpLE1GhLgJjVeULT3qG8bAQ=="
+ "sig": "OOZezlQ9n0JUR+/wSSeeuJQLTthQve+veTDbXkRsj9D3i5hhEW4l/9FNfqMMWhCpOiwCFF2hMIriIQW4hWYvAg=="
 }

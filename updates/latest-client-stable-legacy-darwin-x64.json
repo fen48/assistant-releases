@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.324",
- "file": "assistant-client-2.5.324-legacy.asb",
- "sha256": "6041a75dba566c9e9b78a1c403045005bd2b38acc0a2a415ed6db06056266c92",
- "size": 1629249,
+ "version": "2.5.325",
+ "file": "assistant-client-2.5.325-legacy.asb",
+ "sha256": "bff397596c8373d967195ae9bd5e273bc0401a466540ae0fcc50e72b55076567",
+ "size": 1629724,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "После формирования коммерческого предложения в заказе и через чат показывается подтверждение «Отправить в чат?». Можно выбрать связанный чат клиента и отправить КП PDF-файлом либо отказаться от отправки. Для уже сформированного КП доступна кнопка «Отправить в чат». PDF создаётся локально в приложении; отправка выполняется только после подтверждения. При отсутствии связанного чата показывается объяснение, при ошибке можно повторить отправку.",
- "date": "2026-12-18T12:16:26.955Z",
+ "notes": "Добавлен перенос карточки между ветками «Самовывоз» и «Доставка» внутри стадии отгрузки. При перетаскивании открывается существующая модалка способа получения: для доставки доступны своя доставка или транспортная компания с соответствующими полями, для самовывоза — сведения о получении. После сохранения заказ меняет ветку без смены стадии; отмена оставляет заказ без изменений.",
+ "date": "2026-12-18T12:26:30.935Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, KP confirmation/send UI tests for order/chat and actual PDF generation passed on Windows. Existing docmade 1C transition test failure reproduced against published 2.5.323 server. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package/UI checks, shipment branch drag/drop modal test and 304 delivery/logistics/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "Hih7Q6Rthge/cdYoOYNobW9OkLm4AOO/SzBbqCMxV01oTmp7Epi8CB3y5h99rxDeFQDnfJ6kKGZNtyA6WuR9AQ=="
+ "sig": "NOUon5nJCa4FW5zX3G+xz4/1NiKtirAQkNlQ7yRDBd5PBe5KwmDPiukWL9QCMBWgcOHWEAyTGvJdoYyUGEdLDg=="
 }
