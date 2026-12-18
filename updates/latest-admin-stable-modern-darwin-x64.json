@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.318",
- "file": "assistant-admin-2.5.318-legacy.asb",
- "sha256": "b226f898dfbd997af7ba379189e1a250c232ffa76d75ebedea23e43c2f22e896",
- "size": 843208,
+ "version": "2.5.319",
+ "file": "assistant-admin-2.5.319-legacy.asb",
+ "sha256": "68b61cb0ce7d49f81113ec7afbdb336439dcf120a0c738c8dcd603f30493eebb",
+ "size": 843678,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Распознавание звонков: добавлен локальный GigaAM v3 e2e CTC с моделью в памяти, срочная очередь из звонка и админки, восстановление заданий после перезапуска, повторы временных ошибок и проверка доступа. Python-окружение и веса устанавливаются отдельно на сервере по инструкции server/GIGAAM.md; для работы без облака выберите «Только локально». GigaAM требует современную ОС; на старых Windows остаётся Whisper. Действующие настройки автоматически не переключаются.\n\nПоля получения заказа зависят от типа. Самовывоз: кто заберёт, телефон, номер машины, дата и время, без адреса доставки. Своя доставка: прежние поля адреса и получателя. Транспортная компания: выбор ТК и адреса терминала из справочника, дата и время, без получателя. В админке добавлен справочник «Транспортные компании» с несколькими терминалами и архивированием. Адреса ТК не записываются в адреса клиента. Выбранные сведения передаются в комментарий заказа 1С.",
- "date": "2026-12-18T10:19:15.282Z",
+ "notes": "Записи звонков оформлены как голосовые сообщения Telegram: круглая кнопка воспроизведения и паузы, волна с перемоткой, длительность и размер записи. Кнопка →A справа открывает готовую расшифровку под плеером или запрашивает срочное распознавание. Добавлены сообщения об ошибках воспроизведения и управление перемоткой с клавиатуры.\n\nЕсли запись звонка ещё не загружена с АТС, показывается её статус и кнопка «Получить запись». Повторная загрузка проверяет права доступа к чату. Прослушивание и распознавание доступны после получения аудиозаписи от АТС.",
+ "date": "2026-12-18T10:34:19.965Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, shipping forms, queue tests and CPU GigaAM speech test passed on Windows. Physical Windows 7/Server 2012 R2 unavailable; GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks and call-player UI tests passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
  },
  "v": 2,
- "sig": "a7FMbHA1VyWdLChRkYmhN8wvtyrpYDr7KcW4omJcvvXhq4TmLbZErSI+Jx2bmRFIyTKtkKSKfCTFJHQrPc5oBw=="
+ "sig": "jwOQpkSt4KzsC+NFwy0dy+4lHM4Yteb7sv1qX8Rde1Z3Ig5a/+YQJOj83nsXThgaItCw/1AOKTFkYwCgoT11Cw=="
 }
