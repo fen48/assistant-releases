@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.323",
- "file": "assistant-client-2.5.323-legacy.asb",
- "sha256": "437f9d8a6a52728aa7db62e19d830ef268ee32a1b744c78b45dfac34e32dfc52",
- "size": 1627425,
+ "version": "2.5.324",
+ "file": "assistant-client-2.5.324-legacy.asb",
+ "sha256": "6041a75dba566c9e9b78a1c403045005bd2b38acc0a2a415ed6db06056266c92",
+ "size": 1629249,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Убраны цветные линии по верхней границе блока «Отгрузка» в воронке заказов и колонок общего экрана отгрузки, включая «Требует проверки». Остальное оформление и цветовые обозначения других стадий не изменены.",
- "date": "2026-12-18T11:56:45.495Z",
+ "notes": "После формирования коммерческого предложения в заказе и через чат показывается подтверждение «Отправить в чат?». Можно выбрать связанный чат клиента и отправить КП PDF-файлом либо отказаться от отправки. Для уже сформированного КП доступна кнопка «Отправить в чат». PDF создаётся локально в приложении; отправка выполняется только после подтверждения. При отсутствии связанного чата показывается объяснение, при ошибке можно повторить отправку.",
+ "date": "2026-12-18T12:16:26.955Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks and shipment top-border computed-style checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable. GigaAM requires a modern Python-compatible server OS."
+  "waived": "Electron 22 package/UI checks, KP confirmation/send UI tests for order/chat and actual PDF generation passed on Windows. Existing docmade 1C transition test failure reproduced against published 2.5.323 server. Physical Windows 7/Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "Tq6RnSrx9rKBsr0ypL+NnSNKJqj8niho2+EXqldNnhkannekbd8vLkq44XyuYX6EJF88ezgAQAffH0MubmqmCA=="
+ "sig": "I9J866JKfcxuSGaPzBHAidP5Qk2uqoUNZEOH1HrD3e622L5WxSfunpQwxE5Du1/Pu1PtpvWois/t4gK+zsdADQ=="
 }
