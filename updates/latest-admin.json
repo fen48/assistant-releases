@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.335",
- "file": "assistant-admin-2.5.335-legacy.asb",
- "sha256": "eb806a3ab811f21efd4e91aca0182627337dd305ead1bc7cb46130ee16abf5c6",
+ "version": "2.5.336",
+ "file": "assistant-admin-2.5.336-legacy.asb",
+ "sha256": "20598c32cc5e4e0a1e32c07d6505000fa8857e45cc40015817c7c4eda1afcabd",
  "size": 846518,
  "minRuntime": "22.3.27",
- "notes": "В чатах правая кнопка на сообщении открывает меню действий, как в Telegram. Список действий при наведении больше не появляется.",
- "date": "2026-12-20T14:50:46.744Z",
- "sig": "bE4fG/psJFScDckCNofiIGuIIxiH6rwtlfrAlnuyqgf0CMcYMoK8+x9e4S2+qMVHcu56w5TCGD4JW8lm48haBw=="
+ "notes": "Дата доставки видна при создании заказа, в подборе и в карточке. Без даты заказ нельзя создать и провести. Дату можно изменить; пустую оставить нельзя.",
+ "date": "2026-12-20T17:04:10.455Z",
+ "sig": "cXEDqKRlaGPemfG3jCZPwfJENb78ngfFrz5O7mtCy3xnzofR+vApT5EsiUmQbHKFLOFhtC1yl401XmaXaVhJCg=="
 }

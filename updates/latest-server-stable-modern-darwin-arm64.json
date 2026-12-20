@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.335",
- "file": "assistant-server-2.5.335-legacy.asb",
- "sha256": "344ef85733896e576485b44bc0ee1cfe7d911bfb41b08902bce8a780ae6c3fb7",
- "size": 2639532,
+ "version": "2.5.336",
+ "file": "assistant-server-2.5.336-legacy.asb",
+ "sha256": "efd64a40237a17d2e789a42c6100aca2e7e62b78d33a156fae4ace1593ff2e07",
+ "size": 2639804,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В чатах правая кнопка на сообщении открывает меню действий, как в Telegram. Список действий при наведении больше не появляется.",
- "date": "2026-12-20T14:50:52.431Z",
+ "notes": "Дата доставки видна при создании заказа, в подборе и в карточке. Без даты заказ нельзя создать и провести. Дату можно изменить; пустую оставить нельзя.",
+ "date": "2026-12-20T17:04:16.636Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "ajYLhCpr7gXzJbkOELeNW9rIbghpYsKporfgokoPEJI2Jq+NZWeskY7LdDd5J9a5LTRKti7ZSa3A5KftjQ9+Cg=="
+ "sig": "irmOVpzIdwzZVLmhfIDz2qHZtJwYYDULtEbs2QnB8ppxPJT4+Gzc/fdeVOJWLwBsw+FTxH/Hry7w1cnj3mH8DQ=="
 }
