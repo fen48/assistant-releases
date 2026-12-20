@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.334",
- "file": "assistant-admin-2.5.334-legacy.asb",
- "sha256": "69356fb3781da5c92476be69652980416e53d1e422aadae79fa85b45fc6eaeaa",
- "size": 845941,
+ "version": "2.5.335",
+ "file": "assistant-admin-2.5.335-legacy.asb",
+ "sha256": "eb806a3ab811f21efd4e91aca0182627337dd305ead1bc7cb46130ee16abf5c6",
+ "size": 846518,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исходящее из Маяка больше не появляется вторым пузырём после догонки истории Telegram или MAX. Повторная отправка того же текста оставляет одно исходящее.",
- "date": "2026-12-20T14:21:28.522Z",
+ "notes": "В чатах правая кнопка на сообщении открывает меню действий, как в Telegram. Список действий при наведении больше не появляется.",
+ "date": "2026-12-20T14:49:56.442Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "UpcS6Dj2Q+5chO/QcxYQ2j5QE830/kqMVlmTZfAKzLOk4V07cwqcTdasbZsVOeR3KaC4cGYgAi4lB0HplhnhCw=="
+ "sig": "SmxjtTDdDwqZLBD1NYA6Uii4UlHATc+N9APPHEg42XD8dheZ3971n1okyzBbSQIQtyDH1U7Dq39HzLd0ow/UDg=="
 }
