@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.337",
- "file": "assistant-admin-2.5.337-legacy.asb",
- "sha256": "e9a08301dcc01d7a38a8d24349d92b566c01988e73a6f2207e6dc15c55baa3ad",
- "size": 846701,
+ "version": "2.5.338",
+ "file": "assistant-admin-2.5.338-legacy.asb",
+ "sha256": "13cad1a0048e8ada7d7004b0422d2a0ad4ba38c9cefeaa1d92186d0fdbb7c756",
+ "size": 846699,
  "minRuntime": "22.3.27",
- "notes": "Строка «Дата доставки / отгрузки» стоит в панели «В заказе» и в карточке заказа. Дата обязательна, её можно изменить; пустую оставить нельзя.",
- "date": "2026-12-20T17:37:37.159Z",
- "sig": "mppgdvVUaq4uOSwjsnoL996XgMAivekP4egJeAqA0R4bBcx70Npz0KOTDFP6tGiIOSVzMXXbJvVLZF62Z9NtBQ=="
+ "notes": "Заказ из чата, если собеседник ещё не контакт, сначала открывает карточку «Новый контакт». После сохранения открывается заказ. Если контакт уже есть, заказ открывается сразу.",
+ "date": "2026-12-20T18:19:34.434Z",
+ "sig": "i7blkPk/BPTf7mKrStAssKi7hzmVQkU9cCnSfwYAs8B4dVkuivMWY7EDu0kGeRe4g9XTDHyhanqA44qf8kV7CQ=="
 }
