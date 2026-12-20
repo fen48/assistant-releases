@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.32.6",
- "file": "assistant-onec-1.32.6.asb",
- "sha256": "ec2a56bb78c501273a0f3c43da832eb70b8ae4676cb94c1e49358a98a02188b4",
- "size": 157432,
+ "version": "1.34.3",
+ "file": "assistant-onec-1.34.3.asb",
+ "sha256": "614d6c341887c3042f65df8de7bced54c0ede865d22f351c58f21280cc3320c4",
+ "size": 165782,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Расписание обмена: период сверки заказов 1С→Маяк в минутах (дефолт 10); каталог — минуты вместо 5 сек; poll 5/20 с паузой в фоне; базовый регламент — heartbeat команд и настроек, заявки Маяк→1С забираются по окну выгрузки с сервера.",
- "date": "2026-12-16T15:36:15.959Z",
+ "notes": "Фоновый лёгкий опрос печати и быстрый опрос Маяка ждут заданную паузу вызовом платформы ВызватьПаузу, без пустого цикла. После паузы обмен выполняется как раньше. Быстрый опрос по-прежнему планируется после ответа с периодом опроса.",
+ "date": "2026-12-20T12:57:44.932Z",
  "v": 2,
- "sig": "z6QUhK7W8NL3oHmuNg2aCVJXRjAHmr7pwA/xj6JgdOdqvAkX86qG7zBwtVVxYtlbVvPpUEO1SxP8/2nZY8U6CQ=="
+ "sig": "pxjBP5+lPxWkGeaZ2EQyRss2b8nxoAyzAVHyxteFwsS7pBuR9kBqmY94ihl5lt6mYxW2BvIPjS97cj65mUHLDA=="
 }
