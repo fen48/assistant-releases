@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.330",
- "file": "assistant-server-2.5.330-legacy.asb",
- "sha256": "8c94c7af81a4fb747016aa03da6160c070c2e3621aebf37b8f0cc13b1d53bd25",
- "size": 2624765,
+ "version": "2.5.331",
+ "file": "assistant-server-2.5.331-legacy.asb",
+ "sha256": "ecfd2037f22cf4b7d682b6d456cbf63fb919ea6107aa89f26b4e840479beaf0b",
+ "size": 2625157,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлен перенос заказа из обычной стадии во внутренние блоки «Самовывоз» и «Доставка» стадии «Отгрузка». После выбора способа получения теперь выполняется и перенос стадии Маяка. Если подходящий способ уже выбран, перенос выполняется сразу с сохранением штатных проверок требований и согласований. Перемещение между ветками внутри отгрузки меняет только способ получения, не меняя стадию. Ожидание обмена с 1С для локального переноса не требуется.",
- "date": "2026-12-18T13:39:19.835Z",
+ "notes": "Исправлен повтор одной и той же ошибки процессов заказа: текст на карточке сохраняется, а одинаковая строка в журнале сервера больше не пишется каждые 30 секунд. Журнал обмена 1С по-прежнему хранит 124 часа, но очистка старых файлов больше не выполняется на каждой записи. Повтор одной и той же ошибки облачной синхронизации пишется один раз, после успешной синхронизации снова появляется отметка об успехе. Команда чтения строк и печати по HTTP помечается отправленной на время запроса и возвращается в очередь при ошибке. Опрос каталога больше не запускает отдельную выгрузку остатков; полный обмен 1С по-прежнему запрашивает остатки. В карточке ошибки заказа сохраняется подробное описание. Список чатов, доска отгрузки и опрос консоли администратора обновляются реже без смены данных заказа.",
+ "date": "2026-12-20T10:12:16.644Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package/UI checks, Electron drag-and-drop regression into the shipment delivery branch and 348 funnel/delivery/gate regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable."
+  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "1zXhvBMQRx5/SaVT1NklBqSLoaEaYLEZWZ/RiPtQsdDDHbYeTwSXNw9V2sKx6T/ewZnbKvw3F2zOVFrgZAjoDg=="
+ "sig": "lUMjxsDZTMtGhX/wj30VtVzz+FyCEcIt4Ged4r2W7HA8rAX9mSjgXYZQEG6UMsCt/Ysdw450oGkvB5V20E6gCQ=="
 }
