@@ -1,19 +1,16 @@
 {
  "product": "client",
- "version": "2.5.337",
- "file": "assistant-client-2.5.337-legacy.asb",
- "sha256": "657ef36cf04ffb7b671ac5bea42cf2f2cd48ed8a1f812389b4d32170ae6e2586",
- "size": 1634617,
+ "version": "2.5.338",
+ "file": "assistant-client-2.5.338-legacy.asb",
+ "sha256": "fe459705f2bd6a47785bd896d67fcdb2c17144787c20128a5d52fad6ccd8c9dc",
+ "size": 1635385,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Строка «Дата доставки / отгрузки» стоит в панели «В заказе» и в карточке заказа. Дата обязательна, её можно изменить; пустую оставить нельзя.",
- "date": "2026-12-20T17:36:08.168Z",
+ "notes": "Заказ из чата, если собеседник ещё не контакт, сначала открывает карточку «Новый контакт». После сохранения открывается заказ. Если контакт уже есть, заказ открывается сразу.",
+ "date": "2026-12-20T18:18:28.655Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
- },
  "v": 2,
- "sig": "BmTjUMHKJeTf3evwLpeQkghOD2B3c4XXY2Ef8cU+Pv0KxgD6MqlQi+seU24FJYlMxGpWThAiqpg8mhaQ+bSvAw=="
+ "sig": "CSvW2SFF8Rt7ZKD5WJ/Pm4sVr1QyXTpUzspF0PRv5rLDNaRTH3McyfavnFBFFh7FW27wN15Gni24Lz22caHJCA=="
 }
