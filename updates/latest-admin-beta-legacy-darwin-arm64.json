@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.290",
- "file": "assistant-admin-2.5.290-legacy.asb",
- "sha256": "1016a61fbad400419e3a4a45382fec11eae6139f94c7e4b9c0a37740f1bb2329",
- "size": 831529,
+ "version": "2.5.334",
+ "file": "assistant-admin-2.5.334-legacy.asb",
+ "sha256": "69356fb3781da5c92476be69652980416e53d1e422aadae79fa85b45fc6eaeaa",
+ "size": 845941,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Обмен с 1С: заявки Маяк→1С только по кнопке выгрузки, пакеты ~20 с пока очередь; сверка 1С→Маяк — период в минутах в расширении (по умолчанию 10); команды с heartbeat/poll пока pending; срочные print/reserve/lines — poll 5 / HTTP; справочник печатных форм кэшируется до часа; договоры — кнопка и раз в сутки.",
- "date": "2026-12-16T15:35:06.313Z",
+ "notes": "Исходящее из Маяка больше не появляется вторым пузырём после догонки истории Telegram или MAX. Повторная отправка того же текста оставляет одно исходящее.",
+ "date": "2026-12-20T14:21:28.522Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2"
+  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "R5te6Da/qpIl6Ykf2FbCUP2MMhKmnMV3vZABhMyLeAcqOIrvCOuWKIeRDlWLAu3K0JG/LXt3CCaHMR6IWei1Ag=="
+ "sig": "UpcS6Dj2Q+5chO/QcxYQ2j5QE830/kqMVlmTZfAKzLOk4V07cwqcTdasbZsVOeR3KaC4cGYgAi4lB0HplhnhCw=="
 }
