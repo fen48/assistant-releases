@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.333",
- "file": "assistant-client-2.5.333-legacy.asb",
- "sha256": "d9fee6e56854ce555333aa6f38d088c6e8bd47c13269fab79748df96819e59bb",
- "size": 1631491,
+ "version": "2.5.334",
+ "file": "assistant-client-2.5.334-legacy.asb",
+ "sha256": "5bf2e1c15179ad2b8d47a523c3b0ac382355b5a4d39a45083bf2405d37c72b86",
+ "size": 1631623,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "MAX открывает WebSocket на api.oneme.ru. Сохранённый вход восстанавливается без QR.",
- "date": "2026-12-20T13:27:55.844Z",
+ "notes": "Исходящее из Маяка больше не появляется вторым пузырём после догонки истории Telegram или MAX. Повторная отправка того же текста оставляет одно исходящее.",
+ "date": "2026-12-20T14:22:03.359Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "yrj/b4utXU/x5K1p40/hQBJJSX8HIzrLIgJXTW32vs0MQE6Tv1MEaqXVAyhLSb86EogaL0kUVTVLvUavBFnWBA=="
+ "sig": "aPzJoDhdpBm9b2pS+0oEozsY2ghgp87MmGEywDB1sbkqRR+wGByWSO5+kbPRmkhOLzZbMKqVyDHl9RU5pk/ACQ=="
 }
