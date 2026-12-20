@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.334",
- "file": "assistant-admin-2.5.334-legacy.asb",
- "sha256": "69356fb3781da5c92476be69652980416e53d1e422aadae79fa85b45fc6eaeaa",
- "size": 845941,
+ "version": "2.5.335",
+ "file": "assistant-admin-2.5.335-legacy.asb",
+ "sha256": "eb806a3ab811f21efd4e91aca0182627337dd305ead1bc7cb46130ee16abf5c6",
+ "size": 846518,
  "minRuntime": "22.3.27",
- "notes": "Исходящее из Маяка больше не появляется вторым пузырём после догонки истории Telegram или MAX. Повторная отправка того же текста оставляет одно исходящее.",
- "date": "2026-12-20T14:22:17.153Z",
- "sig": "UM+Xk5lGEJrrH6ysMUhEv40eR0BnLI9HhXkLYDPLlQx7bJ9FzWbukLPdPa16Lwvox1Bpfr5VCicyzPBrGzPEAg=="
+ "notes": "В чатах правая кнопка на сообщении открывает меню действий, как в Telegram. Список действий при наведении больше не появляется.",
+ "date": "2026-12-20T14:50:46.744Z",
+ "sig": "bE4fG/psJFScDckCNofiIGuIIxiH6rwtlfrAlnuyqgf0CMcYMoK8+x9e4S2+qMVHcu56w5TCGD4JW8lm48haBw=="
 }
