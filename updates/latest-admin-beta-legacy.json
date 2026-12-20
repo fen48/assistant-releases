@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.336",
- "file": "assistant-admin-2.5.336-legacy.asb",
- "sha256": "20598c32cc5e4e0a1e32c07d6505000fa8857e45cc40015817c7c4eda1afcabd",
- "size": 846518,
+ "version": "2.5.337",
+ "file": "assistant-admin-2.5.337-legacy.asb",
+ "sha256": "e9a08301dcc01d7a38a8d24349d92b566c01988e73a6f2207e6dc15c55baa3ad",
+ "size": 846701,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Дата доставки видна при создании заказа, в подборе и в карточке. Без даты заказ нельзя создать и провести. Дату можно изменить; пустую оставить нельзя.",
- "date": "2026-12-20T17:03:13.054Z",
+ "notes": "Строка «Дата доставки / отгрузки» стоит в панели «В заказе» и в карточке заказа. Дата обязательна, её можно изменить; пустую оставить нельзя.",
+ "date": "2026-12-20T17:36:22.239Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "u2cBqsJaqcWGvQNDASwXW31eY1ntTDYzoKhnO3VnmFLO8eu6d874Smm+FD82j0wWv+zXJdWC+t6TUP2wsz2hBw=="
+ "sig": "DXWAKE03DLn3VjHzEyM2JOilyFWtnNSSeYYO4HiurbJiiGSkZdvamx9Y+Ln7wvKr1dYAwmGhENJRY+fdYOUNAQ=="
 }

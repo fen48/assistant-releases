@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.336",
- "file": "assistant-server-2.5.336-legacy.asb",
- "sha256": "efd64a40237a17d2e789a42c6100aca2e7e62b78d33a156fae4ace1593ff2e07",
+ "version": "2.5.337",
+ "file": "assistant-server-2.5.337-legacy.asb",
+ "sha256": "c76991290d4ddeb3c46d1b0d40952da03f5b9455b984652ebefcdbf301653ca4",
  "size": 2639804,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Дата доставки видна при создании заказа, в подборе и в карточке. Без даты заказ нельзя создать и провести. Дату можно изменить; пустую оставить нельзя.",
- "date": "2026-12-20T17:03:20.566Z",
+ "notes": "Строка «Дата доставки / отгрузки» стоит в панели «В заказе» и в карточке заказа. Дата обязательна, её можно изменить; пустую оставить нельзя.",
+ "date": "2026-12-20T17:36:30.061Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "OgmGZns+RVwRt1ZBcWggDp9jNCBQTeDWy1aiIO/hyz6+McFJiAQ+ylWj72tXEZ5uzEffn+ni4wBQNWv6/T5DDA=="
+ "sig": "s/Ze+BSUCeEGcR25CEQsp+LNqrd3JbpS4c/Sy7O88FiEvWmRDXL7KX4ge4yehrvTDF4IGz7utI8c15E01CkyDA=="
 }
