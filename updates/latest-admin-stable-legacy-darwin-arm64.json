@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.332",
- "file": "assistant-admin-2.5.332-legacy.asb",
- "sha256": "79d83664a8edd9858d295e5b9461c1c1948ccf6015a58ec5b423554f172b6ad5",
- "size": 845954,
+ "version": "2.5.333",
+ "file": "assistant-admin-2.5.333-legacy.asb",
+ "sha256": "405fc9b7373e2eb931b5d91d104804391696b8141f6ed7f9fac7ada4fcc768e3",
+ "size": 845943,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Журнал сервера при размере от 50 МБ переносится в архив, хранятся пять архивов, текущий файл не обрезается. Отметка последнего опроса 1С пишется в отдельный файл int1c-seen.json и после перезапуска сервера остаётся доступна. Таймаут расшифровки GigaAM снимает только текущее задание и не гасит прогретую модель; следующее задание ждёт ответ на снятое или перезапуск зависшего процесса. Экран отгрузки, проигрыватель голосовых и карточка звонка вынесены из больших файлов клиента. Справочник транспортных компаний и блок GigaAM вынесены из файла консоли администратора. Экраны Воронки и Отгрузка открываются как раньше.",
- "date": "2026-12-20T12:57:28.048Z",
+ "notes": "MAX открывает WebSocket на api.oneme.ru. Сохранённый вход восстанавливается без QR.",
+ "date": "2026-12-20T13:28:09.638Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "oIYk/QokbNQBA79gP/2KQ7nQJbkvyooMAzU7ndN5hx6rOtqS8WuQdBcyCn7HWGWBoMbsJ1DlvqSDqICHU8kEAg=="
+ "sig": "9cTCVHQJCSBzDguu/n2uQGyRCLhh9Fy8P3+HZCRERiPo6y4Y7tAWOXeqbMOLJZTipClfEMSVPcqgvxxXdw4ZBA=="
 }
