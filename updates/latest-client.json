@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.373",
- "file": "assistant-client-2.5.373-legacy.asb",
- "sha256": "71fdf12b4d77906646181e14097c679117da08b579e41882dfec633b28d94a1f",
- "size": 1709387,
+ "version": "2.5.374",
+ "file": "assistant-client-2.5.374-legacy.asb",
+ "sha256": "7cfee5a3455a30d8645592b5915deee7e0a6004131fab095c7efe612e7de5db2",
+ "size": 1710212,
  "minRuntime": "22.3.27",
- "notes": "Исправление упаковки сервера: shared/print-kits копируется в пакет (как funnel-rules). Версия 2.5.372 падала при старте с Cannot find module '../shared/print-kits'.",
- "date": "2026-12-21T22:01:55.837Z",
- "sig": "259hJuSEfrWfHwT4mlKBvl6L4/JHJoosIen22d9J0sCpxt9y1UXsJdcUdha0kkiNsS11p8bEdbEOF4HLzNxfDg=="
+ "notes": "Комплекты печати: UI как в админке (тумблеры + экземпляры по формам 1С), кнопка «Формы из 1С». Из карточки заказа убрано «В офис» — очередь только из правил стадии; печать комплекта остаётся.",
+ "date": "2026-12-21T22:08:27.171Z",
+ "sig": "mZruG9Nw/eFaEt/3fqEUT5rwBmdbzu5WgRJmfcTMlROGnK8peVuwikWv6uGj3wJlM0DaqEilgysQ+5kTfX3pDA=="
 }
