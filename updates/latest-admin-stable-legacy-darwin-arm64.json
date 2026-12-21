@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.360",
- "file": "assistant-admin-2.5.360-legacy.asb",
- "sha256": "6f80824e0efac2ee188a42f74bece618736d121d615fbc31d6c9e3db2cae6c04",
+ "version": "2.5.361",
+ "file": "assistant-admin-2.5.361-legacy.asb",
+ "sha256": "46da9ae0e46e54e5481de8b2cc921bc40cff0ab6c8e2c33824239cfaac886394",
  "size": 848114,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: на стадии «Отгрузка» карточка не показывает строку «Логистика» — способ уже виден по колонкам «Самовывоз» и «Доставка». Переключатель «Логистика» в «Статусы на карточке» скрывает строку и у заказов, которые уже шли по процессу.",
- "date": "2026-12-21T12:34:29.843Z",
+ "notes": "Воронки: карточка заказа держит высоту с первого кадра. Статусы, лимит и доставка больше не дорисовываются после открытия раздела.",
+ "date": "2026-12-21T13:04:25.372Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "zAfUBus7dpAdhD1WkJtzkOiJn1jlDhCkamI049hxs2xnCXOyBibFB1rZMvk83pN1f3OC0Q0m+hqdcEukAVKADw=="
+ "sig": "AtPbU741ahNv/ha84O74Qq06Qd4qHKXqywPZZO2ndyMPnFhVNqQ8cP8BZ47xKY8pRjRQGpW0uZegNVaxuow/DQ=="
 }

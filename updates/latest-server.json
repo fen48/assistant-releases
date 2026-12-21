@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.360",
- "file": "assistant-server-2.5.360-legacy.asb",
- "sha256": "7156f65c6578968c8c0b10565314319a3c603924aff404d7c9786bfecdef0c2a",
+ "version": "2.5.361",
+ "file": "assistant-server-2.5.361-legacy.asb",
+ "sha256": "6c5c7c7f27704fe5ab24ee9ac48efcaa1ec6136f4098a94e194725c0c0ecfb26",
  "size": 2645188,
  "minRuntime": "22.3.27",
- "notes": "Воронки: на стадии «Отгрузка» карточка не показывает строку «Логистика» — способ уже виден по колонкам «Самовывоз» и «Доставка». Переключатель «Логистика» в «Статусы на карточке» скрывает строку и у заказов, которые уже шли по процессу.",
- "date": "2026-12-21T12:34:35.628Z",
- "sig": "YMHqWm5YF6rGrgzA0387YZ3ElIRhSGQk0x+UkpH6Qk+ZXBmnjhlYOzDYEM0VSqs0zo1L08zhSK+KdZjVnQIIBg=="
+ "notes": "Воронки: карточка заказа держит высоту с первого кадра. Статусы, лимит и доставка больше не дорисовываются после открытия раздела.",
+ "date": "2026-12-21T13:04:30.900Z",
+ "sig": "ZVruCMWwl/Uwd5Es70ZyWCp/lsaqmXrVpRCigE7/2e/jIfiglMlGLimXlPa44b7jrib6iLqxeVKudl+EzUbTCA=="
 }
