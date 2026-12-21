@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.369",
- "file": "assistant-client-2.5.369-legacy.asb",
- "sha256": "5ffc112aa44521f49fcad0160e8c85f9d604e71747e23c5a8964337f5753cde4",
- "size": 1691956,
+ "version": "2.5.370",
+ "file": "assistant-client-2.5.370-legacy.asb",
+ "sha256": "3343c3080368def0d0981a93763f461c18e80c326db6557099c35bbf3b2c7ff5",
+ "size": 1692704,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Позиции заказа — карточки: склад выбирается списком, «Под заказ» стоит в том же списке («у поставщика»). Резерв — отдельная зелёная строка «В резерве N шт» и «Снять». С карточки убраны кнопки «Есть», «Под заказ» и «Поставить в резерв». Выбор «Под заказ» и снятие резерва — разные команды.",
- "date": "2026-12-21T20:12:42.718Z",
+ "notes": "Позиции заказа: в квадрате склада короткий код, название склада читается целиком. На карточке снова есть «В резерв N шт»; если резерв уже стоит — строка «В резерве» и «Снять».",
+ "date": "2026-12-21T20:43:28.024Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "OGaUTNpB5qFVf3V3cTXKOFodvG56+yjQ6FtU3TQZn8cnM9s+4yjQ33gBoSFZE95V8H9wNk/5DA+msRfcApcLBw=="
+ "sig": "MSsaWAgfQ9ixepTJL+/BBZSzBhassC5H4vMfdrrLRIxxoTrbZdLaDTKTIZJpjZ8+1DGhTDLLxrfDnJjPMIYNDw=="
 }
