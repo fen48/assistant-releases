@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.352",
- "file": "assistant-admin-2.5.352-legacy.asb",
- "sha256": "40393f9bdf1f967db62c8459ffb87462dd9deb02b42f5384912660c2807521b7",
+ "version": "2.5.353",
+ "file": "assistant-admin-2.5.353-legacy.asb",
+ "sha256": "419ec4985ee3179a38986fa493c70ddf491d1f9a5afedc6240d86327026af666",
  "size": 848113,
  "minRuntime": "22.3.27",
- "notes": "Шапка чата: на узкой колонке кнопки действий уходят в меню «Ещё». На широкой колонке кнопки остаются на месте.",
- "date": "2026-12-21T10:50:26.074Z",
- "sig": "yyUdj//OdQ3QhBcXyzMXZ5mEbbRJ3aKKAhPeOo9c/9wlEzzzGGZPEdaOYwts2kwf4dgoBRYCl5Ja8kFVG5S2Aw=="
+ "notes": "Список чатов: значок канала снят с аватара. Непрочитанные сообщения и звонки — справа от превью.",
+ "date": "2026-12-21T10:59:20.605Z",
+ "sig": "oM60MioerSBMSqT2EV5/V6hKz736XOa7f2tWsoYwBrpR3a+xk6ug7UrlCP78OJ8f0kYHTkF5aYXZrOCbaQ3uBQ=="
 }
