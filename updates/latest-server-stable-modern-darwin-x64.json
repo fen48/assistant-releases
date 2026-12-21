@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.357",
- "file": "assistant-server-2.5.357-legacy.asb",
- "sha256": "ec54c845489efa6719d1bec1dc0b184347e5ca2081d557b6c0f01ece6e9b853d",
+ "version": "2.5.358",
+ "file": "assistant-server-2.5.358-legacy.asb",
+ "sha256": "d2785d1653a7a6f1f79e43a42a22e9530abd55a5a430be2e139499ba20aa04e8",
  "size": 2644773,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Воронки: на карточке заказа нет кнопки «Открыть заказ» и фиолетовой рамки выбора. Над полоской зелёный остаток, подписи лимита мельче в одну строку. Полоска прежняя. Доска без изменений.",
- "date": "2026-12-21T11:42:52.001Z",
+ "notes": "Воронки: карточка заказа в стадии отгрузки снова как согласованная карточка. Номер отдельно от меток 1С. Доставка — свой блок над лимитом. Без «Заказ →». Полоска лимита прежняя. Доска без изменений.",
+ "date": "2026-12-21T11:56:48.532Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "SfG0jIvltJptT0+GIK9X5LUexagXw2sFOMNuQAimwaiO+qPS0YqRNbNdCnXUK3NGYTAOCea4SU7eaGeRA0VhCA=="
+ "sig": "tGg4GPUEfjcb0lpJyiZ2yWBkxDL5ivBR4bXdZiisxlLDT4QJPx1/krT6yob8KjxsXu10m8iy0MTuEnYkn4toCQ=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.357",
- "file": "assistant-client-2.5.357-legacy.asb",
- "sha256": "36b222e07f44f1fa4bbe12cbb09b3c2a3bbb253144126be02a00bd90348d75df",
- "size": 1671176,
+ "version": "2.5.358",
+ "file": "assistant-client-2.5.358-legacy.asb",
+ "sha256": "d8797dec84c796426de40fea90dc3649ce6cfa75068b65baeebebf53cd680e03",
+ "size": 1671794,
  "minRuntime": "22.3.27",
- "notes": "Воронки: на карточке заказа нет кнопки «Открыть заказ» и фиолетовой рамки выбора. Над полоской зелёный остаток, подписи лимита мельче в одну строку. Полоска прежняя. Доска без изменений.",
- "date": "2026-12-21T11:42:32.944Z",
- "sig": "IenBnhQVujNZRaMm8FR/AVaecpsUWuYWqpAuJUfCbKtFTFLYBQLCEFlURROOXd5SiIfPTV7ImaeAajD1XfXEAA=="
+ "notes": "Воронки: карточка заказа в стадии отгрузки снова как согласованная карточка. Номер отдельно от меток 1С. Доставка — свой блок над лимитом. Без «Заказ →». Полоска лимита прежняя. Доска без изменений.",
+ "date": "2026-12-21T11:56:29.747Z",
+ "sig": "jdin5QFsJiNMa0NYbzNamxqC7+DTfXw/w2oK8bzlj38KsVRx6bUe6RUjc7/k2/hRXCUiLXdLsve11whSjyDnBw=="
 }
