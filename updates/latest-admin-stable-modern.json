@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.364",
- "file": "assistant-admin-2.5.364-legacy.asb",
- "sha256": "e29ef8285925e244c63b9eb4214a1278b140cdc171aa9b06bd79880d5e12f339",
- "size": 848114,
+ "version": "2.5.365",
+ "file": "assistant-admin-2.5.365-legacy.asb",
+ "sha256": "e18fabb08677e0fd44294f75106cb668aae7c954b69d2da1994de6a3c20e81f7",
+ "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Отгрузка: после сохранения самовывоза или доставки первый перенос в «Отгрузку» продолжается и не открывает пустой диалог повторно.",
- "date": "2026-12-21T13:50:23.393Z",
+ "notes": "Воронки: с карточки заказа снята плашка сверки совпадений; если после последнего блока ничего нет, линия и пустое место внизу не рисуются.",
+ "date": "2026-12-21T14:09:01.468Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "r1Cq062auetQTX4+3tP13QvawUGEnOdl2qQTjboPh+oPG6YUAUtJmawjIZ79iqS5iYUEKStftq/pWKDIHEBOBg=="
+ "sig": "XsQCK+dRxow3GbMoUECpgD8pVUeI6XENgSJUaZK2H8f1vhBdkhsNt+NypmkiiowLJyiktouEmZCAt4HrNK9xCA=="
 }
