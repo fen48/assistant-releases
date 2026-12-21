@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.366",
- "file": "assistant-client-2.5.366-legacy.asb",
- "sha256": "4ce338bbe33274e4bf93aea7177fd07b2e55795c58c481c99232f67a739e0b88",
- "size": 1678470,
+ "version": "2.5.367",
+ "file": "assistant-client-2.5.367-legacy.asb",
+ "sha256": "d1d6fb0754a12811ed8556bbc6a88201ed5e29b08a7e73054e98c48472b5acf4",
+ "size": 1680735,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Закупки: из 1С читаются заказы поставщику и приходные накладные. Карточки «Товар под заказ» сами не закрываются.",
- "date": "2026-12-21T15:23:03.811Z",
+ "notes": "Чаты: лента долистывается до последнего сообщения. Высокие карточки больше не оставляют пустой зазор и не обрезают хвост.",
+ "date": "2026-12-21T16:37:56.156Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "c9B2fDJbr/sk7aSediYO4Iq2/323xS7kanZMbCiqGPk2AocQbByplUWd8bc9SS9BEFDcbRhSZMjfvZBSDyE3DQ=="
+ "sig": "kVnI0r/Qc7YBTIIY+3VEEkUKX2+lR2OuglluHOb92bCwhNm5Pj0R+42NgONGAdtbTjz9/xw1ptcvgS2OIcEzBQ=="
 }
