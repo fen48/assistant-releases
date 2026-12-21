@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.351",
- "file": "assistant-client-2.5.351-legacy.asb",
- "sha256": "ccbb8b6e36b96256373cd090db4e8f0fd2ab83238d0cd4055418270a3e098696",
- "size": 1664193,
+ "version": "2.5.352",
+ "file": "assistant-client-2.5.352-legacy.asb",
+ "sha256": "302932eee8d1192de2a74584cef9538e3ae329cc5d06e01cdb8fd7287ad130ad",
+ "size": 1666451,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Левая панель чатов: поиск, папки и строки по новому макету. Данные списка прежние.",
- "date": "2026-12-21T10:36:43.530Z",
+ "notes": "Шапка чата: на узкой колонке кнопки действий уходят в меню «Ещё». На широкой колонке кнопки остаются на месте.",
+ "date": "2026-12-21T10:50:12.676Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
+  "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "PIMUNPFzMAOr2riJz3XEU7WazZrBXFxofDO5bIelGfid+w3U8ZyprxW8YV99tcHjW5Dl1G6ZM9SbKDVcM120Cg=="
+ "sig": "kNGSdZ/CiUeE3/nyMaZp1XP6eGMml+q9CsBAoPhbZaTqyYkKv/BBpzJlq5vip6KlvOdvzz0A4QGshd22wnbxDw=="
 }

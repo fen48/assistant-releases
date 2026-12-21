@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.351",
- "file": "assistant-admin-2.5.351-legacy.asb",
- "sha256": "70e9db27ad099af73ede95b67d3f862021b1776ba97b95aada6ee3146feb3e7d",
+ "version": "2.5.352",
+ "file": "assistant-admin-2.5.352-legacy.asb",
+ "sha256": "40393f9bdf1f967db62c8459ffb87462dd9deb02b42f5384912660c2807521b7",
  "size": 848113,
  "minRuntime": "22.3.27",
- "notes": "Левая панель чатов: поиск, папки и строки по новому макету. Данные списка прежние.",
- "date": "2026-12-21T10:36:56.958Z",
- "sig": "p04faa+Kqp9LhqXr+LlAnUJ8huIetLDXqj7wydwRXoW4YI6cfYHo+eIwewsQL6xP0JAtbpBG4ofbqExelPVcCw=="
+ "notes": "Шапка чата: на узкой колонке кнопки действий уходят в меню «Ещё». На широкой колонке кнопки остаются на месте.",
+ "date": "2026-12-21T10:50:26.074Z",
+ "sig": "yyUdj//OdQ3QhBcXyzMXZ5mEbbRJ3aKKAhPeOo9c/9wlEzzzGGZPEdaOYwts2kwf4dgoBRYCl5Ja8kFVG5S2Aw=="
 }

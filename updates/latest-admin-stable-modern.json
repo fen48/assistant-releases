@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.351",
- "file": "assistant-admin-2.5.351-legacy.asb",
- "sha256": "70e9db27ad099af73ede95b67d3f862021b1776ba97b95aada6ee3146feb3e7d",
+ "version": "2.5.352",
+ "file": "assistant-admin-2.5.352-legacy.asb",
+ "sha256": "40393f9bdf1f967db62c8459ffb87462dd9deb02b42f5384912660c2807521b7",
  "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Левая панель чатов: поиск, папки и строки по новому макету. Данные списка прежние.",
- "date": "2026-12-21T10:36:56.958Z",
+ "notes": "Шапка чата: на узкой колонке кнопки действий уходят в меню «Ещё». На широкой колонке кнопки остаются на месте.",
+ "date": "2026-12-21T10:50:26.074Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
+  "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "iqzparThuZMPjFAeDIWj55r+hVYpM8/+kF8LELa5ZCzoCsYypsETTFIg0iS9gHG3oFuCGgE+3PuspOoAbxamDg=="
+ "sig": "G/Lo4IPts6KEma4pDBvBeWQr2PMkxUpTGMgr7CiLZ7CtmadLN5OOPBt0ISo8BEfvyKbbr+iUVANMGGWyCyIyDg=="
 }
