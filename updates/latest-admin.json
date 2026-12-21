@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.367",
- "file": "assistant-admin-2.5.367-legacy.asb",
- "sha256": "b01745ed8cd1994e06cc27c41676e3740355e523cd9851d03e7b6a392848cefc",
- "size": 849001,
+ "version": "2.5.368",
+ "file": "assistant-admin-2.5.368-legacy.asb",
+ "sha256": "023f0f1bfec347cac167092a1333c442aa52aaa033451a3be868b584404ef223",
+ "size": 848999,
  "minRuntime": "22.3.27",
- "notes": "Чаты: лента долистывается до последнего сообщения. Высокие карточки больше не оставляют пустой зазор и не обрезают хвост.",
- "date": "2026-12-21T16:38:09.575Z",
- "sig": "ky9Hi5eXqri1/mvtsdv+zDQetbHj23fxcRIa9ZVdIEncsh6T1Nek6wR158mrZNdF6FdAblL3GkHBoLdRUk6kCg=="
+ "notes": "Склад: сначала выбор Приёмка или Отгрузка. Отгрузка открывает текущую доску. Приёмка показывает заказы поставщику и приходные из 1С. Карточки «Товар под заказ» приход сам не закрывает.",
+ "date": "2026-12-21T17:29:13.399Z",
+ "sig": "0NTGMokS40KaVunrH/Xw9qQRnZXCb6MvzYYCltsIvLAs9/jh2BBeXG51lqtdzqsOZ9wr8wZvNK3wsIMakc8VCQ=="
 }
