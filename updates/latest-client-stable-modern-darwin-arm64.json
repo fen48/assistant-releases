@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.371",
- "file": "assistant-client-2.5.371-legacy.asb",
- "sha256": "e925a51de9cc0393daed902fab104b68dec479e42fd181b0df72925f67e9d819",
- "size": 1698174,
+ "version": "2.5.372",
+ "file": "assistant-client-2.5.372-legacy.asb",
+ "sha256": "3c2b3bbe47342dbc3ef882ffe5195e64b8c7b7e41c7c19bb00eb3fc387bb0c10",
+ "size": 1709387,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Позиции заказа: до отгрузки «отмечено N из M» и «Всё есть» ставят резерв. На стадии «Отгрузка» та же сводка показывает, сколько склад уже собрал. «Под заказ», «В резерв» и «В резерве» / «Снять» на карточке не менялись.",
- "date": "2026-12-21T21:05:33.145Z",
+ "notes": "Офис · печать: комплекты документов в админке, выбор комплектов на стадии воронки, вкладка «Офис» с очередью заданий и печать комплектов из карточки заказа. PDF по-прежнему через печатные формы 1С — привяжите formId в комплекте.",
+ "date": "2026-12-21T21:42:22.086Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "71WG4d1V1OWg5JvbIwhEDFjAHzSPqvdQJeUVjmBBPMRkKyNTp2/JPXn8KfUKgosAATn24KOzQ9pmNILAuaXjCw=="
+ "sig": "d4rCGR+DSVOnocBVTqf8KXwInNmRePHNeYTgMYJ8Os3L4hXnyti20km4P62CKbmbGPIXqa1PzCmsvTZyZKZOCw=="
 }
