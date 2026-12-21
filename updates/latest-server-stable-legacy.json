@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.342",
- "file": "assistant-server-2.5.342-legacy.asb",
- "sha256": "802eff536c5791c13f8ebe1dc31205cca09dba21c5ed5ddbac3174d115a9a6d3",
+ "version": "2.5.343",
+ "file": "assistant-server-2.5.343-legacy.asb",
+ "sha256": "f6f2ea82850ea8e85c5ff88a2f507ad0955c41cbd89248cda3a52a32696ca70a",
  "size": 2644423,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "На экране «Склад» список заявок квадратами. Фильтр по филиалу. На карточке клиент, номер, «Собрано N из M», полоска, склад и кладовщик. Без суммы и без статуса. Провал в заявку открывает квадраты складов сборки. Провал в склад показывает номенклатуру и плюс/минус собранного количества. Статусы «В сборке», «Собрано» и «Отгружено» видны после списка.",
- "date": "2026-12-21T08:19:06.496Z",
+ "notes": "Экран «Склад» листается. Карточки заявок стоят по 6 в ряд ровными квадратами.",
+ "date": "2026-12-21T08:30:23.834Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "sUaoXr5gryOLfMi6qAGjeGU44cuiu/fwdaXW1kRMmtvLIUYq/kwwn02m0M2bNksm6l/I99PZ5udbJjCDFGLvCg=="
+ "sig": "chVVSc9SYi3Hhpj/KZBiIE9dWsy0Il1o/8ZqfW3XrcEXpF0y884Ir3dVkrMI0Pm6fRjrv/1cqw24I57YbkhKBw=="
 }
