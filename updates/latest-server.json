@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.345",
- "file": "assistant-server-2.5.345-legacy.asb",
- "sha256": "cb019afa97de9f0b7fefcccbf9ffe95edf16a75f7548d136091085285925a498",
+ "version": "2.5.346",
+ "file": "assistant-server-2.5.346-legacy.asb",
+ "sha256": "4ca8d8eaf0395909155696e75108394842684154e25fbc647324b3b04b5ab75c",
  "size": 2644423,
  "minRuntime": "22.3.27",
- "notes": "Склад: отступ между шапкой и карточками, на фоне снова значки, как на остальных экранах. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
- "date": "2026-12-21T08:51:17.801Z",
- "sig": "a3w5yeHbwGo+g5LQinw0mtHD5vJgv2Pyb8n32QXDV4JxhcgdP42pFoyd8x5z1/Lls8/1/fwLFOQwnf+haR0hAw=="
+ "notes": "Склад: цвета статусов заявок. Ожидают — серые, в сборке — оранжевые, собрано и собрано с отклонением — зелёные, у отклонения треугольник рядом с «Собрано X из Y». Чипы фильтра: Все, Ожидают, В сборке, Собрано, Собрано с отклонением. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
+ "date": "2026-12-21T09:24:44.663Z",
+ "sig": "JDu1fSBovFfaF4TgA4B8VMblk/DxEO+QI0nzR3ASJJb0tQdBF6QEHOqzJT7nGFWECGHq4vFLDjkrb0WDEQjGBg=="
 }

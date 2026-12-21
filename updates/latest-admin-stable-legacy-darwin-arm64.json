@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.345",
- "file": "assistant-admin-2.5.345-legacy.asb",
- "sha256": "55bdbb4778fe552cdb61d77a3d4289dff3d456835dd3940d38fc66d435f852c9",
+ "version": "2.5.346",
+ "file": "assistant-admin-2.5.346-legacy.asb",
+ "sha256": "f793eb7b307186f76c3c12cea993c62458c42112265ffb96a53a1bca0e9af523",
  "size": 848113,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: отступ между шапкой и карточками, на фоне снова значки, как на остальных экранах. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
- "date": "2026-12-21T08:51:12.129Z",
+ "notes": "Склад: цвета статусов заявок. Ожидают — серые, в сборке — оранжевые, собрано и собрано с отклонением — зелёные, у отклонения треугольник рядом с «Собрано X из Y». Чипы фильтра: Все, Ожидают, В сборке, Собрано, Собрано с отклонением. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
+ "date": "2026-12-21T09:24:38.995Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "E4IQVTTDqsvGvvGzDatHv/9nnYP0u7wFwWfKebUFarRKyQMY11Tlccz1/MhXxVGgdF5GH0H4+ZTNAgGJrNImDA=="
+ "sig": "yFyMe1g6zxK3u8FYDeAxA6t4gt/bPYh3ccWfnxM0sGikT10ukBasUTtn6wVSTmGpMKCUwu26BZmXKVEGDChhDA=="
 }
