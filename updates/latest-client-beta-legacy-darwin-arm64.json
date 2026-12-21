@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.365",
- "file": "assistant-client-2.5.365-legacy.asb",
- "sha256": "1bd987e83d854670f62bdee0cc8888196b5fd6267d3d42291e857298da96d099",
+ "version": "2.5.366",
+ "file": "assistant-client-2.5.366-legacy.asb",
+ "sha256": "4ce338bbe33274e4bf93aea7177fd07b2e55795c58c481c99232f67a739e0b88",
  "size": 1678470,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: с карточки заказа снята плашка сверки совпадений; если после последнего блока ничего нет, линия и пустое место внизу не рисуются.",
- "date": "2026-12-21T14:08:48.116Z",
+ "notes": "Закупки: из 1С читаются заказы поставщику и приходные накладные. Карточки «Товар под заказ» сами не закрываются.",
+ "date": "2026-12-21T15:22:09.201Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "xtxmqARRyYHWDXfYGt0WNP1wNIaiLo1vj6WCm4PIYYSxRFd4aBMWH4JrKcvkYdMG+7UDQoDAz+j08djuTa8hCw=="
+ "sig": "LtS9Lb4gfHdx49iEBnNb3O7NI9RqcgkDZSjhUeznoHCET0D9vf+oFt7iEND+gFP2xial3/hD1eC7mfrOQQlqCw=="
 }

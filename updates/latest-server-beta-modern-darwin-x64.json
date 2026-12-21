@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.365",
- "file": "assistant-server-2.5.365-legacy.asb",
- "sha256": "9285f22c060b27c1bcadb182b2f61b52ec2f9b453b7d909f40a29980553e409c",
- "size": 2648091,
+ "version": "2.5.366",
+ "file": "assistant-server-2.5.366-legacy.asb",
+ "sha256": "ec60435c01a67b2e429432ef8a02a0a950ac0c03b9ba1c32d794ae77c0a50b2f",
+ "size": 2650682,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Воронки: с карточки заказа снята плашка сверки совпадений; если после последнего блока ничего нет, линия и пустое место внизу не рисуются.",
- "date": "2026-12-21T14:09:07.394Z",
+ "notes": "Закупки: из 1С читаются заказы поставщику и приходные накладные. Карточки «Товар под заказ» сами не закрываются.",
+ "date": "2026-12-21T15:22:28.512Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "jJXrBijfupA+FlwX+pEIbMqRgN11rnMxE9JCWNhMlYHlK3KyuJ2xXiv9zGWvIQn1ZrmjmrTAxhtsf2Cyc60ZCg=="
+ "sig": "tWeVXVgae8JmpD4EwdZSnnVoEE5+9KGiLDaNuE4yddz//dpUPQU/DpxVlzoYdHMlEgnaWqHPpVmnhwUTsap7Ag=="
 }

@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.365",
- "file": "assistant-admin-2.5.365-legacy.asb",
- "sha256": "e18fabb08677e0fd44294f75106cb668aae7c954b69d2da1994de6a3c20e81f7",
- "size": 848113,
+ "version": "2.5.366",
+ "file": "assistant-admin-2.5.366-legacy.asb",
+ "sha256": "236e3853b8ee7e73c73f0e18f8c0f0de44cb112ba642909452d906c15a1fab0c",
+ "size": 849001,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: с карточки заказа снята плашка сверки совпадений; если после последнего блока ничего нет, линия и пустое место внизу не рисуются.",
- "date": "2026-12-21T14:09:01.468Z",
+ "notes": "Закупки: из 1С читаются заказы поставщику и приходные накладные. Карточки «Товар под заказ» сами не закрываются.",
+ "date": "2026-12-21T15:22:22.644Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "wjf7FtdX10DfJVd971/WdP1HtiQmQ+cEQfBPp/RMXK7of2jkyjt/OSqMEsIKg7HxTCWkuFUC1oinrlGnten2Bg=="
+ "sig": "6913qpocHUuqMtnhsftI2p+zciLF4undlhT9k67t3Md7SDTFDF0kPZl9l5FESc3JdIVZYCDu+KSc5p8A0cSxCA=="
 }
