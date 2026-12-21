@@ -1,16 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.339",
- "file": "assistant-admin-2.5.339-legacy.asb",
- "sha256": "470f466e793c7c6810738fcb76c13bc69e86242589a1a0f8051f97c43b19de4a",
- "size": 846894,
+ "version": "2.5.340",
+ "file": "assistant-admin-2.5.340-legacy.asb",
+ "sha256": "22b536fb808556d4e4eefc2eafa055487773e1b50daec94b3478bd7a3272c1ca",
+ "size": 846917,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "На карточке заказа в строке «Договор» показывается тип расчёта. Внутри карточки — лимит договора и остаток.",
- "date": "2026-12-21T07:31:04.760Z",
+ "notes": "На карточке воронки в строке «Договор» зелёный кружок значит действующий договор, без номера и срока. Тип расчёта показан коротко. Внутри карточки лимит — одна полоска: серый весь лимит, зелёный остаток и жёлтый остаток с учётом заявки.",
+ "date": "2026-12-21T07:45:19.419Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
+ },
  "v": 2,
- "sig": "QLDJIKhge40ldpykKBJMi8BEr6HEfPoBkTv6Ro5byw1dta4Ym0SeezV9K2ecuvpxOEI95ijMEOpcW91lBc5ZDA=="
+ "sig": "yuZUH/4YpfOhLRZv3LYEQcurZX4Vy8FO+c2UDsskyL4BJQ7DNbz3+L9CIIdfq2M+/ngdI90zBaLsp/eILdgWCQ=="
 }
