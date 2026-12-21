@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.362",
- "file": "assistant-server-2.5.362-legacy.asb",
- "sha256": "5afd3482eeac652ac01334e53b086584abd1048d27dc6381ac6a44a2c85a8c85",
- "size": 2645188,
+ "version": "2.5.363",
+ "file": "assistant-server-2.5.363-legacy.asb",
+ "sha256": "ad5c840d8a1bcb3311a6ff0ef50e4a539de8b723ea03694e8609b5b30d459287",
+ "size": 2648091,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Чаты: панель отправки как в макете — ответ в один или несколько каналов клиента, выбор «Куда отправить» и «Только последний».",
- "date": "2026-12-21T13:09:42.838Z",
+ "notes": "MAX: сохранённый вход больше не сбрасывается в QR, если канал ещё поднимается или токен остался на диске.",
+ "date": "2026-12-21T13:31:21.951Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "VRB4rWavtgL9S2e21iCEhJD24GAVdam/PeS/IkaYeyG4ihZy2Pk9aRpv2bthK9vyuMVoc9rcIXj2om/aYf7jCw=="
+ "sig": "fWsGV/oPDPOgPuIGjliNUVzb9zWpIRI2Mf6mJzSyzFDnGDlp+rWNY3lToQTdQtiHIxOOLqiTkcZmAQYnE/ZuDQ=="
 }

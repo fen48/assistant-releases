@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.362",
- "file": "assistant-client-2.5.362-legacy.asb",
- "sha256": "76be2ad1374e6762661a4517bf62089bd1d27b484f116e4d0dcb4bf40f145664",
- "size": 1677521,
+ "version": "2.5.363",
+ "file": "assistant-client-2.5.363-legacy.asb",
+ "sha256": "091275b568ae4c50a4d81059dc16747dbc73a990311df50f1522db1f2e14c1ef",
+ "size": 1678249,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Чаты: панель отправки как в макете — ответ в один или несколько каналов клиента, выбор «Куда отправить» и «Только последний».",
- "date": "2026-12-21T13:09:23.659Z",
+ "notes": "MAX: сохранённый вход больше не сбрасывается в QR, если канал ещё поднимается или токен остался на диске.",
+ "date": "2026-12-21T13:31:02.759Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "AOlvJQymISQg8mpFQEFOYIYJXvmlioRjbp74iSXHcV8XazZCVz1qSiwKkfZRfw5JT2boDTigoAoDXWaPPUBBDw=="
+ "sig": "fUgYbBI9c169HAr9EcmzfVlYeSAHjI5MSL865MRcehY2/ZM5NfKLdtOoQnftITRjHAgl/ayw9W63bhhkSnD/Dw=="
 }
