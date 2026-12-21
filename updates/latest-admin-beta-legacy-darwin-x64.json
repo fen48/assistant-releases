@@ -1,21 +1,18 @@
 {
  "product": "admin",
- "version": "2.5.356",
- "file": "assistant-admin-2.5.356-legacy.asb",
- "sha256": "219bdc52364f82fca0d372e80dab554074fb829b48b71ee55074fae2f9c27bbc",
+ "version": "2.5.357",
+ "file": "assistant-admin-2.5.357-legacy.asb",
+ "sha256": "9fdb70fea15d143fe26cdddc5c92f1fffd439a2a20d232d707ae8d06b530e60a",
  "size": 848113,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: внутри карточки заказа обновлённый макет — сумма, статусы, лимит и «Открыть заказ». Полоска лимита прежняя: серый лимит, зелёный остаток, жёлтая заявка. Доска, колонки и шапка без изменений.",
- "date": "2026-12-21T11:31:02.296Z",
+ "notes": "Воронки: на карточке заказа нет кнопки «Открыть заказ» и фиолетовой рамки выбора. Над полоской зелёный остаток, подписи лимита мельче в одну строку. Полоска прежняя. Доска без изменений.",
+ "date": "2026-12-21T11:42:46.290Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "Без стенда Server 2012 R2"
- },
  "v": 2,
- "sig": "OrhkDKwdEU2kx0NeFv7ExeBsUX+2Qyv822zHIo4cp6fKVoop2Zn6DKF4ySV2QRRyuWI8wetHL+ZgNWH+GdsLCg=="
+ "sig": "kCtcdWbcwgeT43LP1u6k2iC2CUZ0s9ClJgSU12pMB2yD6yTVLIlaLBFka1FVEenN2f6gK8luzlX4MNib9IwQAg=="
 }
