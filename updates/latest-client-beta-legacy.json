@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.344",
- "file": "assistant-client-2.5.344-legacy.asb",
- "sha256": "a5f0fc5a6ee5eb87a4b2653952741724cb2f6dafcb322ff8ab3a9a88d0069741",
- "size": 1647602,
+ "version": "2.5.345",
+ "file": "assistant-client-2.5.345-legacy.asb",
+ "sha256": "23a866ec7d9b7e698d5fefca8da6c69fb96fca31aef8e4a13852316ad4b2d251",
+ "size": 1647665,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Шапка склада как у Воронок: поиск, вкладки «Мои» и «Все», фильтры по филиалу и статусу. Квадраты по 6 в ряд и прокрутка списка сохранены.",
- "date": "2026-12-21T08:38:27.944Z",
+ "notes": "Склад: отступ между шапкой и карточками, на фоне снова значки, как на остальных экранах. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
+ "date": "2026-12-21T08:50:05.885Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "4PFn4CP8VfOBs0ktDMEv5zJsVpG1cQrwHWUFAxVtaq/UBgtoFVV4cwEB6+VDc8ByOdh05sCUg6vKHpIW7h44CA=="
+ "sig": "zCM2AH/J+wjmFlbSjIigE4kwch8ldmyzho7d+HPvF32H5kkEeQEw36VqJaJUsZBE8tIM5+FMy9ljeTrNLzqZAg=="
 }
