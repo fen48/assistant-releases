@@ -1,16 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.357",
- "file": "assistant-admin-2.5.357-legacy.asb",
- "sha256": "9fdb70fea15d143fe26cdddc5c92f1fffd439a2a20d232d707ae8d06b530e60a",
- "size": 848113,
+ "version": "2.5.358",
+ "file": "assistant-admin-2.5.358-legacy.asb",
+ "sha256": "082d0e009c9e2c09b55cce355a41af17a2ae14805e1c789634cdeb1f4aa3d318",
+ "size": 848114,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронки: на карточке заказа нет кнопки «Открыть заказ» и фиолетовой рамки выбора. Над полоской зелёный остаток, подписи лимита мельче в одну строку. Полоска прежняя. Доска без изменений.",
- "date": "2026-12-21T11:42:46.290Z",
+ "notes": "Воронки: карточка заказа в стадии отгрузки снова как согласованная карточка. Номер отдельно от меток 1С. Доставка — свой блок над лимитом. Без «Заказ →». Полоска лимита прежняя. Доска без изменений.",
+ "date": "2026-12-21T11:55:46.373Z",
  "channel": "beta",
  "rollout": 100,
+ "compat": {
+  "waived": "Без стенда Server 2012 R2"
+ },
  "v": 2,
- "sig": "uxpO5uvAQUbQE1RoQ5cGI+4bGFU3ytTJI/p805Xw7u9cPolhyMX0Oty1yPEJK37aUVOTBRtAhU14KUrvVUSfBA=="
+ "sig": "8M+Mjkhw9MfJifJUkXb4ZadnyDgvGhwwclgY7fFC2s4Qt/UJhQKW14XeXPFhpoKWeqG24I4hJmFhjtqMWOuSDw=="
 }
