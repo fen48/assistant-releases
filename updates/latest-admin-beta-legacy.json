@@ -1,17 +1,17 @@
 {
  "product": "admin",
- "version": "2.5.342",
- "file": "assistant-admin-2.5.342-legacy.asb",
- "sha256": "4f4e6990532267e3f169f3cf743fc35db2520ac5622bfd820676d755c36d5034",
+ "version": "2.5.343",
+ "file": "assistant-admin-2.5.343-legacy.asb",
+ "sha256": "87b566d32f83844bd95faf416ed1f2c514f69722686d71baab93200b91e0a336",
  "size": 848113,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "На экране «Склад» список заявок квадратами. Фильтр по филиалу. На карточке клиент, номер, «Собрано N из M», полоска, склад и кладовщик. Без суммы и без статуса. Провал в заявку открывает квадраты складов сборки. Провал в склад показывает номенклатуру и плюс/минус собранного количества. Статусы «В сборке», «Собрано» и «Отгружено» видны после списка.",
- "date": "2026-12-21T08:17:53.215Z",
+ "notes": "Экран «Склад» листается. Карточки заявок стоят по 6 в ряд ровными квадратами.",
+ "date": "2026-12-21T08:29:27.061Z",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "dlrArIhQkKsA/jiCUko3bxs3B9UAa/EsGu9003un3nA1BL6c749JWB8BVkZNbtiabyPfbkfdgdpC3vEOdPIVCw=="
+ "sig": "axQ+rWsfHN870XRo1z6RrFagAM9lV+VjpOLihJIylZHIKImp6/c/2jTaz91lNW56+SvzP/nOuLl2F7d82V4LBQ=="
 }
