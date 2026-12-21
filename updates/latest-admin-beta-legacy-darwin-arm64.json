@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.363",
- "file": "assistant-admin-2.5.363-legacy.asb",
- "sha256": "1ecc857e2257608d587047ebd8e0cd641305d451916ee4203f36bd8339833358",
- "size": 848113,
+ "version": "2.5.364",
+ "file": "assistant-admin-2.5.364-legacy.asb",
+ "sha256": "e29ef8285925e244c63b9eb4214a1278b140cdc171aa9b06bd79880d5e12f339",
+ "size": 848114,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "MAX: сохранённый вход больше не сбрасывается в QR, если канал ещё поднимается или токен остался на диске.",
- "date": "2026-12-21T13:31:16.208Z",
+ "notes": "Отгрузка: после сохранения самовывоза или доставки первый перенос в «Отгрузку» продолжается и не открывает пустой диалог повторно.",
+ "date": "2026-12-21T13:50:23.393Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Gy3/ekuolm+bqT5R8LmbAeQU3oa7brY3dXkqngJ2AbFy8/ZXH9qdMvMUpebSVF2oqWSVayIGDojFzmGf9CgOCg=="
+ "sig": "YlwePIsPZu2J+0woF+eu7KYwLChZ4KauwKR0ARS7ztnpDPcVy+FtDvVSqoLq5D+lPK95zLDGDi18KpQW0GraCg=="
 }

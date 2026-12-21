@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.363",
- "file": "assistant-server-2.5.363-legacy.asb",
- "sha256": "ad5c840d8a1bcb3311a6ff0ef50e4a539de8b723ea03694e8609b5b30d459287",
+ "version": "2.5.364",
+ "file": "assistant-server-2.5.364-legacy.asb",
+ "sha256": "61ac3051639946eb289e62c62ad6b8c072042637b3bb7e9abb7c5c3567010710",
  "size": 2648091,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "MAX: сохранённый вход больше не сбрасывается в QR, если канал ещё поднимается или токен остался на диске.",
- "date": "2026-12-21T13:31:21.951Z",
+ "notes": "Отгрузка: после сохранения самовывоза или доставки первый перенос в «Отгрузку» продолжается и не открывает пустой диалог повторно.",
+ "date": "2026-12-21T13:50:29.685Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "pgwmtVkJeWcJg2tz6baZrvZUrlYM1rA/XgsKdcFYANKPzEcVJjP6negD+Hu2CV3IiQBdC0MWp1u55w+RRr22DA=="
+ "sig": "e9Kns6nOQ8XCY6I0xs64MXUQX/ThKBMDVnDfQ0qF65Yq1JFz0TLqRjrItMe2/vIXKwB7K4y9qnvfjP2BjH+MAA=="
 }
