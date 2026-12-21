@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.338",
- "file": "assistant-client-2.5.338-legacy.asb",
- "sha256": "fe459705f2bd6a47785bd896d67fcdb2c17144787c20128a5d52fad6ccd8c9dc",
- "size": 1635385,
+ "version": "2.5.339",
+ "file": "assistant-client-2.5.339-legacy.asb",
+ "sha256": "88009b3469034be7d0ad58aeb09f120e9076bbf6e555e7fc3930d736dda21e0c",
+ "size": 1638296,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Заказ из чата, если собеседник ещё не контакт, сначала открывает карточку «Новый контакт». После сохранения открывается заказ. Если контакт уже есть, заказ открывается сразу.",
- "date": "2026-12-20T18:19:20.583Z",
+ "notes": "На карточке заказа в строке «Договор» показывается тип расчёта. Внутри карточки — лимит договора и остаток.",
+ "date": "2026-12-21T07:31:41.103Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "x7lZsXcRrvhJQhjGg8FAz8BpEWS4un2Yij8EdKdDzN1rXRyufEHufnpxhCK1s9njm+IJOg7femrt8CywzRKtCQ=="
+ "sig": "ZssmgbhMcM8O7ENgSnDCaNjLj8AogatlOFZ9ezb73JXTmbkUB0q3IFOwyJClI1qUwCIZJDoQTJ5mT4BkSjwqCQ=="
 }

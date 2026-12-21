@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.338",
- "file": "assistant-admin-2.5.338-legacy.asb",
- "sha256": "13cad1a0048e8ada7d7004b0422d2a0ad4ba38c9cefeaa1d92186d0fdbb7c756",
- "size": 846699,
+ "version": "2.5.339",
+ "file": "assistant-admin-2.5.339-legacy.asb",
+ "sha256": "470f466e793c7c6810738fcb76c13bc69e86242589a1a0f8051f97c43b19de4a",
+ "size": 846894,
  "minRuntime": "22.3.27",
- "notes": "Заказ из чата, если собеседник ещё не контакт, сначала открывает карточку «Новый контакт». После сохранения открывается заказ. Если контакт уже есть, заказ открывается сразу.",
- "date": "2026-12-20T18:19:34.434Z",
- "sig": "i7blkPk/BPTf7mKrStAssKi7hzmVQkU9cCnSfwYAs8B4dVkuivMWY7EDu0kGeRe4g9XTDHyhanqA44qf8kV7CQ=="
+ "notes": "На карточке заказа в строке «Договор» показывается тип расчёта. Внутри карточки — лимит договора и остаток.",
+ "date": "2026-12-21T07:31:54.761Z",
+ "sig": "CR9A2LjKH5iqFH0fEOyjxFCMGlc2SvmGtyojKxrqFyS/IGOZNZ1GEeiTmFHz5unJn1VN1DuFpOZ0fQ1fjdk3Cw=="
 }
