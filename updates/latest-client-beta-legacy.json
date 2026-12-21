@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.364",
- "file": "assistant-client-2.5.364-legacy.asb",
- "sha256": "f343d4ae8b59f45492b804b86bb95d40c942d9f31d6efaf5ed2c4a6a829d749b",
- "size": 1678493,
+ "version": "2.5.365",
+ "file": "assistant-client-2.5.365-legacy.asb",
+ "sha256": "1bd987e83d854670f62bdee0cc8888196b5fd6267d3d42291e857298da96d099",
+ "size": 1678470,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Отгрузка: после сохранения самовывоза или доставки первый перенос в «Отгрузку» продолжается и не открывает пустой диалог повторно.",
- "date": "2026-12-21T13:50:09.675Z",
+ "notes": "Воронки: с карточки заказа снята плашка сверки совпадений; если после последнего блока ничего нет, линия и пустое место внизу не рисуются.",
+ "date": "2026-12-21T14:08:48.116Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "tYmvRuBW21FI3tvLDoRuyuM3AQ34H3IOTkGXTb0EImzhpwP0FLTCJOab4yfeAqstxf8j5KhG70lJ3115Zg2kBA=="
+ "sig": "w6DdFoiA/KSBKBGiOK5ny2ZhEfoC5GA61kLVaHjVCk/TtQfHrJL8D6a0t5hJE4uB1m3n8NX5zzfw9V+Z7CK+AQ=="
 }
