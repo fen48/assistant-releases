@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.369",
- "file": "assistant-admin-2.5.369-legacy.asb",
- "sha256": "5532265189c90eea88b43836a4a245a8b662748af1509e6ee05f7326a8075f34",
- "size": 850178,
+ "version": "2.5.370",
+ "file": "assistant-admin-2.5.370-legacy.asb",
+ "sha256": "fcf80feaa41db82511012d6d16be547af67f1109b05c39c1815f52eb551b819e",
+ "size": 850311,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Позиции заказа — карточки: склад выбирается списком, «Под заказ» стоит в том же списке («у поставщика»). Резерв — отдельная зелёная строка «В резерве N шт» и «Снять». С карточки убраны кнопки «Есть», «Под заказ» и «Поставить в резерв». Выбор «Под заказ» и снятие резерва — разные команды.",
- "date": "2026-12-21T20:12:56.202Z",
+ "notes": "Позиции заказа: в квадрате склада короткий код, название склада читается целиком. На карточке снова есть «В резерв N шт»; если резерв уже стоит — строка «В резерве» и «Снять».",
+ "date": "2026-12-21T20:42:50.828Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "OYxSkDTqK+EeckJQRE7ccsqBk4S0LY4tz5AdhivBZ+01o48/IaOF6qoMw3gbU3MNwBvwC/1Geileg/dpalqCDQ=="
+ "sig": "yh0x6aEwmaJrEJ1O2otmyAFKcfoMIz67bTdRmkQtLesyC1+zZudlECamWCkdbGkLWsptIhJuroqq2e7miAIhAQ=="
 }
