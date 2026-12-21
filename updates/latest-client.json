@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.350",
- "file": "assistant-client-2.5.350-legacy.asb",
- "sha256": "d618ecaa11700a4529b5cf35d43b207250191d09bcd79b8c8b5ae12ee1c5e056",
- "size": 1660460,
+ "version": "2.5.351",
+ "file": "assistant-client-2.5.351-legacy.asb",
+ "sha256": "ccbb8b6e36b96256373cd090db4e8f0fd2ab83238d0cd4055418270a3e098696",
+ "size": 1664193,
  "minRuntime": "22.3.27",
- "notes": "Убраны нижние служебные подписи: на доске воронок, на задачах и в закупке. Счётчики «Просрочено», «Открыто» и «Под заказ» оставлены.",
- "date": "2026-12-21T10:29:04.771Z",
- "sig": "bG2IiJPiG4m/QghBmAh/shjJGczBQBC8d0ZjLxKxtwGzz7quxaLE5Sp5eUIdlB4VkDNZ2TMXP2+VPzRa4U+aAA=="
+ "notes": "Левая панель чатов: поиск, папки и строки по новому макету. Данные списка прежние.",
+ "date": "2026-12-21T10:36:43.530Z",
+ "sig": "IqIWA4TccMExSEmPzqme1J4OY5QsTPADQTqdHUaWwOHgEO5j4aCgExwxKy4Gcl346dk+xPgBuciu9AuGX3LnCg=="
 }
