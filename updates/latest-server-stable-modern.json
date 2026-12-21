@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.370",
- "file": "assistant-server-2.5.370-legacy.asb",
- "sha256": "52a772e1a20cc161e41cb88951443cb2955dcfc321582484a48fdee4f190a20a",
- "size": 2651148,
+ "version": "2.5.371",
+ "file": "assistant-server-2.5.371-legacy.asb",
+ "sha256": "003a94cd55c8d24d0b32700fa211a79c084ce8608292aa78f0e98df060188e0c",
+ "size": 2651833,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Позиции заказа: в квадрате склада короткий код, название склада читается целиком. На карточке снова есть «В резерв N шт»; если резерв уже стоит — строка «В резерве» и «Снять».",
- "date": "2026-12-21T20:43:46.714Z",
+ "notes": "Позиции заказа: до отгрузки «отмечено N из M» и «Всё есть» ставят резерв. На стадии «Отгрузка» та же сводка показывает, сколько склад уже собрал. «Под заказ», «В резерв» и «В резерве» / «Снять» на карточке не менялись.",
+ "date": "2026-12-21T21:05:52.061Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "2MoWCuc4z6XwRkn4WFf3ZPtO1L/8dvOQqMWi7bRGo7u1c3f0D07q2MUCCuuXAHbVY3kUi6dFVxOz+6lB2Wc/Bw=="
+ "sig": "XY9+LOlwXNQMNDRzmCZqqslUepfEisQo+dPO/0jw+TAunLIKudgTep6rzNFbwUT+TEtFPiea8zT0M32SuZEmCQ=="
 }

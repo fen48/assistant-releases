@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.370",
- "file": "assistant-admin-2.5.370-legacy.asb",
- "sha256": "fcf80feaa41db82511012d6d16be547af67f1109b05c39c1815f52eb551b819e",
- "size": 850311,
+ "version": "2.5.371",
+ "file": "assistant-admin-2.5.371-legacy.asb",
+ "sha256": "3c668a19dd54fbdc19351447236f30f0815a653acf60152efbe8c3ea7e67e28a",
+ "size": 850314,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Позиции заказа: в квадрате склада короткий код, название склада читается целиком. На карточке снова есть «В резерв N шт»; если резерв уже стоит — строка «В резерве» и «Снять».",
- "date": "2026-12-21T20:43:41.264Z",
+ "notes": "Позиции заказа: до отгрузки «отмечено N из M» и «Всё есть» ставят резерв. На стадии «Отгрузка» та же сводка показывает, сколько склад уже собрал. «Под заказ», «В резерв» и «В резерве» / «Снять» на карточке не менялись.",
+ "date": "2026-12-21T21:05:46.462Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "ljvCilbeaqywZSj7+Ui4vRzaef6aP2eyNbbAYttF5cZuEBZ4ZpYc1JB/ytyEMAKuAFS0YHIl+iQxqXGIlYNIDQ=="
+ "sig": "Us+39UEtAlmeXG2ZORNoFqDicdQLeBYULL/Cee4+Bui1HVD/vd4IwYaJF1DFVaIAKYg0D7X+gS5N1muDjYJOBg=="
 }
