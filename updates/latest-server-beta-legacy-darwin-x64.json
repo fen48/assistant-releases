@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.349",
- "file": "assistant-server-2.5.349-legacy.asb",
- "sha256": "671c97ce45392a7b96dcd3e2c36beb44e190f92f8f7ba72421ee188d493c9d23",
+ "version": "2.5.350",
+ "file": "assistant-server-2.5.350-legacy.asb",
+ "sha256": "10a9ff23925eddf21b2f8ca9fd71d345412189c9d32e773a574b63f77de3b0cf",
  "size": 2644773,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: строка «Склад» на карточке следует фактической сборке. Когда по всем накладным внесён полный факт, карточка показывает «Собрана» или «Собраны», как доска склада, а не остаётся «В сборке».",
- "date": "2026-12-21T10:25:35.144Z",
+ "notes": "Убраны нижние служебные подписи: на доске воронок, на задачах и в закупке. Счётчики «Просрочено», «Открыто» и «Под заказ» оставлены.",
+ "date": "2026-12-21T10:28:31.842Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "UO2EHynUVCb23HAEQoc4G6YgitNA68uOUIpLd1VFJcUgz8R6F029YarQup0MdsJteEuGYL5CE51dS8u+wQhzCw=="
+ "sig": "egjnp3ihRsu6cK5RvlqjOO+5MYtGMt0qJEC+b+ytthgzlJeAcFXy6jrpGrim3sluI4Di7t8gNmoyBFM7u7U8Dw=="
 }
