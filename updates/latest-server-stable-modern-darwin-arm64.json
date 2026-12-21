@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.359",
- "file": "assistant-server-2.5.359-legacy.asb",
- "sha256": "fbf60459683c29aa30560b7234115dd54108f1da1baf112ab3897209d0f5d5ab",
- "size": 2644773,
+ "version": "2.5.360",
+ "file": "assistant-server-2.5.360-legacy.asb",
+ "sha256": "7156f65c6578968c8c0b10565314319a3c603924aff404d7c9786bfecdef0c2a",
+ "size": 2645188,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Воронки: на карточке доставка в две строки — способ и дата сверху, рейс и город снизу. Заголовок «Доставка» снят. Если поля нет, оно не показывается. Лимит без изменений.",
- "date": "2026-12-21T12:09:02.962Z",
+ "notes": "Воронки: на стадии «Отгрузка» карточка не показывает строку «Логистика» — способ уже виден по колонкам «Самовывоз» и «Доставка». Переключатель «Логистика» в «Статусы на карточке» скрывает строку и у заказов, которые уже шли по процессу.",
+ "date": "2026-12-21T12:34:35.628Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "RuvAb4f+fHrJNRI1c8g6mp6L0u8NYM8z7Qb3tjJb9bhOktG1IFr+9rM3UmozA3ZN/GvPvXKp/SmFDIk/TvXODQ=="
+ "sig": "U6aAjdpRChsAHhtDvQSxV9yTQXCy3bU3JYv1Vy4Lc1yof0a2h34XjnMnVEg6+e9HvvDDUYf4gsDMQveixquKCQ=="
 }
