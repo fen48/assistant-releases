@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.355",
- "file": "assistant-server-2.5.355-legacy.asb",
- "sha256": "38c5474e6cf44ecf43e51a0dc058724ed946743dc985100ab6aadf00dd9461be",
+ "version": "2.5.356",
+ "file": "assistant-server-2.5.356-legacy.asb",
+ "sha256": "09c2f39569481f4888118bf108adfb14837ed6bb83dcb8fe7190938720fccf00",
  "size": 2644773,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Переписка: с сообщений сняты «изм.» и значки MAX и других сетей. Канал показан один раз плашкой со значком, когда начался диалог.",
- "date": "2026-12-21T11:18:35.868Z",
+ "notes": "Воронки: внутри карточки заказа обновлённый макет — сумма, статусы, лимит и «Открыть заказ». Полоска лимита прежняя: серый лимит, зелёный остаток, жёлтая заявка. Доска, колонки и шапка без изменений.",
+ "date": "2026-12-21T11:31:08.073Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "w5HmPxOqd+SdnTpGoq7XG52bhPahnm1e0UJpOipnEwTB/+Iao31QvA6st80MQLwD5C6bYfPjkIwNJheTPm52AQ=="
+ "sig": "BJyLJdt7UJdzIiL3jacu2yMYigt1wbcjNkn5NfoUMLh3wWbxjEeGvmFN/+Tn51gFAWwEzHS+sjdYIv2+INs9DQ=="
 }
