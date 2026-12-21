@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.372",
- "file": "assistant-client-2.5.372-legacy.asb",
- "sha256": "3c2b3bbe47342dbc3ef882ffe5195e64b8c7b7e41c7c19bb00eb3fc387bb0c10",
+ "version": "2.5.373",
+ "file": "assistant-client-2.5.373-legacy.asb",
+ "sha256": "71fdf12b4d77906646181e14097c679117da08b579e41882dfec633b28d94a1f",
  "size": 1709387,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Офис · печать: комплекты документов в админке, выбор комплектов на стадии воронки, вкладка «Офис» с очередью заданий и печать комплектов из карточки заказа. PDF по-прежнему через печатные формы 1С — привяжите formId в комплекте.",
- "date": "2026-12-21T21:42:22.086Z",
+ "notes": "Исправление упаковки сервера: shared/print-kits копируется в пакет (как funnel-rules). Версия 2.5.372 падала при старте с Cannot find module '../shared/print-kits'.",
+ "date": "2026-12-21T22:01:55.837Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "d4rCGR+DSVOnocBVTqf8KXwInNmRePHNeYTgMYJ8Os3L4hXnyti20km4P62CKbmbGPIXqa1PzCmsvTZyZKZOCw=="
+ "sig": "RKHbQoLguCMI7qNkME7YsVfLWXSUnilOKRXU99k44SsxTHrhGNftiVa5gnn8H+c+dfDak3CF/Eqt2OJChSA3AQ=="
 }
