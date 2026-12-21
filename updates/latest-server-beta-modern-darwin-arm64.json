@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.350",
- "file": "assistant-server-2.5.350-legacy.asb",
- "sha256": "10a9ff23925eddf21b2f8ca9fd71d345412189c9d32e773a574b63f77de3b0cf",
+ "version": "2.5.351",
+ "file": "assistant-server-2.5.351-legacy.asb",
+ "sha256": "c12d3fa79546438b54e90e2f4dc5b1857b8248aaaac3788414e2489ab8929091",
  "size": 2644773,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Убраны нижние служебные подписи: на доске воронок, на задачах и в закупке. Счётчики «Просрочено», «Открыто» и «Под заказ» оставлены.",
- "date": "2026-12-21T10:28:31.842Z",
+ "notes": "Левая панель чатов: поиск, папки и строки по новому макету. Данные списка прежние.",
+ "date": "2026-12-21T10:36:02.786Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "glQvvVtvOGs8VdMHRh3Z4KhH6oyKv9Ob/4wvMwZlcFutV2qYB5FLN2SOoWeG3JQ0CLh/LD5hNJqRV+/eEPMQAw=="
+ "sig": "Rw3+nEroKy9GeBZdrE8ZIUIRWQggS1EmVyt5LeMy23aRZuG0DGMClyk9dMus2OwJLfdLwwznbCMQKUxMlGB2DQ=="
 }

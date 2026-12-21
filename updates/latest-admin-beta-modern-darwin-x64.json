@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.350",
- "file": "assistant-admin-2.5.350-legacy.asb",
- "sha256": "550aca50cde596259afc3da5cda3bbf1332413c27a31bbc434609489aeb92a3a",
- "size": 848114,
+ "version": "2.5.351",
+ "file": "assistant-admin-2.5.351-legacy.asb",
+ "sha256": "70e9db27ad099af73ede95b67d3f862021b1776ba97b95aada6ee3146feb3e7d",
+ "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Убраны нижние служебные подписи: на доске воронок, на задачах и в закупке. Счётчики «Просрочено», «Открыто» и «Под заказ» оставлены.",
- "date": "2026-12-21T10:28:25.001Z",
+ "notes": "Левая панель чатов: поиск, папки и строки по новому макету. Данные списка прежние.",
+ "date": "2026-12-21T10:35:57.141Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "oG+g4r7WsCyAJKm5sGqeQ+bMLWKf7dlOzg3a0Hr2W8ao/uaFiiUwBJKRUpRARTtI2V24oyacd2UhqcYjFXA8AQ=="
+ "sig": "PR0adqoGOVwS4YOV18kj/qkJl9oUKahqaWOYILUlLSEkGzgQtT2muHkCo1nqwAG55Hv/VPhwoOL+cNjlHi3HCw=="
 }
