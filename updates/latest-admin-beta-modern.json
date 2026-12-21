@@ -1,19 +1,16 @@
 {
  "product": "admin",
- "version": "2.5.341",
- "file": "assistant-admin-2.5.341-legacy.asb",
- "sha256": "671966a751ebd9b49bb0d9f2bde02dc164ef7d3390c3d9569d902f6c488620a7",
- "size": 847159,
+ "version": "2.5.342",
+ "file": "assistant-admin-2.5.342-legacy.asb",
+ "sha256": "4f4e6990532267e3f169f3cf743fc35db2520ac5622bfd820676d755c36d5034",
+ "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "На карточке воронки сразу после строк «Договор», «Резерв» и «Склад» одна полоска лимита: серая линия — весь лимит, зелёный — свободный остаток, жёлтый — сумма текущей заявки. Подписи: лимит, свободный остаток и заявка.",
- "date": "2026-12-21T07:55:03.835Z",
+ "notes": "На экране «Склад» список заявок квадратами. Фильтр по филиалу. На карточке клиент, номер, «Собрано N из M», полоска, склад и кладовщик. Без суммы и без статуса. Провал в заявку открывает квадраты складов сборки. Провал в склад показывает номенклатуру и плюс/минус собранного количества. Статусы «В сборке», «Собрано» и «Отгружено» видны после списка.",
+ "date": "2026-12-21T08:17:53.215Z",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
- },
  "v": 2,
- "sig": "eAuAVju7SHS7rumbi2BKE6vbIdJy4cbBEz+HOOhE7w1tl7CheN3We4IIyBo3iovlmDtao6ijCs9khgYC17PyAQ=="
+ "sig": "imARf0ltaUA8cVjb4iIcHZPUdF4Ytza6LETkvhmNPvY/cQkmle+sDm4K7yrA55qiGrAZdzsnzrISQdwb+BISAA=="
 }
