@@ -1,21 +1,18 @@
 {
  "product": "server",
- "version": "2.5.367",
- "file": "assistant-server-2.5.367-legacy.asb",
- "sha256": "cdf9e4102a1cce75b9e600dc1a7a2fab5a38d3ec33925a1d653b81fe15de087e",
- "size": 2650681,
+ "version": "2.5.368",
+ "file": "assistant-server-2.5.368-legacy.asb",
+ "sha256": "630169b8a8bd0b7d603f88e55d523c0df2b08dff1a8120c35dde1e290a0ff9e9",
+ "size": 2650934,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Чаты: лента долистывается до последнего сообщения. Высокие карточки больше не оставляют пустой зазор и не обрезают хвост.",
- "date": "2026-12-21T16:37:16.356Z",
+ "notes": "Склад: сначала выбор Приёмка или Отгрузка. Отгрузка открывает текущую доску. Приёмка показывает заказы поставщику и приходные из 1С. Карточки «Товар под заказ» приход сам не закрывает.",
+ "date": "2026-12-21T17:29:19.452Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
- "compat": {
-  "waived": "Без стенда Server 2012 R2"
- },
  "v": 2,
- "sig": "Jt2TysumijrQO3E6cDlCIOOPhxwZk16Du7IOiKWVwdbD3KUw67eqQcOa9QehPkPSv1UiwUO2lj4dES0zQng7DA=="
+ "sig": "BnqFYazvkggmbehJJ6E0vJwmn3nfrIGzXpQu9CBs8WTDlm5o8n6IbCVyn09ibHfy8wWtj1zqobNglGGYQpPTCA=="
 }
