@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.344",
- "file": "assistant-server-2.5.344-legacy.asb",
- "sha256": "e20c52b764806dfc9121a3556625ec71b908d8468a2b40d59f3ab65af7628de4",
+ "version": "2.5.345",
+ "file": "assistant-server-2.5.345-legacy.asb",
+ "sha256": "cb019afa97de9f0b7fefcccbf9ffe95edf16a75f7548d136091085285925a498",
  "size": 2644423,
  "minRuntime": "22.3.27",
- "notes": "Шапка склада как у Воронок: поиск, вкладки «Мои» и «Все», фильтры по филиалу и статусу. Квадраты по 6 в ряд и прокрутка списка сохранены.",
- "date": "2026-12-21T08:39:41.910Z",
- "sig": "LqMB1gkZuC1Kq3G5l1OGO8uH4AHWTqSoqkbXxTSv1arnNB7gYfC+/d1AHlmnfzE+vSzXiDEj03Plrprj5j0hBw=="
+ "notes": "Склад: отступ между шапкой и карточками, на фоне снова значки, как на остальных экранах. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
+ "date": "2026-12-21T08:51:17.801Z",
+ "sig": "a3w5yeHbwGo+g5LQinw0mtHD5vJgv2Pyb8n32QXDV4JxhcgdP42pFoyd8x5z1/Lls8/1/fwLFOQwnf+haR0hAw=="
 }

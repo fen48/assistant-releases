@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.344",
- "file": "assistant-admin-2.5.344-legacy.asb",
- "sha256": "77f527517a9d5eb879cd67794541744bed25fc7a94111da3b980475f7ed3c2a0",
+ "version": "2.5.345",
+ "file": "assistant-admin-2.5.345-legacy.asb",
+ "sha256": "55bdbb4778fe552cdb61d77a3d4289dff3d456835dd3940d38fc66d435f852c9",
  "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Шапка склада как у Воронок: поиск, вкладки «Мои» и «Все», фильтры по филиалу и статусу. Квадраты по 6 в ряд и прокрутка списка сохранены.",
- "date": "2026-12-21T08:39:36.120Z",
+ "notes": "Склад: отступ между шапкой и карточками, на фоне снова значки, как на остальных экранах. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
+ "date": "2026-12-21T08:51:12.129Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "/dBY3z4PVKCGUcbp/930DbqoNLl7r7F35tfwQ0X4gCI97qoyaTtCpcYktUvLpx2rRJFKWjFh2QaaK2g/stSCCA=="
+ "sig": "H1hOvObzk2HK1K1nC8vCIrdE6vcWZZBtsRKf1eC91fb3qvIBH8RYgBTNUJWMBnNm0w18+lNDhE/D0j2LMtIACg=="
 }
