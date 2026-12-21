@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.340",
- "file": "assistant-server-2.5.340-legacy.asb",
- "sha256": "ec92dcd6757b7116a1961b8f7a1825928b9d91ffa56555bd33f6aa68293a1d62",
+ "version": "2.5.341",
+ "file": "assistant-server-2.5.341-legacy.asb",
+ "sha256": "29e7ea1f4e7c5fcb3ec85b1534dc9baece2a1bbc74142439b9a56fd5acd951da",
  "size": 2641484,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "На карточке воронки в строке «Договор» зелёный кружок значит действующий договор, без номера и срока. Тип расчёта показан коротко. Внутри карточки лимит — одна полоска: серый весь лимит, зелёный остаток и жёлтый остаток с учётом заявки.",
- "date": "2026-12-21T07:45:25.100Z",
+ "notes": "На карточке воронки сразу после строк «Договор», «Резерв» и «Склад» одна полоска лимита: серая линия — весь лимит, зелёный — свободный остаток, жёлтый — сумма текущей заявки. Подписи: лимит, свободный остаток и заявка.",
+ "date": "2026-12-21T07:55:09.792Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "2e2iCUo6uPStfKLZQhEjVMuFSK4WLZhE1tI4VT8ZEeMWFRV6o6+z3wXiD2//tcopGBIwSzqiX7/JnVk8YXOLDA=="
+ "sig": "TbL3kgh5hfsHV0Movtu3geefrqaZWn7miQDSo9gamNGjyKlvnqFJb5M2M9yjLG1wff4fEMZzPdgZp+7BTdw7Ag=="
 }
