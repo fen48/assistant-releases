@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.374",
- "file": "assistant-admin-2.5.374-legacy.asb",
- "sha256": "2da9673d287c0302e8490026285f729be8ec8128e283434a07fbb04ec5bef234",
- "size": 860118,
+ "version": "2.5.375",
+ "file": "assistant-admin-2.5.375-legacy.asb",
+ "sha256": "2523fa29550688e76cbb316a84f8e9ba518fce6d0ebb7d88a62f43b8621daf8e",
+ "size": 861792,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Комплекты печати: UI как в админке (тумблеры + экземпляры по формам 1С), кнопка «Формы из 1С». Из карточки заказа убрано «В офис» — очередь только из правил стадии; печать комплекта остаётся.",
- "date": "2026-12-21T22:08:40.740Z",
+ "notes": "Комплекты печати: привязка formId к документам комплекта по нормализованным именам (счёт/счет, ТОРГ-12 ↔ товарная накладная); без дублей «без formId».",
+ "date": "2026-12-21T22:23:19.613Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Gjb/mjyqApReHTrrKdfCj5tWluV82Ef7wr2APisxuqC9pSRwLjgGS+Y2qDQrz4clibD/Xh2z4lyBpIJtus0DAQ=="
+ "sig": "W+FaBJ5ynE3AdbrOTc4w7Qa6mw9BLn7sj1dE6tX7RVRXnq9PyyH80iFR/OKoMLdPSR/jRKgpUhA2wiBN7AkABw=="
 }
