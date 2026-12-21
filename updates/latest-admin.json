@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.363",
- "file": "assistant-admin-2.5.363-legacy.asb",
- "sha256": "1ecc857e2257608d587047ebd8e0cd641305d451916ee4203f36bd8339833358",
- "size": 848113,
+ "version": "2.5.364",
+ "file": "assistant-admin-2.5.364-legacy.asb",
+ "sha256": "e29ef8285925e244c63b9eb4214a1278b140cdc171aa9b06bd79880d5e12f339",
+ "size": 848114,
  "minRuntime": "22.3.27",
- "notes": "MAX: сохранённый вход больше не сбрасывается в QR, если канал ещё поднимается или токен остался на диске.",
- "date": "2026-12-21T13:32:08.977Z",
- "sig": "mmT/E6f1C65qCw5tBQwBQi34PmVTx4I2DriDsePSB4ubp33lljN0uEvCQkp+EB6vvGKdI2vjaDoVH9t2+63zCQ=="
+ "notes": "Отгрузка: после сохранения самовывоза или доставки первый перенос в «Отгрузку» продолжается и не открывает пустой диалог повторно.",
+ "date": "2026-12-21T13:50:23.393Z",
+ "sig": "+0P03ZKR5cToehQwyZlBCybLUmaem/DxBpbkC1LRClZEcCgGup6M51V7MXRgbQPW8V4KJnymnxvgoyc3KbpdCA=="
 }
