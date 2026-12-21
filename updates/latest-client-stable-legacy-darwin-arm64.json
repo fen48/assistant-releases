@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.368",
- "file": "assistant-client-2.5.368-legacy.asb",
- "sha256": "fc07971014f5b2d366e4f44a9d786149b76c20715556f9dfc9d766671eecd9f0",
- "size": 1687242,
+ "version": "2.5.369",
+ "file": "assistant-client-2.5.369-legacy.asb",
+ "sha256": "5ffc112aa44521f49fcad0160e8c85f9d604e71747e23c5a8964337f5753cde4",
+ "size": 1691956,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: сначала выбор Приёмка или Отгрузка. Отгрузка открывает текущую доску. Приёмка показывает заказы поставщику и приходные из 1С. Карточки «Товар под заказ» приход сам не закрывает.",
- "date": "2026-12-21T17:29:00.026Z",
+ "notes": "Позиции заказа — карточки: склад выбирается списком, «Под заказ» стоит в том же списке («у поставщика»). Резерв — отдельная зелёная строка «В резерве N шт» и «Снять». С карточки убраны кнопки «Есть», «Под заказ» и «Поставить в резерв». Выбор «Под заказ» и снятие резерва — разные команды.",
+ "date": "2026-12-21T20:12:42.718Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "8JxmDDLyG2hgR0dAjIbsWvPfn29k29YWn76I+iEyrCzG4mGOTtoFxEB+PQEg5ILCQxN3liNCGxGBGmkVskIXCg=="
+ "sig": "OGaUTNpB5qFVf3V3cTXKOFodvG56+yjQ6FtU3TQZn8cnM9s+4yjQ33gBoSFZE95V8H9wNk/5DA+msRfcApcLBw=="
 }
