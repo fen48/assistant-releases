@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.346",
- "file": "assistant-admin-2.5.346-legacy.asb",
- "sha256": "f793eb7b307186f76c3c12cea993c62458c42112265ffb96a53a1bca0e9af523",
+ "version": "2.5.347",
+ "file": "assistant-admin-2.5.347-legacy.asb",
+ "sha256": "76fc6e7810f61a7854658eece6fc41f0f80d0a469e3ce62333f930b1e0ff62e7",
  "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Склад: цвета статусов заявок. Ожидают — серые, в сборке — оранжевые, собрано и собрано с отклонением — зелёные, у отклонения треугольник рядом с «Собрано X из Y». Чипы фильтра: Все, Ожидают, В сборке, Собрано, Собрано с отклонением. Квадраты по 6 в ряд, прокрутка списка и шапка сохранены.",
- "date": "2026-12-21T09:24:38.995Z",
+ "notes": "Склад: на карточке заявки убраны строки склада и кладовщика. На списке складов заявки кнопка «Назад» в шапке. Клиент, номер, «Собрано X из Y», цвета статуса и полоска сохранены. Квадраты по 6 в ряд, прокрутка, фильтры и цвета статусов сохранены.",
+ "date": "2026-12-21T09:35:42.998Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "pxJr2KaaOx9psQDiyAqB4soEcE15WEx+iCcc3ShNxwVO+B/q6BimM+QftjFd817/4I79HROJFc+lrPWAV2ivDQ=="
+ "sig": "phdFfZL5YFTWSA8jUgH7geLUiNsDFkUzgwyLOny/SvPdzHc/leI6noojc4V8FOUpFQj1aTTcBTI31AtEyKtDBw=="
 }
