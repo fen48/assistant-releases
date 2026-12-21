@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.347",
- "file": "assistant-server-2.5.347-legacy.asb",
- "sha256": "ee350465270acbdf8b0e38cfc72cf7a969d80976e55b7b9960169b865feb7faf",
+ "version": "2.5.348",
+ "file": "assistant-server-2.5.348-legacy.asb",
+ "sha256": "ce66aecdc57e2cfca25e711840d326cecefc4089e7b763f47626bf9df3421ad5",
  "size": 2644423,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Склад: на карточке заявки убраны строки склада и кладовщика. На списке складов заявки кнопка «Назад» в шапке. Клиент, номер, «Собрано X из Y», цвета статуса и полоска сохранены. Квадраты по 6 в ряд, прокрутка, фильтры и цвета статусов сохранены.",
- "date": "2026-12-21T09:35:48.548Z",
+ "notes": "Склад: внутренние экраны заменены на доску колонок, заявку и позиции. Пункт меню «Склад» без изменений. Колонки как у воронки: Ожидают, В сборке, Собрано, Выдано. Взять в работу, плюс/минус количества, завершить сборку и Назад в шапке сохранены. Сумма, адрес, рейс и водитель показываются только если эти данные есть.",
+ "date": "2026-12-21T10:16:00.949Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "iRpl438JwkO501MjCNCoOMNnxQLacdHGwEhOnliCXewQ4a2c97BlBp3gtrbj5Dpgalu4zOykkNmcTkpLOuHpCQ=="
+ "sig": "tD+CeEqvVqndFzLlHwyV7LcET45bu1aDHU1gwh+ohmPFglytLiDh9/0fqhxamtOxyhHpJSQix6TrECpKZyzJDQ=="
 }

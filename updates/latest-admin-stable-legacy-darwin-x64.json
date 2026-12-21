@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.347",
- "file": "assistant-admin-2.5.347-legacy.asb",
- "sha256": "76fc6e7810f61a7854658eece6fc41f0f80d0a469e3ce62333f930b1e0ff62e7",
- "size": 848113,
+ "version": "2.5.348",
+ "file": "assistant-admin-2.5.348-legacy.asb",
+ "sha256": "a3065996f1f95a41d01a5f1311467c7eb1ec205c34ce2a2d8773739f2b44dbb7",
+ "size": 848114,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Склад: на карточке заявки убраны строки склада и кладовщика. На списке складов заявки кнопка «Назад» в шапке. Клиент, номер, «Собрано X из Y», цвета статуса и полоска сохранены. Квадраты по 6 в ряд, прокрутка, фильтры и цвета статусов сохранены.",
- "date": "2026-12-21T09:35:42.998Z",
+ "notes": "Склад: внутренние экраны заменены на доску колонок, заявку и позиции. Пункт меню «Склад» без изменений. Колонки как у воронки: Ожидают, В сборке, Собрано, Выдано. Взять в работу, плюс/минус количества, завершить сборку и Назад в шапке сохранены. Сумма, адрес, рейс и водитель показываются только если эти данные есть.",
+ "date": "2026-12-21T10:15:55.025Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "XHSQOKiL2acf+4mWMxkXwlFLPNYz9US7UfGfVslIDcOrWYPQaVyTBW34TkxsRSIMsK7Pwe4zOGV884re79fwAw=="
+ "sig": "47vZDv/c92n6hTT6WBwpqGfwmG4jl7fllP9xFJf9dev2cHp8HIysBrlHZYTZk33UddCj5Mawijm97GKnRWMhBQ=="
 }
