@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.358",
- "file": "assistant-admin-2.5.358-legacy.asb",
- "sha256": "082d0e009c9e2c09b55cce355a41af17a2ae14805e1c789634cdeb1f4aa3d318",
+ "version": "2.5.359",
+ "file": "assistant-admin-2.5.359-legacy.asb",
+ "sha256": "045ecce42d6cbf8dff41f0713083cf71f7f9c8bdc02846b251e36f598d6898cd",
  "size": 848114,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: карточка заказа в стадии отгрузки снова как согласованная карточка. Номер отдельно от меток 1С. Доставка — свой блок над лимитом. Без «Заказ →». Полоска лимита прежняя. Доска без изменений.",
- "date": "2026-12-21T11:55:46.373Z",
+ "notes": "Воронки: на карточке доставка в две строки — способ и дата сверху, рейс и город снизу. Заголовок «Доставка» снят. Если поля нет, оно не показывается. Лимит без изменений.",
+ "date": "2026-12-21T12:08:03.343Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "wraiN1D/kBY9n8+bufNKgeEvOBZpdwWjHM25MZMYaX0czzmEpT/BLCuGcOZaGpD3+HAVjczSFJRSH9B993/CBQ=="
+ "sig": "ry2E1s6F/22JvsDM9ZfdIPg+qBQXERdPGPvOjsmTqC35BqqOE1FZBZbVoA/jrgPEgkbkFbeXUw6rGatPAf0tAA=="
 }
