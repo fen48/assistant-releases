@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.353",
- "file": "assistant-client-2.5.353-legacy.asb",
- "sha256": "9d69cfc235c0c68da4fc2652453061b8146be5be91efce05c893bc94b8c2be9b",
- "size": 1665348,
+ "version": "2.5.354",
+ "file": "assistant-client-2.5.354-legacy.asb",
+ "sha256": "5a3569f1e25e40547aae050f0270ba0feb6d645fac6e640658fbb382efe5e30b",
+ "size": 1668828,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Список чатов: значок канала снят с аватара. Непрочитанные сообщения и звонки — справа от превью.",
- "date": "2026-12-21T10:59:07.027Z",
+ "notes": "Воронки: внутри карточки заказа новый макет — аватар, клиент, метки 1С, сумма, статусы, лимит и «Открыть». Доска, колонки и шапка без изменений.",
+ "date": "2026-12-21T11:15:24.923Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "owAjfqF/Aray/25ZafpNJN05ohInOYxzG2njMr4X6XxRqowNwFk0Jn68b5LkNp8Y6lYt1xY9MtYe2LYaLTCqAw=="
+ "sig": "XNQzyutUpmhaOMA3B6vhzgXfZ1+9+PZqJ4CAiW/IqwsbJmBjEXcGPa3UgKpHkASlsnQoOVwYND3ER7sIWaRfDg=="
 }
