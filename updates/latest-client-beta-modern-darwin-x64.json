@@ -1,16 +1,16 @@
 {
  "product": "client",
- "version": "2.5.338",
- "file": "assistant-client-2.5.338-legacy.asb",
- "sha256": "fe459705f2bd6a47785bd896d67fcdb2c17144787c20128a5d52fad6ccd8c9dc",
- "size": 1635385,
+ "version": "2.5.339",
+ "file": "assistant-client-2.5.339-legacy.asb",
+ "sha256": "88009b3469034be7d0ad58aeb09f120e9076bbf6e555e7fc3930d736dda21e0c",
+ "size": 1638296,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Заказ из чата, если собеседник ещё не контакт, сначала открывает карточку «Новый контакт». После сохранения открывается заказ. Если контакт уже есть, заказ открывается сразу.",
- "date": "2026-12-20T18:18:28.655Z",
+ "notes": "На карточке заказа в строке «Договор» показывается тип расчёта. Внутри карточки — лимит договора и остаток.",
+ "date": "2026-12-21T07:30:51.226Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
  "v": 2,
- "sig": "cp4MesaUco/7l4NiHnshIGccK05ANOsUkWEENxyrB/S8yJhAp+x3s543vKq7KPExpvh+GHifHZJUZt97PpmWBA=="
+ "sig": "/aaEbOZKp1Mq6vjPGENyauJSgIxwcpy753bSqSc2u2wpJjEJX4hIvRrkps5Dxh1HwBFydiQ5XFBPiKh52xyHBw=="
 }
