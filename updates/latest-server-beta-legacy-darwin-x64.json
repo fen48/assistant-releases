@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.361",
- "file": "assistant-server-2.5.361-legacy.asb",
- "sha256": "6c5c7c7f27704fe5ab24ee9ac48efcaa1ec6136f4098a94e194725c0c0ecfb26",
+ "version": "2.5.362",
+ "file": "assistant-server-2.5.362-legacy.asb",
+ "sha256": "5afd3482eeac652ac01334e53b086584abd1048d27dc6381ac6a44a2c85a8c85",
  "size": 2645188,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронки: карточка заказа держит высоту с первого кадра. Статусы, лимит и доставка больше не дорисовываются после открытия раздела.",
- "date": "2026-12-21T13:03:39.168Z",
+ "notes": "Чаты: панель отправки как в макете — ответ в один или несколько каналов клиента, выбор «Куда отправить» и «Только последний».",
+ "date": "2026-12-21T13:09:42.838Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "yHF1CUeUsXsSdmFGcsM1Bx5hPGEryOpe4al8zUZhnWi/+FTwyNi8uXqrRtV81l0vI40zI+OXrvMImTY1vwbEDQ=="
+ "sig": "bjOYd/pcPJNtZjU+bvyqa76wFTgT1ib2rvVQJkkENYAJ9D+9c/nvhF+DvUwtEtFZ0BNp6jvAsD7Jy2YyOnvXAw=="
 }
