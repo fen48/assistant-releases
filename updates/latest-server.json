@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.354",
- "file": "assistant-server-2.5.354-legacy.asb",
- "sha256": "79a3bea740f524f412c1cf1d2038bee8671a51ab419a78940e14c94d7079dd7b",
+ "version": "2.5.355",
+ "file": "assistant-server-2.5.355-legacy.asb",
+ "sha256": "38c5474e6cf44ecf43e51a0dc058724ed946743dc985100ab6aadf00dd9461be",
  "size": 2644773,
  "minRuntime": "22.3.27",
- "notes": "Воронки: внутри карточки заказа новый макет — аватар, клиент, метки 1С, сумма, статусы, лимит и «Открыть». Доска, колонки и шапка без изменений.",
- "date": "2026-12-21T11:15:43.957Z",
- "sig": "8yDOJuTj8sVl4Fnl2/JmW2C8RiYajJNpB2xr/gw98uJvttHUjz7vwpmOf7du+jOAZ/fRUttDC+diNpAWK2q1Bw=="
+ "notes": "Переписка: с сообщений сняты «изм.» и значки MAX и других сетей. Канал показан один раз плашкой со значком, когда начался диалог.",
+ "date": "2026-12-21T11:19:25.452Z",
+ "sig": "vda6ToozMU7Ir+1tLgSZCzRDU4pUF522QIlP1g2Fvqj7LG6im5qUPXbaX9gbme88pWGYBLR2dgabTjJZGFViBw=="
 }

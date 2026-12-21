@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.354",
- "file": "assistant-admin-2.5.354-legacy.asb",
- "sha256": "36c6aab6ffbe60f8747259d839dab93cc33043770ee612e168181dfbb09c8cc9",
+ "version": "2.5.355",
+ "file": "assistant-admin-2.5.355-legacy.asb",
+ "sha256": "8d41f471c5a1212caaaeac8d2f00a579939a799e91a8d64ffe9ec0754091fa68",
  "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Воронки: внутри карточки заказа новый макет — аватар, клиент, метки 1С, сумма, статусы, лимит и «Открыть». Доска, колонки и шапка без изменений.",
- "date": "2026-12-21T11:15:38.352Z",
+ "notes": "Переписка: с сообщений сняты «изм.» и значки MAX и других сетей. Канал показан один раз плашкой со значком, когда начался диалог.",
+ "date": "2026-12-21T11:19:19.488Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "o7su+AIhBfzCP+jxe1E8Vb2nHNxcsnsO03Momf0tyRC5sixpUpJzA9LHUMMGCr5k5qe383Z2BNoyZqMM+DSGDQ=="
+ "sig": "9CytL9jApSwm8tJqFb+nC/TeZk/e5d7PKhcv2R1eOeJvKkwr6sw8OqRhT+Y9Zg447Nx+8xQ+TDai5whPNr60Bg=="
 }
