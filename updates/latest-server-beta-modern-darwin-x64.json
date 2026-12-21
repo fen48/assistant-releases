@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.348",
- "file": "assistant-server-2.5.348-legacy.asb",
- "sha256": "ce66aecdc57e2cfca25e711840d326cecefc4089e7b763f47626bf9df3421ad5",
- "size": 2644423,
+ "version": "2.5.349",
+ "file": "assistant-server-2.5.349-legacy.asb",
+ "sha256": "671c97ce45392a7b96dcd3e2c36beb44e190f92f8f7ba72421ee188d493c9d23",
+ "size": 2644773,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Склад: внутренние экраны заменены на доску колонок, заявку и позиции. Пункт меню «Склад» без изменений. Колонки как у воронки: Ожидают, В сборке, Собрано, Выдано. Взять в работу, плюс/минус количества, завершить сборку и Назад в шапке сохранены. Сумма, адрес, рейс и водитель показываются только если эти данные есть.",
- "date": "2026-12-21T10:15:10.190Z",
+ "notes": "Воронки: строка «Склад» на карточке следует фактической сборке. Когда по всем накладным внесён полный факт, карточка показывает «Собрана» или «Собраны», как доска склада, а не остаётся «В сборке».",
+ "date": "2026-12-21T10:25:35.144Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Electron 22 package and UI checks passed on Windows. Physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "KCCram8UUaRCTzFUrG6fJol1frIIw+NuYHEROlr4YV+3w5bKnVHJJCKnwftbQn4e96MFpXDMDMBt7HxM8MGtCQ=="
+ "sig": "O8vEHcd4/JjFtkfgnlr0FO2Cp81THyGrI9EMRNpFpPnvBoEDiIvcuqHygFRC/5OwYlCDp+YUutAfp61R8foIDg=="
 }
