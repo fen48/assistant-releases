@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.34.3",
- "file": "assistant-onec-1.34.3.asb",
- "sha256": "614d6c341887c3042f65df8de7bced54c0ede865d22f351c58f21280cc3320c4",
- "size": 165782,
+ "version": "1.35.0",
+ "file": "assistant-onec-1.35.0.asb",
+ "sha256": "411cf86c605d9d4d9b32d2244bd3b7d2f2cfe2ebe763565c7fd8e9af2e23ce1b",
+ "size": 172506,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Фоновый лёгкий опрос печати и быстрый опрос Маяка ждут заданную паузу вызовом платформы ВызватьПаузу, без пустого цикла. После паузы обмен выполняется как раньше. Быстрый опрос по-прежнему планируется после ответа с периодом опроса.",
- "date": "2026-12-20T12:57:44.932Z",
+ "notes": "Расширение читает заказы поставщику и приходные накладные для Маяка. Документы в 1С не создаются.",
+ "date": "2026-12-21T15:23:31.877Z",
  "v": 2,
- "sig": "pxjBP5+lPxWkGeaZ2EQyRss2b8nxoAyzAVHyxteFwsS7pBuR9kBqmY94ihl5lt6mYxW2BvIPjS97cj65mUHLDA=="
+ "sig": "4LAcqtURbMgi+2gnpcPtRdUC47uaNdhx0LBvojMsvmo0Thu+rctxjRzgX+H4HjbwibRmgsbjuD6UlXealYYvCw=="
 }
