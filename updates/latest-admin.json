@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.375",
- "file": "assistant-admin-2.5.375-legacy.asb",
- "sha256": "2523fa29550688e76cbb316a84f8e9ba518fce6d0ebb7d88a62f43b8621daf8e",
- "size": 861792,
+ "version": "2.5.376",
+ "file": "assistant-admin-2.5.376-legacy.asb",
+ "sha256": "8aa014765b8c256f4051e26abe27e2da136c5826ed70b28d6c2236924adb6fc9",
+ "size": 860075,
  "minRuntime": "22.3.27",
- "notes": "Комплекты печати: привязка formId к документам комплекта по нормализованным именам (счёт/счет, ТОРГ-12 ↔ товарная накладная); без дублей «без formId».",
- "date": "2026-12-21T22:23:19.613Z",
- "sig": "dMdKkq1K+fpbjyqZQmrc4664ppvctXko/NNqhYlbnRY303B0o88QLspz6VGwKJrJyF6UzuQI9dVJWPG++Q/IBQ=="
+ "notes": "Комплекты печати: все формы 1С в списке комплекта, тумблеры включают/выключают formId напрямую. Убрана сверка имён (ТОРГ-12↔товарная и т.п.) и сироты «без formId».",
+ "date": "2026-12-21T22:40:14.984Z",
+ "sig": "yaIbHyZmLA3o7wghSCOSu2FELm3jHzOg6yKGSUoDbJO7VlskM3Hn9I24Hd8CrmRSp481riNBr7fEYGY7ubc+Bg=="
 }
