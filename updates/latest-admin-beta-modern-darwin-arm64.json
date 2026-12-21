@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.375",
- "file": "assistant-admin-2.5.375-legacy.asb",
- "sha256": "2523fa29550688e76cbb316a84f8e9ba518fce6d0ebb7d88a62f43b8621daf8e",
- "size": 861792,
+ "version": "2.5.376",
+ "file": "assistant-admin-2.5.376-legacy.asb",
+ "sha256": "8aa014765b8c256f4051e26abe27e2da136c5826ed70b28d6c2236924adb6fc9",
+ "size": 860075,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Комплекты печати: привязка formId к документам комплекта по нормализованным именам (счёт/счет, ТОРГ-12 ↔ товарная накладная); без дублей «без formId».",
- "date": "2026-12-21T22:22:31.383Z",
+ "notes": "Комплекты печати: все формы 1С в списке комплекта, тумблеры включают/выключают formId напрямую. Убрана сверка имён (ТОРГ-12↔товарная и т.п.) и сироты «без formId».",
+ "date": "2026-12-21T22:39:28.045Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "q9wEYKN1QAp5zX/Bh3ihDW1U5bK0gdhW8x2XXxJ2e4SVrN9EX8x3qp5mxmMXC8P3k8R9/wwhWTDQCKiuTG0EBg=="
+ "sig": "kcwjA4d3Vuum6CHdsM0iOuMdehfOBx0dnn18XQL5dFkPBxY413oc+2ZtAsB8gtSDSowNtkiyNh6X9ubgw7WDDA=="
 }
