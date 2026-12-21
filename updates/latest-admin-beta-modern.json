@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.352",
- "file": "assistant-admin-2.5.352-legacy.asb",
- "sha256": "40393f9bdf1f967db62c8459ffb87462dd9deb02b42f5384912660c2807521b7",
+ "version": "2.5.353",
+ "file": "assistant-admin-2.5.353-legacy.asb",
+ "sha256": "419ec4985ee3179a38986fa493c70ddf491d1f9a5afedc6240d86327026af666",
  "size": 848113,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Шапка чата: на узкой колонке кнопки действий уходят в меню «Ещё». На широкой колонке кнопки остаются на месте.",
- "date": "2026-12-21T10:50:26.074Z",
+ "notes": "Список чатов: значок канала снят с аватара. Непрочитанные сообщения и звонки — справа от превью.",
+ "date": "2026-12-21T10:58:26.388Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "SUniBF+5b3a6cpBLXSf0e55aQiBJM3T7S+o1DwImlsmFALyYLhb+Uw3JnRKOdljt2fHZDECYSHgGu/eSGhXxBg=="
+ "sig": "plepbuYN4twG99FFXCuV6rcMrdewsYTqu9pTqCOlMAyiWvYejE8UsEr1GxB9ebrVfEXu/Ly95wFPbIf8gZbbAg=="
 }
