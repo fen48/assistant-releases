@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.373",
- "file": "assistant-admin-2.5.373-legacy.asb",
- "sha256": "65d486ec02de1a5376d07f51cd6999559f1b666a7c92918a01b839124fdca147",
- "size": 858626,
+ "version": "2.5.374",
+ "file": "assistant-admin-2.5.374-legacy.asb",
+ "sha256": "2da9673d287c0302e8490026285f729be8ec8128e283434a07fbb04ec5bef234",
+ "size": 860118,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправление упаковки сервера: shared/print-kits копируется в пакет (как funnel-rules). Версия 2.5.372 падала при старте с Cannot find module '../shared/print-kits'.",
- "date": "2026-12-21T22:01:22.233Z",
+ "notes": "Комплекты печати: UI как в админке (тумблеры + экземпляры по формам 1С), кнопка «Формы из 1С». Из карточки заказа убрано «В офис» — очередь только из правил стадии; печать комплекта остаётся.",
+ "date": "2026-12-21T22:07:53.832Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "tDQjD4dKIoNUpMGivZKbE6w6mNkLQUgvfbCvYq00g21oSx/pBqyH+LSQQe/qJJI33/rVHe1wSpSpDnMeMzXmBA=="
+ "sig": "EQ6nMMrCPM0xbBhTilJqloN3JmTuHk+AmGGB7sx7ithIVwWev20jO7hqaB/+fEATf+6G5sLq2OsYjJTWnP/uBg=="
 }
