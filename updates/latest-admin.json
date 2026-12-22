@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.381",
- "file": "assistant-admin-2.5.381-legacy.asb",
- "sha256": "bb79ee9f7aa2e75ac736295d7c5cbe4801aa73f36b9e5b87fefefe28f58b6554",
- "size": 860757,
+ "version": "2.5.382",
+ "file": "assistant-admin-2.5.382-legacy.asb",
+ "sha256": "d1641c0f3c389f9d10251b4e236cc3c45ce883d02e0aa583687c1ae1c91d7e32",
+ "size": 862004,
  "minRuntime": "22.3.27",
- "notes": "Параллельный запуск воронки снова создаёт связанную карточку на целевой доске. Исходный заказ остаётся на своей воронке. Если подходящая карточка уже есть, заказ связывается с ней. При нескольких совпадениях карточка не создаётся и остаётся сверка.",
- "date": "2026-12-22T09:06:13.365Z",
- "sig": "ek8yLzkw7ERsBvJgaQydeeEGp2dM0wnBgWuXaOShjPioEu2OF/fMx/rX5fQ892qN460i+4kF0NT9m838JGNqDA=="
+ "notes": "Консоль: в «Полях компании» снова можно ввести варианты списка — каждый с новой строки. Экран больше не падает на первом символе.",
+ "date": "2026-12-22T13:07:31.113Z",
+ "sig": "+UtCFvFvOWow2+TBfz8YVic5+llrR7FXrBbxUyxnAlrZXG+R3Wc3aBiHBiw48+3/HrEQTEZHpXXO5RvBRB2fDg=="
 }
