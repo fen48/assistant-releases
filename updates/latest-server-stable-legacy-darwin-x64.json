@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.376",
- "file": "assistant-server-2.5.376-legacy.asb",
- "sha256": "3d251c5adad241f7343d8131800ce85e27bb1e5c63fa117f1d6efb0659d0fd98",
- "size": 2661347,
+ "version": "2.5.377",
+ "file": "assistant-server-2.5.377-legacy.asb",
+ "sha256": "b380ff9e6c51f2fbf4c2ffa4e8589c1105b6059f0c5ccbb288e06aabfc389027",
+ "size": 2662604,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Комплекты печати: все формы 1С в списке комплекта, тумблеры включают/выключают formId напрямую. Убрана сверка имён (ТОРГ-12↔товарная и т.п.) и сироты «без formId».",
- "date": "2026-12-21T22:40:20.493Z",
+ "notes": "Офис: заказ сам попадает в очередь печати при переносе на стадию с комплектами. Заказы, которые уже стоят на такой стадии, тоже ставятся в «Расходные», если задания ещё не было.",
+ "date": "2026-12-22T06:28:47.424Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "re0YATWa5nB7gg90ft/6CkjGpACz9paAN318T/G0q581wI8GgSzYczGskK3zDabg2bIranYbxUsb98DgfaXsAg=="
+ "sig": "50bGrhlGXupMh1V5ksg+KAS3NEQRkeA+NsJWCSFPVEGq1kL1HmR6eGn8f7lsMNy2jkVQi9l7G9brxTs7LlaEBw=="
 }
