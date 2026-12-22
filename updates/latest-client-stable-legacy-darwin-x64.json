@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.378",
- "file": "assistant-client-2.5.378-legacy.asb",
- "sha256": "6610f5d25deda88f62196fe88cb728029969210e4c048076bc45dc439e42e147",
- "size": 1710594,
+ "version": "2.5.379",
+ "file": "assistant-client-2.5.379-legacy.asb",
+ "sha256": "201d0e2c81b48bb4be81532d95070b2bbad18a62e5726a5fbfbf9d4da8ea2cd0",
+ "size": 1711029,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "На карточке заказа индикатор показывает, какие комплекты можно печатать сейчас: стадия разрешает комплект и в комплекте включены формы 1С. Офис показывает эти заказы во вкладках Расходные и Приходные; после печати заказ появляется в Напечатано.",
- "date": "2026-12-22T06:44:37.303Z",
+ "notes": "Офис показывает только заказы с индикатором комплекта на карточке: стадия разрешает комплект, в комплекте включены формы 1С, заказ выгружен в 1С. Черновики и закрытые «Неудача»/«Успех» в список не попадают. Вкладки Расходные, Приходные и Напечатано фильтруют строки, счётчик равен числу строк вкладки.",
+ "date": "2026-12-22T07:03:21.679Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "PdZAzY8xRmxw+pDmGjivwK2YyM3kiU4uZ1HxnjK5/N+NfOE9NKpNYUaeEBN4Qcg3GLy2reQhpkvYNpnNeFRVAg=="
+ "sig": "kXCIrTdfRtZGS2vVwnuVTncLzLQ2VuHeWe53gkE7qHl9XuBYI3Ux9KaMxJXkSBKAJGpK9WtRtd9ANlO/JTSqDA=="
 }
