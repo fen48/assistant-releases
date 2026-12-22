@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.380",
- "file": "assistant-client-2.5.380-legacy.asb",
- "sha256": "71784f8a49336cb8da6efb654c25d2261818de6490ce62093183a55d40f64655",
+ "version": "2.5.381",
+ "file": "assistant-client-2.5.381-legacy.asb",
+ "sha256": "2f39e72bb480623b23c39c9c880991fef3a88a0f01526754e081a6c671292a7f",
  "size": 1713051,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "В Офисе на карточке комплекта появилась загрузка оригиналов. Файл уходит в присоединённые файлы расходной накладной (вкладка Расходные) или приходной накладной (вкладка Приходные) заказа в 1С. Нужно расширение 1С 1.35.1.",
- "date": "2026-12-22T07:15:33.208Z",
+ "notes": "Параллельный запуск воронки снова создаёт связанную карточку на целевой доске. Исходный заказ остаётся на своей воронке. Если подходящая карточка уже есть, заказ связывается с ней. При нескольких совпадениях карточка не создаётся и остаётся сверка.",
+ "date": "2026-12-22T09:05:59.374Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "zasK5ZnlkUnnq1zAGvVa9uaQlcDL0i/d39UwsXFY2xyMb16hJLfrHDl307rNIvjwVW9LVGysUrrSriGMC2a9Bg=="
+ "sig": "Cf7DYOsCD93wvBadi6GJ+nR20054btgB0bjfYCeTNxc+vID6YJ7BgN+MujVfamA4ZKJHlIdcZhqX1tYhgiPXCQ=="
 }

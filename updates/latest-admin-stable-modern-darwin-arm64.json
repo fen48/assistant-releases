@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.380",
- "file": "assistant-admin-2.5.380-legacy.asb",
- "sha256": "548b5c025b92b6b6286dfe0ed938dd52c689637f73ac20e3bcc9099183c65bb3",
- "size": 860756,
+ "version": "2.5.381",
+ "file": "assistant-admin-2.5.381-legacy.asb",
+ "sha256": "bb79ee9f7aa2e75ac736295d7c5cbe4801aa73f36b9e5b87fefefe28f58b6554",
+ "size": 860757,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В Офисе на карточке комплекта появилась загрузка оригиналов. Файл уходит в присоединённые файлы расходной накладной (вкладка Расходные) или приходной накладной (вкладка Приходные) заказа в 1С. Нужно расширение 1С 1.35.1.",
- "date": "2026-12-22T07:15:47.250Z",
+ "notes": "Параллельный запуск воронки снова создаёт связанную карточку на целевой доске. Исходный заказ остаётся на своей воронке. Если подходящая карточка уже есть, заказ связывается с ней. При нескольких совпадениях карточка не создаётся и остаётся сверка.",
+ "date": "2026-12-22T09:06:13.365Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "FQEHB34Gmr0px0V4E+xGdmx0mVmub1mpaap40duAozP7Qs3IS4wWEwdDH1O827rw9SzMy4kr6HIpxx2qDyGWCw=="
+ "sig": "d4aGvGqVbktihsDPNHlyf9ZzhH3KU51+COlJ9cEteBxrqOB9ZTTn2lfJRf1xMAp6DHpsUwOtTq+JZ0gd4H91CQ=="
 }
