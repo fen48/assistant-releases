@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.390",
- "file": "assistant-server-2.5.390-legacy.asb",
- "sha256": "9758042f5f36eac6c298b7e459219949648987abf53837eba02f30cfd8a0927a",
+ "version": "2.5.391",
+ "file": "assistant-server-2.5.391-legacy.asb",
+ "sha256": "46dbbec92cd14b5a097d3029bde11421eaf6f7652bfc482388b4763305828a7e",
  "size": 2677284,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В новой компании «Добавить юрлицо» открывает создание юрлица.",
- "date": "2026-12-22T19:53:46.013Z",
+ "notes": "Карточка воронки: физлицо крупно, контакт и компания мелко, без «Без клиента»",
+ "date": "2026-12-22T20:07:43.247Z",
  "platform": "darwin-x64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "uSTwI4jkYwXYR4oq++2wETh9sgW5Kg9PHX/0bZBi830NM1lGPcX8ozPbHxsH34hoFElYHp//1pAIOWgiOiScDA=="
+ "sig": "PL1MwMwPRt+OeJ3mTPjDz1ZkgFPN8qqVBmXW/slT2WgGcB6Z6jICuKfgCwcbZOGmFxBRRR4mXpeH69C0kjQRBg=="
 }
