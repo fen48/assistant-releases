@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.388",
- "file": "assistant-server-2.5.388-legacy.asb",
- "sha256": "bc67963d9cd0846ecb5cb33e0e51049fa888968e0805655b2a198afe0bc69218",
+ "version": "2.5.389",
+ "file": "assistant-server-2.5.389-legacy.asb",
+ "sha256": "1cee57941c1326b343f8f90d5c38920df4b2365bf7c2b8daf6788de3348b5ffe",
  "size": 2677284,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Новый заказ на первой стадии сохраняется без контрагента, если стадия его не требует. Выгрузка в 1С по-прежнему ждёт клиента.",
- "date": "2026-12-22T19:16:58.896Z",
+ "notes": "На новом заказе телефон ищет контакт. Если номер никого не нашёл, кнопка «Создать нового» открывает ту же модалку, что в чате.",
+ "date": "2026-12-22T19:36:52.410Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "CBRgx3Gq1yR0sz+2LlN8FYsJEevl8RmAOw9ybLxatL7TwtRMfd9JkKdNnbHOG5ZSFqfk+YkvMVwhY6LYuR84BA=="
+ "sig": "uzd0CTcIpW48zimpdH2Xe+/jSKwNiqaajsaoqTbIwznbZMCFfkZmEnJhnvBBHJCiwNqUVSkeuvE5D404zpQ6CA=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.388",
- "file": "assistant-admin-2.5.388-legacy.asb",
- "sha256": "d40a2222272dd11e5ab13a5cecc40156e3806b2b08ebdf2d23be4c5fb89f147f",
- "size": 862283,
+ "version": "2.5.389",
+ "file": "assistant-admin-2.5.389-legacy.asb",
+ "sha256": "9b20ebfda79295a6d7b603220a76ff5a1f0428f5b5cfa52e3ad9112a9acdb89c",
+ "size": 862285,
  "minRuntime": "22.3.27",
- "notes": "Новый заказ на первой стадии сохраняется без контрагента, если стадия его не требует. Выгрузка в 1С по-прежнему ждёт клиента.",
- "date": "2026-12-22T19:16:53.249Z",
- "sig": "+MDHtnAtRMJjRyDmgmbkR+W+IGdCeuhIefSw6m+/N0Bv4aFDqL1VfvpbJT8vwJ/DaUviuy9X7fGVvDBLDkq8AQ=="
+ "notes": "На новом заказе телефон ищет контакт. Если номер никого не нашёл, кнопка «Создать нового» открывает ту же модалку, что в чате.",
+ "date": "2026-12-22T19:36:46.466Z",
+ "sig": "KPMrBSNJKcRA8wDt7x8VuXwpmjSKhsSrfjgN0VScgA2LcCoe/7S4hSNlZLEeGFDrfw+nOSOFjBt4JALDY9FIAA=="
 }
