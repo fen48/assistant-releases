@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.383",
- "file": "assistant-server-2.5.383-legacy.asb",
- "sha256": "43b72d363f6db3f5bcf253f23908a499d410b8b2f039dc205c79860a5fcd5a2d",
+ "version": "2.5.384",
+ "file": "assistant-server-2.5.384-legacy.asb",
+ "sha256": "376dbbc688e2e3d69f5a0186abe1082ae9c779c1a45770f530681434518d1c5d",
  "size": 2670898,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Поля компании: у каждого поля можно отметить, показывать ли его в карточке компании и при создании заказа. Карточка и экран «Новый заказ» следуют этим отметкам.",
- "date": "2026-12-22T13:40:19.171Z",
+ "notes": "Новый заказ: в группе «Клиент» перед выбором покупателя — телефон с маской +7 XXX XXX-XX-XX. Полный номер ищет контакт, затем клиента; найденный контакт подставляет юрлицо, список покупателя остаётся свободным. Если никого нет, появляется ФИО: создание заводит частное лицо и заказ. Пустой телефон не мешает выбрать клиента и создать заказ.",
+ "date": "2026-12-22T17:09:56.355Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "qTUvpprMcy6hT37LMPKrWPTx2tV23iTYJraXQw4GbaNGGU54MNfUFR1irC9ZAoIq8zQH685bxrDReHzB2s0jDA=="
+ "sig": "XW3/sSuleZFj6wyU/LHGo4ZXMK4Lsqryz9J594R6JiuSROiodGD65OKgpcEh9YqA7xe9hd/acopXW7AOMcF7DA=="
 }
