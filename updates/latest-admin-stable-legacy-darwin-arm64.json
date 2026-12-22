@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.385",
- "file": "assistant-admin-2.5.385-legacy.asb",
- "sha256": "d61dcece09c0f1222806b5770b68debf43d775bb024843ea26cc73b27d140e8a",
+ "version": "2.5.386",
+ "file": "assistant-admin-2.5.386-legacy.asb",
+ "sha256": "089fde89c070d487d047f1152527a2e3ce2d026e6c8c6e46f787ee19d56ba75c",
  "size": 862285,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новый заказ: полный телефон, если никого нет, открывает ФИО, создаёт контакт с этим номером, затем компанию и юрлицо; заказ ставится на юрлицо. Если найден контакт без компании или компания без юрлиц, открываются те же окна компании и юрлица. Частное лицо покупателем на этом пути не создаётся. Телефон необязателен.",
- "date": "2026-12-22T17:35:57.155Z",
+ "notes": "Новый заказ: найденный контакт показывает ту же ёлку компаний, что карточка контакта — строка компании с числом юрлиц, внутри юрлицо с ИНН и «+ Юрлицо». Пустая компания — ячейка «Добавить в компанию». Клик по юрлицу выбирает покупателя заказа.",
+ "date": "2026-12-22T17:45:31.281Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Un0zzQdVQor3hVtKaeF0XbiLk5LyvZMTKZdd9UnqUVhspHAoPOhzis0nEHBJoqKpR0HxCNEvwG7Xr4+meQarCQ=="
+ "sig": "tpu9brQF1vvLLAzXesuiYQnFeOZ0Cg4dmDFK4AN2AHPvn4MQdAjA/A8t/RtXO/vsIo0HiiKT71hI+nQoweN0DQ=="
 }
