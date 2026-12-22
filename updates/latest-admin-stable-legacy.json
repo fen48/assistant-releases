@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.386",
- "file": "assistant-admin-2.5.386-legacy.asb",
- "sha256": "089fde89c070d487d047f1152527a2e3ce2d026e6c8c6e46f787ee19d56ba75c",
+ "version": "2.5.387",
+ "file": "assistant-admin-2.5.387-legacy.asb",
+ "sha256": "fe03163e755815b4cd3c10a3a46b04ff8798eb53403652d412c2f40aa9bcc67c",
  "size": 862285,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новый заказ: найденный контакт показывает ту же ёлку компаний, что карточка контакта — строка компании с числом юрлиц, внутри юрлицо с ИНН и «+ Юрлицо». Пустая компания — ячейка «Добавить в компанию». Клик по юрлицу выбирает покупателя заказа.",
- "date": "2026-12-22T17:45:31.281Z",
+ "notes": "Обязательные поля стадии: контакт, контрагент, номенклатура, тип доставки. В условиях входа стадии можно включить эти поля. При переносе открывается только недостающий шаг, не вся заявка.",
+ "date": "2026-12-22T18:00:51.001Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "kNbO5TuPo8kCGY1bMn2Mi3Gc9W+yFHmdUMb1XUKgYSfdcW50wvrsOOCTK8kTV0fDk6jwbK+k7Fy8kqRAwU5SBg=="
+ "sig": "iSRiPOQO+9C6AeHK5fVNVj4g4DoLf3r7rfEx8USBeHZfjcq1Vlt/de8dJT6j+ZvHpMSFN0I4UMXPrkCktEh9Bw=="
 }
