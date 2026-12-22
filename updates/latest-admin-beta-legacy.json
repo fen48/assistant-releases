@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.379",
- "file": "assistant-admin-2.5.379-legacy.asb",
- "sha256": "e55ac2233446e983a560af3d797020524651dc83aa807774b591d5f50a563cc4",
- "size": 860757,
+ "version": "2.5.380",
+ "file": "assistant-admin-2.5.380-legacy.asb",
+ "sha256": "548b5c025b92b6b6286dfe0ed938dd52c689637f73ac20e3bcc9099183c65bb3",
+ "size": 860756,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Офис показывает только заказы с индикатором комплекта на карточке: стадия разрешает комплект, в комплекте включены формы 1С, заказ выгружен в 1С. Черновики и закрытые «Неудача»/«Успех» в список не попадают. Вкладки Расходные, Приходные и Напечатано фильтруют строки, счётчик равен числу строк вкладки.",
- "date": "2026-12-22T07:02:45.445Z",
+ "notes": "В Офисе на карточке комплекта появилась загрузка оригиналов. Файл уходит в присоединённые файлы расходной накладной (вкладка Расходные) или приходной накладной (вкладка Приходные) заказа в 1С. Нужно расширение 1С 1.35.1.",
+ "date": "2026-12-22T07:14:56.613Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "Ue5a0Vgj5laefmJHVn9zs+NyVmSebXlYHdhYLU746W4bsA7qxcsydmJbFujPDli23RFvB6Otqa6yuwtjHMAqCQ=="
+ "sig": "0gpmUDIqYLqkwuUic05NcKC2ugQLCG3sih+au6PKWYkfc6dkA4OshxSzr7dn1oqvt7wUnV487WCJU/hd9bG5CQ=="
 }
