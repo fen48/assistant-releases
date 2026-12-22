@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.382",
- "file": "assistant-client-2.5.382-legacy.asb",
- "sha256": "a326cb107ee474c30b6cd73e160f395ae0f71fe2407f9f57d34876b3175f8782",
- "size": 1713051,
+ "version": "2.5.383",
+ "file": "assistant-client-2.5.383-legacy.asb",
+ "sha256": "f707eaee1bdda811849300074d7a439b4a77244d0e066cdce02228eee19f62c5",
+ "size": 1714022,
  "minRuntime": "22.3.27",
- "notes": "Консоль: в «Полях компании» снова можно ввести варианты списка — каждый с новой строки. Экран больше не падает на первом символе.",
- "date": "2026-12-22T13:07:16.893Z",
- "sig": "KO9Axo7U0FtDBtpkRVCUcmHZCtuZq4uEX8vYOSge9zH2HtnF+lbTEmWhxzPk9A+6i+CEdbQOtYSr8z88b1IyCg=="
+ "notes": "Поля компании: у каждого поля можно отметить, показывать ли его в карточке компании и при создании заказа. Карточка и экран «Новый заказ» следуют этим отметкам.",
+ "date": "2026-12-22T13:39:59.224Z",
+ "sig": "aSVhj/ymMkbekRhRCfpl3djx0PASFrRIl2LkBxb3agUNH+s3nzynI3R2VLvGtCYr/1og4sRNh2b755YNyLUSCQ=="
 }
