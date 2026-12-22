@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.382",
- "file": "assistant-admin-2.5.382-legacy.asb",
- "sha256": "d1641c0f3c389f9d10251b4e236cc3c45ce883d02e0aa583687c1ae1c91d7e32",
- "size": 862004,
+ "version": "2.5.383",
+ "file": "assistant-admin-2.5.383-legacy.asb",
+ "sha256": "04d4955e2153dd06c4213db046bacde411420de364a4ac26d184a4fbebfe9919",
+ "size": 862285,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Консоль: в «Полях компании» снова можно ввести варианты списка — каждый с новой строки. Экран больше не падает на первом символе.",
- "date": "2026-12-22T13:06:29.281Z",
+ "notes": "Поля компании: у каждого поля можно отметить, показывать ли его в карточке компании и при создании заказа. Карточка и экран «Новый заказ» следуют этим отметкам.",
+ "date": "2026-12-22T13:39:16.483Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "pb0Ld/5CH3BQWD95S0t9bLBXupjBGYng8Q+2CHTr2h8lnsnlF3O1id+XcOUTkXofQeFWZ87NsvJirGS1YrNhDw=="
+ "sig": "TZ6zJhpC6tcE+Ynb2BSM5IU+drakPsLGS5UAW1QErXtMuIm0j6WFUF/pjG1KFf8y257xeZ6J4r7863jp0+FHDQ=="
 }
