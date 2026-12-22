@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.387",
- "file": "assistant-server-2.5.387-legacy.asb",
- "sha256": "145dc9469bf6e067b53f2c12003b478140e12cb899231969aa5478899f4879c0",
- "size": 2675607,
+ "version": "2.5.388",
+ "file": "assistant-server-2.5.388-legacy.asb",
+ "sha256": "bc67963d9cd0846ecb5cb33e0e51049fa888968e0805655b2a198afe0bc69218",
+ "size": 2677284,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Обязательные поля стадии: контакт, контрагент, номенклатура, тип доставки. В условиях входа стадии можно включить эти поля. При переносе открывается только недостающий шаг, не вся заявка.",
- "date": "2026-12-22T18:00:56.517Z",
+ "notes": "Новый заказ на первой стадии сохраняется без контрагента, если стадия его не требует. Выгрузка в 1С по-прежнему ждёт клиента.",
+ "date": "2026-12-22T19:16:58.896Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "DGQqkwZpK6ajNj1kmAV6ssueW8A8gBslSCf+gMwkAxXYl9hEyN+pPPbdTkeBsqOnZM13sQWdDhNUoNO9epHBAg=="
+ "sig": "ppnTvy7WSHt/zI0LGE8fGeCcMvE1XIchnbnL3SXc6QPPcSOR41izrHoDB0959IIpmbWH8SK0z9V8H5TV8b4xDA=="
 }
