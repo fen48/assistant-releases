@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.377",
- "file": "assistant-server-2.5.377-legacy.asb",
- "sha256": "b380ff9e6c51f2fbf4c2ffa4e8589c1105b6059f0c5ccbb288e06aabfc389027",
- "size": 2662604,
+ "version": "2.5.378",
+ "file": "assistant-server-2.5.378-legacy.asb",
+ "sha256": "3e42a9a28dbe517fe395ca3c548286c84fc184843ecc3473e86fe454fd81fc3e",
+ "size": 2662789,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Офис: заказ сам попадает в очередь печати при переносе на стадию с комплектами. Заказы, которые уже стоят на такой стадии, тоже ставятся в «Расходные», если задания ещё не было.",
- "date": "2026-12-22T06:28:47.424Z",
+ "notes": "На карточке заказа индикатор показывает, какие комплекты можно печатать сейчас: стадия разрешает комплект и в комплекте включены формы 1С. Офис показывает эти заказы во вкладках Расходные и Приходные; после печати заказ появляется в Напечатано.",
+ "date": "2026-12-22T06:44:56.408Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "50bGrhlGXupMh1V5ksg+KAS3NEQRkeA+NsJWCSFPVEGq1kL1HmR6eGn8f7lsMNy2jkVQi9l7G9brxTs7LlaEBw=="
+ "sig": "WbKRK12hKI/wWwWd1AVkoSY13+9+wdq6nNuTkI8M6pNntUfhfdHjEP6xxwuP/rVZOjZQ3zy09sNcGP6F5r2ICg=="
 }
