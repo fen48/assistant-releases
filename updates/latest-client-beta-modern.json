@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.389",
- "file": "assistant-client-2.5.389-legacy.asb",
- "sha256": "4e24fe60a774fe6c3fc0c21e89892798778665e4eb584e52271e01ac6541a07d",
- "size": 1729878,
+ "version": "2.5.390",
+ "file": "assistant-client-2.5.390-legacy.asb",
+ "sha256": "03a43d3275e7336b5b5cbec0241911067642400f91af7e5ea3b8510ff3694df2",
+ "size": 1730125,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "На новом заказе телефон ищет контакт. Если номер никого не нашёл, кнопка «Создать нового» открывает ту же модалку, что в чате.",
- "date": "2026-12-22T19:35:39.014Z",
+ "notes": "В новой компании «Добавить юрлицо» открывает создание юрлица.",
+ "date": "2026-12-22T19:53:25.930Z",
  "channel": "beta",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "7cJLRiyOdqVmqJw5VvA0ynMj/47stxZ/14tMk1RXGzbHp4+9dSX/sR5sUlZzk2lX3Y252i+4HK4bcFIUd7qaAg=="
+ "sig": "2o2cKB1Ha9NrVI/XrHTYyuWzpsPP4lPtaWuL38Py8NbC3r3jU/ZdDcrDXMydVgPdEZQ1yYXR3DuMh5BdCPLoDw=="
 }

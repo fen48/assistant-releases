@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.389",
- "file": "assistant-admin-2.5.389-legacy.asb",
- "sha256": "9b20ebfda79295a6d7b603220a76ff5a1f0428f5b5cfa52e3ad9112a9acdb89c",
- "size": 862285,
+ "version": "2.5.390",
+ "file": "assistant-admin-2.5.390-legacy.asb",
+ "sha256": "09390416fdadc859e5d5bd2c4c627dce4e63d815e37515f320524f302003f869",
+ "size": 862283,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "На новом заказе телефон ищет контакт. Если номер никого не нашёл, кнопка «Создать нового» открывает ту же модалку, что в чате.",
- "date": "2026-12-22T19:35:52.949Z",
+ "notes": "В новой компании «Добавить юрлицо» открывает создание юрлица.",
+ "date": "2026-12-22T19:53:40.083Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "QXnI2qMkYH+WKCi9nSFD5Wr7vxILDN5fAXbp2ZnCs8TWB99j50LyBozAQTXPEhWgeSAdwAxpnv8qrlRXkc/NDw=="
+ "sig": "+NSbI1VZNqQPm6PkVtIWxgrS0zS60bdGdecMA8wmvzdSHBVxn2NCYujXs+CLNASKYwqbbwYS65J3aKi8PnzGBA=="
 }
