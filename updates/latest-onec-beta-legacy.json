@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.35.0",
- "file": "assistant-onec-1.35.0.asb",
- "sha256": "411cf86c605d9d4d9b32d2244bd3b7d2f2cfe2ebe763565c7fd8e9af2e23ce1b",
- "size": 172506,
+ "version": "1.35.1",
+ "file": "assistant-onec-1.35.1.asb",
+ "sha256": "e4c627ab7c7123f008938703f51bd1741eb902986e6c52ccd9bfaed6a2c77a89",
+ "size": 174063,
  "line": "legacy",
  "channel": "beta",
  "rollout": 100,
- "notes": "Расширение читает заказы поставщику и приходные накладные для Маяка. Документы в 1С не создаются.",
- "date": "2026-12-21T15:23:31.877Z",
+ "notes": "Команда doc.file: оригиналы из Офиса Маяка прикладываются к файлам расходной или приходной накладной заказа. Файл 1С забирает из Маяка тем же путём, что и файлы договора.",
+ "date": "2026-12-22T07:16:02.803Z",
  "v": 2,
- "sig": "4LAcqtURbMgi+2gnpcPtRdUC47uaNdhx0LBvojMsvmo0Thu+rctxjRzgX+H4HjbwibRmgsbjuD6UlXealYYvCw=="
+ "sig": "pOjOswe7nzb0m+BPWEgUteLkYnzR2hoitxY7wVykS+4gizKtw5+wP64Miz+qTUzJtJyD3GpwMzylU3m6dIENAQ=="
 }
