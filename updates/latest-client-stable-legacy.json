@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.391",
- "file": "assistant-client-2.5.391-legacy.asb",
- "sha256": "f599db16a93a12749fc09d4462109a6c16239f000500991d9b3b6feec26ac624",
- "size": 1731691,
+ "version": "2.5.392",
+ "file": "assistant-client-2.5.392-legacy.asb",
+ "sha256": "3c06d1a96307c969e62e2c0e7dfe34e929cef99e286431fa8c97cc771eeae4de",
+ "size": 1736199,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Карточка воронки: физлицо крупно, контакт и компания мелко, без «Без клиента»",
- "date": "2026-12-22T20:08:16.579Z",
+ "notes": "Тип контрагента: Частное лицо, ИП, ООО. ИНН по типу. Условие в воронках.",
+ "date": "2026-12-22T20:36:05.193Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "U3cVxkk8yBeH7ReNkBQHbcD6+La0m/EPHk9hV40J5o9jt6yXRUPt/0bw3w3jE+qlaPCkHwtiWodT04aUxrnYDA=="
+ "sig": "B48bRVxXWwelkyGzlLMKH2X6V3bS7GRMLNyK1zKguCha8rRhuidPn7mu2X0G9n2jmy2kcofoalde3UqCOrltAA=="
 }

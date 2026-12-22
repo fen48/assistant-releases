@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.391",
- "file": "assistant-client-2.5.391-legacy.asb",
- "sha256": "f599db16a93a12749fc09d4462109a6c16239f000500991d9b3b6feec26ac624",
- "size": 1731691,
+ "version": "2.5.392",
+ "file": "assistant-client-2.5.392-legacy.asb",
+ "sha256": "3c06d1a96307c969e62e2c0e7dfe34e929cef99e286431fa8c97cc771eeae4de",
+ "size": 1736199,
  "minRuntime": "22.3.27",
- "notes": "Карточка воронки: физлицо крупно, контакт и компания мелко, без «Без клиента»",
- "date": "2026-12-22T20:08:16.579Z",
- "sig": "AHDcA/D4IXG3VPMdGPodFI16wvB6dMIhTpNy+HS4gD2mnprTJ1s1d7aECB/WjRYBaO4uOFIkKzmy1CBs6gKpBg=="
+ "notes": "Тип контрагента: Частное лицо, ИП, ООО. ИНН по типу. Условие в воронках.",
+ "date": "2026-12-22T20:36:05.193Z",
+ "sig": "HIOkqKJYhdFrjBMT3bUTPkpwtB8+fxoiWKvU6LxdB1xR0C82ZXEIFRwnepS7HpVUhnBe6wL+Nx0d0dRf5BLOAg=="
 }
