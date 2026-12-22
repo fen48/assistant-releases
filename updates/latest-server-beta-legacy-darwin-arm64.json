@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.381",
- "file": "assistant-server-2.5.381-legacy.asb",
- "sha256": "a4f50638081a5597275da541741a1388cde0ac08029e9f149a2a8982a6284270",
+ "version": "2.5.382",
+ "file": "assistant-server-2.5.382-legacy.asb",
+ "sha256": "01285f27327830e1f4c0b1faaab187582ae82dc89115585521e84c743ae4990a",
  "size": 2670720,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Параллельный запуск воронки снова создаёт связанную карточку на целевой доске. Исходный заказ остаётся на своей воронке. Если подходящая карточка уже есть, заказ связывается с ней. При нескольких совпадениях карточка не создаётся и остаётся сверка.",
- "date": "2026-12-22T09:05:26.623Z",
+ "notes": "Консоль: в «Полях компании» снова можно ввести варианты списка — каждый с новой строки. Экран больше не падает на первом символе.",
+ "date": "2026-12-22T13:06:36.519Z",
  "platform": "darwin-arm64",
  "channel": "beta",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Без стенда Server 2012 R2"
  },
  "v": 2,
- "sig": "C4XKhnfCbtfUm1GF4vmtq2F8NTKrnYjWoob1uv+WHToJezZQIah3u3qfhHGb6dbhOA5YhKyZFLv3IZBkM9SRCA=="
+ "sig": "2jV7BUWyjDRBQoNjXdoN+ev+Uo2CHbcFN4Xe9EqQ8EHDtzgynAYp5C3kH29d89JLBcWL1J8dPy1OlNlISKiPAA=="
 }
