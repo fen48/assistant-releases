@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.414",
- "file": "assistant-admin-2.5.414-legacy.asb",
- "sha256": "9650a4230d9aec02a7de86c0442958c590ba8e71c0b2558dae3781640829bec5",
- "size": 862410,
+ "version": "2.5.415",
+ "file": "assistant-admin-2.5.415-legacy.asb",
+ "sha256": "3de1929a3ce0c0e7bd8b54dde80e629c412472efc5450160ac134dc9bf0cc0d2",
+ "size": 862412,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлены остаточные красные статусы у частных заказов: чек-лист больше не считает отсутствие юрлица/договора ошибкой, а устаревшее сообщение автоматизации «Контрагент не указан» не показывается для частного заказа. Для организаций проверки не изменены.",
- "date": "2026-12-23T22:54:03.863Z",
+ "notes": "Для частных заказов строка «Договор» полностью скрыта в карточке воронки, включая старые сохранённые снимки статусов. Блок лимита договора также не показывается. Для организаций отображение договора осталось без изменений.",
+ "date": "2026-12-23T22:57:00.578Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Fixed residual private-order artifacts: contract checklist now skips legal entity/contract for private orders, and stale historical automation message is hidden only for private orders. Regression tests passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Private-order card now hides the contract status row and contract limit block entirely, including stale saved status snapshots. Organization cards unchanged. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "YdfcXMYodPrMN/wrXZeuxulm8dSFIm9uulVbD76AnO2Qt3FCsHXCyP8w6ZEFDGXJvJ9e8GzjkRZjg/HG9ww2AQ=="
+ "sig": "FeatQgCx31sBFuV+V9q+NF38Z8AEEPtX6adj2qUtlMirQN8p35qntbJkILxLkA5cDqbCOHiOwNeAWhhL7i3PBQ=="
 }
