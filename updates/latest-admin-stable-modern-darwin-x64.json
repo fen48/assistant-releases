@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.420",
- "file": "assistant-admin-2.5.420-legacy.asb",
- "sha256": "cbbd9fa60364d51c3be927ba9c51f09edd3d4e8ff940ddc60cb331e3d3755e00",
- "size": 862583,
+ "version": "2.5.421",
+ "file": "assistant-admin-2.5.421-legacy.asb",
+ "sha256": "87a25b86dd29910477a1e80a7f5440723a1ace319083d2265a10f6497dcb7ad3",
+ "size": 862585,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В модальном окне выбора контакта убрано дублирующее верхнее поле телефона. Оставлено одно поле «Имя или телефон», а телефон выбранного контакта отображается в строке справочника.",
- "date": "2026-12-23T23:34:58.499Z",
+ "notes": "Контакт, выбранный или созданный из подбора заказа, теперь автоматически получает коммуникацию в разделе «Чаты». Создаётся одна телефонная карточка по номеру, существующая Telegram/MAX или телефонная переписка переиспользуется без дублей, а контакт привязывается к ней. При отсутствии телефона создание коммуникации корректно пропускается.",
+ "date": "2026-12-23T23:39:25.448Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Removed duplicated phone field from contact picker modal; kept one combined name-or-phone search field. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Contacts selected or created from order picker now automatically get one communication card in Chats, reusing existing Telegram/MAX or phone chats without duplicates. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "JWn3vDwg+BC0kEGWIoOHGX5C2QckwQrSm5QLhp5B+snsFwXi/zxXD/NQNjJhkGcbhs2RUKty1+JBA+xo+H1PCQ=="
+ "sig": "RYDX/A515UieeotBq6sC1//welVuo37kJpEygJ6XWVQ7UULKoX707y6uYLJL80z/5Zt7CBGAVj2gZoQbhBVRBg=="
 }
