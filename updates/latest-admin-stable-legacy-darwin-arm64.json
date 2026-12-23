@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.408",
- "file": "assistant-admin-2.5.408-legacy.asb",
- "sha256": "35573e02539af51d5a9debe320eb9922305a131b0385bd41baafb8442d858a44",
- "size": 862281,
+ "version": "2.5.409",
+ "file": "assistant-admin-2.5.409-legacy.asb",
+ "sha256": "8c0fffffd17526518c34a3fb32c3ba9dd3a078ec443bde3068dc7ae44f15c1b1",
+ "size": 862285,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Разрешено добавлять товары в заказ при нулевом свободном остатке и увеличивать количество сверх наличия. Остатки остаются информационными: форма и сервер больше не блокируют создание/редактирование заказа из-за нехватки. Закупка и резервирование не изменены.",
- "date": "2026-12-23T21:52:25.075Z",
+ "notes": "В подборе товаров показываются все известные активные склады, включая склады без остатка выбранного товара. Для отсутствующего товара отображается нулевой остаток, кнопка добавления в заказ доступна.",
+ "date": "2026-12-23T21:57:42.353Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build and local-product/order-shortage tests passed. Allows order quantities above free stock, including zero stock. Reservation and purchasing unchanged. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Build and local product/order shortage tests passed. Stock picker includes all known active warehouses with zero stock rows. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "GR3+UUu774pR1ZgttcduKk8x5w/hWfVBweIGSjh+buZt9R0uUR+8CUPyqo6VGQ6X/tn6bcqAaDHjsCaGKZh3AQ=="
+ "sig": "dPzDhjCVRgfGfLee7qm9IFi+8rk7F4YHIz7O0z1nRs8AVPLafL/3wUAVq3ykENRXuOXEAl5ceV7MZmsOtREaBA=="
 }
