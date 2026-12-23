@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.411",
- "file": "assistant-client-2.5.411-legacy.asb",
- "sha256": "073b9f0a9994ed9ff81b1dd99e81ef5b93222e841ed403ea30175184adbf1d3c",
- "size": 1740780,
+ "version": "2.5.412",
+ "file": "assistant-client-2.5.412-legacy.asb",
+ "sha256": "892a149b66f83d36ac53dabf9d0f32b39cded9f60950d704a70a9e5226cac93c",
+ "size": 1740729,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Улучшена локальная самопроверка обновления: увеличено время загрузки скрытых окон и добавлена одна повторная попытка только при чистом тайм-ауте. Ошибки JavaScript, preload и падения renderer по-прежнему блокируют обновление. Пакет 2.5.410 отдельно проверен на рабочем ПК без ошибок интерфейса.",
- "date": "2026-12-23T22:32:54.804Z",
+ "notes": "В расширенной форме редактирования заявки добавлено поле «Контакт» в блоке «Клиент». Контакт определяется так же, как на превью карточки: по personId заявки или связанной переписке. Назначенный контакт не меняется при сохранении товаров и доставки.",
+ "date": "2026-12-23T22:40:37.766Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "2.5.410 package independently passed UI selftest on this PC. Improves timeout handling without bypassing JS/preload/renderer checks. Physical Windows 7/Server 2012 unavailable."
+  "waived": "Build passed. Existing order editor displays assigned contact using the same resolution as funnel preview. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "CfVQkjI/37+iCiaJu772+v7EHxFT6dgexpi1ltI2C4Vicyv/aGMIWS9fF8SIm9HhV5e9zUjT9NbnLHbmPiAwAA=="
+ "sig": "UQDGQ4cLohgj6Rk75057SMDry0EYTxNCGXWlKxM38q6E4W18ECiSq0dmSx5dYQiuPf7Ekuu0vbDwlqagvklMAg=="
 }
