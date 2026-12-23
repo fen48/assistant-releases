@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.409",
- "file": "assistant-admin-2.5.409-legacy.asb",
- "sha256": "8c0fffffd17526518c34a3fb32c3ba9dd3a078ec443bde3068dc7ae44f15c1b1",
- "size": 862285,
+ "version": "2.5.410",
+ "file": "assistant-admin-2.5.410-legacy.asb",
+ "sha256": "8aee85bd087254f4b6b009ef39aa54fd704b49eabf93a2dffb53d5616b3ec893",
+ "size": 862283,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В подборе товаров показываются все известные активные склады, включая склады без остатка выбранного товара. Для отсутствующего товара отображается нулевой остаток, кнопка добавления в заказ доступна.",
- "date": "2026-12-23T21:57:42.353Z",
+ "notes": "В правом верхнем углу карточки заказа добавлена кнопка открытия заявки. Для невыгруженных заявок открывается расширенная форма редактирования с текущими товарами, доставкой и комментарием; для уже выгруженных заказов открывается карточка заказа.",
+ "date": "2026-12-23T22:24:41.100Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build and local product/order shortage tests passed. Stock picker includes all known active warehouses with zero stock rows. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Build passed. Adds card button opening existing draft order in expanded editor. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "ChhdLAyCmkmeCmPToVhfsLJ+eKKngAfIqo1cdM+cLXk2hxD2wJdYsub/CgOM5FauoV9MRcuuf2nLwyzbam/ADw=="
+ "sig": "P/Qm6ru/lJ0PNtfto66IViYGo1gh5mD1tZ4ndbmfO7rPPvf5hV7aQSgvlAoR4OguleOjVB9a/3dLwR73x4yeCw=="
 }
