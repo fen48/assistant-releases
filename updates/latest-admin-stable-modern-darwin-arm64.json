@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.394",
- "file": "assistant-admin-2.5.394-legacy.asb",
- "sha256": "ed94f011052c2fc54f2cf92e8479c7dd2367476863248285f17610bc69a32325",
- "size": 862283,
+ "version": "2.5.395",
+ "file": "assistant-admin-2.5.395-legacy.asb",
+ "sha256": "0d81d38424a014e829894c5b2e9b3a8da6848c98be46f47afc4224ce792bad66",
+ "size": 862285,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В карточку заявки добавлен переключатель «Выписать как частному лицу». Контрагент для таких заказов теперь выбирается администратором в настройках расширения 1С из справочника «Контрагенты». При выгрузке используется именно выбранный общий контрагент; автоматический поиск по названию не применяется. Добавлены выбор и очистка контрагента для частных заказов. Версия расширения 1С — 1.35.3.",
- "date": "2026-12-23T07:17:05.524Z",
+ "notes": "Исправлен адрес репозитория обновлений расширения 1С: вместо кэшируемого raw.githubusercontent.com используется GitHub raw URL с refs/heads/main. Это устраняет ситуацию, когда сервер продолжал выдавать 1С старый пакет 1.35.1 после публикации 1.35.3.",
+ "date": "2026-12-23T07:29:32.037Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and 404 funnel, gate, order creation, stage required-field and order draft regression checks passed on Windows. Extension 1.35.3 built from source; physical 1C configuration installation and selected-counterparty end-to-end run unavailable in this environment."
+  "waived": "Client/admin build and 404 regression checks passed on Windows. Fixes the repository URL used by the server to refresh the already published 1C extension 1.35.3; physical 1C refresh unavailable in this environment."
  },
  "v": 2,
- "sig": "3Ya1d1K6EhpU36mf5/e3BSvcw3uSZ5rfiD5nE2579Ri7IYlSHl7d8UFE7AxzHbI6WPorpLqCD3p+K92rr7B1Cg=="
+ "sig": "tYfClTdvKe1XT7S14BaKUoryiPmMEkEyrqu2tD243Px/En4oG82z34XSA4STLc5yeyMJEnnXpxnSKVwXYmz1DQ=="
 }
