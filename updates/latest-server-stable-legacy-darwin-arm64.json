@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.403",
- "file": "assistant-server-2.5.403-legacy.asb",
- "sha256": "b6c29e629419e27bdb150bb923ac8d6b5e0dbbc34b74598931176fe3b7d5738c",
- "size": 2681047,
+ "version": "2.5.404",
+ "file": "assistant-server-2.5.404-legacy.asb",
+ "sha256": "97fd77359e397a0d1496c7e4afb515c5aeccbc093c14a65ad8f75b623057182a",
+ "size": 2681046,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "На карточке заказа добавлен мелкий приглушённый текст с комментарием заказа. Длинные комментарии ограничены двумя строками, полный текст доступен при наведении.",
- "date": "2026-12-23T09:30:28.153Z",
+ "notes": "Исправлено отображение комментария на карточке заказа воронки: комментарий теперь виден непосредственно на доске под блоком статусов/доставки мелким приглушённым текстом.",
+ "date": "2026-12-23T09:42:33.396Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Order cards now show the order comment in small muted text; physical 1C end-to-end unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. Funnel board order cards now show order comments directly; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "wELs0015jfFZnYUAyOEXFiw0P/h30w/0S1OB0RYeDnvo95WhwB7s5rMcdrx8+WawwYB74TrzZ1mVkoxY05P8DQ=="
+ "sig": "9ltVYOhA2NNUDAzBAZnDHkX6llNpfjbUMxvKa2qds3apwcYx+H2+8A9gkxWqYbYjn0cNG2Z7WwpSZFLyDA26Cw=="
 }
