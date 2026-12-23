@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.392",
- "file": "assistant-client-2.5.392-legacy.asb",
- "sha256": "3c06d1a96307c969e62e2c0e7dfe34e929cef99e286431fa8c97cc771eeae4de",
- "size": 1736199,
+ "version": "2.5.393",
+ "file": "assistant-client-2.5.393-legacy.asb",
+ "sha256": "07062f92b95132557d107fa688f6c8f5f9ee27bafb0c03e87c4a1a4402aff871",
+ "size": 1736671,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Тип контрагента: Частное лицо, ИП, ООО. ИНН по типу. Условие в воронках.",
- "date": "2026-12-22T20:36:05.193Z",
+ "notes": "В форме заказа добавлен переключатель «Выписать как частному лицу». Для такого заказа требование входа на стадию «Контрагент — указаны компания и юрлицо» не блокирует создание и перенос в Маяке. Контакт, номенклатура, доставка и согласования проверяются как прежде. Выбор сохраняется в заказе; после выключения требование контрагента возвращается. Условия клиента и правила выгрузки в 1С не меняются.",
+ "date": "2026-12-23T07:01:43.673Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2"
+  "waived": "Client/admin build and 404 funnel, gate, order creation, stage required-field and order draft regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable; private-person toggle not visually tested on physical legacy hosts."
  },
  "v": 2,
- "sig": "KOx/LlliT1/G6zhBoBmKghrLaRHfHkA/sF1jaL47Jau1x/ZSwxzxxgMKm8nX5+BlVcYHllKoqkN0Sgg41+JoAw=="
+ "sig": "9ZDY4jXErBO4Nr09VenufUJBWPevaRX5DTLvT6ZCERuSwbdnfpSdU7xYKfwDe7zU2SszOIUOawctmL/ku2p4Dw=="
 }

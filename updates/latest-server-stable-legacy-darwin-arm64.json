@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.392",
- "file": "assistant-server-2.5.392-legacy.asb",
- "sha256": "8a2f2eb95a60f7a6dacdd1ecad98e6c4653693a549ed606fc72fda1cc79abd1e",
- "size": 2680260,
+ "version": "2.5.393",
+ "file": "assistant-server-2.5.393-legacy.asb",
+ "sha256": "47d8715fbced85d5da3b4ddcf4d5d5b494b51e6711ce530953ee3cf82dad843a",
+ "size": 2680336,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Тип контрагента: Частное лицо, ИП, ООО. ИНН по типу. Условие в воронках.",
- "date": "2026-12-22T20:36:25.049Z",
+ "notes": "В форме заказа добавлен переключатель «Выписать как частному лицу». Для такого заказа требование входа на стадию «Контрагент — указаны компания и юрлицо» не блокирует создание и перенос в Маяке. Контакт, номенклатура, доставка и согласования проверяются как прежде. Выбор сохраняется в заказе; после выключения требование контрагента возвращается. Условия клиента и правила выгрузки в 1С не меняются.",
+ "date": "2026-12-23T07:02:05.934Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Без стенда Server 2012 R2"
+  "waived": "Client/admin build and 404 funnel, gate, order creation, stage required-field and order draft regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable; private-person toggle not visually tested on physical legacy hosts."
  },
  "v": 2,
- "sig": "aEl5JrMt/sc/bbWCfisnn/NMk+QxMXDvWZH30q4H+OkFSzJo8gEJIg/k/FQfyfE1wR8f3OPL64nHcS3VTd/zAA=="
+ "sig": "LIMZvPdIwzEBB5tlcczDnsxuSnaSjum6VVELnUvRVqxmjkzfbiXQZeem/Qrw5Nkji+7ifvByxUzz3DH7P5/fBg=="
 }
