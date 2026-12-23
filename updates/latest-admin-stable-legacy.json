@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.415",
- "file": "assistant-admin-2.5.415-legacy.asb",
- "sha256": "3de1929a3ce0c0e7bd8b54dde80e629c412472efc5450160ac134dc9bf0cc0d2",
+ "version": "2.5.416",
+ "file": "assistant-admin-2.5.416-legacy.asb",
+ "sha256": "4eefc3ceb9e2d89da78eb697e8f5de8cb10cc681afc88b541ea5889c0356f64b",
  "size": 862412,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Для частных заказов строка «Договор» полностью скрыта в карточке воронки, включая старые сохранённые снимки статусов. Блок лимита договора также не показывается. Для организаций отображение договора осталось без изменений.",
- "date": "2026-12-23T22:57:00.578Z",
+ "notes": "В расширенной форме редактирования заявки поле «Контакт» стало редактируемым: контакт можно выбрать из общего списка или очистить. Изменение сохраняется в заявке и отображается в карточке частного лица.",
+ "date": "2026-12-23T23:02:45.505Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Private-order card now hides the contract status row and contract limit block entirely, including stale saved status snapshots. Organization cards unchanged. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Existing order editor contact field is now editable with contact selection/clear and server persistence. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "FeatQgCx31sBFuV+V9q+NF38Z8AEEPtX6adj2qUtlMirQN8p35qntbJkILxLkA5cDqbCOHiOwNeAWhhL7i3PBQ=="
+ "sig": "PkVOUm5hZN1xQaqPqt1Hni+xdLFBtGd09t4UaDQmHoTC4ap3MWFeSipADupdKZbRXtkAg7KWy0HerFMeKxTvAw=="
 }
