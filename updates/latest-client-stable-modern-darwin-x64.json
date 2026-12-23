@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.405",
- "file": "assistant-client-2.5.405-legacy.asb",
- "sha256": "568f9fde31b027d9d17a5574855edd8a04532c9cd30b3ceae84ce883d0514048",
- "size": 1738414,
+ "version": "2.5.406",
+ "file": "assistant-client-2.5.406-legacy.asb",
+ "sha256": "9086a36e92ebed1cb2cda6055af68bb87ade0c1329495b9ceb4707ed21bee234",
+ "size": 1739810,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В подборе товаров добавлена кнопка «+» с модалкой ручного добавления позиции в заказ: название, артикул, количество и цена. Создание записи в справочнике 1С не выполняется. Также включено отображение комментария на карточках доски воронки под блоком доставки.",
- "date": "2026-12-23T11:03:47.291Z",
+ "notes": "Новая номенклатура сохраняется в справочнике Маяка и доступна для повторного выбора. При первой выгрузке заказа расширение 1С 1.36.1 создаёт товар со стабильным UUID, возвращает ссылку и сохраняет привязку для следующих заказов. Обновлён интерфейс модалки создания товара.",
+ "date": "2026-12-23T21:34:45.830Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Local build passed. Electron 22 package and UI checks run by publisher. Physical Windows 7/Server 2012 and 1C end-to-end tests unavailable. Adds manual order-position modal and funnel card comment."
+  "waived": "Build, catalog regression and local product persistence tests passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable. Requires 1C extension 1.36.1 for local product export."
  },
  "v": 2,
- "sig": "W7fLdiBNs/P4wIQ4bp/1jNVXOKLmNYGPErfS1Bh3jN/Awqkqnayasxe7x3hSMK0b93M+3pVzkygnitgJ+k/uCw=="
+ "sig": "NL0WH4Orr8B8QiNXwVfQu38zbYQPEOXJGB1y9QpAazLfh/TGqJpDAoN59bD9Dlb0bapLYXwY7VCcSz2Qpzk1Aw=="
 }
