@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.407",
- "file": "assistant-server-2.5.407-legacy.asb",
- "sha256": "d84b6a057f72f5c24e4c8265ac67655ab17872172896f3ce27c370db84e6af08",
- "size": 2682417,
+ "version": "2.5.408",
+ "file": "assistant-server-2.5.408-legacy.asb",
+ "sha256": "7b616af7799a1c510e4a53e6f52980a66c703d63dac763676a4bde75095b3660",
+ "size": 2682450,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлены дубли строк при повторном нажатии на товар Маяка в подборе: уже добавленный товар не создаёт новую строку, а показывает существующую позицию заказа. Количество меняется кнопками «− / +».",
- "date": "2026-12-23T21:47:33.291Z",
+ "notes": "Разрешено добавлять товары в заказ при нулевом свободном остатке и увеличивать количество сверх наличия. Остатки остаются информационными: форма и сервер больше не блокируют создание/редактирование заказа из-за нехватки. Закупка и резервирование не изменены.",
+ "date": "2026-12-23T21:52:30.728Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build and local product tests passed. Fixes repeated local product selection creating duplicate order rows. Physical Windows 7/Server 2012 and live 1C end-to-end tests unavailable."
+  "waived": "Build and local-product/order-shortage tests passed. Allows order quantities above free stock, including zero stock. Reservation and purchasing unchanged. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "ptM2MJCHchUSIxt/C+bP0LPzpFdqtS7/GRFzVuyr/g6bQWSKhPy8BYKBUTq9p8jqjdmB1TtSRhi+th6JIbapDQ=="
+ "sig": "Jnxp566ErzFPzc+/WftYeTXbSZxggssAsXwWerVjels0u3EZlgcSFSqUIcSgnmxBGRwpZ2K3XBFuR9KoRLH7BQ=="
 }

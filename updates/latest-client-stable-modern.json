@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.407",
- "file": "assistant-client-2.5.407-legacy.asb",
- "sha256": "3dcc87fd66b0f8257b998b78655931447b6dc0d63e16584ced6a3fb3b24f5062",
- "size": 1739895,
+ "version": "2.5.408",
+ "file": "assistant-client-2.5.408-legacy.asb",
+ "sha256": "2ab2dc4c50f94b6c71b42ebfa75f6a63ab6c5654c8be2e84dfaeb3954a844786",
+ "size": 1739776,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправлены дубли строк при повторном нажатии на товар Маяка в подборе: уже добавленный товар не создаёт новую строку, а показывает существующую позицию заказа. Количество меняется кнопками «− / +».",
- "date": "2026-12-23T21:47:12.636Z",
+ "notes": "Разрешено добавлять товары в заказ при нулевом свободном остатке и увеличивать количество сверх наличия. Остатки остаются информационными: форма и сервер больше не блокируют создание/редактирование заказа из-за нехватки. Закупка и резервирование не изменены.",
+ "date": "2026-12-23T21:52:11.390Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build and local product tests passed. Fixes repeated local product selection creating duplicate order rows. Physical Windows 7/Server 2012 and live 1C end-to-end tests unavailable."
+  "waived": "Build and local-product/order-shortage tests passed. Allows order quantities above free stock, including zero stock. Reservation and purchasing unchanged. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "vh6tGJlaYal62ijwk+RMSg7A6mW2pkxwDvP8cuhD6um3wbj2WrEfF0wARyIvgXJSMGN2oawzRnsomjTmoi+2CA=="
+ "sig": "yLsetocH1R3gCMDJ5LCiutpTHHYOuYa/GRIzDbk0QsDezgTsM5ufXuE0vE45ipv/8ZzP4vz95uk2g3G+PeQEBQ=="
 }
