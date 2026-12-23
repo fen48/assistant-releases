@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.400",
- "file": "assistant-admin-2.5.400-legacy.asb",
- "sha256": "c9b879db7658c855adab2fdc02b2bfb9eefab96e8096a0f859396f26dbb285d3",
- "size": 862281,
+ "version": "2.5.401",
+ "file": "assistant-admin-2.5.401-legacy.asb",
+ "sha256": "0b762b3df44d250c5c8e2f4030e646f4ffe6d66e5d1a8e723ddb555e6f49afc3",
+ "size": 862285,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлена доставка обновлений: сервер использует прямой raw.githubusercontent.com с cache-buster при проверке манифестов. В пакет 1С включена привязка частного заказа к существующему контрагенту только по коду, без создания нового контрагента.",
- "date": "2026-12-23T08:50:51.967Z",
+ "notes": "Исправлено создание заказа без номенклатуры: если требование «Номенклатура» выключено в настройках стадии, форма больше не блокирует сохранение пустого заказа. При включённом требовании проверка остаётся обязательной.",
+ "date": "2026-12-23T09:23:52.179Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Fixes 1C private-order binding by existing counterparty code and update feed cache delivery; physical 1C end-to-end unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes client order form blocking empty nomenclature when the stage requirement is disabled; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "xPkQNQYuxhthuj9z2j+VkOWPNWpI5Ri4np8HhgdlrNfDyoD+6HiR7pzZWWvWScTpyZJwSW1T4KuiguWYm7VAAA=="
+ "sig": "LGb8NJJIRaTiiFcmtC/C0aAcnZG2RpKqgbRQ0AXCzaSIq6zM4xOJqt33dqGQrfWByQBMcKts3CczTqM/BjuYBg=="
 }
