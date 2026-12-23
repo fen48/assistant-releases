@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.393",
- "file": "assistant-server-2.5.393-legacy.asb",
- "sha256": "47d8715fbced85d5da3b4ddcf4d5d5b494b51e6711ce530953ee3cf82dad843a",
- "size": 2680336,
+ "version": "2.5.394",
+ "file": "assistant-server-2.5.394-legacy.asb",
+ "sha256": "aa0e2eb7984be3c24b0f7d81115cb2d62eab10140858eb2dd98a81af69de5c05",
+ "size": 2680845,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В форме заказа добавлен переключатель «Выписать как частному лицу». Для такого заказа требование входа на стадию «Контрагент — указаны компания и юрлицо» не блокирует создание и перенос в Маяке. Контакт, номенклатура, доставка и согласования проверяются как прежде. Выбор сохраняется в заказе; после выключения требование контрагента возвращается. Условия клиента и правила выгрузки в 1С не меняются.",
- "date": "2026-12-23T07:02:05.934Z",
+ "notes": "В карточку заявки добавлен переключатель «Выписать как частному лицу». Контрагент для таких заказов теперь выбирается администратором в настройках расширения 1С из справочника «Контрагенты». При выгрузке используется именно выбранный общий контрагент; автоматический поиск по названию не применяется. Добавлены выбор и очистка контрагента для частных заказов. Версия расширения 1С — 1.35.3.",
+ "date": "2026-12-23T07:17:11.374Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and 404 funnel, gate, order creation, stage required-field and order draft regression checks passed on Windows. Physical Windows 7/Server 2012 R2 hosts unavailable; private-person toggle not visually tested on physical legacy hosts."
+  "waived": "Client/admin build and 404 funnel, gate, order creation, stage required-field and order draft regression checks passed on Windows. Extension 1.35.3 built from source; physical 1C configuration installation and selected-counterparty end-to-end run unavailable in this environment."
  },
  "v": 2,
- "sig": "jymgOvpyDk7GatGpoBs6Wikbm0Wb0CD02KKkGajJAtUwsOzsx9DVONhNuQ4F2BkrU5ltc/+3Q/zDxth8XgA9Aw=="
+ "sig": "sPR3HpvclMm7Mim5t55f6aZXcQknBr1awcOnUIb+Us2LmM8b9S1XiIwg9mzaXD9cqHBBkjaYa/bSdMBkqJfZBw=="
 }
