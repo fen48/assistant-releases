@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.401",
- "file": "assistant-server-2.5.401-legacy.asb",
- "sha256": "90ec52db77923223f3c745feea6754262b2f801eada1d7edc82f9268e09d96cd",
+ "version": "2.5.402",
+ "file": "assistant-server-2.5.402-legacy.asb",
+ "sha256": "99c5f16e87dd4e7d1efbbaeb94e5afd4317b69a41e543606d8d268db8cb5d24a",
  "size": 2681047,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлено создание заказа без номенклатуры: если требование «Номенклатура» выключено в настройках стадии, форма больше не блокирует сохранение пустого заказа. При включённом требовании проверка остаётся обязательной.",
- "date": "2026-12-23T09:23:58.460Z",
+ "notes": "Для нового заказа дата доставки/отгрузки теперь по умолчанию устанавливается на три календарных дня вперёд от даты создания заказа. Сохранённые даты существующих заказов не изменяются.",
+ "date": "2026-12-23T09:28:13.593Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Fixes client order form blocking empty nomenclature when the stage requirement is disabled; physical 1C end-to-end unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. New order delivery date defaults to creation date plus three calendar days; existing order dates preserved."
  },
  "v": 2,
- "sig": "3UteytrhXAw6DUg/1DrD/vU24KYz/oWjFxPligSKBBdFLa6nWfb26S5puJdXSqkeANQx4hGBmOch0Xwez/JPCQ=="
+ "sig": "rAfjzI2QgvhRhDDDXoac5FsFWUk+Eieb/kRwPs/p7z2NPIUHI2LwXotQ9DZfzVi2sAUCZyqYQ56/tF6/BbR1Bw=="
 }
