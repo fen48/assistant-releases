@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.395",
- "file": "assistant-server-2.5.395-legacy.asb",
- "sha256": "8e3ed5006cb5cdd8845426c1f8a0f472be0c85ee9f9b80b78c355b752cd27585",
+ "version": "2.5.396",
+ "file": "assistant-server-2.5.396-legacy.asb",
+ "sha256": "950180c79cd5d08d8f9309c635761943e612933521b6efcdd9d43fc8f524474a",
  "size": 2680848,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлен адрес репозитория обновлений расширения 1С: вместо кэшируемого raw.githubusercontent.com используется GitHub raw URL с refs/heads/main. Это устраняет ситуацию, когда сервер продолжал выдавать 1С старый пакет 1.35.1 после публикации 1.35.3.",
- "date": "2026-12-23T07:29:38.499Z",
+ "notes": "Исправлено обновление расширения 1С: сервер теперь корректно обрабатывает прямой GitHub URL репозитория обновлений с путём raw/refs/heads/main и не остаётся на устаревшем кэше пакета.",
+ "date": "2026-12-23T08:06:17.233Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and 404 regression checks passed on Windows. Fixes the repository URL used by the server to refresh the already published 1C extension 1.35.3; physical 1C refresh unavailable in this environment."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes direct GitHub raw/refs update repository handling for downloading 1C extension 1.35.7; physical 1C test unavailable."
  },
  "v": 2,
- "sig": "c9HZ4w4qKRlVwrUG6VqJpTYhplJTiRkEJWumpYr1/fo9CEh97hJLyWhA0Nm2kUqnwL4bafr9on7KtAnfwE8YDg=="
+ "sig": "ogAqD7GFUGb3ln6jTQ4YmmEt4DxsdUYZFvu/4MOBWAbiPXZCZ7Kaz2djP91/PeTkq6hfWhAbEFuqfVRUPg+mCQ=="
 }

@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.395",
- "file": "assistant-admin-2.5.395-legacy.asb",
- "sha256": "0d81d38424a014e829894c5b2e9b3a8da6848c98be46f47afc4224ce792bad66",
+ "version": "2.5.396",
+ "file": "assistant-admin-2.5.396-legacy.asb",
+ "sha256": "3d055d5750a0c8ecc4d6abf98c1fcda24d334f43754852d76d26dd8a5cc0e28e",
  "size": 862285,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлен адрес репозитория обновлений расширения 1С: вместо кэшируемого raw.githubusercontent.com используется GitHub raw URL с refs/heads/main. Это устраняет ситуацию, когда сервер продолжал выдавать 1С старый пакет 1.35.1 после публикации 1.35.3.",
- "date": "2026-12-23T07:29:32.037Z",
+ "notes": "Исправлено обновление расширения 1С: сервер теперь корректно обрабатывает прямой GitHub URL репозитория обновлений с путём raw/refs/heads/main и не остаётся на устаревшем кэше пакета.",
+ "date": "2026-12-23T08:05:44.214Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and 404 regression checks passed on Windows. Fixes the repository URL used by the server to refresh the already published 1C extension 1.35.3; physical 1C refresh unavailable in this environment."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes direct GitHub raw/refs update repository handling for downloading 1C extension 1.35.7; physical 1C test unavailable."
  },
  "v": 2,
- "sig": "+cQVixdXDv3ViNZAFN/xpzkjF8OnwebL0khCdpo2rBLNDpRCIAlIv3evtwMPK8LDWwjI9ZJQFAtsBQcTnh0iBQ=="
+ "sig": "62nopDwQO7byd8cvbBIOv7+722OLXCmDFsuDwSqWP0H/7cy3cEocQfqTQsTBqYrHk6FBYM/VYSIO3SARXNSpCA=="
 }
