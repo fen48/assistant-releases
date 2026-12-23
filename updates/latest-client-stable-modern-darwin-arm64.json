@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.419",
- "file": "assistant-client-2.5.419-legacy.asb",
- "sha256": "22792c86a57084bb7aaaa9298e1f53e9f1e2a8b49fdf04c3947527a5f8b02a8d",
- "size": 1743407,
+ "version": "2.5.420",
+ "file": "assistant-client-2.5.420-legacy.asb",
+ "sha256": "a336d5193288113343dda5c42f924b3a49f33e24a308690d3dc7129411d762e4",
+ "size": 1743413,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Окно выбора контакта переработано по логике телефонного справочника: телефон и поиск находятся одним компактным блоком без лишнего заголовка, список контактов расположен ниже, выбранный контакт всегда первым и отмечен галочкой.",
- "date": "2026-12-23T23:32:07.146Z",
+ "notes": "В модальном окне выбора контакта убрано дублирующее верхнее поле телефона. Оставлено одно поле «Имя или телефон», а телефон выбранного контакта отображается в строке справочника.",
+ "date": "2026-12-23T23:34:44.517Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Contact picker redesigned as a compact phonebook: phone and search at top, contact directory below, selected contact pinned first with check mark, no redundant heading. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Removed duplicated phone field from contact picker modal; kept one combined name-or-phone search field. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "4Srasbmza120pEnm29RSLm4NIRDGyS96reDIejblg7At2R6If+QrSYAGjtz5GmT/SUo3WjMrM/YgRdShUHIMBw=="
+ "sig": "73+fIJMGRtL769w4umpTKwubh/iZtz/eVoHflq+ozY+p/M0X52FT335R7BVUnnVAHSPbGnSq+JKxOli3voy1CA=="
 }
