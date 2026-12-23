@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.396",
- "file": "assistant-client-2.5.396-legacy.asb",
- "sha256": "a78ac30217a969c3e17898a186bd6e9cc250dff4af31fcc784183d93d585193c",
+ "version": "2.5.397",
+ "file": "assistant-client-2.5.397-legacy.asb",
+ "sha256": "04f77f333964b3d3103e009fc51e2c542fa78eb3a6168222b9ba0774b540cbe6",
  "size": 1737125,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлено обновление расширения 1С: сервер теперь корректно обрабатывает прямой GitHub URL репозитория обновлений с путём raw/refs/heads/main и не остаётся на устаревшем кэше пакета.",
- "date": "2026-12-23T08:05:29.925Z",
+ "notes": "Исправлена выгрузка частных заказов при настройке контрагента по внутреннему коду: сервер теперь передаёт privateBuyerCode в 1С вместо требования старой сохранённой ссылки.",
+ "date": "2026-12-23T08:37:19.510Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Fixes direct GitHub raw/refs update repository handling for downloading 1C extension 1.35.7; physical 1C test unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes passing saved 1C private counterparty code from 1C to server for private orders; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "3F+3QDdFDF2ZqpSrmMfEkUewesSD8fmv3A8GHNMW94zl14gL6GW3KgA+er88uCNQiK6EQb8biwz2ial7CfVAAg=="
+ "sig": "Cm8bV+YXu6ekx0HzSvVcOzST4cx1ajHxu00mUoLYL4lLjirTpv2wljOKIYq74phSAf0TthpnY+P4u91crNf1Ag=="
 }
