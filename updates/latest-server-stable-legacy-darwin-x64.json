@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.406",
- "file": "assistant-server-2.5.406-legacy.asb",
- "sha256": "e60f399082f08b0e762f98cacadbad1ee1a3e8b6e7c579f8729f5cf193608d74",
+ "version": "2.5.407",
+ "file": "assistant-server-2.5.407-legacy.asb",
+ "sha256": "d84b6a057f72f5c24e4c8265ac67655ab17872172896f3ce27c370db84e6af08",
  "size": 2682417,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Новая номенклатура сохраняется в справочнике Маяка и доступна для повторного выбора. При первой выгрузке заказа расширение 1С 1.36.1 создаёт товар со стабильным UUID, возвращает ссылку и сохраняет привязку для следующих заказов. Обновлён интерфейс модалки создания товара.",
- "date": "2026-12-23T21:35:07.544Z",
+ "notes": "Исправлены дубли строк при повторном нажатии на товар Маяка в подборе: уже добавленный товар не создаёт новую строку, а показывает существующую позицию заказа. Количество меняется кнопками «− / +».",
+ "date": "2026-12-23T21:47:33.291Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build, catalog regression and local product persistence tests passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable. Requires 1C extension 1.36.1 for local product export."
+  "waived": "Build and local product tests passed. Fixes repeated local product selection creating duplicate order rows. Physical Windows 7/Server 2012 and live 1C end-to-end tests unavailable."
  },
  "v": 2,
- "sig": "16hQda38FgUtxfEb3bI2wsfTFkrk14tt2KhUYSk3QdNvO9gbJtx4jf1h6ZBKYDQRmVNAxHMgVaFcHA4gh0bSAA=="
+ "sig": "yupnvlBW3uSvp76zzR3giOMmDGJsWwaihawC7vcq7SDqX0+R34nAA/+VHSPZXweVnBdry/aCafOb/is2DyvdAA=="
 }
