@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.399",
- "file": "assistant-admin-2.5.399-legacy.asb",
- "sha256": "19b64dbb8ee67d9fef67ca498c832c604d53e4ef513de1a235878ab4883ef625",
- "size": 862285,
+ "version": "2.5.400",
+ "file": "assistant-admin-2.5.400-legacy.asb",
+ "sha256": "c9b879db7658c855adab2fdc02b2bfb9eefab96e8096a0f859396f26dbb285d3",
+ "size": 862281,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлена привязка частного заказа к существующему контрагенту по коду: данные ref1c передаются как Соответствие, поэтому поиск по Справочник.Контрагенты.Код выполняется до любых проверок имени и создания нового контрагента.",
- "date": "2026-12-23T08:48:06.042Z",
+ "notes": "Исправлена доставка обновлений: сервер использует прямой raw.githubusercontent.com с cache-buster при проверке манифестов. В пакет 1С включена привязка частного заказа к существующему контрагенту только по коду, без создания нового контрагента.",
+ "date": "2026-12-23T08:50:51.967Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Fixes 1C private-order binding by existing counterparty code before name/create fallback; physical 1C end-to-end unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes 1C private-order binding by existing counterparty code and update feed cache delivery; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "60tWR8rS+nTEi4dpBX9ffTfyV/ME/L8oHMMCkq7nb07W3Cve9UANr3rE/G9To3ki9Bw/+qnmutcbg43paifyDQ=="
+ "sig": "np33ENTAWq3StfGA+pljxBjn+zf7kX/vE1mDzU0ZeOfCV4NSicr9ImKbJoEl1nHsRY6Gh372jHGO309ZK5H4BQ=="
 }

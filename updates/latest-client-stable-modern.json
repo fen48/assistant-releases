@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.399",
- "file": "assistant-client-2.5.399-legacy.asb",
- "sha256": "efa67fa524b687e7f16eace33d5954976497b6ab6f67cb46deade7f7c5f9cdec",
+ "version": "2.5.400",
+ "file": "assistant-client-2.5.400-legacy.asb",
+ "sha256": "9f25214dbd5111dcba9fb9258885003a0f2adc55d9219ebc524bf7c8fd9c23c8",
  "size": 1737125,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправлена привязка частного заказа к существующему контрагенту по коду: данные ref1c передаются как Соответствие, поэтому поиск по Справочник.Контрагенты.Код выполняется до любых проверок имени и создания нового контрагента.",
- "date": "2026-12-23T08:47:51.930Z",
+ "notes": "Исправлена доставка обновлений: сервер использует прямой raw.githubusercontent.com с cache-buster при проверке манифестов. В пакет 1С включена привязка частного заказа к существующему контрагенту только по коду, без создания нового контрагента.",
+ "date": "2026-12-23T08:50:38.252Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Fixes 1C private-order binding by existing counterparty code before name/create fallback; physical 1C end-to-end unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes 1C private-order binding by existing counterparty code and update feed cache delivery; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "rzypAR8kx2D98q51nll3pderwL7bz1v2mQH0VyNDaKZFnYuwYcUgfY6rM0Y8e+AzZeDV98wsGus/b8YQ7xjaDg=="
+ "sig": "U9KY+jeBiIIHd83GbUxgdp5CWSX78JB129oPznZ3p1QsR+SxE6X6/asJ7Ncb+z0SMv3lexW6P7zVdYE2SCTxDA=="
 }
