@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.410",
- "file": "assistant-server-2.5.410-legacy.asb",
- "sha256": "369e7522a694dd6ef84476234f19abb99abc2a82e24bfccc83bd8768b4fc5aa9",
+ "version": "2.5.411",
+ "file": "assistant-server-2.5.411-legacy.asb",
+ "sha256": "3209463584c6489fea68ef6e91c4e3d5d5130ef71e5e90fe32c92faacadbd975",
  "size": 2682450,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В правом верхнем углу карточки заказа добавлена кнопка открытия заявки. Для невыгруженных заявок открывается расширенная форма редактирования с текущими товарами, доставкой и комментарием; для уже выгруженных заказов открывается карточка заказа.",
- "date": "2026-12-23T22:24:47.096Z",
+ "notes": "Улучшена локальная самопроверка обновления: увеличено время загрузки скрытых окон и добавлена одна повторная попытка только при чистом тайм-ауте. Ошибки JavaScript, preload и падения renderer по-прежнему блокируют обновление. Пакет 2.5.410 отдельно проверен на рабочем ПК без ошибок интерфейса.",
+ "date": "2026-12-23T22:33:14.400Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build passed. Adds card button opening existing draft order in expanded editor. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "2.5.410 package independently passed UI selftest on this PC. Improves timeout handling without bypassing JS/preload/renderer checks. Physical Windows 7/Server 2012 unavailable."
  },
  "v": 2,
- "sig": "H26am0E9PSUUBDdKkc3Y/mheeWqNyE8Zcv9LAjI9q0vEStdQ9ba/ZjO1vfUsA8jGOjp11AMlWR6aOMFvVAvuDw=="
+ "sig": "e/Bo0jMvecOtaMJ8AoFoPxZkjEsPkQ5m0UpJz1om967ofwqghfvZSTsBpifcdzt32r0+RZVQjtwqmKEjvRneDw=="
 }

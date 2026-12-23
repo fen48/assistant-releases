@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.410",
- "file": "assistant-admin-2.5.410-legacy.asb",
- "sha256": "8aee85bd087254f4b6b009ef39aa54fd704b49eabf93a2dffb53d5616b3ec893",
- "size": 862283,
+ "version": "2.5.411",
+ "file": "assistant-admin-2.5.411-legacy.asb",
+ "sha256": "774771c7ef46b811954ec20bb35406b917e16ef9bf54e4f9bfc054383534db4d",
+ "size": 862412,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В правом верхнем углу карточки заказа добавлена кнопка открытия заявки. Для невыгруженных заявок открывается расширенная форма редактирования с текущими товарами, доставкой и комментарием; для уже выгруженных заказов открывается карточка заказа.",
- "date": "2026-12-23T22:24:41.100Z",
+ "notes": "Улучшена локальная самопроверка обновления: увеличено время загрузки скрытых окон и добавлена одна повторная попытка только при чистом тайм-ауте. Ошибки JavaScript, preload и падения renderer по-прежнему блокируют обновление. Пакет 2.5.410 отдельно проверен на рабочем ПК без ошибок интерфейса.",
+ "date": "2026-12-23T22:33:08.636Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build passed. Adds card button opening existing draft order in expanded editor. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "2.5.410 package independently passed UI selftest on this PC. Improves timeout handling without bypassing JS/preload/renderer checks. Physical Windows 7/Server 2012 unavailable."
  },
  "v": 2,
- "sig": "stfH0N5RQWMOgLGEAqY6nJbTrRtsQqhjSH7+1mdyzwltSTNf7Of4Pc4GsrmQ8Dw2ewcKqeHbQtnAoWyA51HrAg=="
+ "sig": "11G6OBOSJZbj1/uuPSC+foiIHHLgrdnFex4Hi8ad5bN4H/bFp+p6QsC9huhdGmhA1xBnkDBLoxcUzJRy5sDcAw=="
 }
