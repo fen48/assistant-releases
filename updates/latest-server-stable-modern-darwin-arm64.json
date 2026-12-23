@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.416",
- "file": "assistant-server-2.5.416-legacy.asb",
- "sha256": "837edfba23f9f3471af88fe7f1178c77daebf3df20100648b79e226a264ed609",
- "size": 2682968,
+ "version": "2.5.417",
+ "file": "assistant-server-2.5.417-legacy.asb",
+ "sha256": "bbdbeb356b6ce2442c4dc9a0914b563e1110d0003e7fcc97392294a57275cbf9",
+ "size": 2683127,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "В расширенной форме редактирования заявки поле «Контакт» стало редактируемым: контакт можно выбрать из общего списка или очистить. Изменение сохраняется в заявке и отображается в карточке частного лица.",
- "date": "2026-12-23T23:02:51.891Z",
+ "notes": "Упорядочена логика клиента в редакторе заявки: контакт можно менять всегда, покупателя можно выбирать и менять для обычного заказа. В режиме частного лица вместо прочерка показывается общий покупатель 1С, а юрлицо не требуется. При выключении режима частного лица снова доступен выбор покупателя; изменения сохраняются.",
+ "date": "2026-12-23T23:08:38.198Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Existing order editor contact field is now editable with contact selection/clear and server persistence. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Reworked order client logic: editable contact, selectable legal buyer for ordinary orders, explicit common 1C buyer for private orders, persistence and server validation. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "3JqDqUff5lb/TZMa5KfL/zyKXALBd/9LEnUVDNYEaO2xeArBnYxsDRQCV4U/p2G5cUkENi+cKGoaifIA9NlgAg=="
+ "sig": "RXPMqdbgCEU6GHIkQXkslRGTKj3r58Ka/x8UeOb1fleHnkAU5mM0J/TkkkTUqA/xki8DZT0eHDmoM5+ZoGxdAg=="
 }
