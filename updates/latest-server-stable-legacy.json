@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.397",
- "file": "assistant-server-2.5.397-legacy.asb",
- "sha256": "eb23958a7b5fc36ce7be0af939fc4a1fd4b35a4b6b885af67cbdc22fa8a858d8",
- "size": 2680932,
+ "version": "2.5.398",
+ "file": "assistant-server-2.5.398-legacy.asb",
+ "sha256": "7e7b38922d0d404e223abc0ad9155d3369184e6583994097d07ddfd69c650098",
+ "size": 2681052,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлена выгрузка частных заказов при настройке контрагента по внутреннему коду: сервер теперь передаёт privateBuyerCode в 1С вместо требования старой сохранённой ссылки.",
- "date": "2026-12-23T08:37:40.004Z",
+ "notes": "Исправлено сохранение сведений 1С на сервере: privateBuyerCode, privateBuyerRef и privateBuyerName больше не теряются при очистке входных данных. Частные заказы теперь используют сохранённый код контрагента.",
+ "date": "2026-12-23T08:42:41.640Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Fixes passing saved 1C private counterparty code from 1C to server for private orders; physical 1C end-to-end unavailable."
+  "waived": "Client/admin build and regression checks passed on Windows. Fixes persistence of privateBuyerCode from 1C in server connection state; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "W53lU8YwfPAl5LY/J3i+CadW3BTN26ZdQMoa/osh4bZzTfE0ONjesMBG3JHnrHSQPzGzucqPhNkL05y4cSwbBA=="
+ "sig": "q2RnzOGtUq74/rvz54Uv2zoMOrMGzzZR6bdkSSGePxmm88WPtAuLHXtnw9nLXPYPk08eqv+bXcF3Ldl5YoaDAA=="
 }
