@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.413",
- "file": "assistant-admin-2.5.413-legacy.asb",
- "sha256": "55cb43d99fa0ac672aa8d2328b004bad716d36b237c0d561f54fc47459a38706",
- "size": 862412,
+ "version": "2.5.414",
+ "file": "assistant-admin-2.5.414-legacy.asb",
+ "sha256": "9650a4230d9aec02a7de86c0442958c590ba8e71c0b2558dae3781640829bec5",
+ "size": 862410,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлен режим «Выписать как частному лицу»: кнопка выгрузки больше не требует выбрать юрлицо. При выгрузке используется общий покупатель частных заказов из настроек 1С. Проверки контрагента и договора в воронке теперь пропускаются для частных заявок; для организаций правила остались без изменений.",
- "date": "2026-12-23T22:47:52.263Z",
+ "notes": "Исправлены остаточные красные статусы у частных заказов: чек-лист больше не считает отсутствие юрлица/договора ошибкой, а устаревшее сообщение автоматизации «Контрагент не указан» не показывается для частного заказа. Для организаций проверки не изменены.",
+ "date": "2026-12-23T22:54:03.863Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Audited private-person order flow. Private orders no longer require a legal counterparty or contract; server still uses configured common private buyer for 1C export. Contract and private-order regression tests passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Fixed residual private-order artifacts: contract checklist now skips legal entity/contract for private orders, and stale historical automation message is hidden only for private orders. Regression tests passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "Ptp9kWG60GKM7S2rCY/qpBCJNeblX3E6Pzd22GOEHjK40ZqC3A5flVKDuQTcPgeuSiB2Wfl1l2Wd4bAcp3FzBQ=="
+ "sig": "YdfcXMYodPrMN/wrXZeuxulm8dSFIm9uulVbD76AnO2Qt3FCsHXCyP8w6ZEFDGXJvJ9e8GzjkRZjg/HG9ww2AQ=="
 }
