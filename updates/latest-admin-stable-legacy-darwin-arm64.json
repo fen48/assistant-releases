@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.402",
- "file": "assistant-admin-2.5.402-legacy.asb",
- "sha256": "bab1c2e28e6ae0ab57bdb553992522dd292220a48d98cd623cfebb34875e5714",
+ "version": "2.5.403",
+ "file": "assistant-admin-2.5.403-legacy.asb",
+ "sha256": "42c7af060f54369359a6c5ae9959c3a6f72cb62c83cedf27b13b487479e2f30d",
  "size": 862285,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Для нового заказа дата доставки/отгрузки теперь по умолчанию устанавливается на три календарных дня вперёд от даты создания заказа. Сохранённые даты существующих заказов не изменяются.",
- "date": "2026-12-23T09:28:06.161Z",
+ "notes": "На карточке заказа добавлен мелкий приглушённый текст с комментарием заказа. Длинные комментарии ограничены двумя строками, полный текст доступен при наведении.",
+ "date": "2026-12-23T09:30:22.170Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. New order delivery date defaults to creation date plus three calendar days; existing order dates preserved."
+  "waived": "Client/admin build and regression checks passed on Windows. Order cards now show the order comment in small muted text; physical 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "2Q94QZOd8FZ8lYTzL+46fwvdmNDGZKwrEt9n1HT2DvVHkoGbOEQ1RviUteRYj4JhabH5PvFksC2yEZuIF4v8CQ=="
+ "sig": "rKW3l5JAWheok8lCPOki5QERPZPpfo8ROHiOYPZ7W3DI9RRpXlPcVVbHPpb38SlN7fC2Xa3rkz6QX/ZVzlYjCA=="
 }
