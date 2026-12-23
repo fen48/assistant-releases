@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.417",
- "file": "assistant-server-2.5.417-legacy.asb",
- "sha256": "bbdbeb356b6ce2442c4dc9a0914b563e1110d0003e7fcc97392294a57275cbf9",
+ "version": "2.5.418",
+ "file": "assistant-server-2.5.418-legacy.asb",
+ "sha256": "b6de91f5c23bc0fa987c894ef4c12a397671107841f66af7fd936318a7b361a7",
  "size": 2683127,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Упорядочена логика клиента в редакторе заявки: контакт можно менять всегда, покупателя можно выбирать и менять для обычного заказа. В режиме частного лица вместо прочерка показывается общий покупатель 1С, а юрлицо не требуется. При выключении режима частного лица снова доступен выбор покупателя; изменения сохраняются.",
- "date": "2026-12-23T23:08:38.198Z",
+ "notes": "Редактирование контакта в заявке переведено в отдельное модальное окно: телефон, поиск по имени или телефону, выбор контакта, очистка и создание нового контакта. Выбранный контакт возвращается в заявку и сохраняется вместе с остальными изменениями.",
+ "date": "2026-12-23T23:13:38.218Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Reworked order client logic: editable contact, selectable legal buyer for ordinary orders, explicit common 1C buyer for private orders, persistence and server validation. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Contact editing in order form now uses a modal with phone/search, selection, clear and new-contact creation. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "Z7IWxWGWkqhSJ6p5PSHUeb7BAwchhBTiTtgCIJPB+VDYR23lIzWkIMUzFzLSIHZlfCZYfXbyGLgVRaRbeMxaCA=="
+ "sig": "ha0M9d51rgcuVBa9eZ2dg0UOZU6UoKN66kuc+2UB4kMdca+C9dsKRe8FaAJYODZLQoXwKAO9UMDfpiG3PMiVDg=="
 }
