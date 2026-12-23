@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.412",
- "file": "assistant-admin-2.5.412-legacy.asb",
- "sha256": "ce190b44ff0f664d28249f6107079486f0bd321a4737443e2d67167fb7fffaf6",
+ "version": "2.5.413",
+ "file": "assistant-admin-2.5.413-legacy.asb",
+ "sha256": "55cb43d99fa0ac672aa8d2328b004bad716d36b237c0d561f54fc47459a38706",
  "size": 862412,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В расширенной форме редактирования заявки добавлено поле «Контакт» в блоке «Клиент». Контакт определяется так же, как на превью карточки: по personId заявки или связанной переписке. Назначенный контакт не меняется при сохранении товаров и доставки.",
- "date": "2026-12-23T22:40:51.898Z",
+ "notes": "Исправлен режим «Выписать как частному лицу»: кнопка выгрузки больше не требует выбрать юрлицо. При выгрузке используется общий покупатель частных заказов из настроек 1С. Проверки контрагента и договора в воронке теперь пропускаются для частных заявок; для организаций правила остались без изменений.",
+ "date": "2026-12-23T22:47:52.263Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Build passed. Existing order editor displays assigned contact using the same resolution as funnel preview. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Audited private-person order flow. Private orders no longer require a legal counterparty or contract; server still uses configured common private buyer for 1C export. Contract and private-order regression tests passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "dm63WSCbM6n7GV+1jfxEnjxNbrkpgFJPnCdK5ustkFzKSzDfc73qh0s0w1ffrXZB7Wccpq+JnPym7HmeeLxBCw=="
+ "sig": "Ptp9kWG60GKM7S2rCY/qpBCJNeblX3E6Pzd22GOEHjK40ZqC3A5flVKDuQTcPgeuSiB2Wfl1l2Wd4bAcp3FzBQ=="
 }
