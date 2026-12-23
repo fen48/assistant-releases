@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.404",
- "file": "assistant-server-2.5.404-legacy.asb",
- "sha256": "97fd77359e397a0d1496c7e4afb515c5aeccbc093c14a65ad8f75b623057182a",
- "size": 2681046,
+ "version": "2.5.405",
+ "file": "assistant-server-2.5.405-legacy.asb",
+ "sha256": "cfca665f5e78aa0ba7c5667c17b0b6c861a6b991822bbd1ea034973ab598a040",
+ "size": 2681047,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлено отображение комментария на карточке заказа воронки: комментарий теперь виден непосредственно на доске под блоком статусов/доставки мелким приглушённым текстом.",
- "date": "2026-12-23T09:42:33.396Z",
+ "notes": "В подборе товаров добавлена кнопка «+» с модалкой ручного добавления позиции в заказ: название, артикул, количество и цена. Создание записи в справочнике 1С не выполняется. Также включено отображение комментария на карточках доски воронки под блоком доставки.",
+ "date": "2026-12-23T11:04:07.364Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client/admin build and regression checks passed on Windows. Funnel board order cards now show order comments directly; physical 1C end-to-end unavailable."
+  "waived": "Local build passed. Electron 22 package and UI checks run by publisher. Physical Windows 7/Server 2012 and 1C end-to-end tests unavailable. Adds manual order-position modal and funnel card comment."
  },
  "v": 2,
- "sig": "+GdYSc4JX4Q7YBLEt/u25XBmxhYPHBLmAk6lOXO2tEQoEGDqOne8Gk4vloRJ+kGccXTUUyoWRhSB3MgWJu+gDg=="
+ "sig": "rvrpBLEHu/chLoSs+LEHrKCao3kmRl9bU0x/6aD9R1Y0WcDM4X8XeVX44PgY3nA6eoaO8sWOctlyp54im2lrAg=="
 }
