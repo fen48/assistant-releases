@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.440",
- "file": "assistant-server-2.5.440-legacy.asb",
- "sha256": "50fdde2267553d7a8920b5de5b583da603874825311b0b8b1235bd401afeeb99",
+ "version": "2.5.441",
+ "file": "assistant-server-2.5.441-legacy.asb",
+ "sha256": "6dc68dd8e80626a4d1917022193de1fdafb690b91f4c45da19520e428a6fbc1b",
  "size": 2688398,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "В окне прикрепления файлов можно выбрать или создать компанию через существующий интерфейс, затем выбрать или добавить юрлицо. Принятые файлы остаются в ожидании и прикрепляются без повторного перетаскивания. Выбранная компания привязывается к существующему контакту.",
- "date": "2026-12-24T14:00:04.859Z",
+ "notes": "После броска файла в слот всегда открывается окно выбора юрлица или заявки, даже если вариант только один. Автоматическое прикрепление убрано. Выбор или создание компании доступен независимо от числа существующих юрлиц.",
+ "date": "2026-12-24T14:24:03.748Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production verification pending; 111 automated checks passed, including company selection and new legal entity creation with retained dropped files."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production verification pending; 111 automated checks passed, including mandatory destination choice for a single legal entity or order."
  },
  "v": 2,
- "sig": "D1JbFCRvywPDU3tmoYxO94mmci6+WqhD08oMs4HWG4FP7U0LamO5TJzl1ppH4SH9M1HJIWE57u545ZQjwk3uBA=="
+ "sig": "orkF2oyQ1Penxl6zdQME31xuKhVS2vFcmamCtNZ89LdWpUDrnXAhtH4S/BahTvfbkrTKZ0VR7tURLEZ7D14sBg=="
 }
