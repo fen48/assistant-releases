@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.443",
- "file": "assistant-admin-2.5.443-legacy.asb",
- "sha256": "ed979e8bc9dd241d5451019b35af676d05a2b14d0104d86f7efbb3d314921ef9",
- "size": 862997,
+ "version": "2.5.444",
+ "file": "assistant-admin-2.5.444-legacy.asb",
+ "sha256": "dc13d74b7e3c58554e046ef0d1dc25dd809108ce8dea491967d6357ca467055c",
+ "size": 863323,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлены файлы реквизитов в карточке заведения юрлица: отображаются все сохранённые файлы с открытием и предпросмотром изображений. Список обновляется из карточки клиента, загрузка нескольких файлов сохраняется на сервере, а не только в локальном состоянии окна.",
- "date": "2026-12-24T14:43:34.397Z",
+ "notes": "Наглядное заполнение юрлица: файл реквизитов автоматически открывается слева поверх воронки, форма справа остаётся активной. Добавлены переключение файлов, масштаб изображений и встроенный просмотр PDF. На узком экране просмотр располагается над формой. Для прочих форматов доступно открытие во внешнем приложении.",
+ "date": "2026-12-24T14:47:46.135Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production preview verification pending; 158 automated regression checks passed."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production side-by-side image/PDF verification pending; 161 automated regression and structural checks passed."
  },
  "v": 2,
- "sig": "byAIrQZxteJxOom4BI70a2EyQ+GlVdaIgRpdmwHhgY9dzzR0K2s105dSYTCBvpwAICtF2cU8E1B9DfLl4dZWCg=="
+ "sig": "E+41fl8Vl5uQ93Ugn4yVjllaqEutppXMjfQfKKxZx9k08T81URguZ8mNjld2lo9cZWZoPzUEH8zevVaQu5qoBg=="
 }
