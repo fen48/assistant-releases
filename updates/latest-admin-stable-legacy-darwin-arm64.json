@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.436",
- "file": "assistant-admin-2.5.436-legacy.asb",
- "sha256": "98d76e610a3246ad507a6372989d42354012df919d180216e6201ed25005d4d0",
- "size": 862536,
+ "version": "2.5.437",
+ "file": "assistant-admin-2.5.437-legacy.asb",
+ "sha256": "6d1694b58376662a41f767bede64b02070fb58fb0de205a1185baf137e13bdc3",
+ "size": 862834,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Added multi-file drag-and-drop with a destination dialog for client details, contract documents, and other documents. Added separate file storage for Mayak orders/applications.",
- "date": "2026-12-24T12:52:15.774Z",
+ "notes": "Improved file drag-and-drop UX: destination slots for details, contract, and application files now appear immediately in the right panel while dragging.",
+ "date": "2026-12-24T13:00:35.174Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "dWzBwlbloHAFVD5liDL3agvfEDpma4Ko39IV1heh+ZZd+H0EzLIEH7kCK9+k0DHC1WWZ30TGcnzFMO45DUGLBg=="
+ "sig": "sNsENvJuchSl5YV6eppU9kCwht2+3SVRg56SOj2xtCFtZNp5G6YczHn+rf/wA33YyEaVuFC0Q1x5PJLry1rZDQ=="
 }

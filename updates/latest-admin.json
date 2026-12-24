@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.436",
- "file": "assistant-admin-2.5.436-legacy.asb",
- "sha256": "98d76e610a3246ad507a6372989d42354012df919d180216e6201ed25005d4d0",
- "size": 862536,
+ "version": "2.5.437",
+ "file": "assistant-admin-2.5.437-legacy.asb",
+ "sha256": "6d1694b58376662a41f767bede64b02070fb58fb0de205a1185baf137e13bdc3",
+ "size": 862834,
  "minRuntime": "22.3.27",
- "notes": "Added multi-file drag-and-drop with a destination dialog for client details, contract documents, and other documents. Added separate file storage for Mayak orders/applications.",
- "date": "2026-12-24T12:52:15.774Z",
- "sig": "0N0LpagMWNNn7xbE0VEDEGBGA+0GTBJcoMk3Yh5uzoxhHra31MXTnn8UAfuEkXGtkIbyDD3pjymQkfitauoMBA=="
+ "notes": "Improved file drag-and-drop UX: destination slots for details, contract, and application files now appear immediately in the right panel while dragging.",
+ "date": "2026-12-24T13:00:35.174Z",
+ "sig": "SvzzBQRLMh5OmLryvC6rMTiwyv63sXVohevmg7KHgoOuE3e0WDKY/4Fl2IwnnFGLm0jfuBEG4me/h3lnZI+OBQ=="
 }

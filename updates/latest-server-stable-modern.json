@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.436",
- "file": "assistant-server-2.5.436-legacy.asb",
- "sha256": "ded0757097de622016fabde882e696f8bd78816e88c68bdf3faac6255a5450e7",
+ "version": "2.5.437",
+ "file": "assistant-server-2.5.437-legacy.asb",
+ "sha256": "b561c893d99a5d271cecf4539f57d6546fd1467aa0dbd2052003db46f48283b1",
  "size": 2687952,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Added multi-file drag-and-drop with a destination dialog for client details, contract documents, and other documents. Added separate file storage for Mayak orders/applications.",
- "date": "2026-12-24T12:52:21.785Z",
+ "notes": "Improved file drag-and-drop UX: destination slots for details, contract, and application files now appear immediately in the right panel while dragging.",
+ "date": "2026-12-24T13:00:41.055Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "EXpSbjSvEszD1d39N9wOE6V+bAsfr1KtcFZF4c8fMHKDRqhenP3rlkypwi8zP7Bo8ZrKpmRtX3bwDcdtv2ozCQ=="
+ "sig": "99KoO3ACveowcdwqvbzRJylpVSPpFhlUZC4l+ISSA4FVGrTpq831H072lBCXVynd32U+hXkAlUANzIVCuvgHCA=="
 }
