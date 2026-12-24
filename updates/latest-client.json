@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.441",
- "file": "assistant-client-2.5.441-legacy.asb",
- "sha256": "e34ee2d157f6275d233f6e7c06c5516ec7a1a5b54f9ce38d1f48197c8525c574",
- "size": 1756031,
+ "version": "2.5.442",
+ "file": "assistant-client-2.5.442-legacy.asb",
+ "sha256": "aeca4cb4de3f3f770f112fc8b5e00510f9dd517cc62b6c3238bca74ea2aae33c",
+ "size": 1756415,
  "minRuntime": "22.3.27",
- "notes": "После броска файла в слот всегда открывается окно выбора юрлица или заявки, даже если вариант только один. Автоматическое прикрепление убрано. Выбор или создание компании доступен независимо от числа существующих юрлиц.",
- "date": "2026-12-24T14:23:43.872Z",
- "sig": "M2U2GGuYIeTTEXPW9GjiSQteK2XZn7yEvgCwEMyNGP1AwOuqRMut0idutGuYVE0XNjCwzKaiCBXHrAr+UxolAg=="
+ "notes": "После сохранения реквизитов юрлицо автоматически добавляется в воронку «Создание клиента» без дублирования существующей карточки. Процесс заведения юрлица отделён от выгрузки заказа. Статус «Юрлицо заведено в 1С» определяется подтверждённой связью с 1С; добавлены проверки некорректных и конфликтующих ответов регистрации.",
+ "date": "2026-12-24T14:34:01.634Z",
+ "sig": "tvCH2rnCqJDWGdbRyJKD+kDQE6h/YQfgNnt/SiluGWEkpLRLtXm4YwVkDEPvUlAKD0iRAEmpBzwLlzJbe4UuCw=="
 }

@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.441",
- "file": "assistant-client-2.5.441-legacy.asb",
- "sha256": "e34ee2d157f6275d233f6e7c06c5516ec7a1a5b54f9ce38d1f48197c8525c574",
- "size": 1756031,
+ "version": "2.5.442",
+ "file": "assistant-client-2.5.442-legacy.asb",
+ "sha256": "aeca4cb4de3f3f770f112fc8b5e00510f9dd517cc62b6c3238bca74ea2aae33c",
+ "size": 1756415,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "После броска файла в слот всегда открывается окно выбора юрлица или заявки, даже если вариант только один. Автоматическое прикрепление убрано. Выбор или создание компании доступен независимо от числа существующих юрлиц.",
- "date": "2026-12-24T14:23:43.872Z",
+ "notes": "После сохранения реквизитов юрлицо автоматически добавляется в воронку «Создание клиента» без дублирования существующей карточки. Процесс заведения юрлица отделён от выгрузки заказа. Статус «Юрлицо заведено в 1С» определяется подтверждённой связью с 1С; добавлены проверки некорректных и конфликтующих ответов регистрации.",
+ "date": "2026-12-24T14:34:01.634Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production verification pending; 111 automated checks passed, including mandatory destination choice for a single legal entity or order."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production verification pending; 158 automated checks passed including onboarding, file attachment and 1C exchange."
  },
  "v": 2,
- "sig": "mENJeh5z9VmBBVYh0EqXu0NODRVVJUF2tY/71oHG+F21+PCQFW89MxAHhsjJKHVSYpysW2EsFCcfpHKVsPMGBA=="
+ "sig": "ZxJcaK6il48LEg3Yo44w8xEP0kb8D0vkk8SasLoowf+rbcqQl4o7Csugy1yGl4mqnpFWKSp6yiI1u3lzu7iSBQ=="
 }
