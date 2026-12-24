@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.450",
- "file": "assistant-admin-2.5.450-legacy.asb",
- "sha256": "dbde377b937eb7fbc2f28ecc6539498789b67d57a6ce55ddbd5c9c6152281d3d",
- "size": 863689,
+ "version": "2.5.451",
+ "file": "assistant-admin-2.5.451-legacy.asb",
+ "sha256": "81ed0d4bce546a472582eabfb9e02f0907e2d19d2ec6a03de761dd0cda925e76",
+ "size": 863690,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Добавлен необязательный HTTP-сигнал ускоренного обмена при создании юрлица (расширение 1С 1.36.3+). Команда сначала сохраняется в общей очереди, затем сервер просит 1С выполнить лёгкий обмен. Недоступность HTTP не теряет команду: остаётся штатный обмен. Для ускорения требуется настроенная HTTP-публикация базы; без неё скорость обмена не меняется. Факт создания и переход этапа подтверждаются прежним путём результата 1С.",
- "date": "2026-12-24T16:16:01.702Z",
+ "notes": "Добавлена лёгкая авторизованная проверка срочной очереди для учебной 1С. Расширение 1.36.4 проверяет наличие команд создания юрлица каждые 5 секунд, пока открыта форма «Маяк → Настроить обмен», и запускает штатный лёгкий обмен только при наличии команды. Второго подключения к базе не требуется. При ошибке связи пауза 30 секунд. Это режим учебного стенда; форма должна оставаться открытой, фактическая задержка зависит от занятости сеанса.",
+ "date": "2026-12-24T16:34:20.752Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "56 automated checks passed. HTTP publication absent on current host; end-to-end wakeup latency unverified. Extension 1.36.3 handler passed 1C configuration checks. Physical legacy Windows hosts unavailable."
+  "waived": "55 automated checks passed; extension 1.36.4 passed 1C CheckConfig for server/thin client/external connection. Actual polling latency and production UI not manually verified. Training mode requires settings form open. Physical legacy Windows hosts unavailable."
  },
  "v": 2,
- "sig": "/EcPVvC/pT995Eg1GNggqTl5fgdFUKwiO28o8frYq+/5CgUhtAjFYDi75sT8HAnGSUYXDmGPX46h9IMu8hm7AQ=="
+ "sig": "2um/kveN1JJOQjddQevSZvbOwMJMxsdBgHdd7fDemlCLuGKiNjEWoKoXc7w81lp/w9uKn2efhp95qfWj3bRaAA=="
 }
