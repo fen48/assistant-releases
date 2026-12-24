@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.439",
- "file": "assistant-admin-2.5.439-legacy.asb",
- "sha256": "4a00bb52da87eaf75b1fb54775e9ef1eb5ee6bd7ec16d4632b5d680529a99459",
- "size": 862997,
+ "version": "2.5.440",
+ "file": "assistant-admin-2.5.440-legacy.asb",
+ "sha256": "e07d994c3878feffb8422f8e4e9e3f0a4054cd4b3e6d051abe5d91446e665bd2",
+ "size": 862996,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Упрощено прикрепление файлов из переписки: сначала бросьте файл в слот «Реквизиты», «Договор» или «Заявка», затем выберите юрлицо или заявку в отдельном окне. Выбирать назначение во время перетаскивания больше не нужно. Если назначение однозначно, файл сохраняется сразу.",
- "date": "2026-12-24T13:28:46.125Z",
+ "notes": "В окне прикрепления файлов можно выбрать или создать компанию через существующий интерфейс, затем выбрать или добавить юрлицо. Принятые файлы остаются в ожидании и прикрепляются без повторного перетаскивания. Выбранная компания привязывается к существующему контакту.",
+ "date": "2026-12-24T13:59:58.707Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production drag-and-drop verification pending; 110 automated checks passed, including destination selection after drop."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production verification pending; 111 automated checks passed, including company selection and new legal entity creation with retained dropped files."
  },
  "v": 2,
- "sig": "NzHGFkFt38l7fNMYfNhBNXYxGnT0H9jVnhKc2ow02KE9Bi+XT9Nv96hCXM4hsT4j4mii5Cgj8XHWzeyZjxIKCw=="
+ "sig": "qFHiRWYJd1Xnfge1bQWcFVPdKwj6vBXYPdkwR3J/QLBpiLfr+MTTJYOKbUjmrhzJWEgg/AaUlY1SPsRn2hivDw=="
 }
