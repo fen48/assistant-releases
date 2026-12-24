@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.35.1",
- "file": "assistant-onec-1.35.1.asb",
- "sha256": "e4c627ab7c7123f008938703f51bd1741eb902986e6c52ccd9bfaed6a2c77a89",
- "size": 174063,
+ "version": "1.36.5",
+ "file": "assistant-onec-1.36.5.asb",
+ "sha256": "b5ccc36649b87767b8975042eabd424585a79db0509cf2b631a252f4e13199a3",
+ "size": 177831,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "HTTP wake безопасно подтверждает сигнал и не запускает второй обмен в веб-сеансе",
- "date": "2026-12-24T18:55:26.207Z",
+ "notes": "HTTP wake подтверждает сигнал без запуска второго обмена в веб-сеансе 1С",
+ "date": "2026-12-24T18:55:51.856Z",
  "v": 2,
- "sig": "ViYRsnnyL79eR6GgadTmRiDLhl4NpF0YIzRGPor6mHesS8Pq92EyXcXypLSqwZvhUTofP3f9D9cFBkNU+YxpCQ=="
+ "sig": "Qai9dyDF2Fcx/o5u8KQ1L6at5RIqmRxeUHRf7nuHU/zBMjjl4mtzHCm1dfj395CHjNnf8ekR3V8MSm2nJ+KfAw=="
 }
