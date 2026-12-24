@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.434",
- "file": "assistant-admin-2.5.434-legacy.asb",
- "sha256": "2b865890913037dac1619fb8037c6518f9074793705db9012b617f68933ac3ee",
- "size": 862467,
+ "version": "2.5.435",
+ "file": "assistant-admin-2.5.435-legacy.asb",
+ "sha256": "13a54c3f78e8ba8ec34d3cc518423dbab532a5c2c7bbe1be70a5dedd4e404203",
+ "size": 862469,
  "minRuntime": "22.3.27",
- "notes": "Fixed server startup regression in 2.5.433. Early order funnel migration no longer accesses the print office before it is initialized, so the server remains available during startup.",
- "date": "2026-12-24T11:41:20.702Z",
- "sig": "aNT6m3EI//qr9e1T631NojstWwUE15se5kBQl/CWVtofANGBxJ0Tn8KK2bGqGhgfHszVgCZ5Zi7LUGeM6l3cDA=="
+ "notes": "Fixed the server startup regression: the print office is initialized safely before early funnel migration events, so the штатный server starts on the real database.",
+ "date": "2026-12-24T12:00:53.612Z",
+ "sig": "OTBkSN4B7ZobMMNrKmnGCZAz0rhjUWJezCDHSQCU59j2YFNOxa47t48QijaoSnfhpUuNGWteGbbuL2uwYYmDAg=="
 }

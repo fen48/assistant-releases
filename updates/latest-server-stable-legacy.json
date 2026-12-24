@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.434",
- "file": "assistant-server-2.5.434-legacy.asb",
- "sha256": "99c22565feb0118d94ac8285bcb23db31f7695724eda4765042962203cc22e4d",
- "size": 2687379,
+ "version": "2.5.435",
+ "file": "assistant-server-2.5.435-legacy.asb",
+ "sha256": "c34747a7c81e316677664fc8c966807bb421beb6bf952b5a46b01d49bbf0bb23",
+ "size": 2687254,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Fixed server startup regression in 2.5.433. Early order funnel migration no longer accesses the print office before it is initialized, so the server remains available during startup.",
- "date": "2026-12-24T11:41:26.767Z",
+ "notes": "Fixed the server startup regression: the print office is initialized safely before early funnel migration events, so the штатный server starts on the real database.",
+ "date": "2026-12-24T12:00:59.400Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "snpM+uJJyE4KAdljmeePqhAQTngdsQycvKktpXZUgadhVtH8KDQeI/kXnF/yXoNygHS0augbH9EXVbhjx/zjCQ=="
+ "sig": "J7eApLrhr3uX0G6H8MfzCLT6bX2e+DEfV+c3yqDc8U+AL7YtjEPI4TnsSeoEEGD1ARB3VFyDlw5/PJtH9sW8Bg=="
 }
