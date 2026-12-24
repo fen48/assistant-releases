@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.423",
- "file": "assistant-admin-2.5.423-legacy.asb",
- "sha256": "8cc2ac3295c135f5e10e7123790c5c8deb89bce5007c55bfeab023914ac34da0",
- "size": 862585,
+ "version": "2.5.424",
+ "file": "assistant-admin-2.5.424-legacy.asb",
+ "sha256": "22f5aca2796669f2b6c57ec1f49d4f3809684f7e1e16ce02b1464bfb09d24db3",
+ "size": 862583,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлено сохранение пустого черновика: при редактировании заказа без позиций больше не появляется ошибка «Добавьте хотя бы одну позицию». Переключение режима «Частное лицо» и другие изменения сохраняются независимо от наличия товаров. Ограничение перед выгрузкой в 1С сохранено.",
- "date": "2026-12-24T07:32:47.756Z",
+ "notes": "Убраны дубли каналов в окне «Куда отправить»: несколько исторических чатов одного MAX или Telegram-адреса больше не показываются отдельными получателями. Для каждого транспорта и адреса выбирается один наиболее актуальный рабочий чат.",
+ "date": "2026-12-24T07:42:58.892Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Fixed saving/editing empty draft orders: order.edit now accepts items=[] so private-mode toggle and other edits work without positions; 1C export still requires items. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Deduplicated duplicate historical Telegram/MAX recipient chats in the send-target picker by transport and address, retaining history and selecting one active/latest chat. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "dtoN1cyoXW+fZXYcxC2F07dTjNeFEj4i7rQpRH7/9tGmLFkeGV2a1bhsQa+Ome98yPFEhodvbbguAndGgR8FDA=="
+ "sig": "Y7lUXQarAcU9stKdpde3gGINqpcFNRJJNxj+eY8aIvZM28I5FdHXcfWphxVMaxCQ924oBgO5wqOhzB5uBQm3AA=="
 }
