@@ -1,21 +1,21 @@
 {
  "product": "admin",
- "version": "2.5.421",
- "file": "assistant-admin-2.5.421-legacy.asb",
- "sha256": "87a25b86dd29910477a1e80a7f5440723a1ace319083d2265a10f6497dcb7ad3",
+ "version": "2.5.422",
+ "file": "assistant-admin-2.5.422-legacy.asb",
+ "sha256": "960b27a0f97d56e7297ab741a5221e74a3e866f5e3a26b47e441fc2db9e82999",
  "size": 862585,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Контакт, выбранный или созданный из подбора заказа, теперь автоматически получает коммуникацию в разделе «Чаты». Создаётся одна телефонная карточка по номеру, существующая Telegram/MAX или телефонная переписка переиспользуется без дублей, а контакт привязывается к ней. При отсутствии телефона создание коммуникации корректно пропускается.",
- "date": "2026-12-23T23:39:25.448Z",
+ "notes": "Разрешено создавать пустой черновик заказа, если в настройках автоматизации текущей стадии отключено обязательное поле «Номенклатура». Пустой заказ можно дополнить позже; проверка наличия позиций перед выгрузкой в 1С сохранена.",
+ "date": "2026-12-24T07:27:35.152Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Contacts selected or created from order picker now automatically get one communication card in Chats, reusing existing Telegram/MAX or phone chats without duplicates. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Allowed empty draft orders when stage automation does not require nomenclature; 1C export still rejects orders without positions. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "M1yGek30tIpKFziRSTtk7FS+SQDzn5MSxjyVxsiDPW4S066d999IUSDsAyRhgUJDLrb9NEmFd733GGawOHwLBQ=="
+ "sig": "LEyflO8iyqsIFSAmx+1GBYXc5S/x24LV/IOczogBzUvFsBKBQswvN7YmVTGXNJa1P14AdVEjfEit3Tx3PLt/DA=="
 }
