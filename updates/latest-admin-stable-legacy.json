@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.79",
- "file": "assistant-admin-2.5.79-legacy.asb",
- "sha256": "75e66e31f4d373c28d738b2d25aae3aafdfdc3c3f11ca3490b995d68a4f3887d",
- "size": 786982,
+ "version": "2.5.433",
+ "file": "assistant-admin-2.5.433-legacy.asb",
+ "sha256": "f7a7752fad8f36b77a295b2ff41db69d1f87fa4fd3710d25fc946c6a67139707",
+ "size": 862469,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Почта: HTML с картинками cid; окно почты; MAX — QR вместо вечного reconnect, snooze 5м/10м/завтра или удалить",
- "date": "2026-11-30T05:52:53.385Z",
+ "notes": "Corrected the built-in Client Creation funnel. It now has exactly two stages only: Create in 1C and Contract Signing. Success and Failure stages are not added to this funnel, and duplicate Create in 1C stages are not exposed by the server or client board.",
+ "date": "2026-12-24T11:05:55.341Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "стенд Win7/2012 R2 недоступен; Electron 22 selftest"
+  "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "mQJ+cuhZZoZC8/MHYSJdKnveOQvqcsgkM8WmW77Yvpe9h/EcAGr/MpLNdU4pbakILjbD7wXiCmPP3uschzSuCQ=="
+ "sig": "mbBlXxW9g1jNvKriI7IoAPNpEBMAWE24zmRkp3Wm3b/8CZbgNEsEi6T7U35fY/XODTHIDawHnVhzisRYrp1ACA=="
 }

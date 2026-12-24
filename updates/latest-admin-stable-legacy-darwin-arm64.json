@@ -1,0 +1,21 @@
+{
+ "product": "admin",
+ "version": "2.5.433",
+ "file": "assistant-admin-2.5.433-legacy.asb",
+ "sha256": "f7a7752fad8f36b77a295b2ff41db69d1f87fa4fd3710d25fc946c6a67139707",
+ "size": 862469,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Corrected the built-in Client Creation funnel. It now has exactly two stages only: Create in 1C and Contract Signing. Success and Failure stages are not added to this funnel, and duplicate Create in 1C stages are not exposed by the server or client board.",
+ "date": "2026-12-24T11:05:55.341Z",
+ "platform": "darwin-arm64",
+ "channel": "stable",
+ "rollout": 100,
+ "compat": {
+  "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
+ },
+ "v": 2,
+ "sig": "i0VpcuVX1UIqygqdJ5btIAgKbkqb3VqXdMnO9ZqIdoNp/3qUBOReurTgZ33aaKOc4VR/v5+O/uNT5NSUBM+LAQ=="
+}
