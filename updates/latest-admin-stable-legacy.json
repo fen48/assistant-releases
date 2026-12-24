@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.445",
- "file": "assistant-admin-2.5.445-legacy.asb",
- "sha256": "c3c29b2f26303277bd2f90abb053ff98e0f7c92cc1cd0a85001477b18daa079d",
- "size": 863496,
+ "version": "2.5.446",
+ "file": "assistant-admin-2.5.446-legacy.asb",
+ "sha256": "3d450eeabef8954f0c0c7ef5058c283a73e0040066e687853aac52c6b9697e44",
+ "size": 863576,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Просмотр реквизитов слева открывается только по нажатию на файл в форме, без автоматического открытия. Панель просмотра оформлена в токенах приложения: шапка, выбор файла, масштаб, фон и отступы. Правая форма остаётся активной.",
- "date": "2026-12-24T14:53:02.445Z",
+ "notes": "Встроенный просмотр реквизитов: XLS/XLSX/XLSM/XLSB/ODS/CSV с листами и таблицами, DOCX с текстом и таблицами, DOC в текстовом виде, текстовые файлы. PDF и изображения просматриваются в той же левой панели, правая форма остаётся активной. Документы обрабатываются на сервере компании, без внешних сервисов. Для офисных форматов нужны обновлённые сервер и клиент. Предпросмотр содержимого может отличаться от исходной вёрстки; для таблиц действуют лимиты 20 листов, 300 строк и 50 столбцов, для файлов — 20 МБ.",
+ "date": "2026-12-24T15:04:25.084Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production visual verification pending; 161 automated regression and structural checks passed."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. Electron 22 checks required. 168 automated checks passed including real generated XLS/XLSX/ODS/CSV and DOCX conversion. Production visual verification and valid legacy DOC fixture verification pending; document layout fidelity is limited."
  },
  "v": 2,
- "sig": "SUNdH5End6Kq4CCJ2Fuef7zQdNA8u4cbhomfDG0Ts76TPM/bIvDN0QOcuWRz2mqLGnI1p3KUZkVDY9c6LWflAA=="
+ "sig": "gY48vTU4DDeyGDzuoRrysKWdD88OmgcT1cH26vzVz3Lrte9PCXSepmbKmXiuATxFiCGrNYjs4GO8jGI6IXBiAQ=="
 }
