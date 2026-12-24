@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.437",
- "file": "assistant-admin-2.5.437-legacy.asb",
- "sha256": "6d1694b58376662a41f767bede64b02070fb58fb0de205a1185baf137e13bdc3",
- "size": 862834,
+ "version": "2.5.438",
+ "file": "assistant-admin-2.5.438-legacy.asb",
+ "sha256": "72b2bf9b4a928e890b6963172c39792c669f89184dd60ba3a8022e0c6d7a3be4",
+ "size": 862996,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Improved file drag-and-drop UX: destination slots for details, contract, and application files now appear immediately in the right panel while dragging.",
- "date": "2026-12-24T13:00:35.174Z",
+ "notes": "При перетаскивании файла из переписки справа сразу появляются слоты «Реквизиты», «Договор» и «Заявка». Файлы сохраняются сразу в выбранное назначение. Добавлен выбор юрлица и заявки, поддержка нескольких файлов и отображение всех файлов договора и реквизитов.",
+ "date": "2026-12-24T13:17:34.214Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production drag-and-drop verification pending; automated drag/drop and server tests passed."
  },
  "v": 2,
- "sig": "chuED8+yAZHy7Zrs8Rf+q3MYbFklsbGdv34WNv1IOXNvzRyrP4mEe7XaCzTpQ7LSHUJysVh/Z5PasmVQ51YoDA=="
+ "sig": "+X5svbk9vlZEY04RrTnCTqkEGNMfvMtYFOkpW9wSRq2IohpeZey4VpdRoS38nAOnQSFLqAcTZ6NhETa29SCRBQ=="
 }

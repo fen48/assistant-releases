@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.437",
- "file": "assistant-client-2.5.437-legacy.asb",
- "sha256": "2a3cee0219cdb61e6d1b9502388c20848102ec5bc500bc61c84cebb2d975dd08",
- "size": 1750653,
+ "version": "2.5.438",
+ "file": "assistant-client-2.5.438-legacy.asb",
+ "sha256": "294746e273ae82c832387d6ec92885a393d979304bfa824858e985c7f3df58d9",
+ "size": 1755117,
  "minRuntime": "22.3.27",
- "notes": "Improved file drag-and-drop UX: destination slots for details, contract, and application files now appear immediately in the right panel while dragging.",
- "date": "2026-12-24T13:00:21.420Z",
- "sig": "BQWm2TaoLwqeuEK2kHNSnCvppDxHyx/XeKIPAVykucwPFwOMEx7jY/p7X/fuQTE0Jp23IH7i1fIVGA//ZM4cCg=="
+ "notes": "При перетаскивании файла из переписки справа сразу появляются слоты «Реквизиты», «Договор» и «Заявка». Файлы сохраняются сразу в выбранное назначение. Добавлен выбор юрлица и заявки, поддержка нескольких файлов и отображение всех файлов договора и реквизитов.",
+ "date": "2026-12-24T13:17:20.255Z",
+ "sig": "2EFvokM3ucRqR3wvKjS3QSHpNJmNWVfOllY4PnLfciEDB0O0nZMh+RXtD3y9ki/jL9sEyJYSIL0la2FXGgbfAg=="
 }
