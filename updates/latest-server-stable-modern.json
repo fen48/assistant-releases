@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.431",
- "file": "assistant-server-2.5.431-legacy.asb",
- "sha256": "bd3639bd2f95e47b5c63a2e569b49a34366d3d083d5d77d756e9c28e658bd2a9",
- "size": 2686855,
+ "version": "2.5.432",
+ "file": "assistant-server-2.5.432-legacy.asb",
+ "sha256": "4f0816da8b95368c2e4a7455bd31b4f1ccf5a868d794a081afa4cb19b446c1e6",
+ "size": 2686281,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Fixed duplicate columns in the Client Creation order funnel. The system funnel now keeps exactly one Create in 1C stage and removes duplicate Client Creation funnels, while moving existing cards from duplicate stages into the single canonical stage.",
- "date": "2026-12-24T09:05:57.079Z",
+ "notes": "Fixed the Client Creation funnel setup. The previous system funnel entry is no longer recreated. Existing custom funnel configuration remains authoritative, including its two user-defined stages Create in 1C and Contract Signing. Cards from the obsolete system entry are moved to the matching custom stage without changing the regular Orders funnel.",
+ "date": "2026-12-24T09:15:32.543Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Fixed duplicate Client Creation funnel columns by canonicalizing the system funnel to one Create in 1C stage and migrating cards from duplicates. Regular Orders behavior remains unchanged. Build, syntax checks, and 45 regression checks passed."
+  "waived": "Removed the obsolete system client-create funnel entry. Existing custom Client Creation funnel configuration remains authoritative and regular Orders behavior is unchanged. Build, syntax checks, and 45 regression checks passed."
  },
  "v": 2,
- "sig": "1ULNjqjA5RfUCeWgNy+cFW/Q/7XdPd2px5gW+QyO08ZTjJenxVRUMIf3IfCfM1dqg2LYoTQ6wgjOi4vuxz57AA=="
+ "sig": "+Go2M/FxK1wFy3afP6hdXssMhS+3/QmkpF7M95qbNAxcO8pvpKbyY7Bohk6ZCgpGFkA6LrR1KN6UrtfW2zLADg=="
 }
