@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.438",
- "file": "assistant-client-2.5.438-legacy.asb",
- "sha256": "294746e273ae82c832387d6ec92885a393d979304bfa824858e985c7f3df58d9",
- "size": 1755117,
+ "version": "2.5.439",
+ "file": "assistant-client-2.5.439-legacy.asb",
+ "sha256": "6b4beaf3e165d9746c3de1b2aa412c9c9e732906cf3eff6db91bfd0ef8182cf3",
+ "size": 1755203,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "При перетаскивании файла из переписки справа сразу появляются слоты «Реквизиты», «Договор» и «Заявка». Файлы сохраняются сразу в выбранное назначение. Добавлен выбор юрлица и заявки, поддержка нескольких файлов и отображение всех файлов договора и реквизитов.",
- "date": "2026-12-24T13:17:20.255Z",
+ "notes": "Упрощено прикрепление файлов из переписки: сначала бросьте файл в слот «Реквизиты», «Договор» или «Заявка», затем выберите юрлицо или заявку в отдельном окне. Выбирать назначение во время перетаскивания больше не нужно. Если назначение однозначно, файл сохраняется сразу.",
+ "date": "2026-12-24T13:28:32.206Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production drag-and-drop verification pending; automated drag/drop and server tests passed."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable; Electron 22 checks required. Manual production drag-and-drop verification pending; 110 automated checks passed, including destination selection after drop."
  },
  "v": 2,
- "sig": "4iGcr4kmO2lfYDPDSV1CmZcr4Mg/1UyIQ4O1nPFscARDwyWewYk5Qp7DDI0C6I9bWJt94e4axzWaK/UFxXKvAA=="
+ "sig": "dcNQeuV/F1/In3kRd/M/G6h2eGaMDjISPSiHzcCEG0g6bgRVpbyJNR9kWMzr9rdFBHijyev8Sw8TPxnRSW8KBQ=="
 }
