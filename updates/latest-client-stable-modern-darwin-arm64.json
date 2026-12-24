@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.430",
- "file": "assistant-client-2.5.430-legacy.asb",
- "sha256": "4a0381ee868000597d592975149caf26d2374baf8366aa4f52f1d7d84535fb80",
- "size": 1746830,
+ "version": "2.5.431",
+ "file": "assistant-client-2.5.431-legacy.asb",
+ "sha256": "ada6211811fba9316967f591dfd6f3018e5411c2311c98cffe9484e3e1332766",
+ "size": 1746832,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Fixed Client Creation export: the Create in 1C action now sends a dedicated buyer/ counterparty creation command instead of editing or exporting the linked order or request. The 1C extension handles the command, creates or finds the counterparty, returns its reference, and Mayak stores the confirmed 1C link. Rebuilt the 1C extension from the current sources.",
- "date": "2026-12-24T08:55:05.576Z",
+ "notes": "Fixed duplicate columns in the Client Creation order funnel. The system funnel now keeps exactly one Create in 1C stage and removes duplicate Client Creation funnels, while moving existing cards from duplicate stages into the single canonical stage.",
+ "date": "2026-12-24T09:05:37.369Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client Creation now uses a dedicated buyer/counterparty creation exchange command. The linked request or order is not edited or exported. The 1C extension was rebuilt from current sources. Full exchange emulation passed 41 checks, build and syntax checks passed. Live connection to a customer 1C data"
+  "waived": "Fixed duplicate Client Creation funnel columns by canonicalizing the system funnel to one Create in 1C stage and migrating cards from duplicates. Regular Orders behavior remains unchanged. Build, syntax checks, and 45 regression checks passed."
  },
  "v": 2,
- "sig": "YD5Gkds3LoCCmug+CNvvkdRNo6rTTiJf2zEI1lviCU+xUoosy3b407AYbSHD7bsAfjsxzoStOEaXQDMQcoHKCg=="
+ "sig": "oAa1ZGRdclNo4VsGo0gKZKDwH2klMgvAqjqSmkT8ZgD3f+wCsK6OxAupDBSsPB30PwV9BEunvT34poSnKdWdCQ=="
 }
