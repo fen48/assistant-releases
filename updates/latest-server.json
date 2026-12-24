@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.433",
- "file": "assistant-server-2.5.433-legacy.asb",
- "sha256": "fe0e473ad607370d762a41cab4d26a294e86ad5e817636a90a83e9e7f73fefb0",
- "size": 2687172,
+ "version": "2.5.434",
+ "file": "assistant-server-2.5.434-legacy.asb",
+ "sha256": "99c22565feb0118d94ac8285bcb23db31f7695724eda4765042962203cc22e4d",
+ "size": 2687379,
  "minRuntime": "22.3.27",
- "notes": "Corrected the built-in Client Creation funnel. It now has exactly two stages only: Create in 1C and Contract Signing. Success and Failure stages are not added to this funnel, and duplicate Create in 1C stages are not exposed by the server or client board.",
- "date": "2026-12-24T11:06:01.842Z",
- "sig": "iYydPNDo8xJ2lqMGr3iXA7BoowelT3jevmclIIx9zYd4TWaVwtFFzZXAFR8N7uvV4mUG9wHcOTjKm/VsUYnVBw=="
+ "notes": "Fixed server startup regression in 2.5.433. Early order funnel migration no longer accesses the print office before it is initialized, so the server remains available during startup.",
+ "date": "2026-12-24T11:41:26.767Z",
+ "sig": "7PNUCYqmrC0ZIBJ4G5iPXhO13Aluxlh21K8TUAQEu5ac6GUvKTE87s1EgyZde1u5ayIhiswgKpIGgmXPIKFKDA=="
 }

@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.433",
- "file": "assistant-server-2.5.433-legacy.asb",
- "sha256": "fe0e473ad607370d762a41cab4d26a294e86ad5e817636a90a83e9e7f73fefb0",
- "size": 2687172,
+ "version": "2.5.434",
+ "file": "assistant-server-2.5.434-legacy.asb",
+ "sha256": "99c22565feb0118d94ac8285bcb23db31f7695724eda4765042962203cc22e4d",
+ "size": 2687379,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Corrected the built-in Client Creation funnel. It now has exactly two stages only: Create in 1C and Contract Signing. Success and Failure stages are not added to this funnel, and duplicate Create in 1C stages are not exposed by the server or client board.",
- "date": "2026-12-24T11:06:01.842Z",
+ "notes": "Fixed server startup regression in 2.5.433. Early order funnel migration no longer accesses the print office before it is initialized, so the server remains available during startup.",
+ "date": "2026-12-24T11:41:26.767Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "BJjtvdBR+uRwz0AX3yNHIvCtqZK+DsFUcjJGgzV6WhcR8n3w6tsPa/+FjQkgwSPnUkcaSw1r/TFZe3ETthmDAg=="
+ "sig": "FbXUNwmbplajX+a2Y9oPNBLR4BBp9SL3YX7WeQXk8TRiovZSx+pjAkaa71pLVPzAty+jgyi47MBIK5oupe/hDA=="
 }
