@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.446",
- "file": "assistant-client-2.5.446-legacy.asb",
- "sha256": "8905e3130d21986bcae023796aaa28df4ca0a424479ef79124a795e1e21dd378",
+ "version": "2.5.447",
+ "file": "assistant-client-2.5.447-legacy.asb",
+ "sha256": "4b6afd12aa9cd97e7f201f9994c97a7e9d79ccdbdd5b288b534cba63c1a05321",
  "size": 1760120,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Встроенный просмотр реквизитов: XLS/XLSX/XLSM/XLSB/ODS/CSV с листами и таблицами, DOCX с текстом и таблицами, DOC в текстовом виде, текстовые файлы. PDF и изображения просматриваются в той же левой панели, правая форма остаётся активной. Документы обрабатываются на сервере компании, без внешних сервисов. Для офисных форматов нужны обновлённые сервер и клиент. Предпросмотр содержимого может отличаться от исходной вёрстки; для таблиц действуют лимиты 20 листов, 300 строк и 50 столбцов, для файлов — 20 МБ.",
- "date": "2026-12-24T15:04:11.187Z",
+ "notes": "После подтверждённого создания юрлица в 1С карточка автоматически переходит из «Создание в 1С» в «Подписание договора». Отправка команды, ошибка или некорректный ответ этап не меняют. Повторное подтверждение не сбрасывает текущий этап; другие воронки и удалённые карточки не затрагиваются.",
+ "date": "2026-12-24T15:13:50.259Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. Electron 22 checks required. 168 automated checks passed including real generated XLS/XLSX/ODS/CSV and DOCX conversion. Production visual verification and valid legacy DOC fixture verification pending; document layout fidelity is limited."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 171 automated checks passed. Manual production 1C receipt-to-contract-stage verification pending; Electron 22 checks required."
  },
  "v": 2,
- "sig": "RW5XVfGDxgGWdC4OrUiEIt2tT/pnIgnEomvBIrI4cDStGanG5YHzOaA9ydvnI9EwHBFE/+KSv/tkpkCLurPFBw=="
+ "sig": "0rsvUKnL68UKAkjTBkYbgj8yo0oldxAYuVrCYXKuDu45s8/HO7xAWW0/GqjAcArMp1dfjoxuPAzBaOwiG98QAQ=="
 }
