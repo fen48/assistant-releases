@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.449",
- "file": "assistant-server-2.5.449-legacy.asb",
- "sha256": "2606f05275e923a9a396a3829c26a9fcb0327190e8398c132f539de54f4c8fc9",
- "size": 7034489,
+ "version": "2.5.450",
+ "file": "assistant-server-2.5.450-legacy.asb",
+ "sha256": "3f4c809e7027b87086cc94e9c521d56b20b2b58811f3cba68390be80dfe594e2",
+ "size": 7034900,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлена доступность повторного создания юрлица в 1С после ошибки: закреплена нижняя панель кнопок, прокручивается только форма. После ошибки отображается «Повторить создание в 1С» и ссылка на подробности. Во время выполнения команды повторная отправка блокируется; завершённая ошибка не блокирует повтор. Индикатор отправки снимается через finally.",
- "date": "2026-12-24T15:25:38.660Z",
+ "notes": "Добавлен необязательный HTTP-сигнал ускоренного обмена при создании юрлица (расширение 1С 1.36.3+). Команда сначала сохраняется в общей очереди, затем сервер просит 1С выполнить лёгкий обмен. Недоступность HTTP не теряет команду: остаётся штатный обмен. Для ускорения требуется настроенная HTTP-публикация базы; без неё скорость обмена не меняется. Факт создания и переход этапа подтверждаются прежним путём результата 1С.",
+ "date": "2026-12-24T16:16:14.953Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 164 automated regression and structural checks passed. Manual production footer layout and retry verification pending. Installed 1C extension replacement not performed."
+  "waived": "56 automated checks passed. HTTP publication absent on current host; end-to-end wakeup latency unverified. Extension 1.36.3 handler passed 1C configuration checks. Physical legacy Windows hosts unavailable."
  },
  "v": 2,
- "sig": "+BGFVMhAYsqdh7OKvJnunB4uPDYg2+2RxZdQX+DLSRBbGmRqReQP+V1XdA9gU6WY/hzVjeSZgVdcNvjLQBLBCA=="
+ "sig": "3VlMu2DnhTxsxVAdz0SIr57ItENkB8/yprfjWwIP9PyyTTZR2OyVw5OmvYD98rQeb3yTH/WQtU1m/vZpjgw3Dw=="
 }

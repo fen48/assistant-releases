@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.449",
- "file": "assistant-admin-2.5.449-legacy.asb",
- "sha256": "641b72850ac3a64c93ce69ed43b3a4ae526632e8b9de59356839699ec23e73e1",
- "size": 863691,
+ "version": "2.5.450",
+ "file": "assistant-admin-2.5.450-legacy.asb",
+ "sha256": "dbde377b937eb7fbc2f28ecc6539498789b67d57a6ce55ddbd5c9c6152281d3d",
+ "size": 863689,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправлена доступность повторного создания юрлица в 1С после ошибки: закреплена нижняя панель кнопок, прокручивается только форма. После ошибки отображается «Повторить создание в 1С» и ссылка на подробности. Во время выполнения команды повторная отправка блокируется; завершённая ошибка не блокирует повтор. Индикатор отправки снимается через finally.",
- "date": "2026-12-24T15:25:29.764Z",
+ "notes": "Добавлен необязательный HTTP-сигнал ускоренного обмена при создании юрлица (расширение 1С 1.36.3+). Команда сначала сохраняется в общей очереди, затем сервер просит 1С выполнить лёгкий обмен. Недоступность HTTP не теряет команду: остаётся штатный обмен. Для ускорения требуется настроенная HTTP-публикация базы; без неё скорость обмена не меняется. Факт создания и переход этапа подтверждаются прежним путём результата 1С.",
+ "date": "2026-12-24T16:16:01.702Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 164 automated regression and structural checks passed. Manual production footer layout and retry verification pending. Installed 1C extension replacement not performed."
+  "waived": "56 automated checks passed. HTTP publication absent on current host; end-to-end wakeup latency unverified. Extension 1.36.3 handler passed 1C configuration checks. Physical legacy Windows hosts unavailable."
  },
  "v": 2,
- "sig": "VFP4lNlB6khkhEmlAvpTpH0pGDWg9x6qSbsEX42BUXkbkMGsjoERZQ05lh0IDenwX6zlN69MdPcAcElaIfM+Ag=="
+ "sig": "b8RZs1lxVajcL6Xo9YMGkEpTiiRY8kdhUQPNJQ8o9OTEZpI2oPpkHUwazS2+pAFqKXwIiviM5Au8j7ZJRUqLCg=="
 }
