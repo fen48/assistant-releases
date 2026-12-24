@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.424",
- "file": "assistant-client-2.5.424-legacy.asb",
- "sha256": "5832ce194494abd945ad365ec8e6906341494cd98f8752928842fab836d68011",
- "size": 1744353,
+ "version": "2.5.425",
+ "file": "assistant-client-2.5.425-legacy.asb",
+ "sha256": "900021865ea27e5f5a8bf3c6f94b84ef22b6e3fc5af8b4d6fef390b6dbba083c",
+ "size": 1744603,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Убраны дубли каналов в окне «Куда отправить»: несколько исторических чатов одного MAX или Telegram-адреса больше не показываются отдельными получателями. Для каждого транспорта и адреса выбирается один наиболее актуальный рабочий чат.",
- "date": "2026-12-24T07:42:44.723Z",
+ "notes": "Исправлена отправка из окна «Куда отправить»: групповые и канальные чаты Telegram/MAX больше не попадают в получатели контакта. Сообщения отправляются только в личный диалог; групповые чаты остаются доступны в общем списке чатов.",
+ "date": "2026-12-24T07:48:23.039Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Deduplicated duplicate historical Telegram/MAX recipient chats in the send-target picker by transport and address, retaining history and selecting one active/latest chat. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Fixed message routing: Telegram/MAX group and channel chats are marked and excluded from the contact send-target picker; only personal dialogs remain selectable. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "SFvCtYaqNyQnmZ877MMNkOvFU+Cm62UHTWH9wl4QQd28ZnDGOASIuX6+znLj7U3QR0iEX3Nny8RLwrF/RlrMDQ=="
+ "sig": "t5kxy+fUtM/n41MmdyDt7MlJyY9SxJoogCmjI8J4CEGRxG0grSYd1u4YArymsvBertMggA/Q+itNUEAdE3pbCw=="
 }
