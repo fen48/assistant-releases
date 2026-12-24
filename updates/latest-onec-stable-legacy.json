@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.36.2",
- "file": "assistant-onec-1.36.2.asb",
- "sha256": "2a0d2880754a49d959f96d3d741233a3b480c3fa37fa9dd66749e9f30c2f2158",
- "size": 181012,
+ "version": "1.36.3",
+ "file": "assistant-onec-1.36.3.asb",
+ "sha256": "04dc938c248c69906ce045e93636f166918174c8ff67b2f990cff50664d91b55",
+ "size": 181412,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Исправлено создание юрлица из Маяка: добавлен обработчик client.create, результат возвращает GUID контрагента. Минимальное исправление на базе установленного расширения 1.36.1. Проверка модулей на конфигурации УНФ прошла; создание контрагента после установки вручную ещё не проверено. После обновления перезапустите сеанс 1С.",
- "date": "2026-12-24T16:02:08.327Z",
+ "notes": "Добавлен авторизованный HTTP-сигнал exchange.wake для запуска лёгкого штатного обмена без второй очереди создания. Нужны сервер 2.5.450+ и HTTP-публикация базы. Без публикации сохраняется обычная скорость обмена. Проверка модулей УНФ пройдена; end-to-end ускорение не проверено.",
+ "date": "2026-12-24T16:16:51.462Z",
  "v": 2,
- "sig": "jv/Pn/8+b1tY6ThlNIhybF4nCkEKwtGG9GQq5VYoekTBRtjG5/LN0/qL9/yOredtanElPRlyogN9VViGipYyBA=="
+ "sig": "qu/1uua0BAvKoXsdAn3SaYDx47JzZTDJNfr71zzejOORnLC2XB/JNbzNCyiJQijhBGtyBEGmiIPl92ztAtn5Cw=="
 }
