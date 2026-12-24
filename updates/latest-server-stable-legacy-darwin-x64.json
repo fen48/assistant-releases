@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.426",
- "file": "assistant-server-2.5.426-legacy.asb",
- "sha256": "2c10c92e747aafabfee5319fdcdd0e70356c5879cf558972c93bbb472fbbd3f2",
- "size": 2684671,
+ "version": "2.5.427",
+ "file": "assistant-server-2.5.427-legacy.asb",
+ "sha256": "a82bcde6e8cc38af668902bd1a7781eee68334929cedc617a36bc6a45ec63d0e",
+ "size": 2685955,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлено отображение групп Telegram/MAX: группы больше не отбрасываются при загрузке истории и новых сообщений, а сохраняются в «Чатах» с признаком группового диалога. При этом они по-прежнему исключены из списка получателей личного сообщения.",
- "date": "2026-12-24T07:51:23.048Z",
+ "notes": "Added standard client creation funnel. Create in 1C stage now has a two-pane requisites workflow with uploaded file and client fields. The Create in 1C button queues a client.create exchange command; 1C reference is assigned only after extension confirmation. Existing behavior preserved.",
+ "date": "2026-12-24T08:12:41.565Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Restored Telegram/MAX group and channel chat ingestion/display: groups are no longer dropped during inbound/history catch-up, while remaining excluded from personal contact send targets. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end una"
+  "waived": "Added the standard client-creation funnel with a Create in 1C stage, two-pane requisites workflow, uploaded requisites file, local client/contact fields, and queued client.create 1C command with version guard. Existing client/order behavior preserved. Regression tests, build, syntax checks, and Elec"
  },
  "v": 2,
- "sig": "kWFDojM2QDvy6VojngrEGaY7pfnCQbP1awhLaysMl999fXIOtq6L87VREZWNRaI+Iq8GJV5svHaN7c9UkiSuAw=="
+ "sig": "46ZDHHwZX7FTvwXP8tp7HZANOnARc/EX0u6Vgc00ePHznmbu5a+VBFCJeJoYFnmMBIEC/ya2RnOktLFuwebqBQ=="
 }
