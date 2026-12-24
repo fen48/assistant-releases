@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.422",
- "file": "assistant-client-2.5.422-legacy.asb",
- "sha256": "73b039e7fcef20340f68d9198d9a1850e91db3d2d3711b0801a8cfb1e7d1374c",
+ "version": "2.5.423",
+ "file": "assistant-client-2.5.423-legacy.asb",
+ "sha256": "dd8d6255e57ba97286875c78a2af531c37720ff796e8be70fadad087742ae6d7",
  "size": 1743763,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Разрешено создавать пустой черновик заказа, если в настройках автоматизации текущей стадии отключено обязательное поле «Номенклатура». Пустой заказ можно дополнить позже; проверка наличия позиций перед выгрузкой в 1С сохранена.",
- "date": "2026-12-24T07:27:20.824Z",
+ "notes": "Исправлено сохранение пустого черновика: при редактировании заказа без позиций больше не появляется ошибка «Добавьте хотя бы одну позицию». Переключение режима «Частное лицо» и другие изменения сохраняются независимо от наличия товаров. Ограничение перед выгрузкой в 1С сохранено.",
+ "date": "2026-12-24T07:32:33.707Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Allowed empty draft orders when stage automation does not require nomenclature; 1C export still rejects orders without positions. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
+  "waived": "Fixed saving/editing empty draft orders: order.edit now accepts items=[] so private-mode toggle and other edits work without positions; 1C export still requires items. Regression tests and Electron 22 package checks passed. Physical Windows 7/Server 2012 and live 1C end-to-end unavailable."
  },
  "v": 2,
- "sig": "rgDmnNKCkbpFEU4i2sfvFgYSYEZdVmyXKhyj0SSHF2I4Vr1D32IXzC9TDGdwn1PDgfbAY4Xezd9IexPytxxfAg=="
+ "sig": "f5ScPgoHA6vecz63vDkWXnNRkf/iPgkgExLBcrs7os19PTBl0hVOnj9Om6Nfs/cEB9SplzYITT7r5jy8yx7ZBw=="
 }
