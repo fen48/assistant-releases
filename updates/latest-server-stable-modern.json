@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.447",
- "file": "assistant-server-2.5.447-legacy.asb",
- "sha256": "ba7e6a5547159064dca57dde99c42d129394f33c75f7dbc6710783a037c91286",
+ "version": "2.5.448",
+ "file": "assistant-server-2.5.448-legacy.asb",
+ "sha256": "6de81e8b6d51a32add23ab7369b50b1bd0e9d7c6adcfedb01a35b64d0c4b0017",
  "size": 7034489,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "После подтверждённого создания юрлица в 1С карточка автоматически переходит из «Создание в 1С» в «Подписание договора». Отправка команды, ошибка или некорректный ответ этап не меняют. Повторное подтверждение не сбрасывает текущий этап; другие воронки и удалённые карточки не затрагиваются.",
- "date": "2026-12-24T15:14:13.502Z",
+ "notes": "Ошибки создания юрлица в 1С показываются отдельной модалкой с причиной, сообщениями 1С и техническими подробностями. При ошибке в открытой карточке окно появляется автоматически один раз; повторно открыть можно нажатием на отметку ошибки. Для старого модуля 1С, ошибочно обрабатывающего client.create как состояние заказа, выводится пояснение о необходимости обновить расширение в рабочей 1С.",
+ "date": "2026-12-24T15:20:51.831Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 171 automated checks passed. Manual production 1C receipt-to-contract-stage verification pending; Electron 22 checks required."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 163 automated regression and structural checks passed. Manual production error modal verification pending. Installed 1C extension is outdated; its replacement was not performed."
  },
  "v": 2,
- "sig": "Ot2DsUOSRXGkDKtOL0JCU7aK8mdRnbPMIdG9zGzOL83EAN8nuYk3B2t7wBTrPX8+cDkG21c3IS7MjA+phd7kBA=="
+ "sig": "+e2t14xepMYI578VNIxdG4quLX+nxoCqQt9S6jiwcd9WSEUB4he4sSM0rxEgjmabGnzmbl7HiC8+WhxTRcfnDQ=="
 }
