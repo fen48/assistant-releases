@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.429",
- "file": "assistant-server-2.5.429-legacy.asb",
- "sha256": "d6063d19f846345273a0f041d5942ce330cab31e2e21aa6891fd64085b9db6fe",
- "size": 2685602,
+ "version": "2.5.430",
+ "file": "assistant-server-2.5.430-legacy.asb",
+ "sha256": "ce0f9938f20721e24fc6e533f24311516dcd8b8d5c6afe4627780f35b8345286",
+ "size": 2686401,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Updated the Client Creation order funnel card to match the standard New Legal Entity interface: single modal card, legal-entity type selector, avatar and name, requisites rows, responsible person, contact person fields, requisites file upload, and Create in 1C action. Regular Orders funnel behavior remains unchanged.",
- "date": "2026-12-24T08:46:55.595Z",
+ "notes": "Fixed Client Creation export: the Create in 1C action now sends a dedicated buyer/ counterparty creation command instead of editing or exporting the linked order or request. The 1C extension handles the command, creates or finds the counterparty, returns its reference, and Mayak stores the confirmed 1C link. Rebuilt the 1C extension from the current sources.",
+ "date": "2026-12-24T08:55:25.324Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Only the Client Creation order funnel side panel was adjusted to match the standard New Legal Entity field layout. Regular Orders funnel behavior remains unchanged. Build, syntax checks, and regression tests passed. Live 1C end-to-end acceptance is unavailable."
+  "waived": "Client Creation now uses a dedicated buyer/counterparty creation exchange command. The linked request or order is not edited or exported. The 1C extension was rebuilt from current sources. Full exchange emulation passed 41 checks, build and syntax checks passed. Live connection to a customer 1C data"
  },
  "v": 2,
- "sig": "dxdhLL6Ug9QffWPfbnnfGiGKHjAgXXth3/+tvjzSlR0fSvkZLEQnsuZjRu778EGiFiodR+kkF77vPUDlucgVDQ=="
+ "sig": "WduQO0izz4WP41qX+pIRL40aHe295HqtP4sIn7cLDVB914/DvwnnDh2sHVwdmhobZg9WtYd42JqjzR5rJnDjDw=="
 }

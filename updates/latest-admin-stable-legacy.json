@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.429",
- "file": "assistant-admin-2.5.429-legacy.asb",
- "sha256": "e66c1c523451ec3c22639b08e2ef022106e18bb863e7aa1c0ef1fa2806fef5ea",
- "size": 862469,
+ "version": "2.5.430",
+ "file": "assistant-admin-2.5.430-legacy.asb",
+ "sha256": "29f69b28a4a85a37876808b540fd4e726bafd423f6adcb1153eacd96e2355adc",
+ "size": 862466,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Updated the Client Creation order funnel card to match the standard New Legal Entity interface: single modal card, legal-entity type selector, avatar and name, requisites rows, responsible person, contact person fields, requisites file upload, and Create in 1C action. Regular Orders funnel behavior remains unchanged.",
- "date": "2026-12-24T08:46:49.627Z",
+ "notes": "Fixed Client Creation export: the Create in 1C action now sends a dedicated buyer/ counterparty creation command instead of editing or exporting the linked order or request. The 1C extension handles the command, creates or finds the counterparty, returns its reference, and Mayak stores the confirmed 1C link. Rebuilt the 1C extension from the current sources.",
+ "date": "2026-12-24T08:55:19.368Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Only the Client Creation order funnel side panel was adjusted to match the standard New Legal Entity field layout. Regular Orders funnel behavior remains unchanged. Build, syntax checks, and regression tests passed. Live 1C end-to-end acceptance is unavailable."
+  "waived": "Client Creation now uses a dedicated buyer/counterparty creation exchange command. The linked request or order is not edited or exported. The 1C extension was rebuilt from current sources. Full exchange emulation passed 41 checks, build and syntax checks passed. Live connection to a customer 1C data"
  },
  "v": 2,
- "sig": "IbiCOcychbl50b0pmYB4xPUr6N6srkNrgS/rCOC+18hCzyxPvOs4zCTYqeGWNc4WtUXfP2cL1Bj/bn1JV5yaBg=="
+ "sig": "BKa5+79LvdrDQRjkglKXpe5WIh1aljrqng2jXrowC3yV7GCkFufNx9BYhfF43qQffvdP6dgqMIW0D7WDqjUgBg=="
 }
