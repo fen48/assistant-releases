@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.428",
- "file": "assistant-admin-2.5.428-legacy.asb",
- "sha256": "ce3eba1a939fdc15c944565c16834d64b43e9c3724791d64b2fae6d5b799bc38",
- "size": 862681,
+ "version": "2.5.429",
+ "file": "assistant-admin-2.5.429-legacy.asb",
+ "sha256": "e66c1c523451ec3c22639b08e2ef022106e18bb863e7aa1c0ef1fa2806fef5ea",
+ "size": 862469,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Added the standard order funnel Client Creation with Create in 1C stage. Removed the Requisites Collection stage from that funnel. Added a two-pane order panel with requisites file upload, company fields, contact person fields, and Create in 1C action. Existing Orders funnel behavior remains unchanged.",
- "date": "2026-12-24T08:38:33.432Z",
+ "notes": "Updated the Client Creation order funnel card to match the standard New Legal Entity interface: single modal card, legal-entity type selector, avatar and name, requisites rows, responsible person, contact person fields, requisites file upload, and Create in 1C action. Regular Orders funnel behavior remains unchanged.",
+ "date": "2026-12-24T08:46:49.627Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client Creation changes are isolated to the order funnel client-create, its order panel, and panel CSS. The existing Orders funnel and regular order flow remain unchanged. Syntax checks, build, and regression tests passed. Live 1C end-to-end acceptance is unavailable in this environment."
+  "waived": "Only the Client Creation order funnel side panel was adjusted to match the standard New Legal Entity field layout. Regular Orders funnel behavior remains unchanged. Build, syntax checks, and regression tests passed. Live 1C end-to-end acceptance is unavailable."
  },
  "v": 2,
- "sig": "2aqNCJxB14wzY6WzrfbXwLgU7kxBxIN8amMt+JqMFSqXH5Nr0CtaNa8jEPQZVTUKyQQhz/lrCOyynQ3/cBwkCQ=="
+ "sig": "IbiCOcychbl50b0pmYB4xPUr6N6srkNrgS/rCOC+18hCzyxPvOs4zCTYqeGWNc4WtUXfP2cL1Bj/bn1JV5yaBg=="
 }

@@ -1,21 +1,21 @@
 {
  "product": "server",
- "version": "2.5.428",
- "file": "assistant-server-2.5.428-legacy.asb",
- "sha256": "98b489232fa0a91c65991fc042c0ea819ce4e1d0bc041e5cc8897e4596e78cca",
+ "version": "2.5.429",
+ "file": "assistant-server-2.5.429-legacy.asb",
+ "sha256": "d6063d19f846345273a0f041d5942ce330cab31e2e21aa6891fd64085b9db6fe",
  "size": 2685602,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Added the standard order funnel Client Creation with Create in 1C stage. Removed the Requisites Collection stage from that funnel. Added a two-pane order panel with requisites file upload, company fields, contact person fields, and Create in 1C action. Existing Orders funnel behavior remains unchanged.",
- "date": "2026-12-24T08:38:39.378Z",
+ "notes": "Updated the Client Creation order funnel card to match the standard New Legal Entity interface: single modal card, legal-entity type selector, avatar and name, requisites rows, responsible person, contact person fields, requisites file upload, and Create in 1C action. Regular Orders funnel behavior remains unchanged.",
+ "date": "2026-12-24T08:46:55.595Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client Creation changes are isolated to the order funnel client-create, its order panel, and panel CSS. The existing Orders funnel and regular order flow remain unchanged. Syntax checks, build, and regression tests passed. Live 1C end-to-end acceptance is unavailable in this environment."
+  "waived": "Only the Client Creation order funnel side panel was adjusted to match the standard New Legal Entity field layout. Regular Orders funnel behavior remains unchanged. Build, syntax checks, and regression tests passed. Live 1C end-to-end acceptance is unavailable."
  },
  "v": 2,
- "sig": "NjWys6eREl+KjnP7QuSz/RNFwaKZMN5TW2yCKKtBav4QTyCluQQ3b8haFEHg6ZW3bduZgEJSNV2plvfzyrscBg=="
+ "sig": "BvCjSYsYpCjKqfdjFztVjYKjjOwLUbQZE1vxuKoBU6Qnd6evOiYbbbC8L/foCnMeazQCzfuiUECdBDfWmapmCA=="
 }

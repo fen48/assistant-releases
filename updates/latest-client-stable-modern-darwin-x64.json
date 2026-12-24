@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.428",
- "file": "assistant-client-2.5.428-legacy.asb",
- "sha256": "b79d2d5ef2f35e54eab58b916f29ada0e5aea214ec4562e70e2b028b4671f54b",
- "size": 1746474,
+ "version": "2.5.429",
+ "file": "assistant-client-2.5.429-legacy.asb",
+ "sha256": "649d9c60e9edd364d441c3100febeb7f2398305c2ae8e882552cd1b93b70a4a9",
+ "size": 1746825,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Added the standard order funnel Client Creation with Create in 1C stage. Removed the Requisites Collection stage from that funnel. Added a two-pane order panel with requisites file upload, company fields, contact person fields, and Create in 1C action. Existing Orders funnel behavior remains unchanged.",
- "date": "2026-12-24T08:38:19.190Z",
+ "notes": "Updated the Client Creation order funnel card to match the standard New Legal Entity interface: single modal card, legal-entity type selector, avatar and name, requisites rows, responsible person, contact person fields, requisites file upload, and Create in 1C action. Regular Orders funnel behavior remains unchanged.",
+ "date": "2026-12-24T08:46:35.644Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Client Creation changes are isolated to the order funnel client-create, its order panel, and panel CSS. The existing Orders funnel and regular order flow remain unchanged. Syntax checks, build, and regression tests passed. Live 1C end-to-end acceptance is unavailable in this environment."
+  "waived": "Only the Client Creation order funnel side panel was adjusted to match the standard New Legal Entity field layout. Regular Orders funnel behavior remains unchanged. Build, syntax checks, and regression tests passed. Live 1C end-to-end acceptance is unavailable."
  },
  "v": 2,
- "sig": "fcNggi4y8eJWz9dWo0q3Dc3ttsiSSxRVwxkooHxKJbyjSn0GF5qHcZqqWr5WR7IE3Eu8XhDdAM9EVLAnhFgRAQ=="
+ "sig": "G/mEU8mZdz4O/yGgjqQBs8eTc/Dg0kY8mFKgXL8ubNfEZtdWEbuHGxn/fE2GwGmsjINqznnyARqZppAsPNxCDA=="
 }
