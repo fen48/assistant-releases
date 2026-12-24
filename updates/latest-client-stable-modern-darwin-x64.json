@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.427",
- "file": "assistant-client-2.5.427-legacy.asb",
- "sha256": "7a99bdfb60b5f3c1ba132a391dab157463e16a0cb56074004f106e7a3e561554",
- "size": 1746086,
+ "version": "2.5.428",
+ "file": "assistant-client-2.5.428-legacy.asb",
+ "sha256": "b79d2d5ef2f35e54eab58b916f29ada0e5aea214ec4562e70e2b028b4671f54b",
+ "size": 1746474,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Added standard client creation funnel. Create in 1C stage now has a two-pane requisites workflow with uploaded file and client fields. The Create in 1C button queues a client.create exchange command; 1C reference is assigned only after extension confirmation. Existing behavior preserved.",
- "date": "2026-12-24T08:12:21.777Z",
+ "notes": "Added the standard order funnel Client Creation with Create in 1C stage. Removed the Requisites Collection stage from that funnel. Added a two-pane order panel with requisites file upload, company fields, contact person fields, and Create in 1C action. Existing Orders funnel behavior remains unchanged.",
+ "date": "2026-12-24T08:38:19.190Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Added the standard client-creation funnel with a Create in 1C stage, two-pane requisites workflow, uploaded requisites file, local client/contact fields, and queued client.create 1C command with version guard. Existing client/order behavior preserved. Regression tests, build, syntax checks, and Elec"
+  "waived": "Client Creation changes are isolated to the order funnel client-create, its order panel, and panel CSS. The existing Orders funnel and regular order flow remain unchanged. Syntax checks, build, and regression tests passed. Live 1C end-to-end acceptance is unavailable in this environment."
  },
  "v": 2,
- "sig": "M8oyDGqEJaCNN6PBnIzKEG/ST244Nw2DSd50jN5bTKx5honJArjd4XNMZDpARoUrfXL4NYSJqJ9BRz3F6/ZKCQ=="
+ "sig": "fcNggi4y8eJWz9dWo0q3Dc3ttsiSSxRVwxkooHxKJbyjSn0GF5qHcZqqWr5WR7IE3Eu8XhDdAM9EVLAnhFgRAQ=="
 }
