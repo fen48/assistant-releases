@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.453",
- "file": "assistant-admin-2.5.453-legacy.asb",
- "sha256": "ba040b8fff9438e455ffcc780358a6c071baf8bbace6dc1134a30a05d65d2279",
- "size": 863690,
+ "version": "2.5.455",
+ "file": "assistant-admin-2.5.455-legacy.asb",
+ "sha256": "eec8174aaf86821d91d946cc0cd42e9ac9ab6908073288dd4886e335df4bca89",
+ "size": 863803,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Воронка «Создание клиента»: добавлена стадия «Договор подписан». На стадии «Подписание договора» доступны номер, даты и файлы договора; после заполнения условий карточка переводится автоматически, включая данные из обратного обмена 1С.",
- "date": "2026-12-24T19:44:31.273Z",
+ "notes": "Compact terms sidebar with bottom action buttons",
+ "date": "2026-12-24T20:26:35.833Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "55 automated checks passed; contract-stage onboarding test passed; client/admin build and Electron 22 UI checks passed. Actual polling latency, production UI, and physical legacy Windows hosts were not manually verified."
+  "waived": "Focused tests passed; Electron 22 package syntax and UI checks required by publisher. Physical legacy Windows not tested."
  },
  "v": 2,
- "sig": "VXllm4SnJN5+2I7Ueqqb6ntfyJ7FlK/aWCDtpncZN/8N4rLYsuIXfqpHScNntX47Oh7QjjytIrFKzxNW+RczDw=="
+ "sig": "c6D3ZCY1+uTWjYnXFGiUW23i01mqFskOGMxaGDnyKcP8wgWhWbnTK9GYb111Ts8DOH3ZV8NLCmZuWBbBAl/IBA=="
 }

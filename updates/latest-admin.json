@@ -1,11 +1,11 @@
 {
  "product": "admin",
- "version": "2.5.454",
- "file": "assistant-admin-2.5.454-legacy.asb",
- "sha256": "147494d13b5ab9c4f4d15ff67b1bff26264204a1da7ca2faa3e87fc507989496",
- "size": 863878,
+ "version": "2.5.455",
+ "file": "assistant-admin-2.5.455-legacy.asb",
+ "sha256": "eec8174aaf86821d91d946cc0cd42e9ac9ab6908073288dd4886e335df4bca89",
+ "size": 863803,
  "minRuntime": "22.3.27",
- "notes": "Исправить ширину окна условий и восстановить нормальную разметку",
- "date": "2026-12-24T20:22:48.389Z",
- "sig": "xcHqDgqDS6FqrKOYyCKAlzdA3/SHaAq+1JZ6URVKKn5DCgPrWvr1qimHdcYgQo7QTMxYUTi6lwJb+wQipOU7Cg=="
+ "notes": "Compact terms sidebar with bottom action buttons",
+ "date": "2026-12-24T20:26:35.833Z",
+ "sig": "SjKEH8VjlzDZS9uwn6IPdxQAprbLchIpFyvY/VXeeY3OKDxguWIoV3436jJtqS21X7mdfjslwAzqn56QDkdgDQ=="
 }

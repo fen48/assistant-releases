@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.454",
- "file": "assistant-client-2.5.454-legacy.asb",
- "sha256": "757329d6ab59997c7a769a9087c3b5e507f826fa326ae329feac498c9b433052",
- "size": 1762523,
+ "version": "2.5.455",
+ "file": "assistant-client-2.5.455-legacy.asb",
+ "sha256": "5993b721ce3159fae89542029fb4d914c1f40e1c25210e7d8e7339f6a7a85ef3",
+ "size": 1762446,
  "minRuntime": "22.3.27",
- "notes": "Исправить ширину окна условий и восстановить нормальную разметку",
- "date": "2026-12-24T20:22:34.540Z",
- "sig": "gpLtbZYJnCBbiQd+ujpEqmD2vSxO419mQrH+w3tK8RVzauXpIOZQSG9MLjaOHpijBCGm1n6NLlvpheKgKNtDCQ=="
+ "notes": "Compact terms sidebar with bottom action buttons",
+ "date": "2026-12-24T20:26:22.166Z",
+ "sig": "WGCOi2DSRKYzlZcFtsRuW19eOU2O/8rdyoVEIvltgocSbr6UecDyh6wkbmkO166HeqEkS77RoluLRB1ObT/4Aw=="
 }

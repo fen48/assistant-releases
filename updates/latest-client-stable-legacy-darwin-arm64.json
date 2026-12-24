@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.454",
- "file": "assistant-client-2.5.454-legacy.asb",
- "sha256": "757329d6ab59997c7a769a9087c3b5e507f826fa326ae329feac498c9b433052",
- "size": 1762523,
+ "version": "2.5.455",
+ "file": "assistant-client-2.5.455-legacy.asb",
+ "sha256": "5993b721ce3159fae89542029fb4d914c1f40e1c25210e7d8e7339f6a7a85ef3",
+ "size": 1762446,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправить ширину окна условий и восстановить нормальную разметку",
- "date": "2026-12-24T20:22:34.540Z",
+ "notes": "Compact terms sidebar with bottom action buttons",
+ "date": "2026-12-24T20:26:22.166Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Локальная проверка Electron 22 выполнена; выпуск предназначен для локального сценария обновления"
+  "waived": "Focused tests passed; Electron 22 package syntax and UI checks required by publisher. Physical legacy Windows not tested."
  },
  "v": 2,
- "sig": "2p+X1o5lTYqbmER9erjjS2RdlhZ7xKBMRePEl4MZ30RyIj6cKiau6e+S4rQ+8uXzOcP4NSvvDonifnLm/ViIDQ=="
+ "sig": "2FBUAq7UW2MDTGDIojpp9Vufk5BV5yetLc8EpCDA5/pitiwTfglUP3ax6X/J6LmO3pHptSyWl/BtdGv+QyZOAQ=="
 }

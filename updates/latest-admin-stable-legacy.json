@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.454",
- "file": "assistant-admin-2.5.454-legacy.asb",
- "sha256": "147494d13b5ab9c4f4d15ff67b1bff26264204a1da7ca2faa3e87fc507989496",
- "size": 863878,
+ "version": "2.5.455",
+ "file": "assistant-admin-2.5.455-legacy.asb",
+ "sha256": "eec8174aaf86821d91d946cc0cd42e9ac9ab6908073288dd4886e335df4bca89",
+ "size": 863803,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправить ширину окна условий и восстановить нормальную разметку",
- "date": "2026-12-24T20:22:48.389Z",
+ "notes": "Compact terms sidebar with bottom action buttons",
+ "date": "2026-12-24T20:26:35.833Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Локальная проверка Electron 22 выполнена; выпуск предназначен для локального сценария обновления"
+  "waived": "Focused tests passed; Electron 22 package syntax and UI checks required by publisher. Physical legacy Windows not tested."
  },
  "v": 2,
- "sig": "CsCg/HCkNuEtkBrSu4K9JQACMDNLs9pqlEQN3WcW2fXqMau8sz3x/OO4kVfMhwYI1V2A6+whQ0eJhBjC+ptADQ=="
+ "sig": "Mc/6eSTGTGnoSG1fghh9wy8UAam+vnjdq5R7OGL99+JmHm3ctWMeC0cGl7Ssj44vu30+WHHKkuTOjteE8KH6Aw=="
 }
