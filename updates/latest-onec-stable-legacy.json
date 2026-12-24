@@ -1,14 +1,14 @@
 {
  "product": "onec",
- "version": "1.18.0",
- "file": "assistant-onec-1.18.0.asb",
- "sha256": "c9f3a022b8d484708f7b39da68d53fe3b8552da1c77fb97fe1952f61414afc6b",
- "size": 85369,
+ "version": "1.36.2",
+ "file": "assistant-onec-1.36.2.asb",
+ "sha256": "2a0d2880754a49d959f96d3d741233a3b480c3fa37fa9dd66749e9f30c2f2158",
+ "size": 181012,
  "line": "legacy",
  "channel": "stable",
  "rollout": 100,
- "notes": "Контактные лица: перенос между компаниями",
- "date": "2026-11-24T21:10:26.290Z",
+ "notes": "Исправлено создание юрлица из Маяка: добавлен обработчик client.create, результат возвращает GUID контрагента. Минимальное исправление на базе установленного расширения 1.36.1. Проверка модулей на конфигурации УНФ прошла; создание контрагента после установки вручную ещё не проверено. После обновления перезапустите сеанс 1С.",
+ "date": "2026-12-24T16:02:08.327Z",
  "v": 2,
- "sig": "b5lOrztzk+DzBRAkRQLcbq+4ZtDTT9ghh6d1WMF9+YA3uccA/z+c/6AJC+7WUJpExO1vx+UXfJejCN7qUMqHCQ=="
+ "sig": "jv/Pn/8+b1tY6ThlNIhybF4nCkEKwtGG9GQq5VYoekTBRtjG5/LN0/qL9/yOredtanElPRlyogN9VViGipYyBA=="
 }
