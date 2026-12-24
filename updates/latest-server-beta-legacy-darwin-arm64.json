@@ -1,0 +1,21 @@
+{
+ "product": "server",
+ "version": "2.5.392",
+ "file": "assistant-server-2.5.392-legacy.asb",
+ "sha256": "8a2f2eb95a60f7a6dacdd1ecad98e6c4653693a549ed606fc72fda1cc79abd1e",
+ "size": 2680260,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Тип контрагента: Частное лицо, ИП, ООО. ИНН по типу. Условие в воронках.",
+ "date": "2026-12-22T20:35:31.182Z",
+ "platform": "darwin-arm64",
+ "channel": "beta",
+ "rollout": 100,
+ "compat": {
+  "waived": "Без стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "QSmb6kcxVZSIqbbsgvXVN2yjG69A0I1EGKaSUBCMdnCV0lN5h+8t/2ndkMQyLm/NtW131YSsWBFyy12Iek1UBg=="
+}

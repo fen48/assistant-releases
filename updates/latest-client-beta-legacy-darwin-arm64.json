@@ -1,0 +1,21 @@
+{
+ "product": "client",
+ "version": "2.5.392",
+ "file": "assistant-client-2.5.392-legacy.asb",
+ "sha256": "3c06d1a96307c969e62e2c0e7dfe34e929cef99e286431fa8c97cc771eeae4de",
+ "size": 1736199,
+ "line": "legacy",
+ "minRuntime": "22.3.27",
+ "maxRuntime": "22.99.99",
+ "minOS": "6.1",
+ "notes": "Тип контрагента: Частное лицо, ИП, ООО. ИНН по типу. Условие в воронках.",
+ "date": "2026-12-22T20:35:11.328Z",
+ "platform": "darwin-arm64",
+ "channel": "beta",
+ "rollout": 100,
+ "compat": {
+  "waived": "Без стенда Server 2012 R2"
+ },
+ "v": 2,
+ "sig": "/61uIxYqv8C3LxvfEQjJhr6H3zAvB0T+3PcQtAzYYXm/aQ1wUdXTJ2g9IO/XQg3j/sHb4F3cTJvztMljj3XkDQ=="
+}
