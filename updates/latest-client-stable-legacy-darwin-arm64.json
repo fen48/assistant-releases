@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.453",
- "file": "assistant-client-2.5.453-legacy.asb",
- "sha256": "57ef72f4dcbc88ee709cf39b57efeecb9b1892c085d63c6a187996e0fabd31b0",
- "size": 1762320,
+ "version": "2.5.454",
+ "file": "assistant-client-2.5.454-legacy.asb",
+ "sha256": "757329d6ab59997c7a769a9087c3b5e507f826fa326ae329feac498c9b433052",
+ "size": 1762523,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Воронка «Создание клиента»: добавлена стадия «Договор подписан». На стадии «Подписание договора» доступны номер, даты и файлы договора; после заполнения условий карточка переводится автоматически, включая данные из обратного обмена 1С.",
- "date": "2026-12-24T19:44:17.391Z",
+ "notes": "Исправить ширину окна условий и восстановить нормальную разметку",
+ "date": "2026-12-24T20:22:34.540Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "55 automated checks passed; contract-stage onboarding test passed; client/admin build and Electron 22 UI checks passed. Actual polling latency, production UI, and physical legacy Windows hosts were not manually verified."
+  "waived": "Локальная проверка Electron 22 выполнена; выпуск предназначен для локального сценария обновления"
  },
  "v": 2,
- "sig": "cMJ+aDsS2KbcpAvQgxgTB5nId9A/+St7vccA1oNkNz6MA1irVKqmD8Hpm0Y//05MSA+W9iGOESNNqd1egqsWBA=="
+ "sig": "2p+X1o5lTYqbmER9erjjS2RdlhZ7xKBMRePEl4MZ30RyIj6cKiau6e+S4rQ+8uXzOcP4NSvvDonifnLm/ViIDQ=="
 }

@@ -1,11 +1,11 @@
 {
  "product": "server",
- "version": "2.5.453",
- "file": "assistant-server-2.5.453-legacy.asb",
- "sha256": "69d44f82aab5a5e5b35d632796321f2e31102f9dd09b163befeb70cd847b5366",
- "size": 7035771,
+ "version": "2.5.454",
+ "file": "assistant-server-2.5.454-legacy.asb",
+ "sha256": "46043c7eb058ed5232a6fd7183668a7ad084e77d306f8ccaba44d90b65802969",
+ "size": 7035813,
  "minRuntime": "22.3.27",
- "notes": "Воронка «Создание клиента»: добавлена стадия «Договор подписан». На стадии «Подписание договора» доступны номер, даты и файлы договора; после заполнения условий карточка переводится автоматически, включая данные из обратного обмена 1С.",
- "date": "2026-12-24T19:44:40.607Z",
- "sig": "e/AKKnvk3m7P18rDlxCbW4yyJxxdS8+u+mo0dAD3ybap4ZidRQQM1d2Gx43M+AjbYkc2PH+IFGcJACFobq0NAg=="
+ "notes": "Исправить ширину окна условий и восстановить нормальную разметку",
+ "date": "2026-12-24T20:22:57.727Z",
+ "sig": "J9W68HABHl2ctH7m0+laIH4uXwB86pQvih2DwlE0kaVGjX2asswuNHijDOKOpSMY0lLsHEBBxqIUYqjQfHMbBg=="
 }
