@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.452",
- "file": "assistant-client-2.5.452-legacy.asb",
- "sha256": "0008f39392baacb77f8973d7f8f10efc84c019ac414732a8d7e73d99d0f42192",
- "size": 1762178,
+ "version": "2.5.453",
+ "file": "assistant-client-2.5.453-legacy.asb",
+ "sha256": "57ef72f4dcbc88ee709cf39b57efeecb9b1892c085d63c6a187996e0fabd31b0",
+ "size": 1762320,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправлена ошибка React #310: порядок хуков в карточке заказа больше не меняется при переключении экранов.",
- "date": "2026-12-24T19:25:36.204Z",
+ "notes": "Воронка «Создание клиента»: добавлена стадия «Договор подписан». На стадии «Подписание договора» доступны номер, даты и файлы договора; после заполнения условий карточка переводится автоматически, включая данные из обратного обмена 1С.",
+ "date": "2026-12-24T19:44:17.391Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "55 automated checks passed; extension 1.36.4 passed 1C CheckConfig for server/thin client/external connection. Actual polling latency and production UI not manually verified. Training mode requires settings form open. Physical legacy Windows hosts unavailable."
+  "waived": "55 automated checks passed; contract-stage onboarding test passed; client/admin build and Electron 22 UI checks passed. Actual polling latency, production UI, and physical legacy Windows hosts were not manually verified."
  },
  "v": 2,
- "sig": "ONxGEqUHzDKWemfj8sF1WrABKwbsF3RoSB9fWFVC6T1ET0BOzrZmGRVVW0CjMA8Hktp6LIKOrj+mvgGxCTHPDg=="
+ "sig": "NGT5evEbu1xkAATu1md1D6uWuaR7bo44u5zxz+pFCXfflpxhjZQBkpsqHb9cuNHaNrbVp0Qr2p3a9PdRoFXFDQ=="
 }
