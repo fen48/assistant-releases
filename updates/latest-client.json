@@ -1,11 +1,11 @@
 {
  "product": "client",
- "version": "2.5.435",
- "file": "assistant-client-2.5.435-legacy.asb",
- "sha256": "199bf1e793082e41e347866c60658d3628c844656f6832cdb91387eefd2a48d1",
- "size": 1747894,
+ "version": "2.5.436",
+ "file": "assistant-client-2.5.436-legacy.asb",
+ "sha256": "b9aa2bf9cec7104dec88a8c9f25bb4bb5db432fae4e70d28528a4840587fcb57",
+ "size": 1749519,
  "minRuntime": "22.3.27",
- "notes": "Fixed the server startup regression: the print office is initialized safely before early funnel migration events, so the штатный server starts on the real database.",
- "date": "2026-12-24T12:00:39.728Z",
- "sig": "xaMQQOJ1r5glQQ/UwaX7LCLQjI+aeNMM1Q1B8OqgIC4F53RB0zswNQNhX2bj4fewjdXJjmrkrMP86boUKgWSAA=="
+ "notes": "Added multi-file drag-and-drop with a destination dialog for client details, contract documents, and other documents. Added separate file storage for Mayak orders/applications.",
+ "date": "2026-12-24T12:52:01.845Z",
+ "sig": "F/UdMQqiy2G4U39mQj7zqP9zEhlKUDkhvqrhBhpYsgtKrs0S54CeZW6/rKZZTkNcEv4TpgQ9U8dRbcDjXB0+CQ=="
 }

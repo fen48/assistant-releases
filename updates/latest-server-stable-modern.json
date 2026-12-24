@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.435",
- "file": "assistant-server-2.5.435-legacy.asb",
- "sha256": "c34747a7c81e316677664fc8c966807bb421beb6bf952b5a46b01d49bbf0bb23",
- "size": 2687254,
+ "version": "2.5.436",
+ "file": "assistant-server-2.5.436-legacy.asb",
+ "sha256": "ded0757097de622016fabde882e696f8bd78816e88c68bdf3faac6255a5450e7",
+ "size": 2687952,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Fixed the server startup regression: the print office is initialized safely before early funnel migration events, so the штатный server starts on the real database.",
- "date": "2026-12-24T12:00:59.400Z",
+ "notes": "Added multi-file drag-and-drop with a destination dialog for client details, contract documents, and other documents. Added separate file storage for Mayak orders/applications.",
+ "date": "2026-12-24T12:52:21.785Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Electron 22 package and UI checks passed; physical Windows 7 and Server 2012 R2 hosts unavailable."
  },
  "v": 2,
- "sig": "pZW8jWATmGf0XrUcc33ANV9S7HPiOWHhjxQ5+BGGsYLYl1rpKMOQ96/FDv4e+Mf/Qd/coZXJRanIACyDOwn3Dg=="
+ "sig": "EXpSbjSvEszD1d39N9wOE6V+bAsfr1KtcFZF4c8fMHKDRqhenP3rlkypwi8zP7Bo8ZrKpmRtX3bwDcdtv2ozCQ=="
 }
