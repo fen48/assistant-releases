@@ -1,21 +1,21 @@
 {
  "product": "client",
- "version": "2.5.448",
- "file": "assistant-client-2.5.448-legacy.asb",
- "sha256": "0a2dd77c242a4ce84267c388e7d08885ddb0089f5daaa7b7f6f9215c01c99985",
- "size": 1761584,
+ "version": "2.5.449",
+ "file": "assistant-client-2.5.449-legacy.asb",
+ "sha256": "c95320bba81fe6a847145bd204ee04969d3111e9a8f3014c0e6613a5340b84bb",
+ "size": 1762338,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Ошибки создания юрлица в 1С показываются отдельной модалкой с причиной, сообщениями 1С и техническими подробностями. При ошибке в открытой карточке окно появляется автоматически один раз; повторно открыть можно нажатием на отметку ошибки. Для старого модуля 1С, ошибочно обрабатывающего client.create как состояние заказа, выводится пояснение о необходимости обновить расширение в рабочей 1С.",
- "date": "2026-12-24T15:20:29.146Z",
+ "notes": "Исправлена доступность повторного создания юрлица в 1С после ошибки: закреплена нижняя панель кнопок, прокручивается только форма. После ошибки отображается «Повторить создание в 1С» и ссылка на подробности. Во время выполнения команды повторная отправка блокируется; завершённая ошибка не блокирует повтор. Индикатор отправки снимается через finally.",
+ "date": "2026-12-24T15:25:15.801Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 163 automated regression and structural checks passed. Manual production error modal verification pending. Installed 1C extension is outdated; its replacement was not performed."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 164 automated regression and structural checks passed. Manual production footer layout and retry verification pending. Installed 1C extension replacement not performed."
  },
  "v": 2,
- "sig": "ADbOem7k7xiPsEqAQEffeneouEvYldiVXsid6BxFw25DfxuhaQ7d0h+Zn3iIZtoQVCcQrv8gx1CeHdp+c9F8DA=="
+ "sig": "F2RmFNKsFajgSEGEquEaYm79GTONpPCic3x/3gR4Weg8IcxfaDmeKw4Ax/jXgfQRNa7VAPpuRMtlxXDHy07gAw=="
 }

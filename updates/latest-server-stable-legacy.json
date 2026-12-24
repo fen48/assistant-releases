@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.448",
- "file": "assistant-server-2.5.448-legacy.asb",
- "sha256": "6de81e8b6d51a32add23ab7369b50b1bd0e9d7c6adcfedb01a35b64d0c4b0017",
+ "version": "2.5.449",
+ "file": "assistant-server-2.5.449-legacy.asb",
+ "sha256": "2606f05275e923a9a396a3829c26a9fcb0327190e8398c132f539de54f4c8fc9",
  "size": 7034489,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Ошибки создания юрлица в 1С показываются отдельной модалкой с причиной, сообщениями 1С и техническими подробностями. При ошибке в открытой карточке окно появляется автоматически один раз; повторно открыть можно нажатием на отметку ошибки. Для старого модуля 1С, ошибочно обрабатывающего client.create как состояние заказа, выводится пояснение о необходимости обновить расширение в рабочей 1С.",
- "date": "2026-12-24T15:20:51.831Z",
+ "notes": "Исправлена доступность повторного создания юрлица в 1С после ошибки: закреплена нижняя панель кнопок, прокручивается только форма. После ошибки отображается «Повторить создание в 1С» и ссылка на подробности. Во время выполнения команды повторная отправка блокируется; завершённая ошибка не блокирует повтор. Индикатор отправки снимается через finally.",
+ "date": "2026-12-24T15:25:38.660Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 163 automated regression and structural checks passed. Manual production error modal verification pending. Installed 1C extension is outdated; its replacement was not performed."
+  "waived": "Physical Windows 7 and Server 2012 R2 hosts unavailable. 164 automated regression and structural checks passed. Manual production footer layout and retry verification pending. Installed 1C extension replacement not performed."
  },
  "v": 2,
- "sig": "DyH+wa/dSIcz89p0ismNnKzdtpa4tYQCw7Rcz+8qyb/Aj22bWL83U7DaNpFejXVo07A8y1KxhT095xVJR2mdDw=="
+ "sig": "SkcHA7YSwVhW5UlVuPOdOR7uRnb+yX4GCFB62OZmFP3OdzWRg1kBheNQ7YzrhL0b0FIZTJPQz2646CeThKtJDA=="
 }
