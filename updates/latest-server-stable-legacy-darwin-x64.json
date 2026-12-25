@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.460",
- "file": "assistant-server-2.5.460-legacy.asb",
- "sha256": "a7875b940a15bf02b0b0e7e364d3bd4ac22948566203c19dc9b935149eda562b",
- "size": 7035813,
+ "version": "2.5.461",
+ "file": "assistant-server-2.5.461-legacy.asb",
+ "sha256": "9b2c3f4603ddbe0c092aa987117a8ffa0d8e028889697f8dda46e82912211aa0",
+ "size": 7035814,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Статус 1С на карточках воронки",
- "date": "2026-12-25T03:35:33.621Z",
+ "notes": "Исправлен статус заведения юрлица в карточках воронки",
+ "date": "2026-12-25T03:48:55.713Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "qyB6kOPAy6xy5wEPlyA00Um9An0LSfNkRY3sspyTLVCVBuS11j3SExJ/4f5ggc6YAMNJAFRi0lS+6RGu9EybDg=="
+ "sig": "jleKu6G8OmeuveeBkQurx74/XOYZ5G0QP6INlBa19MR2tlQuBOwyLU/xAxus4Hn/eySz9xnIa2I6aiwXYBsEBw=="
 }
