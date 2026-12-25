@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.462",
- "file": "assistant-admin-2.5.462-legacy.asb",
- "sha256": "7aefa4952b76f15ac176f1e93d5e619a0a6ffb65197f37489fc593b7cd143169",
+ "version": "2.5.463",
+ "file": "assistant-admin-2.5.463-legacy.asb",
+ "sha256": "7805e2ac18412c1d0f949f8e2e11de6e5711cb2116bbfdc4b19abb28c39ff5a0",
  "size": 864040,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Статусы создания клиента в карточке воронки",
- "date": "2026-12-25T04:00:51.964Z",
+ "notes": "Статусы заведения клиента без заголовка статусов заказа",
+ "date": "2026-12-25T04:05:27.134Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "B0O+cC3uOGGglFufa+iH5TUgEcnuCivPFowG4a1qU2K3JNQpmWyn6vnWK/3J/aErUHXy/PhwUikNHWBB7DYtDg=="
+ "sig": "LD2dx0X10IyoAYmBtq+zx9j0fBdsSZCc9j2RvMm+qilY8bWwab4OE2DG2NcxuiK7v/AiTwPS2+SHV6tA7lKBCw=="
 }
