@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.476",
- "file": "assistant-client-2.5.476-legacy.asb",
- "sha256": "98891e7cdf5bda6a50643e2faa032682a2005757c9b7c2ea7124653d2f38db27",
- "size": 1763421,
+ "version": "2.5.477",
+ "file": "assistant-client-2.5.477-legacy.asb",
+ "sha256": "385c00f5d563633549d9f8a085a69f1a1892bc52e0b7191f18cb3d0d54956f1a",
+ "size": 1763987,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Открывать правильную модалку компании из карточки контакта",
- "date": "2026-12-25T06:15:45.080Z",
+ "notes": "Сохранять компанию у контакта после создания юрлица",
+ "date": "2026-12-25T06:21:46.081Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "w8BeC8ey9TLyvhyqg8HPrOwdMb/GpufcRHsROluQWEKV4ANYYONBnobODZcDEGv3IroMoeajw2+m0M2NdykMDw=="
+ "sig": "3EZc7jRrdJZpwaboLIxR92gc/k8L5KLz2Z3txKVquviF/MhVPExB4ENqLfNOTZLUigHbS113cpDrxnTw/9EBAQ=="
 }
