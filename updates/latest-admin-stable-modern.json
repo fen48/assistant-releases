@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.474",
- "file": "assistant-admin-2.5.474-legacy.asb",
- "sha256": "5faef5e4f0fcfd1e53cf652752213741c6bc2bd1755119b2fbca25cf204b2c0a",
- "size": 864038,
+ "version": "2.5.475",
+ "file": "assistant-admin-2.5.475-legacy.asb",
+ "sha256": "0b5a393fd1695729483db2981d20600669cd35ecaea2d81fcc0fc070fccab4ad",
+ "size": 864040,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Объединить комментарий и кнопки создания заказа",
- "date": "2026-12-25T05:38:12.661Z",
+ "notes": "Исправить сохранение заказа без юрлица по требованиям стадии",
+ "date": "2026-12-25T06:07:43.828Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "Q57fpYXXkaAWcw6p6tjGIxTtR+a+j1ritk3/vEcSNEJd3vdrfLppQSutgupxws77ifRDpjaQAUUAjFyMKO2NDg=="
+ "sig": "C8aH9v/Y0+jeuHFKB6y9jP+8zM+uSqTUMcpFgOn981PbOA2ZWX6USxR4FO4m+hTdV/03E5R7S7PuPmzqKTqLDQ=="
 }
