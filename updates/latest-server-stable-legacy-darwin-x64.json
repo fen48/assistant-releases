@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.468",
- "file": "assistant-server-2.5.468-legacy.asb",
- "sha256": "4478b8ce94454b015b411da03203625e4a4b64727c2d4857924acbbef4f0d1cf",
- "size": 7035813,
+ "version": "2.5.469",
+ "file": "assistant-server-2.5.469-legacy.asb",
+ "sha256": "f00734e55b758be4c6739640e973a184fc25587c172c33c947d35d75ebb27a7e",
+ "size": 7035865,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Выровнять аватар и данные в карточке воронки",
- "date": "2026-12-25T04:42:40.368Z",
+ "notes": "Перевод карточки после подтверждения договора в 1С",
+ "date": "2026-12-25T04:50:52.690Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "YBXxD1vDteFE0Xv6T64HUEtXm56K9glbL1RCl5Aghlp9Y6g3jDCamU0Y7ZGr/xojjwOZx5iE+TOgb2yUQ5U+AA=="
+ "sig": "Tu7kXwzDFcCVMeZT8dwAOuTFGNY2rvsRd1K2GOwefygLsYcK9h0thUji1TlU2OsDZKvsLYtUy5PlUefb6o4FDQ=="
 }

@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.468",
- "file": "assistant-admin-2.5.468-legacy.asb",
- "sha256": "e21cd74363d88f2b7fbd92a849d6fed7dd6b0bc368570803e9c0f7468c20b7b2",
- "size": 864038,
+ "version": "2.5.469",
+ "file": "assistant-admin-2.5.469-legacy.asb",
+ "sha256": "96aa0751fb9f5297e68685b24fe642b5b75d89a43b52c4058061f2bb49dc0840",
+ "size": 864039,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Выровнять аватар и данные в карточке воронки",
- "date": "2026-12-25T04:42:31.452Z",
+ "notes": "Перевод карточки после подтверждения договора в 1С",
+ "date": "2026-12-25T04:50:43.424Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "G9BSUFZuxCXYeJhnDgdyD882OVr7Ld2c452MTcPw9A/ttBQreWrAbGz2qY218rYvyewBjMsRXFP+Y0CUaFUFCg=="
+ "sig": "MCEvVNkuOeaJJnjHuAOGpAntvDAeY4Sf5dxbQeDYMScleedhEpGomRhpEdk6stjSYnlXVtQT2qlNUzvDkymXDg=="
 }
