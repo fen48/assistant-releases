@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.481",
- "file": "assistant-server-2.5.481-legacy.asb",
- "sha256": "b70ea725908cf579e888516ee24b76fa6fd0f131f130763289ff16717582d5e5",
+ "version": "2.5.482",
+ "file": "assistant-server-2.5.482-legacy.asb",
+ "sha256": "5fdc41c8195eec55b8d543d62a09814e80049fed86bbf0db03b675ed5f4f5d41",
  "size": 7036469,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправить получение договора по юрлицу заказа",
- "date": "2026-12-25T07:12:08.679Z",
+ "notes": "Показывать статусы onboarding для заказа без договора",
+ "date": "2026-12-25T07:16:39.601Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "11Q64K6IbgI+Zb38jrjwcduDggFl26rFr3UFHT2QFUC8oeCL+5/gucCk7j2pvSvzMQhAqvNUwnWOrA8pO/dzBg=="
+ "sig": "bPpk7hkIesXr/aIxy4KO71o6rMEGk1U8nimYfH995NwYmBmqxklGsOFfBRfv2Y5fiQLflbssgtIQPsfsxd+XBA=="
 }
