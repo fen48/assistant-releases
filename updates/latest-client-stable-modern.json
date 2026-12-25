@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.455",
- "file": "assistant-client-2.5.455-legacy.asb",
- "sha256": "5993b721ce3159fae89542029fb4d914c1f40e1c25210e7d8e7339f6a7a85ef3",
- "size": 1762446,
+ "version": "2.5.456",
+ "file": "assistant-client-2.5.456-legacy.asb",
+ "sha256": "1182f3d0b65ef628c172e2635b24ca8321525d673dcc67d3b8b906779b88ee35",
+ "size": 1762175,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Compact terms sidebar with bottom action buttons",
- "date": "2026-12-24T20:26:22.166Z",
+ "notes": "Статусы юрлиц и заказов на карточках",
+ "date": "2026-12-25T02:43:48.850Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
-  "waived": "Focused tests passed; Electron 22 package syntax and UI checks required by publisher. Physical legacy Windows not tested."
+  "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "vMlVKpJzrUAUWlxWeMd4F9InW4+SSxzGZwdHxAktSsVorp1S9aAMeNGw60Lvi8Ve6rycPuJFD4e1EhHjnpisDw=="
+ "sig": "rFqx7YwmtbSjD4hSsXCswaX9Kbu/U9/+aQrmYH6gSZJ4FJ6r3qPrwvS5ZZLImgU821Msv3UlirfGR3QIDDqTDg=="
 }
