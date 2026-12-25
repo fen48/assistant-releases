@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.485",
- "file": "assistant-admin-2.5.485-legacy.asb",
- "sha256": "86d1045996a7c8b098f0155379ed49478f33103f3fae44176ec19f3ad7336df6",
+ "version": "2.5.486",
+ "file": "assistant-admin-2.5.486-legacy.asb",
+ "sha256": "abae12436f418fe5fdb37b9afc8b9e6341fe63e31dee0d329667c97b839d5cb8",
  "size": 864040,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Добавить моковую карту маршрута рейса",
- "date": "2026-12-25T07:39:43.472Z",
+ "notes": "Унифицировать поля компании и комментарий в форме заказа",
+ "date": "2026-12-25T07:45:43.966Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "BO9Ho9YFc0v6AxOmW4IBlIkieyCsQXPpL3IEUnr+pagdaz3cfdxdXAPN1YbG18Qz27N0iaL47jPkmEtFF2myBw=="
+ "sig": "maqCSYakeB5QN/Xd9ArItQIDkbKCBk62CVYzY/9gEPZC72TnSzSy+9IUsb9YNQ6bfFhnMayzcc3uTq8F/ZcjAQ=="
 }
