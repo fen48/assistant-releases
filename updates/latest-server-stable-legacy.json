@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.471",
- "file": "assistant-server-2.5.471-legacy.asb",
- "sha256": "c8d7b43b9180aebb9c77db52c35b47e60cbc7678eb0c284b21b08957a99a2112",
- "size": 7035866,
+ "version": "2.5.472",
+ "file": "assistant-server-2.5.472-legacy.asb",
+ "sha256": "b7c2ac7d7ff5c28b48db7c2a97a3c4680d20da1c4e4f01c5e2c3c72f43f6a6dc",
+ "size": 7035997,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Добавление документов через выбор типа без перетаскивания",
- "date": "2026-12-25T05:00:58.666Z",
+ "notes": "Исправить выбор файла и выгрузку документов в 1С",
+ "date": "2026-12-25T05:04:35.411Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "XB4I1NQbrDJAQ+kA8KoG0qtZAHAQiiWJbxSv7hLPCjI5VfyPyu9Ay5Fxo8hbN9OQEbZ4bNa8+Le3B3zFyZddDg=="
+ "sig": "huKPkwP5nG3PyAlC6gM8wq1x7qUXp9dg+XCvRA8zqUPrA5m3gV8kEdo74avHy6gtHkjx2p/V4uViJr9I+Hv9Cw=="
 }
