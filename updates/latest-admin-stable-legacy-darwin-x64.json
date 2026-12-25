@@ -1,15 +1,15 @@
 {
  "product": "admin",
- "version": "2.5.456",
- "file": "assistant-admin-2.5.456-legacy.asb",
- "sha256": "7ee117340ec00d0d85e4d703bfc0609729cc62d2c2d8bfaf32ad2ebff6eebb6e",
- "size": 863809,
+ "version": "2.5.457",
+ "file": "assistant-admin-2.5.457-legacy.asb",
+ "sha256": "01c76626633cbf641c286034872f64627827a40712f788f8aca539300f6833ac",
+ "size": 863963,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Статусы юрлиц и заказов на карточках",
- "date": "2026-12-25T02:44:02.679Z",
+ "notes": "Статус 1С в форме клиента",
+ "date": "2026-12-25T02:54:18.069Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "EPKYqW1qcpGLvi3QTdPCHRCFPX+SHU9hZmHiHQA/NbvRPbh5Il7RxPwXB0IUBfR6sEYdCrlfBvKDZRdrj9xxCA=="
+ "sig": "HGdQrrSySWwPIeUkUwUv8KxmiLV8A7ngxGbJNSipUfRVLG1UPPPsjerZNoj6cO4GWIUyfVa9pewLhTCldlzbAQ=="
 }
