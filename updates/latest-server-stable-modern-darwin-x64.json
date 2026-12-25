@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.475",
- "file": "assistant-server-2.5.475-legacy.asb",
- "sha256": "9e15384e672b2f0127bb31071eb55732945b83fc00fe444951418a423d174fc5",
+ "version": "2.5.476",
+ "file": "assistant-server-2.5.476-legacy.asb",
+ "sha256": "57d81e765d4d193719291b0dd6ff35ff1f7333c51879084132a03f2a579e7fb1",
  "size": 7036469,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправить сохранение заказа без юрлица по требованиям стадии",
- "date": "2026-12-25T06:07:52.930Z",
+ "notes": "Открывать правильную модалку компании из карточки контакта",
+ "date": "2026-12-25T06:16:08.019Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "kQ+9vd4yvIqT5xuUXkeRcBOzEm2gtc4kiZjz1ESSoa62RExUnetx4IiFmU2+6MhBuYLsku9XfPCRvkfUTQorAA=="
+ "sig": "f+cSWozOB+dvWMLAtVFFNtx8ASbNMb87cZiGEEN5PdJtWRzk1DPP8DhmKcMW5ED56qfta8q3J64L3i0wWI4CAw=="
 }
