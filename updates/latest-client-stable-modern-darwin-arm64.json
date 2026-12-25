@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.470",
- "file": "assistant-client-2.5.470-legacy.asb",
- "sha256": "6dbcecc1ffe4808fa8bbdb34645a6312f6f8624a07fdde7e0265abaed3ef0675",
- "size": 1764238,
+ "version": "2.5.471",
+ "file": "assistant-client-2.5.471-legacy.asb",
+ "sha256": "3c4a62e64d2c4a4a0e9a387c0b7e8e5ea9bd119f2459d5d3376305bd3b62e294",
+ "size": 1762405,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Добавление файла договора в карточке создания клиента",
- "date": "2026-12-25T04:54:46.959Z",
+ "notes": "Добавление документов через выбор типа без перетаскивания",
+ "date": "2026-12-25T05:00:35.719Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "rgX2eXMPp7D9WD2KHfGoQz8ECC4/R4GTfFQuXpCEPmUR0UdAIV6lBaWNpmHX4vn0lABBTqTm4JzBUaLX+JJDDA=="
+ "sig": "s4wAVWyRO3jceeGWyCIsCQqI3yHdyBkXr1gd7vj+4w1mDedDmFJ4bYcUzJZjH5XHt0VCGBU/Dq7uQ2uZxZyVBA=="
 }
