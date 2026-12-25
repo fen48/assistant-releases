@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.483",
- "file": "assistant-server-2.5.483-legacy.asb",
- "sha256": "3ba2681c478bcf05bae2129279f275b8bff1d0bdd9f7c44c9fe46cd80d2ae56b",
+ "version": "2.5.484",
+ "file": "assistant-server-2.5.484-legacy.asb",
+ "sha256": "a3595b391516e37daf6e57c534172a08616bc040d1712a864d43fa0f5ea0fbbb",
  "size": 7036469,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Показывать и сохранять поля компании в форме заказа",
- "date": "2026-12-25T07:26:53.263Z",
+ "notes": "Добавить раздел К выдаче для самовывоза",
+ "date": "2026-12-25T07:31:46.585Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "xxLvMfQyw1yWGKCxjfHLnyEVGiGC649o6Ujk6p1g1haLoQNMwIWg/9S/djdykWDyUjEa1RzKftF8eqdGsiZQCg=="
+ "sig": "WvGrzrqTlGt+odcLDjM/8yNQ29fMl7kpnmukH93feFypb4XM9ftdfB0bLG+j/RmfgZ0P6Ez9P9ykc49V8+cMDQ=="
 }
