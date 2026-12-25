@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.467",
- "file": "assistant-admin-2.5.467-legacy.asb",
- "sha256": "c7b5be71d038dcdb27977e243c28120ebeb9a4a4862cc0046959a3caa949a430",
- "size": 864040,
+ "version": "2.5.468",
+ "file": "assistant-admin-2.5.468-legacy.asb",
+ "sha256": "e21cd74363d88f2b7fbd92a849d6fed7dd6b0bc368570803e9c0f7468c20b7b2",
+ "size": 864038,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Точная геометрия карточки создания клиента",
- "date": "2026-12-25T04:37:38.235Z",
+ "notes": "Выровнять аватар и данные в карточке воронки",
+ "date": "2026-12-25T04:42:31.452Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "8jNFnwvRfjnl4ZcgYx0cT29Ra77foAYKNp8LUF1/TGjUVUTZQ4TO/8A+jhibatQKTwnP5jn3FDF66/lT1Lv7Aw=="
+ "sig": "n7RMu9gMRfsdak/x0dtOyatdiJSwUvG/7Tpi136Cg3qTnHE1uR9TDhKmzV7h7L3UkkZtTQ2deYFUEH95EfSoAQ=="
 }

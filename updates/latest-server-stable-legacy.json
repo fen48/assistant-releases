@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.467",
- "file": "assistant-server-2.5.467-legacy.asb",
- "sha256": "f887fb0770ddcad980c492a65041a21057254969b743e458f320f3612f1fb9dc",
- "size": 7035814,
+ "version": "2.5.468",
+ "file": "assistant-server-2.5.468-legacy.asb",
+ "sha256": "4478b8ce94454b015b411da03203625e4a4b64727c2d4857924acbbef4f0d1cf",
+ "size": 7035813,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Точная геометрия карточки создания клиента",
- "date": "2026-12-25T04:37:47.958Z",
+ "notes": "Выровнять аватар и данные в карточке воронки",
+ "date": "2026-12-25T04:42:40.368Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "/+8MjfxraEWpG6awRzni30V+hJ5PeccNuQBq5oaoUSEhNsDiYo6m5SjkC9WuYHO/fZnA7bNSPazba3Um9YubAQ=="
+ "sig": "b6RJTapHnvfA5tmcugVxQA4QLRHk4xQnIeY8FvxigtIMfjAQ+CRf/f8VFwiEsezxkGJWevVi9vIP0vFbd58iDQ=="
 }
