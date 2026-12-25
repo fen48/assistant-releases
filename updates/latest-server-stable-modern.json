@@ -1,19 +1,19 @@
 {
  "product": "server",
- "version": "2.5.484",
- "file": "assistant-server-2.5.484-legacy.asb",
- "sha256": "a3595b391516e37daf6e57c534172a08616bc040d1712a864d43fa0f5ea0fbbb",
+ "version": "2.5.485",
+ "file": "assistant-server-2.5.485-legacy.asb",
+ "sha256": "ac276aefae39a280b910d2cbc3f29506ab69d8b8196cb951fe72bd68f56d6cd7",
  "size": 7036469,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Добавить раздел К выдаче для самовывоза",
- "date": "2026-12-25T07:31:46.585Z",
+ "notes": "Добавить моковую карту маршрута рейса",
+ "date": "2026-12-25T07:39:52.447Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "YtZwPfVTkaYaXubN0uAZlv88bA7kGTIrAWBZ1Wqn9kPLRdMogluo98hed1lyIaYYp8lww0UMkzoupIM34B+aDQ=="
+ "sig": "kPNif8rVsFKmKlbWE5fuBeKz+ppdwCaoJ7ae+kFwXqfIJnzBOz/UsvXlLqnrom4NzPexe81HvHy1iPC41Ej1DQ=="
 }
