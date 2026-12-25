@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.478",
- "file": "assistant-admin-2.5.478-legacy.asb",
- "sha256": "65403f819fb19339a9648651688f7ac3103c42455b948b67bedbef30e400d312",
- "size": 864038,
+ "version": "2.5.479",
+ "file": "assistant-admin-2.5.479-legacy.asb",
+ "sha256": "1e9512aa274190b82e25815a225c9926358e06756051b45ad01f9c8bf36578a1",
+ "size": 864039,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Исправить статусы договора до и после подписания",
- "date": "2026-12-25T06:38:02.432Z",
+ "notes": "Исправить отображение статусов onboarding-карточки",
+ "date": "2026-12-25T06:50:30.494Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "ldEisRE+VRUnVsrXck1pSNRNUew7UIt9xaFAm1OXFzc6zvzz+DmJBpDwyiAGQCP4Xpa3bFs5ezxxrhBxEgAiCg=="
+ "sig": "7SwTG0eP4vCUCQ6Ql7YpZ1WhrLiN8d6fS+AkPvv+QmHeKNZEV6iUIXK2EcRyz7K4LGmGB+fF2I8SV+O0c2LcAA=="
 }
