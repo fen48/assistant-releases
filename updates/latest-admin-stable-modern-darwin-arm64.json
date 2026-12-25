@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.458",
- "file": "assistant-admin-2.5.458-legacy.asb",
- "sha256": "1a95605e31921d281db2eb9b76ce0a9b23093add93086d19f1efc99ae9af88dc",
- "size": 863963,
+ "version": "2.5.459",
+ "file": "assistant-admin-2.5.459-legacy.asb",
+ "sha256": "a8ca256eac3ee5506c2ab5ec191381fda5f6dcd0b798f04a913d9158809e9249",
+ "size": 864039,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Статус 1С в открытой карточке клиента",
- "date": "2026-12-25T03:01:57.412Z",
+ "notes": "Статус 1С на карточках заявок",
+ "date": "2026-12-25T03:06:47.992Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "MADlF1CAvC2CoKTnO9y+cokhwN7/ewLZZwwY2HTMZF1xOti/kcYJZ3qhu767JvvDIfuG2zwsvJDLuTgT9VmXBw=="
+ "sig": "w1RDEdlFwoZ6oeyZHKKGncyljMj+2jUyNtzcXWH9dsA3uzXG5eZuMv6jqmCA5LN5UbLS2WPxM8hzbgwsdLo4Dw=="
 }
