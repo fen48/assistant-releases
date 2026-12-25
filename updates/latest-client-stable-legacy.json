@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.477",
- "file": "assistant-client-2.5.477-legacy.asb",
- "sha256": "385c00f5d563633549d9f8a085a69f1a1892bc52e0b7191f18cb3d0d54956f1a",
- "size": 1763987,
+ "version": "2.5.478",
+ "file": "assistant-client-2.5.478-legacy.asb",
+ "sha256": "002d64606ff076774b609d7934a4a5be3e6fb16a847d775e0e113148285ddf30",
+ "size": 1764153,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Сохранять компанию у контакта после создания юрлица",
- "date": "2026-12-25T06:21:46.081Z",
+ "notes": "Исправить статусы договора до и после подписания",
+ "date": "2026-12-25T06:37:48.747Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "gsGjz8Gftby0HhbzD50VPotRcWJHQJIoUQFPgcMH04b06T7Lq3yKBHl4HItzE3uw2RwFTf4bNxPMr13xdud0Cg=="
+ "sig": "ExhzvapZm0ViBcTaz+mNAbbupyV3iuACYG7pq0O8YpcK5gEdGfQiBVl0aDu7g2AzSS16cxNCKchDJ7OnoN7XDA=="
 }
