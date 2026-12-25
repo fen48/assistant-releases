@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.482",
- "file": "assistant-admin-2.5.482-legacy.asb",
- "sha256": "502ac71cb573f05f68f5398a75b8ef02bf291b14b8e71325108457486a86ccea",
+ "version": "2.5.483",
+ "file": "assistant-admin-2.5.483-legacy.asb",
+ "sha256": "ef00d5ddaac4db04a5e17b507093b6941e68f9292caafdc4a718934a8908023a",
  "size": 864040,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Показывать статусы onboarding для заказа без договора",
- "date": "2026-12-25T07:16:29.048Z",
+ "notes": "Показывать и сохранять поля компании в форме заказа",
+ "date": "2026-12-25T07:25:22.594Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "iB67+7ciRxk7kW2YcHizJGoe6XviFILhGdfB41a7Qu8e3Yn2WaXHrjvJTGdYlXExOdELhsmvSHz9OuyflKx1AA=="
+ "sig": "NRRDebucdxsDwyftQ6zMlyHiwYojvrH2TU7daQEeNOz4GJJr2K0m+CYG8PaV6CpXYFdpNTMfdYnM/fSuLJvRCw=="
 }
