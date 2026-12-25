@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.486",
- "file": "assistant-client-2.5.486-legacy.asb",
- "sha256": "70dd9a6e1cf59589ca9880d9dc63ba4f30485ba340d4cbcf84cad2aaceb44d54",
- "size": 1768455,
+ "version": "2.5.487",
+ "file": "assistant-client-2.5.487-legacy.asb",
+ "sha256": "599fa9c33d007ce13b7f221fc781d4e61ba54f52188c2a9c3f078a6dc1937c14",
+ "size": 1767603,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Унифицировать поля компании и комментарий в форме заказа",
- "date": "2026-12-25T07:45:30.155Z",
+ "notes": "Заменить макет маршрута на реальную карту Яндекса",
+ "date": "2026-12-25T07:49:15.864Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "tpR/SJV3vjmADSasoGfmbK4Ap/LlPBT4SU4fstGmJ87hYmruoF9Og4Dye3vB53gjMajv3m3nBPpZrC5aRe+6CQ=="
+ "sig": "khE3tHSKxFjikmMWlQtgbqK/SL4OOHKqDk4TKe/aITTUkgFp4aGprFhqijgU39zaxtw7fCcRpZe70DbdAFWyAg=="
 }
