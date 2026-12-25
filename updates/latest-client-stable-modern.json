@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.457",
- "file": "assistant-client-2.5.457-legacy.asb",
- "sha256": "0ceb2d087acdb9dadbc3f7e40c50524c0c9ad7d6836aeb587ac73552ba5acedb",
- "size": 1762691,
+ "version": "2.5.458",
+ "file": "assistant-client-2.5.458-legacy.asb",
+ "sha256": "7aef7f302f937780557b72a7fd2d4c1c65e8077159faebda4cdebc9a05cf6471",
+ "size": 1762437,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Статус 1С в форме клиента",
- "date": "2026-12-25T02:54:04.268Z",
+ "notes": "Статус 1С в открытой карточке клиента",
+ "date": "2026-12-25T03:01:43.523Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "P0d32O1BvXJJYhbp2iF+9gZLPOEI3MHY+IgncU47X7S98Ay/9S+9l++UzePSpWU3hwsWOk9mmE7uUQQcdWacAw=="
+ "sig": "tQUls9Q0Iq+tfwzhyqj1QdXQc8KSyhtEz6z2Obd9DpPxY3WJdT2IBr+j9QOqoa6BoKrZeF78KBhypWWDWi/HCw=="
 }
