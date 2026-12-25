@@ -1,20 +1,20 @@
 {
  "product": "server",
- "version": "2.5.479",
- "file": "assistant-server-2.5.479-legacy.asb",
- "sha256": "3ced154f8399d44d65969f348d6828862b7aa86fc706b4097e667afbc757f1c3",
+ "version": "2.5.480",
+ "file": "assistant-server-2.5.480-legacy.asb",
+ "sha256": "f9a2481d4ddc2db8eb6c1b5c01e2a6e824f6b805be0d3d5d9e8d3f2cf5988a01",
  "size": 7036469,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправить отображение статусов onboarding-карточки",
- "date": "2026-12-25T06:50:40.298Z",
+ "notes": "Исправить приоритет статусов onboarding-карточки",
+ "date": "2026-12-25T07:02:01.410Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "NdFsPbzsFFqdzeYmwmzPNAB2p0N099+Bb+uJUgqmvzKj0mdI2m7QNavBlKuzmVwqMa5Dt9KzBvnwG/ZpqwRUAQ=="
+ "sig": "DJXMPTyB+l5R9OYOzQdtdndzOh1TbhOdrCuNlRyLoia58QXV0ZoWOH2o9yAe80GWxMxwFdX0nmv06/h+YEjcBg=="
 }

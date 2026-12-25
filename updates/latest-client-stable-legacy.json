@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.479",
- "file": "assistant-client-2.5.479-legacy.asb",
- "sha256": "39a4c54b368f7b882bd9a618c05eaa2a2e500701fd83e9754a53677688415081",
- "size": 1764569,
+ "version": "2.5.480",
+ "file": "assistant-client-2.5.480-legacy.asb",
+ "sha256": "8b02baeee8f6b8f30e83fb5e9fd7d8e77097c25caee57b2707faace853cdea83",
+ "size": 1764471,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправить отображение статусов onboarding-карточки",
- "date": "2026-12-25T06:50:16.604Z",
+ "notes": "Исправить приоритет статусов onboarding-карточки",
+ "date": "2026-12-25T07:01:37.624Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "m8Hftx7Txdaf9WKjzHkVb5BcAJ6VmDxF/lIyebTKEor2MT6zSfyWa5v0j0rxlsIkO79yw+t9gDlh9FUQnZcUBA=="
+ "sig": "gQZKbSd8gRXgjO34y66hbaaaaEd7vvnMUFMJEyBZzPAUOvbUerRi+emF2MZoLcRymKLGzewAjZJ/PDvJobPTBA=="
 }
