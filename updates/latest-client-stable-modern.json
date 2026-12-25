@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.472",
- "file": "assistant-client-2.5.472-legacy.asb",
- "sha256": "62e885e06d9c5ad4955fa9e8a80985a127803f8511da8ea01a3b640611cc63fb",
- "size": 1762676,
+ "version": "2.5.473",
+ "file": "assistant-client-2.5.473-legacy.asb",
+ "sha256": "d748dd220aaf2b8741c31ef79f5ae35c8cf415e54a89a2c2374e4d81e5e5abc6",
+ "size": 1763098,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправить выбор файла и выгрузку документов в 1С",
- "date": "2026-12-25T05:04:12.807Z",
+ "notes": "Восстановить перетаскивание файлов из чата",
+ "date": "2026-12-25T05:11:51.333Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "34TKAyGkcEDkD+E4Q2mXj2ZpdTEgtU/xhYt1U3a7pePtxXim3RdjgVearPRrYMS+VPeNcrojiKg9TMyZqOi3CA=="
+ "sig": "jrkHdgVy2U0wjZGU/NoePeUyiEK7+6xop6QjpCnso4qX/k+LXbWkyRV9RvasHW0d3NMftNo4sz0K93evt5X4BA=="
 }

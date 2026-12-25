@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.472",
- "file": "assistant-admin-2.5.472-legacy.asb",
- "sha256": "f5de77dd80b3cff02bbb244b4b82a5985eeaf800d65b9133b550140da4160865",
+ "version": "2.5.473",
+ "file": "assistant-admin-2.5.473-legacy.asb",
+ "sha256": "fe2bcecc1520ed1a20bc3ee2af26fdb809f6965e8975881da4bed0adb9d142db",
  "size": 864040,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправить выбор файла и выгрузку документов в 1С",
- "date": "2026-12-25T05:04:26.557Z",
+ "notes": "Восстановить перетаскивание файлов из чата",
+ "date": "2026-12-25T05:12:05.908Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "2kjgAqEkEgaHqhuQiSLMTXEhdQoCTyGJ/op1D1A5Gp5xzhWn1TiATnrXaAnqDkJK/ImhLZoTdLSRrLficzcTDA=="
+ "sig": "+OeyCm3FCbEYQZVOgSp8IXIboh6ReU5eO9mqIFWmDnB0tgLCMF1OoEqErEmJ2JshHH/APiGEcpDGNm28SNX9Cg=="
 }
