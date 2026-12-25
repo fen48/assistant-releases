@@ -1,20 +1,20 @@
 {
  "product": "client",
- "version": "2.5.461",
- "file": "assistant-client-2.5.461-legacy.asb",
- "sha256": "7d1c7dc93629345a0ec3c4abb00452dc09c66d55fdcc3b833b5cd17d540eb296",
- "size": 1762855,
+ "version": "2.5.462",
+ "file": "assistant-client-2.5.462-legacy.asb",
+ "sha256": "23b57c4480eabf188c9900a156d3c2a605250c7b6c90664c772ca8a0866b2a7a",
+ "size": 1762992,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Исправлен статус заведения юрлица в карточках воронки",
- "date": "2026-12-25T03:48:32.716Z",
+ "notes": "Статусы создания клиента в карточке воронки",
+ "date": "2026-12-25T04:00:38.058Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "DR5mP3NntX6VDTfoq2RveNoh/wkD6Tw2zWKuC99Awt9K+djMnwk4njr3SCgwKLhlCPYDznJr2d0LkjmZKFLHBg=="
+ "sig": "jyDd6e9urb47xVJoylxvGAse7J28hOCK/nSPXJG2UjFowVjLdok41ToX4Eo0N7HNVOJn4xHXxDNonsR/FYgpDw=="
 }

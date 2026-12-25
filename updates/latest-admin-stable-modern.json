@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.461",
- "file": "assistant-admin-2.5.461-legacy.asb",
- "sha256": "659653f277dfd98d04f3605190a9a298f54b8eb4e2947828ed455b792b816e55",
+ "version": "2.5.462",
+ "file": "assistant-admin-2.5.462-legacy.asb",
+ "sha256": "7aefa4952b76f15ac176f1e93d5e619a0a6ffb65197f37489fc593b7cd143169",
  "size": 864040,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Исправлен статус заведения юрлица в карточках воронки",
- "date": "2026-12-25T03:48:46.516Z",
+ "notes": "Статусы создания клиента в карточке воронки",
+ "date": "2026-12-25T04:00:51.964Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "xeAIWaj1hMCqKQc3r87VcQQ7sNYOjI1J1O8cQV6M60kC4337O+WoeNzV2/TZd56aswuhh7xVThXwSO/2KrjwCA=="
+ "sig": "B0O+cC3uOGGglFufa+iH5TUgEcnuCivPFowG4a1qU2K3JNQpmWyn6vnWK/3J/aErUHXy/PhwUikNHWBB7DYtDg=="
 }
