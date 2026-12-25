@@ -7,7 +7,7 @@
  "line": "modern",
  "minRuntime": "22.3.27",
  "notes": "Показывать и сохранять поля компании в форме заказа",
- "date": "2026-12-25T07:25:31.827Z",
+ "date": "2026-12-25T07:26:53.263Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "jShtmQz2MGYcYiThaDnr3sgjMl7r85IiabfVTfy2yTW7o4opv5UwTyH82cIDQuoMLRjeTH7aO2hlkHQo3puICQ=="
+ "sig": "Wfv6KDZQsuaxi32MsQIMOtiYG9r2o7JXV9bwiV903JwnMucnf4Rb1Q7UdjN+jK8nsmEsoOLiaE8QvG9BaV24Cw=="
 }

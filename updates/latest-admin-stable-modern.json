@@ -8,12 +8,12 @@
  "minRuntime": "22.3.27",
  "minOS": "10.0",
  "notes": "Показывать и сохранять поля компании в форме заказа",
- "date": "2026-12-25T07:25:22.594Z",
+ "date": "2026-12-25T07:26:44.151Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "NRRDebucdxsDwyftQ6zMlyHiwYojvrH2TU7daQEeNOz4GJJr2K0m+CYG8PaV6CpXYFdpNTMfdYnM/fSuLJvRCw=="
+ "sig": "eWrn5ddQy1WRxSx8o+Wn08tzTZmoNna+V7yDTblSeeEZJ7GMFDuX+nw/z/WOsC2QHmfMNqe0J/z4VY9gOuTqBQ=="
 }
