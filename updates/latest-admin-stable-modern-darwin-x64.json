@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.487",
- "file": "assistant-admin-2.5.487-legacy.asb",
- "sha256": "aef66ac195d4e5054647d3320fc8a427fde6cd77201b77c7d8a083ce88dec6b7",
- "size": 864040,
+ "version": "2.5.488",
+ "file": "assistant-admin-2.5.488-legacy.asb",
+ "sha256": "1d1fd1c9dfd35778c0c87238acde728a8259bad4282afce91295773af6dc2dd0",
+ "size": 864038,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Заменить макет маршрута на реальную карту Яндекса",
- "date": "2026-12-25T07:49:29.826Z",
+ "notes": "Уточнить реальные точки маршрута склада и клиента",
+ "date": "2026-12-25T07:52:05.427Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "unIEYrKQNftumGL6SCtOxx8t2mcMkk6sf4CAWVD72l1pVNqGdwQEMW1h9EtvEjimJankLRQ05ak/IzOJalciBA=="
+ "sig": "kihKNeOp9azbm2HgoV3lk0FCjqlvzjJTPwJFC19733IgHlPb2rcNERz+fTMX+z8cgj+a8seC2m41aX/zqDBXDQ=="
 }
