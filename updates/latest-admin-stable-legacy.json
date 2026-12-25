@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.489",
- "file": "assistant-admin-2.5.489-legacy.asb",
- "sha256": "065552812cad4e6eb84bb1233a267d7cb1e3eed8bc1e7befe26ec45bf5834c4c",
- "size": 864039,
+ "version": "2.5.490",
+ "file": "assistant-admin-2.5.490-legacy.asb",
+ "sha256": "2de9b8656c49787fa52fd1c0e81f4d769a58936e568534782c35a20e21433922",
+ "size": 864038,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Показывать поля компании у контактов без привязанной компании",
- "date": "2026-12-25T07:55:16.844Z",
+ "notes": "Показать поля у выбранного контакта и открыть модалку заказа с карточки",
+ "date": "2026-12-25T08:05:58.513Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "r50pHbcdaAKm8DT7h98/qGx07kaUfB/qPkLw/L3eHc1yIMOrPE5TCA4F3K/A7dbdv7u7pIL1dlESeBOPySxEDQ=="
+ "sig": "upefFgSx+Z8EyTmONiYLfmWI/ROfjgoa6ys4Lv0k/Cry/Kak6oFNA4KcCnyvjMlXXFM1HPXyrBwC1nmOVlcoCA=="
 }

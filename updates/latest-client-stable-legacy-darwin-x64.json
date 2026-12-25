@@ -1,15 +1,15 @@
 {
  "product": "client",
- "version": "2.5.489",
- "file": "assistant-client-2.5.489-legacy.asb",
- "sha256": "72eb63ae87463406f90b1a4fb96b1bc882eea26b58fbc2950b5eb420a68e53cf",
- "size": 1767584,
+ "version": "2.5.490",
+ "file": "assistant-client-2.5.490-legacy.asb",
+ "sha256": "74ff8401171509433b908b153627a18c2f233a8322e5ffadf55fd000c9016d7d",
+ "size": 1767671,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Показывать поля компании у контактов без привязанной компании",
- "date": "2026-12-25T07:55:03.120Z",
+ "notes": "Показать поля у выбранного контакта и открыть модалку заказа с карточки",
+ "date": "2026-12-25T08:05:43.312Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "0PqVclxlDWQCmGt+s5FfbyJIWohaGnw7+C8SqqoYj/9gKG8LDOXj5k1iPUINtgv6GlHayFHTyhZRYOcqov4MDg=="
+ "sig": "IedewtqC2C0jw7O8vWd01PI86gISIOlNufgxip94+uOHNMhoZSAlen4jmaTC+8IHadPz/YWNdWPQB5tMnnXVBg=="
 }
