@@ -1,19 +1,19 @@
 {
  "product": "client",
- "version": "2.5.465",
- "file": "assistant-client-2.5.465-legacy.asb",
- "sha256": "b35ae341364b5093a76eb5525d54d4489b6a3b5ed1ab28f67c4832f5a73ff0dc",
- "size": 1763492,
+ "version": "2.5.466",
+ "file": "assistant-client-2.5.466-legacy.asb",
+ "sha256": "1d8a48191d0959b0540ba41772ebd106e440154dfb50c10d4f0f3cadc6440f71",
+ "size": 1763750,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Выравнивание карточек воронки и оформление ответственного",
- "date": "2026-12-25T04:22:25.582Z",
+ "notes": "Ответственный под статусами в карточке воронки",
+ "date": "2026-12-25T04:32:42.544Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "aBCUAWWMMdJfZ6g2oZo6cGPUdavJB+jnquTLhqo+mgM3AUyL+0tlZ06yH1AhmGULuritYwSQHYASWsdSxt1FBg=="
+ "sig": "QQVJwTrD9tk0Zi30BJCdmYNphYn5yBjNCn4DgSR3/rlXP0Rc0vj0Ffr5AdOLk1IT/ByZoqv6pn/lnq8W1Do0Bg=="
 }
