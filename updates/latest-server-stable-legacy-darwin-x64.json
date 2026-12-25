@@ -1,15 +1,15 @@
 {
  "product": "server",
- "version": "2.5.469",
- "file": "assistant-server-2.5.469-legacy.asb",
- "sha256": "f00734e55b758be4c6739640e973a184fc25587c172c33c947d35d75ebb27a7e",
+ "version": "2.5.470",
+ "file": "assistant-server-2.5.470-legacy.asb",
+ "sha256": "81c848b4bf241b9cfee79462a15846436018f5ec9f717eab08d720d092dc6d85",
  "size": 7035865,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Перевод карточки после подтверждения договора в 1С",
- "date": "2026-12-25T04:50:52.690Z",
+ "notes": "Добавление файла договора в карточке создания клиента",
+ "date": "2026-12-25T04:55:10.348Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -17,5 +17,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "Tu7kXwzDFcCVMeZT8dwAOuTFGNY2rvsRd1K2GOwefygLsYcK9h0thUji1TlU2OsDZKvsLYtUy5PlUefb6o4FDQ=="
+ "sig": "/R5tUc4pWy5Q2rMjX4DIDWk8W+PVW27Kqa04FeifYU24oVP0P/GEpURvAeEOQ9Y1sd8TsQo4lE2rEkTOC+phAQ=="
 }
