@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.488",
- "file": "assistant-server-2.5.488-legacy.asb",
- "sha256": "b04ad2d523b38ed0e14e8c8d5704821507addcd124d87a33b3677ee655c9999e",
- "size": 7036613,
+ "version": "2.5.489",
+ "file": "assistant-server-2.5.489-legacy.asb",
+ "sha256": "6c9fe6eebf19e99151f439dc058899b40115f27d602bc9ead4eb385b19054b25",
+ "size": 7036561,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Уточнить реальные точки маршрута склада и клиента",
- "date": "2026-12-25T07:52:14.506Z",
+ "notes": "Показывать поля компании у контактов без привязанной компании",
+ "date": "2026-12-25T07:55:26.304Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "qBmbr5rLDzmC3t3uL+sBjevDTxKtUgABz3QDMIlMTRqMmAYBTc5i0TPIb4qknG/x50QIyRxk149ZXoR6RcfrDg=="
+ "sig": "xrPNpa+Y6UeuQIzEfr0TE6BBbAbTLBJ+rTe7yv1vw3foG8BmXbMbOz7Db0ar0P0VJu9xBPXPoiCVM6VIQF6MDg=="
 }

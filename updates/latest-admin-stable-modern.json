@@ -1,19 +1,19 @@
 {
  "product": "admin",
- "version": "2.5.488",
- "file": "assistant-admin-2.5.488-legacy.asb",
- "sha256": "1d1fd1c9dfd35778c0c87238acde728a8259bad4282afce91295773af6dc2dd0",
- "size": 864038,
+ "version": "2.5.489",
+ "file": "assistant-admin-2.5.489-legacy.asb",
+ "sha256": "065552812cad4e6eb84bb1233a267d7cb1e3eed8bc1e7befe26ec45bf5834c4c",
+ "size": 864039,
  "line": "modern",
  "minRuntime": "22.3.27",
  "minOS": "10.0",
- "notes": "Уточнить реальные точки маршрута склада и клиента",
- "date": "2026-12-25T07:52:05.427Z",
+ "notes": "Показывать поля компании у контактов без привязанной компании",
+ "date": "2026-12-25T07:55:16.844Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "7/QAygKNAL3scokUOU2zR8JQ7rkvS9ovAHiTR+tAFoueG0YAkRmaMd5+oy4FTwrY/Votg/z0uE9YDAXB6GtPBw=="
+ "sig": "7VwcpF2iftaEHHuYY4TebTV30h91lanaChKiSVh2ttscxxYi6O4+Fxx4AGDODaNb682qHfxR9nvtE552pN4sCQ=="
 }
