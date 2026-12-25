@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.466",
- "file": "assistant-admin-2.5.466-legacy.asb",
- "sha256": "d24d48ea9e136229641b55a380b5e366aab120e1717faa1e7338208b2d2b25a4",
+ "version": "2.5.467",
+ "file": "assistant-admin-2.5.467-legacy.asb",
+ "sha256": "c7b5be71d038dcdb27977e243c28120ebeb9a4a4862cc0046959a3caa949a430",
  "size": 864040,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Ответственный под статусами в карточке воронки",
- "date": "2026-12-25T04:32:56.442Z",
+ "notes": "Точная геометрия карточки создания клиента",
+ "date": "2026-12-25T04:37:38.235Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "h5I8QCNsZ02rjcYa4BkVBufE+JbiNViDytwlsaYr3OzQlcPvcB+qMN68kzsh+PWLBPao0SOh15Y4FJ3Kbo6+CQ=="
+ "sig": "m7AMM8v3efS+S4fRAqS4Uj12pP8qjVQ0DTiYbKz/5S+oEQf82h48n6W6bCOG+OOlbaoIi8sHzPBWfBD4NCOQBQ=="
 }

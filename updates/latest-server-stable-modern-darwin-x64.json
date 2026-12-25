@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.466",
- "file": "assistant-server-2.5.466-legacy.asb",
- "sha256": "9c98b3289636069e6a57555c4c4902a9a5d2f99186702fa5856d0712186412cd",
+ "version": "2.5.467",
+ "file": "assistant-server-2.5.467-legacy.asb",
+ "sha256": "f887fb0770ddcad980c492a65041a21057254969b743e458f320f3612f1fb9dc",
  "size": 7035814,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Ответственный под статусами в карточке воронки",
- "date": "2026-12-25T04:33:05.445Z",
+ "notes": "Точная геометрия карточки создания клиента",
+ "date": "2026-12-25T04:37:47.958Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "iY4ZJ41zKFvaamAhvxNsVmxAOsAqPwniEgYCV9lkkL0xOjJkCxbiOz4ed7ldGya7fiIiMGAQc3MoT/RM9D2wCg=="
+ "sig": "atiq4tkw1e/UFZ8h+51J/HF6AiVZXAaxbLQx1cXC+tln3+k0nnp7CvhGkgYKmEtAOGOvu2VR3hidYHmbYDLlCw=="
 }
