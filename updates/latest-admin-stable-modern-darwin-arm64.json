@@ -1,13 +1,13 @@
 {
  "product": "admin",
- "version": "2.5.464",
- "file": "assistant-admin-2.5.464-legacy.asb",
- "sha256": "c843cf22df2a53d728b1d9885f65fa7b374b43d5bfbb48052f34dff757a228c0",
- "size": 864038,
+ "version": "2.5.465",
+ "file": "assistant-admin-2.5.465-legacy.asb",
+ "sha256": "2a5b9d73974896c24efc8446815e8f69301843b7d9d8ca2fe080f29e81913bfa",
+ "size": 864040,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Статус 1С в первой колонке создания клиента",
- "date": "2026-12-25T04:14:24.777Z",
+ "notes": "Выравнивание карточек воронки и оформление ответственного",
+ "date": "2026-12-25T04:22:39.367Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "0sHKK/3vCsZVBoRQrPBc+vrVXLz7k9VfNNpJxfNqSBwx5Ljdzj8YvIqhs3KMBXehhS+IgBPw6nWA/vCZnFAfBg=="
+ "sig": "MmvcaJIZybiFxxzihSPtGC2O4mAMb3t/tGJOjRAwuR5IPVu0ToWspYhkS2jfwHRqenqZDjAeT6XQMji4aBoWBw=="
 }
