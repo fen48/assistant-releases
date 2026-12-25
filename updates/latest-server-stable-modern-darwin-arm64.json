@@ -1,13 +1,13 @@
 {
  "product": "server",
- "version": "2.5.473",
- "file": "assistant-server-2.5.473-legacy.asb",
- "sha256": "394ec38d44fe2f65ee24442d5076701bcf2c2326251513a7ad0456213dba2c7c",
+ "version": "2.5.474",
+ "file": "assistant-server-2.5.474-legacy.asb",
+ "sha256": "8978baacb16d0f7a970275ffcff077b8ef5bc10725dd85818d730633614247f6",
  "size": 7035997,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Восстановить перетаскивание файлов из чата",
- "date": "2026-12-25T05:12:16.227Z",
+ "notes": "Объединить комментарий и кнопки создания заказа",
+ "date": "2026-12-25T05:38:22.600Z",
  "platform": "darwin-arm64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "tYMG+mqnG15qQDVEO4SNoKZF5iGawogAxmzxo71B9LtGg0ixQST1v9/xXkHQdL3ETijRP+pebFvZCkoMn2PEAA=="
+ "sig": "ETRd3L+isqEXfZw6lh3i4Bqyc1hnfXvL5ig0DFzy2bIsGHB2CSE2cYNmZQQ6f+6B6aa8hBY6dkGy5xq+ByoICw=="
 }
