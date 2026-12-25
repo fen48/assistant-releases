@@ -1,13 +1,13 @@
 {
  "product": "client",
- "version": "2.5.463",
- "file": "assistant-client-2.5.463-legacy.asb",
- "sha256": "e08b62563f63d6a556578986051fe13f753ab23c0ee9fa6e1696fe1e012888c6",
- "size": 1763105,
+ "version": "2.5.464",
+ "file": "assistant-client-2.5.464-legacy.asb",
+ "sha256": "87f5eeccaa1f0cbf795372df1324674f649d20d6eab0a8ae6b60e0280703c4cc",
+ "size": 1763312,
  "line": "modern",
  "minRuntime": "22.3.27",
- "notes": "Статусы заведения клиента без заголовка статусов заказа",
- "date": "2026-12-25T04:05:13.425Z",
+ "notes": "Статус 1С в первой колонке создания клиента",
+ "date": "2026-12-25T04:14:10.625Z",
  "platform": "darwin-x64",
  "channel": "stable",
  "rollout": 100,
@@ -15,5 +15,5 @@
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "ZuAyTdgVoclW3k1uvq6WmiNF4sbBXbVwGeP0zCrQzE/te1OP19dk7Acs36BRU8fX084wltfHmFBSS3prM7mYDw=="
+ "sig": "JqWmMigguljhkWHPSnKxOoRNMDOLqyHirVqLSL1Xja3/6tAqeN/wCLMDjYPx+tfUdtcW3FaPjLyxTX8ZNTt/Dw=="
 }

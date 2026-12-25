@@ -1,20 +1,20 @@
 {
  "product": "admin",
- "version": "2.5.463",
- "file": "assistant-admin-2.5.463-legacy.asb",
- "sha256": "7805e2ac18412c1d0f949f8e2e11de6e5711cb2116bbfdc4b19abb28c39ff5a0",
- "size": 864040,
+ "version": "2.5.464",
+ "file": "assistant-admin-2.5.464-legacy.asb",
+ "sha256": "c843cf22df2a53d728b1d9885f65fa7b374b43d5bfbb48052f34dff757a228c0",
+ "size": 864038,
  "line": "legacy",
  "minRuntime": "22.3.27",
  "maxRuntime": "22.99.99",
  "minOS": "6.1",
- "notes": "Статусы заведения клиента без заголовка статусов заказа",
- "date": "2026-12-25T04:05:27.134Z",
+ "notes": "Статус 1С в первой колонке создания клиента",
+ "date": "2026-12-25T04:14:24.777Z",
  "channel": "stable",
  "rollout": 100,
  "compat": {
   "waived": "Стенд Windows Server 2012/Windows 7 недоступен; локальная проверка Electron 22 выполнена"
  },
  "v": 2,
- "sig": "GUJFvH8Qx3zWIwCJJrEZNrJL3ECiFXarTO8phZ4lW4NHChfNuCB6jcrbyH6W+MwcLyMR4ffG6ofEzXV+KPg3Dw=="
+ "sig": "z9vI0NidHsbbV8DagDFeqMJKYZgz4Q4w20TaMnkZnlO0rAC3Zf8rcca5aI0YJhhHM/uLoWhudUrL2qoDio/wBQ=="
 }
